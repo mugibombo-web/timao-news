@@ -1,3 +1,4 @@
+
 name: Timao News Automatic Update
 
 on:
@@ -28,16 +29,21 @@ jobs:
       - name: Retrieve Corinthians news
         run: python main.py
 
+      - name: Retrieve Corinthians news with images
+        if: always()
+        run: python test_feeds.py
+
       - name: Save updated news
+        if: always()
         run: |
           git config user.name "Timao News Bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add news.json
+          git add news.json direct_news.json
 
           if git diff --cached --quiet; then
             echo "No news changes detected."
           else
-            git commit -m "Automatic Corinthians news update"
+            git commit -m "Automatic Corinthians news and images update"
             git push
           fi
