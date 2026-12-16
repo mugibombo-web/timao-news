@@ -1,0 +1,43 @@
+name: Timao News Automatic Update
+
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: timao-news-update
+  cancel-in-progress: false
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download repository files
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Retrieve Corinthians news
+        run: python main.py
+
+      - name: Save updated news
+        run: |
+          git config user.name "Timao News Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add news.json
+
+          if git diff --cached --quiet; then
+            echo "No news changes detected."
+          else
+            git commit -m "Automatic Corinthians news update"
+            git push
+          fi
