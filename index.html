@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="#101010">
+
+    <title>Timão News</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #101010;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            background: #080808;
+            padding: 20px;
+            border-bottom: 2px solid white;
+            z-index: 10;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 26px;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            color: #aaaaaa;
+            font-size: 13px;
+            margin-top: 5px;
+        }
+
+        .status {
+            color: #4ade80;
+            font-size: 12px;
+            margin-top: 12px;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: auto;
+            padding: 15px;
+        }
+
+        .article {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            background: #1c1c1c;
+            padding: 12px;
+            margin-bottom: 12px;
+            border-radius: 10px;
+            border: 1px solid #333333;
+            text-decoration: none;
+            color: white;
+        }
+
+        .article:hover {
+            background: #292929;
+        }
+
+        .thumbnail {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 7px;
+            flex-shrink: 0;
+        }
+
+        .placeholder {
+            display: grid;
+            place-items: center;
+            background: #333333;
+            font-size: 25px;
+        }
+
+        .article-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .headline {
+            font-size: 15px;
+            font-weight: bold;
+            line-height: 1.4;
+        }
+
+        .source {
+            color: #aaaaaa;
+            font-size: 12px;
+            margin-top: 8px;
+        }
+
+        .read-more {
+            color: #dddddd;
+            font-size: 11px;
+            margin-top: 8px;
+        }
+
+        button {
+            background: white;
+            color: black;
+            border: none;
+            border-radius: 6px;
+            padding: 8px 14px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 12px;
+        }
+
+        footer {
+            text-align: center;
+            color: #777777;
+            font-size: 11px;
+            padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>TIMÃO NEWS</h1>
+        <div class="subtitle">
+            Sport Club Corinthians Paulista
+        </div>
+
+        <div class="status" id="status">
+            Connecting...
+        </div>
+
+        <button onclick="loadNews()">
+            Refresh News
+        </button>
+    </header>
+
+    <main class="container" id="news">
+        Loading Corinthians news...
+    </main>
+
+    <footer>
+        TIMÃO NEWS V1.0 | VAI CORINTHIANS!
+    </footer>
+
+    <script>
+        async function loadNews() {
+            const container = document.getElementById("news");
+            const status = document.getElementById("status");
+
+            try {
+                const response = await fetch(
+                    "direct_news.json?t=" + Date.now()
+                );
+
+                if (!response.ok) {
+                    throw new Error("News unavailable");
+                }
+
+                const data = await response.json();
+
+                const articles = Array.isArray(data)
+                    ? data
+                    : data.articles || data.news || [];
+
+                container.innerHTML = "";
+
+                for (const article of articles) {
+                    const card = document.createElement("a");
+
+                    const link = article.link || article.url;
+
+                    if (!link || !/^https?:\/\//i.test(link)) {
+                        continue;
+                    }
+
+                    card.className = "article";
+                    card.href = link;
+                    card.target = "_blank";
+                    card.rel = "noopener noreferrer";
+
+                    const imageUrl =
+                        article.image ||
+                        article.image_url ||
+                        article.thumbnail ||
+                        article.media_url ||
+                        "";
+
+                    function placeholder() {
+                        const element = document.createElement("div");
+                        element.className = "thumbnail placeholder";
+                        element.textContent = "SCCP";
+                        return element;
+                    }
+
+                    if (/^https?:\/\//i.test(imageUrl)) {
+                        const image = document.createElement("img");
+
+                        image.className = "thumbnail";
+                        image.src = imageUrl;
+                        image.alt = "Article image";
+                        image.loading = "lazy";
+
+                        image.onerror = function () {
+                            image.replaceWith(placeholder());
+                        };
+
+                        card.appendChild(image);
+                    } else {
+                        card.appendChild(placeholder());
+                    }
+
+                    const info = document.createElement("div");
+                    info.className = "article-info";
+
+                    const headline = document.createElement("div");
+                    headline.className = "headline";
+                    headline.textContent =
+                        article.title ||
+                        article.headline ||
+                        "Corinthians News";
+
+                    const source = document.createElement("div");
+                    source.className = "source";
+                    source.textContent =
+                        article.source || "News";
+
+                    const readMore = document.createElement("div");
+                    readMore.className = "read-more";
+                    readMore.textContent = "Read article ↗";
+
+                    info.append(headline, source, readMore);
+                    card.appendChild(info);
+                    container.appendChild(card);
+                }
+
+                status.textContent =
+                    "● ONLINE | " +
+                    container.children.length +
+                    " articles";
+
+                if (!container.children.length) {
+                    container.textContent = "No articles available.";
+                }
+
+            } catch (error) {
+                status.textContent = "Unable to load news";
+
+                if (!container.querySelector(".article")) {
+                    container.textContent =
+                        "Could not connect to the news database.";
+                }
+
+                console.error(error);
+            }
+        }
+
+        loadNews();
+
+        setInterval(loadNews, 30 * 60 * 1000);
+    </script>
+
+</body>
+</html>
