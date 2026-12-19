@@ -1,12 +1,45 @@
 [
     {
+        "title": "Corinthians x Red Bull Bragantino - Brasileirão 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 19 Dec 2026 22:06:29 GMT",
+        "link": "https://www.meutimao.com.br/jogo/9240/brasileirao-2027/corinthians-x-red_bull_bragantino",
+        "publisher_url": "https://www.meutimao.com.br/jogo/9240/brasileirao-2027/corinthians-x-red_bull_bragantino",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd1UyYmI4V3NZOEZXUXl0Sl8zMW1oNGRWREZiSHU2ek1yUDExdkVLd0hyR050eGNSX0xSLUhZU0hEMlhicEJNLXRvbTQ1X2hZc0NqeUFmNTc5SmxvS2l6LURvaGRtSW5vR0dZTjhWc2hJeE1QbzMxNGJ6VlVZd0VrUlZFa2V1S3c5UVVXWWVLWGF4Zw?oc=5",
+        "last_enrichment_attempt": "2026-12-19T22:09:46.275227+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Marcelinho Carioca cobra autoridades e critica gestão do Corinthians",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Sat, 19 Dec 2026 22:00:56 GMT",
+        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/19/marcelinho-cobra-autoridades-e-critica-gestao-do-corinthians-em-jogo-beneficente.ghtm",
+        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/19/marcelinho-cobra-autoridades-e-critica-gestao-do-corinthians-em-jogo-beneficente.ghtm",
+        "image": "https://conteudo.imguol.com.br/c/esporte/bd/2025/03/13/marcelinho-carioca-detona-memphis-depay-do-corinthians-por-ganhar-r-4-milhoes-por-mes-e-dar-dois-chutes-no-jogo-contra-o-barcelona-de-guayaquil-equ-1741875351390_v2_615x300.png",
+        "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZzlZTDRQbndUWGZsb09UbllNRjQzaGp6Y0ZPaXZLUkgtVENYV3ZlUTdIVU80S2xpY2dUYzdYcEFSNDhiV2F3MmhMVlViYm5yLWNOT1NjRGJOQ1MzNURFVXZ4Vm5acFJwZEd1dnQ0UTl5c1luZ0V4VjNrRFFsbWQ0S2E1NjZ1VzRpM3NteW1TVVd6cU8ydzEyRUNfYlJSQXB1N2NfSU1fQmZhc0JjVF9zbUpHbDdsVUZsUEl0cjNENGRrbWloZHRJbnJRdkx6azZPWnZCRU1PMTdrRlpqbWxuN0k4VWpCb00?oc=5",
+        "last_enrichment_attempt": "2026-12-19T22:09:47.180130+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Marcelinho dispara contra gestão do Corinthians e cobra intervenção das autoridades",
         "source": "Gazeta Esportiva",
         "language": "Portuguese",
         "published": "Sat, 19 Dec 2026 20:49:56 +0000",
         "link": "https://www.gazetaesportiva.com/times/corinthians/marcelinho-carioca-critica-gestao-corinthians-intervencao/",
         "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/marcelinho-carioca-critica-gestao-corinthians-intervencao/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/Ep3iGkVXIAUWj67.webp"
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/Ep3iGkVXIAUWj67.webp",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Corinthians reajusta taxa de manutenção do clube social",
@@ -21,7 +54,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians aceita perder dinheiro com André para não ficar sem nada",
@@ -1573,38 +1607,6 @@
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORWxyUVBTTHBDSHpRV0JydXpnMjRhWVFSZkNjV3ZpTmFlX2VGa01hTDFMazhjaVZIbXBKN1duUXh3amJuaFhidnFEejdKZGY2LVJCcWEyd3dPLUtOZHNKSlRRUmdSUU4zakJDdUJEYTMyTl9sczk2cTBWaWs1X1l1Y3JXN3d0VlZSd0pKWnYxak9GY0lHR1RiTHFvajFOY0NxVWMyUWp2U2U1UQ?oc=5",
         "last_enrichment_attempt": "2026-12-19T20:06:00.016713+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians retoma conversas com Napoli e tenta fechar venda de André",
-        "source": "LANCE!",
-        "language": "Portuguese",
-        "published": "Thu, 17 Dec 2026 15:19:46 GMT",
-        "link": "https://www.lance.com.br/corinthians/corinthians-retoma-conversas-com-napoli-e-tenta-fechar-venda-de-andre.html",
-        "publisher_url": "https://www.lance.com.br/corinthians/corinthians-retoma-conversas-com-napoli-e-tenta-fechar-venda-de-andre.html",
-        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/35746615-high-scaled-aspect-ratio-512-320-1.jpeg",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQW83ZUhTVHVPZWx0UzBNQUxQVUl6dmxZR1ZwOURfb016V2p0SG1IWjh5alBmMzIzS19HRmhYajVlZkxpeVNVQVFMSl8yaTdCSDA5YmJ4RUJDb0RFeEJ1VG91Ul8td3d4eXA5VTdQNGdaLVN2eHVidkVVdEpLSUloZkdNTlM2RTBzZEw0XzJ3WkFpczR2WWRzOTRicC1fSXFyTWNTYTNabnpPTXUzZFYyaA?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:06:00.105751+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "André no Napoli: saiba valores e como o Corinthians vai receber",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Thu, 17 Dec 2026 15:11:34 GMT",
-        "link": "https://www.espn.com.br/video/clipe?id=17650663",
-        "publisher_url": "https://www.espn.com.br/video/clipe?id=17650663",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/evc__20261217_no_event_name_de20a033_b062_47fe_b6a688/evc__20261217_no_event_name_de20a033_b062_47fe_b6a688.jpg",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12WUZ0dFJaeXpUamNBVk9PcnA2b01CMWdDd1dxaHJLTVJ6UEtOQUFJY043WWhfaTNueWVIRGtMbFBqWWhBcHJvOWQxUkc4RklLcHRZcDVOQmwxekk?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:06:00.401032+00:00",
         "enrichment_status": [
             "modern",
             "photo_found"
