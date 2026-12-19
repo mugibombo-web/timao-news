@@ -1,8 +1,7 @@
 
-# Timao News - Content Intelligence v1.2
+# Timao News - Content Intelligence v1.3
 
 import urllib.request
-import urllib.error
 import xml.etree.ElementTree as ET
 import json
 import time
@@ -32,21 +31,28 @@ OUTPUT_FILE = BASE / "direct_news.json"
 
 RETENTION_DAYS = 7
 MAX_ARTICLES = 100
-MAX_IMAGE_REQUESTS = 100
-MAX_WORKERS = 5
+MAX_WORKERS = 4
+MAX_ENRICHMENT = 100
+RETRY_HOURS = 6
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0",
-    "Accept-Language": "pt-BR,pt;q=0.9"
+    "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.5"
 }
 
 feeds = {
-    "GE Corinthians": "https://pox.globo.com/rss/ge/futebol/times/corinthians/",
-    "GE Esportes": "https://pox.globo.com/rss/ge/",
-    "Gazeta Esportiva": "https://www.gazetaesportiva.com/feed/",
-    "UOL Corinthians": "https://rss.esporte.uol.com.br/futebol/clubes/corinthians.xml",
-    "UOL Futebol": "https://esporte.uol.com.br/futebol/ultimas/index.xml",
-    "InfoTimao": "https://www.infotimao.com.br/blog-feed.xml"
+    "GE Corinthians":
+        "https://pox.globo.com/rss/ge/futebol/times/corinthians/",
+    "GE Esportes":
+        "https://pox.globo.com/rss/ge/",
+    "Gazeta Esportiva":
+        "https://www.gazetaesportiva.com/feed/",
+    "UOL Corinthians":
+        "https://rss.esporte.uol.com.br/futebol/clubes/corinthians.xml",
+    "UOL Futebol":
+        "https://esporte.uol.com.br/futebol/ultimas/index.xml",
+    "InfoTimao":
+        "https://www.infotimao.com.br/blog-feed.xml"
 }
 
 discovery_sources = {
@@ -70,9 +76,40 @@ for source, domain in discovery_sources.items():
         "https://news.google.com/rss/search?" + query
     )
 
+NOW = datetime.now(timezone.utc)
+
+CUTOFF = (
+    NOW - timedelta(days=RETENTION_DAYS)
+).timestamp()
+
+stats = Counter()
+
 # ==============================
-# CONTENT FILTERS
+# TEXT INTELLIGENCE
 # ==============================
+
+def normalize(text):
+
+    text = unicodedata.normalize(
+        "NFKD", str(text or "")
+    )
+
+    return "".join(
+        c for c in text
+        if not unicodedata.combining(c)
+    ).lower()
+
+
+def searchable(text):
+
+    return " ".join(
+        re.sub(
+            r"[^a-z0-9]+",
+            " ",
+            normalize(text)
+        ).split()
+    )
+
 
 excluded_words = [
     "copinha",
@@ -93,10 +130,17 @@ excluded_words = [
     "feminina",
     "brabas",
     "goleira",
+    "zagueira",
+    "zagueiras",
     "atacante emprestada",
+    "atacante contratada",
     "jogadora",
     "jogadoras",
+    "artilheira",
+    "lateral esquerda contratada",
     "vic albuquerque",
+    "gabi zanotti",
+    "tamires",
     "futsal",
     "basquete",
     "basketball",
@@ -107,7 +151,6 @@ excluded_words = [
     "duplo duplo",
     "women",
     "womens",
-    "women's",
     "female",
     "youth",
     "academy",
@@ -118,6 +161,11 @@ excluded_words = [
     "esports",
     "volei",
     "handebol",
+    "surfe",
+    "surf",
+    "surfista",
+    "gabriel medina",
+    "antropova",
     "ex-corinthians",
     "ex corinthians",
     "ex-jogador do corinthians",
@@ -132,10 +180,8 @@ excluded_words = [
     "comentario de",
     "comentarios de",
     "topicos de",
-    "forum do meu timao",
     "forum",
     "enquete",
-    "vote na enquete",
     "sorteio",
     "saiba como participar",
     "fundos de tela",
@@ -147,32 +193,10 @@ excluded_words = [
     "estadios em que o corinthians jogou",
     "corinthians elenco 2026",
     "corinthians elenco 2027",
-    "ultimas do corinthians"
+    "ultimas do corinthians",
+    "raio x do mercado",
+    "achados e perdidos"
 ]
-
-# ==============================
-# TEXT INTELLIGENCE
-# ==============================
-
-def normalize(text):
-
-    text = unicodedata.normalize(
-        "NFKD", str(text or "")
-    )
-
-    return "".join(
-        char for char in text
-        if not unicodedata.combining(char)
-    ).lower()
-
-
-def searchable(text):
-
-    text = normalize(text)
-    text = re.sub(r"[^a-z0-9]+", " ", text)
-
-    return " ".join(text.split())
-
 
 excluded_patterns = [
     re.compile(
@@ -187,11 +211,19 @@ def valid_article(title, link):
     if not title or not link:
         return False
 
-    if urlsplit(link).scheme not in ("http", "https"):
+    parts = urlsplit(link)
+
+    if parts.scheme not in ("http", "https"):
+        return False
+
+    if not parts.hostname:
         return False
 
     title_text = searchable(title)
-    text = searchable(title + " " + link)
+
+    text = searchable(
+        title + " " + parts.path
+    )
 
     if not re.search(
         r"\b(corinthians|timao|coringao)\b",
@@ -199,10 +231,11 @@ def valid_article(title, link):
     ):
         return False
 
-    for pattern in excluded_patterns:
-
-        if pattern.search(text):
-            return False
+    if any(
+        pattern.search(text)
+        for pattern in excluded_patterns
+    ):
+        return False
 
     if re.search(
         r"\b(?:sub|under|u)\s*\d{1,2}\b",
@@ -212,18 +245,21 @@ def valid_article(title, link):
 
     if re.search(
         r"\bex\s+\w+(?:\s+\w+){0,2}\s+do corinthians\b",
-        text
-    ):
-        return False
-
-    if re.search(
-        r"\bdurante (?:o )?treinamento do corinthians\b",
         title_text
     ):
         return False
 
     if re.search(
-        r"\b(?:topicos|comentarios|fotos|galeria)\b",
+        r"\b(?:topicos|comentarios|galeria)\b",
+        title_text
+    ):
+        return False
+
+    if re.search(
+        r"\btorcedor do corinthians\b",
+        title_text
+    ) and re.search(
+        r"\b(?:campeao mundial|tetracampeao|medalha)\b",
         title_text
     ):
         return False
@@ -259,20 +295,16 @@ def clean_link(link):
     ))
 
 
-def article_date(article):
-
-    published = article.get("published", "")
+def timestamp(value):
 
     try:
-
-        date = parsedate_to_datetime(published)
+        date = parsedate_to_datetime(value)
 
     except Exception:
 
         try:
-
             date = datetime.fromisoformat(
-                published.replace("Z", "+00:00")
+                str(value).replace("Z", "+00:00")
             )
 
         except Exception:
@@ -284,15 +316,34 @@ def article_date(article):
     return date.timestamp()
 
 
+def article_date(article):
+
+    return timestamp(
+        article.get("published", "")
+    )
+
+
 # ==============================
-# NETWORK
+# NETWORK INTELLIGENCE
 # ==============================
 
-def fetch_page(url, timeout=10, limit=1500000):
+def fetch_page(
+    url,
+    timeout=10,
+    limit=2000000,
+    data=None,
+    extra_headers=None
+):
+
+    headers = dict(HEADERS)
+
+    if extra_headers:
+        headers.update(extra_headers)
 
     request = urllib.request.Request(
         url,
-        headers=HEADERS
+        data=data,
+        headers=headers
     )
 
     with urllib.request.urlopen(
@@ -306,12 +357,12 @@ def fetch_page(url, timeout=10, limit=1500000):
         )
 
 
-def fetch(url, timeout=15, limit=4000000):
+def fetch(url):
 
-    data, final_url = fetch_page(
+    data, _ = fetch_page(
         url,
-        timeout,
-        limit
+        timeout=15,
+        limit=8000000
     )
 
     return data
@@ -321,7 +372,12 @@ def parse_feed(data):
 
     try:
 
-        return ET.fromstring(data)
+        root = ET.fromstring(data)
+
+        if root.tag.split("}")[-1] != "rss":
+            raise ValueError("Not an RSS feed")
+
+        return root.findall(".//item"), False
 
     except ET.ParseError:
 
@@ -336,24 +392,86 @@ def parse_feed(data):
             text
         )
 
-        text = re.sub(
-            r"&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)",
-            "&amp;",
-            text
+        # Preserve CDATA while repairing entities.
+
+        sections = re.split(
+            r"(<!\[CDATA\[.*?\]\]>)",
+            text,
+            flags=re.DOTALL
         )
 
-        return ET.fromstring(text)
+        for index in range(0, len(sections), 2):
+
+            sections[index] = re.sub(
+                r"&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)",
+                "&amp;",
+                sections[index]
+            )
+
+        repaired = "".join(sections)
+
+        try:
+
+            root = ET.fromstring(repaired)
+
+            return root.findall(".//item"), True
+
+        except ET.ParseError:
+
+            # Recover individual valid RSS items.
+
+            items = []
+
+            namespaces = " ".join(
+                dict.fromkeys(
+                    re.findall(
+                        r'xmlns(?::[\w.-]+)?\s*=\s*["\'][^"\']+["\']',
+                        repaired
+                    )
+                )
+            )
+
+            blocks = re.findall(
+                r"<item\b[^>]*>.*?</item\s*>",
+                repaired,
+                flags=re.DOTALL | re.IGNORECASE
+            )
+
+            for block in blocks:
+
+                try:
+
+                    wrapped = (
+                        f"<root {namespaces}>"
+                        + block
+                        + "</root>"
+                    )
+
+                    root = ET.fromstring(wrapped)
+
+                    items.extend(list(root))
+
+                except ET.ParseError:
+                    continue
+
+            if not items:
+                raise ValueError(
+                    "RSS repair unsuccessful"
+                )
+
+            return items, True
 
 
 # ==============================
-# GOOGLE NEWS LINK RESOLUTION
+# PUBLISHER INTELLIGENCE
 # ==============================
 
 def is_google_link(link):
 
-    host = urlsplit(link).netloc.lower()
-
-    return host == "news.google.com"
+    return (
+        urlsplit(link).hostname
+        == "news.google.com"
+    )
 
 
 def is_discovery(article):
@@ -365,8 +483,6 @@ def is_discovery(article):
 
 def publisher_domain(source):
 
-    source = searchable(source)
-
     domains = {
         "meu timao": "meutimao.com.br",
         "lance": "lance.com.br",
@@ -376,34 +492,37 @@ def publisher_domain(source):
         "r7": "r7.com",
         "uol": "uol.com.br",
         "uol esporte": "uol.com.br",
+        "folha de s paulo": "uol.com.br",
         "ge corinthians": "globo.com",
         "ge esportes": "globo.com",
+        "ge": "globo.com",
         "gazeta esportiva": "gazetaesportiva.com",
         "infotimao": "infotimao.com.br"
     }
 
-    return domains.get(source, "")
+    return domains.get(
+        searchable(source),
+        ""
+    )
 
 
 def matches_publisher(url, domain):
 
-    if not domain:
+    if not url or not domain:
         return False
 
     parts = urlsplit(url)
 
     host = (parts.hostname or "").lower()
 
-    if parts.scheme not in ("http", "https"):
-        return False
-
-    if not (
-        host == domain
-        or host.endswith("." + domain)
-    ):
-        return False
-
-    return len(parts.path.strip("/")) > 3
+    return (
+        parts.scheme in ("http", "https")
+        and (
+            host == domain
+            or host.endswith("." + domain)
+        )
+        and len(parts.path.strip("/")) > 3
+    )
 
 
 class PageParser(HTMLParser):
@@ -414,11 +533,25 @@ class PageParser(HTMLParser):
 
         self.images = {}
         self.canonical = ""
-        self.links = []
+        self.signature = ""
+        self.timestamp = ""
+        self.title = ""
 
     def handle_starttag(self, tag, attrs):
 
         attrs = dict(attrs)
+
+        if attrs.get("data-n-a-sg"):
+
+            self.signature = attrs.get(
+                "data-n-a-sg", ""
+            )
+
+        if attrs.get("data-n-a-ts"):
+
+            self.timestamp = attrs.get(
+                "data-n-a-ts", ""
+            )
 
         if tag == "meta":
 
@@ -428,110 +561,303 @@ class PageParser(HTMLParser):
                 or ""
             ).lower()
 
-            if key in (
-                "og:image",
-                "og:image:secure_url",
-                "twitter:image",
-                "twitter:image:src",
-                "og:url"
-            ):
+            self.images[key] = attrs.get(
+                "content", ""
+            )
 
-                self.images[key] = (
-                    attrs.get("content", "")
+            if key == "og:title":
+
+                self.title = attrs.get(
+                    "content", ""
                 )
 
         if tag == "link":
 
-            if attrs.get("rel", "").lower() == "canonical":
+            if "canonical" in attrs.get(
+                "rel", ""
+            ).lower().split():
 
                 self.canonical = attrs.get(
                     "href", ""
                 )
 
-        if tag == "a":
 
-            link = attrs.get("href", "")
-
-            if link:
-                self.links.append(link)
-
+# ==============================
+# GOOGLE NEWS DECODER
+# ==============================
 
 def resolve_google_link(link, source):
 
     if not is_google_link(link):
-        return link
+        return link, "already_direct"
 
     domain = publisher_domain(source)
 
     if not domain:
-        return None
+        return None, "unknown_publisher"
 
-    # Older Google News encoded URLs
+    token = urlsplit(
+        link
+    ).path.rstrip("/").split("/")[-1]
+
+    if not re.fullmatch(
+        r"[A-Za-z0-9_-]+",
+        token
+    ):
+        return None, "invalid_token"
+
+    # Method 1: Legacy encoded publisher URLs.
 
     try:
 
-        token = urlsplit(link).path.rstrip("/").split("/")[-1]
+        decoded = base64.urlsafe_b64decode(
+            token + "=" * (-len(token) % 4)
+        )
 
-        token += "=" * (-len(token) % 4)
-
-        decoded = base64.urlsafe_b64decode(token)
-
-        matches = re.findall(
+        candidates = re.findall(
             rb'https?://[!-~]+',
             decoded
         )
 
-        for match in matches:
+        for candidate in candidates:
 
-            candidate = match.decode(
+            candidate = candidate.decode(
                 "utf-8",
                 errors="ignore"
             )
 
-            if matches_publisher(candidate, domain):
-                return candidate
+            if matches_publisher(
+                candidate, domain
+            ):
+                return candidate, "legacy"
 
     except Exception:
         pass
 
-    # Try normal HTTP redirects and page metadata
+    # Method 2: Google News article metadata.
+
+    signature = ""
+    article_timestamp = ""
+    last_error = "metadata_unavailable"
+
+    for route in ("articles", "rss/articles"):
+
+        try:
+
+            url = (
+                "https://news.google.com/"
+                + route
+                + "/"
+                + token
+                + "?hl=pt-BR&gl=BR&ceid=BR:pt-419"
+            )
+
+            data, final_url = fetch_page(
+                url,
+                timeout=8
+            )
+
+            if matches_publisher(
+                final_url, domain
+            ):
+                return final_url, "redirect"
+
+            parser = PageParser()
+
+            parser.feed(
+                data.decode(
+                    "utf-8",
+                    errors="ignore"
+                )
+            )
+
+            for candidate in (
+                parser.canonical,
+                parser.images.get("og:url", "")
+            ):
+
+                if not candidate:
+                    continue
+
+                candidate = urljoin(
+                    final_url,
+                    candidate
+                )
+
+                if matches_publisher(
+                    candidate, domain
+                ):
+                    return candidate, "metadata"
+
+            signature = parser.signature
+            article_timestamp = parser.timestamp
+
+            if signature and article_timestamp:
+                break
+
+        except Exception as error:
+
+            last_error = (
+                "metadata_"
+                + type(error).__name__
+            )
+
+    if not signature or not article_timestamp:
+
+        return None, last_error
+
+    # Method 3: Modern Google News decoding.
+    # This endpoint is unofficial and may change.
 
     try:
 
-        data, final_url = fetch_page(
-            link,
-            timeout=8,
-            limit=500000
-        )
-
-        if matches_publisher(final_url, domain):
-            return final_url
-
-        parser = PageParser()
-
-        parser.feed(
-            data.decode("utf-8", errors="ignore")
-        )
-
-        candidates = [
-            parser.canonical,
-            parser.images.get("og:url", "")
+        context = [
+            [
+                "pt-BR",
+                "BR",
+                ["FINANCE_TOP_INDICES", "WEB_TEST_1_0_0"],
+                None,
+                None,
+                1,
+                1,
+                "BR:pt-419",
+                None,
+                180,
+                None,
+                None,
+                None,
+                None,
+                None,
+                0,
+                None,
+                None,
+                [1608992183, 723341000]
+            ],
+            "pt-BR",
+            "BR",
+            1,
+            [2, 3, 4, 8],
+            1,
+            0,
+            "655000234",
+            0,
+            0,
+            None,
+            0
         ]
 
-        for candidate in candidates:
+        payload = [
+            "garturlreq",
+            context,
+            token,
+            int(article_timestamp),
+            signature
+        ]
 
-            candidate = urljoin(
-                final_url,
-                candidate
-            )
+        rpc = [[[
+            "Fbv4je",
+            json.dumps(
+                payload,
+                separators=(",", ":")
+            ),
+            None,
+            "generic"
+        ]]]
 
-            if matches_publisher(candidate, domain):
-                return candidate
+        body = urlencode({
+            "f.req": json.dumps(rpc)
+        }).encode("utf-8")
 
-    except Exception:
-        pass
+        data, _ = fetch_page(
+            "https://news.google.com/_/DotsSplashUi/data/batchexecute?rpcids=Fbv4je",
+            timeout=12,
+            data=body,
+            extra_headers={
+                "Content-Type":
+                    "application/x-www-form-urlencoded;charset=UTF-8",
+                "Referer":
+                    "https://news.google.com/",
+                "Origin":
+                    "https://news.google.com"
+            }
+        )
 
-    return None
+        response = data.decode(
+            "utf-8",
+            errors="replace"
+        )
+
+        def inspect(value):
+
+            if isinstance(value, list):
+
+                if (
+                    len(value) > 1
+                    and value[0] == "garturlres"
+                    and isinstance(value[1], str)
+                ):
+
+                    if matches_publisher(
+                        value[1], domain
+                    ):
+                        return value[1]
+
+                for child in value:
+
+                    found = inspect(child)
+
+                    if found:
+                        return found
+
+            elif isinstance(value, str):
+
+                if value.startswith(("[", "{")):
+
+                    try:
+                        return inspect(
+                            json.loads(value)
+                        )
+                    except Exception:
+                        pass
+
+            elif isinstance(value, dict):
+
+                for child in value.values():
+
+                    found = inspect(child)
+
+                    if found:
+                        return found
+
+            return None
+
+        for line in response.splitlines():
+
+            line = line.strip()
+
+            if not line.startswith("["):
+                continue
+
+            try:
+
+                candidate = inspect(
+                    json.loads(line)
+                )
+
+                if candidate:
+                    return candidate, "modern"
+
+            except Exception:
+                continue
+
+        return None, "decoder_no_publisher_url"
+
+    except Exception as error:
+
+        return (
+            None,
+            "decoder_" + type(error).__name__
+        )
 
 
 # ==============================
@@ -548,9 +874,7 @@ def valid_image(url):
     ):
         return False
 
-    lower = url.lower()
-
-    blocked = [
+    blocked = (
         "favicon",
         "placeholder",
         "default-logo",
@@ -562,10 +886,10 @@ def valid_image(url):
         "logo-site",
         "default-image",
         "spacer.gif"
-    ]
+    )
 
     return not any(
-        word in lower
+        word in url.lower()
         for word in blocked
     )
 
@@ -576,23 +900,25 @@ def get_feed_image(article, link):
 
         tag = element.tag.split("}")[-1]
 
-        url = urljoin(
-            link,
-            element.get("url", "")
-        )
+        raw_url = element.get("url", "")
 
-        media_type = element.get("type", "")
-        medium = element.get("medium", "")
+        if not raw_url:
+            continue
+
+        url = urljoin(link, raw_url)
 
         if not valid_image(url):
             continue
 
-        if tag == "thumbnail" and element.get("url"):
+        media_type = element.get("type", "")
+        medium = element.get("medium", "")
+
+        if tag == "thumbnail":
             return url
 
         if tag in ("content", "enclosure"):
 
-            if element.get("url") and (
+            if (
                 media_type.startswith("image/")
                 or medium == "image"
                 or re.search(
@@ -608,7 +934,9 @@ def get_feed_image(article, link):
         tag = element.tag.split("}")[-1]
 
         if tag not in (
-            "description", "encoded", "content"
+            "description",
+            "encoded",
+            "content"
         ):
             continue
 
@@ -635,7 +963,7 @@ def get_feed_image(article, link):
 def get_page_image(link):
 
     if is_google_link(link):
-        return None
+        return None, "unresolved_link"
 
     try:
 
@@ -647,7 +975,10 @@ def get_page_image(link):
         parser = PageParser()
 
         parser.feed(
-            data.decode("utf-8", errors="ignore")
+            data.decode(
+                "utf-8",
+                errors="ignore"
+            )
         )
 
         for key in (
@@ -667,12 +998,16 @@ def get_page_image(link):
                 )
 
                 if valid_image(image):
-                    return image
+                    return image, "photo_found"
 
-    except Exception:
-        pass
+        return None, "no_image_metadata"
 
-    return None
+    except Exception as error:
+
+        return (
+            None,
+            "image_" + type(error).__name__
+        )
 
 
 def enrich_article(article):
@@ -683,13 +1018,16 @@ def enrich_article(article):
 
     resolved = False
     photo_found = False
+    diagnostics = []
 
     if is_google_link(link):
 
-        direct = resolve_google_link(
+        direct, method = resolve_google_link(
             link,
             result.get("source", "")
         )
+
+        diagnostics.append(method)
 
         if direct:
 
@@ -697,7 +1035,13 @@ def enrich_article(article):
                 result["title"],
                 direct
             ):
-                return None, False, False
+
+                return (
+                    None,
+                    False,
+                    False,
+                    ["rejected_after_resolution"]
+                )
 
             result["discovery_url"] = link
             result["link"] = direct
@@ -710,14 +1054,29 @@ def enrich_article(article):
 
         result["image"] = None
 
-        image = get_page_image(link)
+        if not is_google_link(link):
 
-        if image:
+            image, status = get_page_image(link)
 
-            result["image"] = image
-            photo_found = True
+            diagnostics.append(status)
 
-    return result, resolved, photo_found
+            if image:
+
+                result["image"] = image
+                photo_found = True
+
+    result["last_enrichment_attempt"] = (
+        datetime.now(timezone.utc).isoformat()
+    )
+
+    result["enrichment_status"] = diagnostics
+
+    return (
+        result,
+        resolved,
+        photo_found,
+        diagnostics
+    )
 
 
 # ==============================
@@ -734,8 +1093,32 @@ corinthians timao coringao noticia noticias
 
 def title_tokens(title):
 
+    text = searchable(title)
+
+    replacements = {
+        "vitor pereira": "vitorpereira",
+        "comissao tecnica": "comissao",
+        "auxiliares": "comissao",
+        "inter": "internacional",
+        "quita": "paga",
+        "quitou": "paga",
+        "pagou": "paga",
+        "reprovou": "rejeita",
+        "reprova": "rejeita",
+        "derrubou": "derruba",
+        "suspende": "derruba"
+    }
+
+    for old, new in replacements.items():
+
+        text = re.sub(
+            r"\b" + re.escape(old) + r"\b",
+            new,
+            text
+        )
+
     return {
-        word for word in searchable(title).split()
+        word for word in text.split()
         if word not in stop_words
     }
 
@@ -745,15 +1128,15 @@ def story_stage(title):
     text = searchable(title)
 
     stages = {
-        "confirmed": (
-            "oficializa", "anuncia",
-            "assina", "confirmado",
-            "acerta", "fecha"
-        ),
         "rejected": (
             "rejeita", "nega", "recusa",
             "retira proposta", "desiste",
             "nao chega", "nao chegam"
+        ),
+        "confirmed": (
+            "oficializa", "anuncia",
+            "assina", "confirmado",
+            "acerta", "fecha"
         ),
         "negotiation": (
             "negocia", "encaminha",
@@ -780,47 +1163,54 @@ def story_signature(title):
 
     text = searchable(title)
 
-    # Specific overlapping transfer reports
+    # Conservative event-specific grouping.
 
-    players = (
-        "pedro raul",
-        "gui negao",
-        "alan patrick",
-        "yuri alberto",
-        "andre luiz",
-        "miguel moscardo",
-        "willian jose",
-        "matheus pereira"
-    )
-
-    clubs = (
-        "internacional",
-        "napoli",
-        "zenit",
-        "bahia",
-        "portuguesa"
-    )
-
-    player = next(
-        (name for name in players if name in text),
-        None
-    )
-
-    club = next(
-        (name for name in clubs if name in text),
-        None
-    )
-
-    if not club and re.search(r"\binter\b", text):
-        club = "internacional"
-
-    if player and club:
-
-        return (
-            player,
-            club,
-            story_stage(title)
+    if (
+        re.search(r"\b(paga|quita|pagou|quitou)\b", text)
+        and "vitor pereira" in text
+        and re.search(
+            r"\b(divida|comissao|auxiliares|transfer)\b",
+            text
         )
+    ):
+        return "vitor_pereira_payment"
+
+    if (
+        "yuri alberto" in text
+        and "liminar" in text
+        and re.search(
+            r"\b(derruba|suspende|consegue)\b",
+            text
+        )
+        and not re.search(
+            r"\b(pede|tenta|recorre|pode)\b",
+            text
+        )
+    ):
+        return "yuri_contract_court_decision"
+
+    if (
+        "orcamento" in text
+        and "2027" in text
+        and re.search(
+            r"\b(rejeita|reprova|reprovou|rejeitou)\b",
+            text
+        )
+    ):
+        return "budget_rejected_2027"
+
+    if (
+        "bidu" in text
+        and re.search(
+            r"\b(cirurgia|cirurgico)\b",
+            text
+        )
+        and not re.search(
+            r"\b(recuperacao|retorno|volta)\b",
+            text
+        )
+    ):
+        return "bidu_surgery"
 
     return None
 
@@ -845,16 +1235,12 @@ def same_story(first, second):
     stage_a = story_stage(first_title)
     stage_b = story_stage(second_title)
 
-    # Preserve different stages of developing stories
-
     if stage_a and stage_b and stage_a != stage_b:
         return False
 
-    similarity = SequenceMatcher(
+    if SequenceMatcher(
         None, a, b
-    ).ratio()
-
-    if similarity >= 0.88:
+    ).ratio() >= 0.88:
         return True
 
     tokens_a = title_tokens(first_title)
@@ -863,22 +1249,19 @@ def same_story(first, second):
     common = tokens_a & tokens_b
     combined = tokens_a | tokens_b
 
-    if combined and len(common) >= 4:
-
-        overlap = len(common) / len(combined)
-
-        if overlap >= 0.72:
-            return True
+    if (
+        combined
+        and len(common) >= 4
+        and len(common) / len(combined) >= 0.72
+    ):
+        return True
 
     signature_a = story_signature(first_title)
     signature_b = story_signature(second_title)
 
     if (
         signature_a
-        and signature_b
         and signature_a == signature_b
-        and signature_a[2] is not None
-        and len(common) >= 3
     ):
         return True
 
@@ -887,19 +1270,57 @@ def same_story(first, second):
 
 def article_quality(article):
 
+    # Publication date comes first.
+    # Photos must not artificially promote older news.
+
     return (
+        article_date(article),
         int(not is_discovery(article)),
-        int(valid_image(article.get("image"))),
-        article_date(article)
+        int(valid_image(article.get("image")))
     )
+
+
+def article_links(article):
+
+    return {
+        clean_link(article[key])
+        for key in ("link", "discovery_url")
+        if article.get(key)
+    }
 
 
 def merge_articles(existing, incoming):
 
-    # Keep the preferred article intact.
-    # Do not attach unrelated publisher photographs.
+    same_url = bool(
+        article_links(existing)
+        & article_links(incoming)
+    )
 
-    if article_quality(incoming) > article_quality(existing):
+    if same_url:
+
+        # Preserve a previously resolved direct URL.
+
+        def same_article_quality(item):
+
+            return (
+                int(not is_discovery(item)),
+                int(valid_image(item.get("image"))),
+                article_date(item)
+            )
+
+        incoming_wins = (
+            same_article_quality(incoming)
+            > same_article_quality(existing)
+        )
+
+    else:
+
+        incoming_wins = (
+            article_quality(incoming)
+            > article_quality(existing)
+        )
+
+    if incoming_wins:
 
         preferred = dict(incoming)
         alternate = existing
@@ -909,13 +1330,33 @@ def merge_articles(existing, incoming):
         preferred = dict(existing)
         alternate = incoming
 
-    if clean_link(
-        preferred["link"]
-    ) == clean_link(alternate["link"]):
+    if same_url:
 
         if not preferred.get("image"):
 
-            preferred["image"] = alternate.get("image")
+            preferred["image"] = alternate.get(
+                "image"
+            )
+
+        if not preferred.get("discovery_url"):
+
+            preferred["discovery_url"] = (
+                alternate.get("discovery_url")
+            )
+
+        attempts = [
+            existing.get(
+                "last_enrichment_attempt", ""
+            ),
+            incoming.get(
+                "last_enrichment_attempt", ""
+            )
+        ]
+
+        preferred["last_enrichment_attempt"] = max(
+            attempts,
+            key=timestamp
+        )
 
     related = (
         existing.get("related_sources", [])
@@ -933,13 +1374,21 @@ def merge_articles(existing, incoming):
 
     for item in related:
 
-        if not item.get("link"):
+        link = item.get("link", "")
+
+        if not link:
             continue
 
-        key = clean_link(item["link"])
+        key = clean_link(link)
 
-        if key != clean_link(preferred["link"]):
-            unique[key] = item
+        if key not in article_links(preferred):
+
+            if valid_article(
+                item.get("title", ""),
+                link
+            ):
+
+                unique[key] = item
 
     preferred["related_sources"] = list(
         unique.values()
@@ -949,7 +1398,7 @@ def merge_articles(existing, incoming):
 
 
 # ==============================
-# DATABASE
+# DATABASE INTELLIGENCE
 # ==============================
 
 def load_existing_news():
@@ -974,25 +1423,10 @@ def load_existing_news():
     ]
 
 
-now = datetime.now(timezone.utc)
-
-cutoff = (
-    now - timedelta(days=RETENTION_DAYS)
-).timestamp()
-
 news = []
-
-successful_feeds = 0
-failed_feeds = 0
-new_articles = 0
-rejected = 0
-duplicates = 0
-removed_old = 0
 
 
 def add_article(article):
-
-    global duplicates
 
     title = article.get("title", "")
     link = article.get("link", "")
@@ -1002,22 +1436,22 @@ def add_article(article):
 
     published = article_date(article)
 
-    if published < cutoff:
+    if published < CUTOFF:
         return "rejected"
 
-    if published > now.timestamp() + 3600:
+    if published > NOW.timestamp() + 3600:
         return "rejected"
+
+    links = article_links(article)
 
     for index, old in enumerate(news):
 
-        same_link = (
-            clean_link(old["link"])
-            == clean_link(link)
-        )
+        if (
+            links & article_links(old)
+            or same_story(old, article)
+        ):
 
-        if same_link or same_story(old, article):
-
-            duplicates += 1
+            stats["duplicates"] += 1
 
             news[index] = merge_articles(
                 old,
@@ -1036,7 +1470,7 @@ def add_article(article):
 # ==============================
 
 print("==============================")
-print("TIMAO NEWS - VERSION 1.2")
+print("TIMAO NEWS - VERSION 1.3")
 print("CONTENT INTELLIGENCE")
 print("==============================")
 
@@ -1047,10 +1481,16 @@ for article in existing_news:
     result = add_article(article)
 
     if result == "rejected":
-        removed_old += 1
+
+        stats["removed"] += 1
+
+        print(
+            "REMOVED:",
+            article.get("title", "")
+        )
 
 print("Previous articles:", len(existing_news))
-print("Removed old or unwanted:", removed_old)
+print("Removed old or unwanted:", stats["removed"])
 print("Retained articles:", len(news))
 
 
@@ -1067,14 +1507,15 @@ for source, url in feeds.items():
 
         data = fetch(url)
 
-        root = parse_feed(data)
+        articles, repaired = parse_feed(data)
 
-        if root.tag.split("}")[-1] != "rss":
-            raise ValueError("Not an RSS feed")
+        stats["successful_feeds"] += 1
 
-        articles = root.findall(".//item")
+        if repaired:
 
-        successful_feeds += 1
+            stats["repaired_feeds"] += 1
+
+            print("RSS REPAIR SUCCESSFUL")
 
         print("CONNECTION SUCCESSFUL")
         print("Available articles:", len(articles))
@@ -1105,18 +1546,23 @@ for source, url in feeds.items():
 
                 actual_source = (
                     publisher
-                    or source.replace(" Discovery", "")
+                    or source.replace(
+                        " Discovery", ""
+                    )
                 )
 
                 suffix = " - " + publisher
 
-                if publisher and title.endswith(suffix):
+                if (
+                    publisher
+                    and title.endswith(suffix)
+                ):
 
                     title = title[:-len(suffix)]
 
             if not valid_article(title, link):
 
-                rejected += 1
+                stats["rejected"] += 1
                 continue
 
             image = get_feed_image(
@@ -1139,19 +1585,19 @@ for source, url in feeds.items():
             if result == "accepted":
 
                 accepted += 1
-                new_articles += 1
+                stats["new_articles"] += 1
 
                 print("NEW:", title)
 
             elif result == "rejected":
 
-                rejected += 1
+                stats["rejected"] += 1
 
         print("Accepted:", accepted)
 
     except Exception as error:
 
-        failed_feeds += 1
+        stats["failed_feeds"] += 1
 
         print("FEED FAILED:", source)
         print("Reason:", error)
@@ -1160,7 +1606,7 @@ for source, url in feeds.items():
 
 
 # ==============================
-# SORT BY PUBLICATION DATE
+# ARTICLE ENRICHMENT
 # ==============================
 
 news.sort(
@@ -1168,31 +1614,56 @@ news.sort(
     reverse=True
 )
 
-news = news[:MAX_ARTICLES]
+# Keep extra candidates in case enrichment
+# removes unwanted articles or duplicates.
 
+news = news[:MAX_ARTICLES + 30]
 
-# ==============================
-# ARTICLE ENRICHMENT
-# ==============================
+images_before = sum(
+    1 for article in news[:MAX_ARTICLES]
+    if valid_image(article.get("image"))
+)
 
 print()
 print("STARTING CONTENT ENRICHMENT")
 
-images_before = sum(
-    1 for article in news
-    if valid_image(article.get("image"))
-)
+targets = []
 
-resolved_links = 0
-new_photos = 0
+for index, article in enumerate(
+    news[:MAX_ARTICLES]
+):
 
-targets = [
-    index for index, article in enumerate(news)
-    if is_discovery(article)
-    or not valid_image(article.get("image"))
-][:MAX_IMAGE_REQUESTS]
+    needs_enrichment = (
+        is_discovery(article)
+        or not valid_image(
+            article.get("image")
+        )
+    )
+
+    if not needs_enrichment:
+        continue
+
+    last_attempt = timestamp(
+        article.get(
+            "last_enrichment_attempt", ""
+        )
+    )
+
+    if (
+        NOW.timestamp() - last_attempt
+        < RETRY_HOURS * 3600
+    ):
+
+        stats["retry_skipped"] += 1
+        continue
+
+    targets.append(index)
+
+targets = targets[:MAX_ENRICHMENT]
 
 print("Articles to enrich:", len(targets))
+
+diagnostics = Counter()
 
 with ThreadPoolExecutor(
     max_workers=MAX_WORKERS
@@ -1205,19 +1676,21 @@ with ThreadPoolExecutor(
 
     for index, result in zip(targets, results):
 
-        article, resolved, photo_found = result
+        article, resolved, photo_found, messages = result
+
+        diagnostics.update(messages)
 
         if article is None:
 
             news[index] = None
-            rejected += 1
+            stats["rejected"] += 1
             continue
 
         news[index] = article
 
         if resolved:
 
-            resolved_links += 1
+            stats["resolved_links"] += 1
 
             print(
                 "DIRECT LINK FOUND:",
@@ -1226,7 +1699,7 @@ with ThreadPoolExecutor(
 
         if photo_found:
 
-            new_photos += 1
+            stats["new_photos"] += 1
 
             print(
                 "PHOTO FOUND:",
@@ -1246,6 +1719,7 @@ enriched_news = [
 news = []
 
 for article in enriched_news:
+
     add_article(article)
 
 news.sort(
@@ -1260,9 +1734,11 @@ news = news[:MAX_ARTICLES]
 # SAFELY SAVE DATABASE
 # ==============================
 
-if successful_feeds > 0 and news:
+if stats["successful_feeds"] > 0 and news:
 
-    temporary_file = OUTPUT_FILE.with_suffix(".tmp")
+    temporary_file = OUTPUT_FILE.with_suffix(
+        ".tmp"
+    )
 
     with open(
         temporary_file,
@@ -1316,26 +1792,35 @@ print("COLLECTION COMPLETE")
 print("==============================")
 
 print("Feed endpoints:", len(feeds))
-print("Successful feeds:", successful_feeds)
-print("Failed feeds:", failed_feeds)
-print("New articles:", new_articles)
-print("Duplicates:", duplicates)
-print("Rejected:", rejected)
-print("Removed old or unwanted:", removed_old)
+print("Successful feeds:", stats["successful_feeds"])
+print("Failed feeds:", stats["failed_feeds"])
+print("Repaired feeds:", stats["repaired_feeds"])
+print("New articles:", stats["new_articles"])
+print("Duplicates:", stats["duplicates"])
+print("Rejected:", stats["rejected"])
+print("Removed old or unwanted:", stats["removed"])
 print("Total articles:", len(news))
 
 print()
 print("IMAGE INTELLIGENCE")
 print("Images before enrichment:", images_before)
-print("New photos found:", new_photos)
+print("New photos found:", stats["new_photos"])
 print("Total images:", images_found)
 print("Image coverage:", str(coverage) + "%")
 
 print()
 print("LINK INTELLIGENCE")
-print("New direct links resolved:", resolved_links)
+print("New direct links resolved:", stats["resolved_links"])
 print("Total direct links:", direct_links)
 print("Remaining discovery links:", len(news) - direct_links)
+print("Retries postponed:", stats["retry_skipped"])
+
+print()
+print("ENRICHMENT DIAGNOSTICS")
+
+for reason, count in diagnostics.most_common():
+
+    print(reason + ":", count)
 
 print()
 print("PUBLISHER BREAKDOWN")
@@ -1346,4 +1831,3 @@ for source, count in sources.most_common():
 
 print("==============================")
 print("VAI CORINTHIANS!")
-
