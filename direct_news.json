@@ -1,5 +1,35 @@
 [
     {
+        "title": "Torcedores realizam último protesto de 2026 e cobram Intervenção Judicial no Corinthians",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 19 Dec 2026 23:05:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546346/torcedores-realizam-ultimo-protesto-de-2026-e-cobram-intervencao-judicial-no-corinthians",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546346/torcedores-realizam-ultimo-protesto-de-2026-e-cobram-intervencao-judicial-no-corinthians",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORkVNTGhCZE1vc2s4Z0NKdHR1dWRqczd2cUIyNXRxVm14QUtsQmFTWE81ZnV6RkNCeDlpM3BoVTV2VExZRE1oWVcwenVEdzd0dkVTTWdQQXZWNUVqR2gtT3Z1NnpCRUMyTUZmLS01Mi1GbENMZWptTnU0Wlg2YnR3TnpNeWhQMklMNm1ET3E4Q3hLNmVjd1FNSVJuRE40dlVXOGo1WVkzbHBrbEs2cnV4Y1FRT3FmNzBjV01WMENON3o4WXBEQUV1djN1WGhOY3dodnVMYkNRS3VnRUdXQmJ2WQ?oc=5",
+        "last_enrichment_attempt": "2026-12-19T23:36:46.858284+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Pivô se despede do Corinthians e destaca sonho realizado de representar o clube",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 19 Dec 2026 23:01:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546336/pivo-se-despede-do-corinthians-e-destaca-sonho-realizado-de-representar-o-clube",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546336/pivo-se-despede-do-corinthians-e-destaca-sonho-realizado-de-representar-o-clube",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ3RNUE4wOERTZVdabGxEZml5U1FzbU9jYTFxclJaZnp5R0dNQ1JscXhCQV9Fbi1uU1VEY0RWVGJzOXNzcVhGOURDdFU0T1I4NzRqYkh0ZGxJMHBzR3NJYVllZjJ6YUhoanAtWTRNbVVpQzF1ZldXT3hEbWc1bk1jZFNSNU5SYkpmTE0zZDBKbXczcTRtOVg0TVdaU1otSy1Kc2N0UnZadkludEcyLXdPSVd6Yms3dGlnUDRZeE9nNXVWYlA4UGFCdzM1V3NEY1g0bF9NaA?oc=5",
+        "last_enrichment_attempt": "2026-12-19T23:36:46.869784+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Corinthians x Athletico-PR - Brasileirão 2027",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -46,6 +76,21 @@
         ]
     },
     {
+        "title": "Vasco enfrentará o Corinthians na estreia do Brasileirão de 2027",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Sat, 19 Dec 2026 22:36:58 GMT",
+        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/19/vasco-estreia-contra-o-corinthians-no-brasileirao-de-2027-diz-tabela-da-cbf.ghtm",
+        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/19/vasco-estreia-contra-o-corinthians-no-brasileirao-de-2027-diz-tabela-da-cbf.ghtm",
+        "image": "https://conteudo.imguol.com.br/c/esporte/11/2026/10/24/robert-renan-do-vasco-e-yuri-alberto-do-corinthians-disputam-a-bola-durante-jogo-do-brasileirao-1792882006494_v2_615x300.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObXBSLXh5c2htcWxjcVZBX3F2MlVQSHZrelRDSmdlSVBVZDdGeERQRVJMWHl4VnRZU2NnemJYT2E5aEdZcEgwNF9GWWFidFV5bW11MnNnT3RnMmxFRHpvdE9rLU1PdW5SNk9RdVF4Z2VicU0wSzRjRkRONmdTdXhaa2hJTTZoUFVhYzhnOVF2ZHRqY3VOMnp0WF9ZdWQ0RGF3NlZfVU5waXFXTEpZdmd0S1JOTUZIZmhiNVpVekJwWHV4MDRQUVZlMzl2c2FBNjVQUjB2aEItX0lwR0dEMXRYSA?oc=5",
+        "last_enrichment_attempt": "2026-12-19T23:36:49.071818+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Corinthians x Fortaleza - Brasileirão 2027",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -58,7 +103,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Bahia x Corinthians - Brasileirão 2027",
@@ -73,7 +119,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians x Vila Nova - Brasileirão 2027",
@@ -88,7 +135,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Flamengo x Corinthians - Brasileirão 2027",
@@ -103,7 +151,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians conhece tabela base do Campeonato Brasileiro de 2027",
@@ -118,7 +167,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians estreia contra o Vasco no Brasileirão de 2027",
@@ -1569,61 +1619,6 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
-    },
-    {
-        "title": "Samir: Caso André no Corinthians é uma vergonha e precisa ser investigado",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Thu, 17 Dec 2026 18:00:36 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/17/samir-caso-andre-no-corinthians-e-uma-vergonha-e-precisa-ser-investigado.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/17/samir-caso-andre-no-corinthians-e-uma-vergonha-e-precisa-ser-investigado.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/a8/2026/12/09/jogo-contra-o-remo-pelo-brasileirao-pode-ter-sido-ultimo-de-andre-pelo-corinthians-1796866724644_v2_615x300.jpg",
-        "related_sources": [
-            {
-                "source": "BOL",
-                "title": "Samir: Caso André no Corinthians é uma vergonha e precisa ser investigado",
-                "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY3hvQVhDWHgta1hWaUVoZXdGOW5Yd1pqOXBjU283bFlzbk1yUWNPaVFDd2hZdUdUdWxvT1NKcldUdnBScmJPT3FKLTdqVXFTVW5jSVNrNDVFZGc3Ty1EYWZ3VExheGxqUTZrNzlWaHJhR0p1Q2RURmVBd19TMzZ1eFNNd3BZN1JVUHctUlF2MDdJTmNtc1dRR2h4cnZhVFZnMU1xazVvZEgwVnk1WkpoS1JTU3ppUDhqdEpHNGVTcGd1QW9O0gHEAUFVX3lxTE1jeG9BWENYeC1rWFZpRWhld0Y5blh3Wmo5cGNTbzdsWXNuTXJRY09pUUN3aFl1R1R1bG9PU0pyV1R2cFJyYk9PcUotN2pVcVNVbmNJU2s0NUVkZzdPLURhZndUTGF4bGpRNms3OVZocmFHSnVDZFRGZUF3X1MzNnV4U013cFk3UlVQdy1SUXYwN0lOY21zV1FHaHhydmFUVmcxTXFrNW9kSDBWeTVaSmhLUlNTemlQOGp0Skc0ZVNwZ3VBb04?oc=5",
-                "published": "Thu, 17 Dec 2026 18:00:36 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQV0Q0NlIwR0hfclVpNjExZTVfbzF2MWlRTTZ0Qm5wa2Nrdm8xSWF1Mlh6NVp4SWhZX0ZFVUZFUk1RdktsMEhXSmNUdFY4bV8wTkpVN0lCakJNU0tCWTFtQmpteHItcWpnV1l5QVY1T0lYSUd4SndzZzNGVjZKbnh6X3BkckY1dnhVbXN0cmJuWmJQa2FXZ19nWVY2bDA0S1pQbFRHMWlZVzJXU2l6UVFmdWZrZ2VOWUR4aDZpQW9SMV9JNEhhdFBMYXJiUTFNMXUzc3FlWTEwSUlIZUNL?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:59.601086+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Presidente do Corinthians estipula prazo contra transfer ban e assume notificação a ex-dirigentes",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Thu, 17 Dec 2026 17:49:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546227/presidente-do-corinthians-estipula-prazo-contra-transfer-ban-e-assume-notificacao-a-ex-dirigentes",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546227/presidente-do-corinthians-estipula-prazo-contra-transfer-ban-e-assume-notificacao-a-ex-dirigentes",
-        "image": null,
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYXBKV19aNi02RzhDbVZHbjBOUWlXZDVqS3A1ZnpzbFpQUlBOWmwyeDdoSnRUenAycDAzSlhCQkNnUXpWZ2hKaGREU2dYUTBKSHJUeVJqckNINERYa3FjTmFJME5CZWpDZ3ZoWEMzeVRROC1DVjktNURKanl1Y2hlVGFjRmtKMWVIaDBFSGRvNWtfQlQtb1VDY2hlN2x5MXpjMEdpLUpRWVNZa0NlWDVnZS1saHpvQXAwZ3FRYXVfWk5ET1d5NGprbXMtamlRY0Y1dTFnRmY4WnBFX1dEWE5Pc2FsbFlKeTNpZ2VRZA?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:57.518267+00:00",
-        "enrichment_status": [
-            "modern",
-            "image_HTTPError"
-        ]
-    },
-    {
-        "title": "Alan Patrick no Corinthians? Saiba quais os planos do Internacional para o meio-campista em 2027",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Thu, 17 Dec 2026 17:36:21 GMT",
-        "link": "https://www.espn.com.br/video/clip?id=17650676",
-        "publisher_url": "https://www.espn.com.br/video/clip?id=17650676",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/evc__20261217_no_event_name_817728c1_af50_43f4_836695/evc__20261217_no_event_name_817728c1_af50_43f4_836695.jpg",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JZEQzbFl1aTcxSkluM082d1YybjZuRnhSNmpJZ2ozZzdZS0JPNjB3YzdBU0lieWZFYUFoQVhuUEc0T3dLc0wwcG5FVUFnbTdsS0g2N3RCR0l6dw?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:57.867954+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
         ]
     }
 ]
