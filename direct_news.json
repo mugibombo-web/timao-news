@@ -25,7 +25,7 @@
         "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Pedro-Raul-Corinthians-scaled-aspect-ratio-512-320.jpg",
         "related_sources": [
             {
-                "source": "GE Corinthians",
+                "source": "GE Esportes",
                 "title": "Corinthians encaminha empréstimo de Pedro Raul ao Internacional",
                 "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/19/corinthians-encaminha-emprestimo-de-pedro-raul-ao-internacional.ghtml",
                 "published": "Sat, 19 Dec 2026 15:50:33 -0000"
@@ -1097,7 +1097,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Impasse na política atrapalha planejamento do Corinthians para o futebol",
@@ -1176,7 +1177,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Samir Carvalho: Corinthians e Gui Negão ficam entre salário e gatilho de compra em ofertas",
