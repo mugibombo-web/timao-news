@@ -1,5 +1,141 @@
 [
     {
+        "title": "Corinthians x Athletico-PR - Brasileirão 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 19 Dec 2026 22:46:27 GMT",
+        "link": "https://www.meutimao.com.br/jogo/9272/brasileirao-2027/corinthians-x-athletico-pr",
+        "publisher_url": "https://www.meutimao.com.br/jogo/9272/brasileirao-2027/corinthians-x-athletico-pr",
+        "image": null,
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Athletico-PR x Corinthians - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQzJ0VW1zVWhEUkNlNDM3dkhOWlV0cDFocDdCMEU3UjdJdW51bndHYmdxZlFDbWhpNHloTWFZVkpGRXhQM0ItSlB3ZU5mLUdNRWgtZjh3U0N0Nk10Vncya0ktejVSbVJZaEdhcmNkT2JDbTNmWjhacHJvQVpPSUp4alBuMUtuSFBl?oc=5",
+                "published": "Sat, 19 Dec 2026 22:26:32 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQll3LU9McW5mZ3hSSDFWcW1fNVQ0c0d6RHJ0VnlYNG1uWm4tbGF3aWNXU01FSDFDS0RFMGF2dzFDTGhsSDRSd0tEMGxJTDJxZUNZdS1Balh0ejVEaTMtdmFhdmQ5T1NXc3hDaEdCWU9HZDVjeVUxRGNsRkh1dVFLdVJXMGtUUnRO?oc=5",
+        "last_enrichment_attempt": "2026-12-19T23:04:40.972942+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Cruzeiro x Corinthians - Brasileirão 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 19 Dec 2026 22:46:18 GMT",
+        "link": "https://www.meutimao.com.br/jogo/9271/brasileirao-2027/cruzeiro-x-corinthians",
+        "publisher_url": "https://www.meutimao.com.br/jogo/9271/brasileirao-2027/cruzeiro-x-corinthians",
+        "image": null,
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Corinthians x Cruzeiro - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTlBKVTZNNmg3RS1aaW1BbnY4YkpFMWFnT2NTN2xWYnVqWFdaUHdMcXp5NGR5aTJ5eTdQeWZJcHhrd21ldl9SZjFpNHdvWDlfRVN2MWRPTjVrNHQ2ZFltV0F2cFJDTEZBcWR2TFh2VVo5TXhmNjhqU21Ja1pXd0NXY2dUUQ?oc=5",
+                "published": "Sat, 19 Dec 2026 22:26:33 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcEZxVTN6Q3M2R3h4Mk0xZ1ZlMl9zVmlvOUZDeW5XYzRqYWVfQkFJejc4LUFzTHdlLWQzaE1NbkpfYV9YNjlMZEFDX3JWZnB0VVJVMDJWcXc0djlXM21wcTBSQVNUZzZ3Tld2VEk4U3NOd3VQWGxFVXB6UnBPcWFrQUhtNA?oc=5",
+        "last_enrichment_attempt": "2026-12-19T23:04:40.987397+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Corinthians x Fortaleza - Brasileirão 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 19 Dec 2026 22:36:42 GMT",
+        "link": "https://www.meutimao.com.br/jogo/9264/brasileirao-2027/corinthians-x-fortaleza",
+        "publisher_url": "https://www.meutimao.com.br/jogo/9264/brasileirao-2027/corinthians-x-fortaleza",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcFN6cUlvMml3TGNSVlA3bzE5UzFod1VlYldkbDhQMm15cHdwLWttZklGczZXaFNKcjA4YUlKM0ZQaUNMRGs1UzhaNXJac2xwaW5id21ZNTF0VGZNbEwyWjZGS24tV2ZjRGFTeDk0Q2ZFaFdkYXdwc0RBdUc0aG5ZRlVoUWE?oc=5",
+        "last_enrichment_attempt": "2026-12-19T23:04:40.985612+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Bahia x Corinthians - Brasileirão 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 19 Dec 2026 22:16:55 GMT",
+        "link": "https://www.meutimao.com.br/jogo/9245/brasileirao-2027/bahia-x-corinthians",
+        "publisher_url": "https://www.meutimao.com.br/jogo/9245/brasileirao-2027/bahia-x-corinthians",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40UWZlenpvRUlETVo3VHZDVTU5QWxnYU93UjNlZm0zVDFieDI3dG1iS0VHbzdJZkd0OElmWFJXcFE4ZWk2U1JmQzRVZklrNUpzMzh5ZkdKcU5UZXBzeWFVSXlIaHJCOVJ0Tmt4WW1lbDlBRTU4Rmp2N3NGNDFXVHM?oc=5",
+        "last_enrichment_attempt": "2026-12-19T23:04:40.970887+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Corinthians x Vila Nova - Brasileirão 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 19 Dec 2026 22:16:54 GMT",
+        "link": "https://www.meutimao.com.br/jogo/9247/brasileirao-2027/corinthians-x-vila_nova",
+        "publisher_url": "https://www.meutimao.com.br/jogo/9247/brasileirao-2027/corinthians-x-vila_nova",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS1VlLWhkVkhLMVRmVFFkVUVJSWg5WHdNYTJmQmY2aUdEbVFMR0FKbW5IUHIyS2s3TGliSDRoYklmcEc5eHFIcWlfWVBSMm5HZElKYjJWX2FrY0ZZb3RTbHFTWWJpeEg3N254dTZPdFdBM3d3NjFCdFlnUTlNYkRYRHZBdW4?oc=5",
+        "last_enrichment_attempt": "2026-12-19T23:04:41.235196+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Flamengo x Corinthians - Brasileirão 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 19 Dec 2026 22:16:52 GMT",
+        "link": "https://www.meutimao.com.br/jogo/9249/brasileirao-2027/flamengo-x-corinthians",
+        "publisher_url": "https://www.meutimao.com.br/jogo/9249/brasileirao-2027/flamengo-x-corinthians",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVE0wTHRLTlRRR2M2VHVyYi1pRTFBQTd4Mm01d1dFb0VSVHNNQURqV3h1YkNuZEZoZUVHenlodDJ5a2s4NEwyTjhOSGsxOU03SGVNa0FMbENKVzZWa1dlS2k1anAzbjJyUzB5Uk9pWFYxZGpmTjBaUDlzemRudF9YM013WQ?oc=5",
+        "last_enrichment_attempt": "2026-12-19T23:04:41.348571+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Corinthians conhece tabela base do Campeonato Brasileiro de 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 19 Dec 2026 22:13:04 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546343/corinthians-conhece-tabela-base-do-campeonato-brasileiro-de-2027",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546343/corinthians-conhece-tabela-base-do-campeonato-brasileiro-de-2027",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOXZaSldDaEJDblRBOWRnZV81N3AzSF9ULXlpRWJBdGFoN3B6cF9mTU5yWUhoWTRSbHYwV1VHdE52SnY5UHBWZlpTTHEtUXBpUGdNUzFnVGNUcExKZWVvZ0EwdURfZGZwTUgwdWtwQTRUTjEwb3J3WFRjbTU4NUQ1cXlKVFpfZk9QVExDRll2S1JoQ3AyazF0aU52eHJPTXRZdW1yYkVZaDRCSlZQQURGU1hUQlpUbEc2T0NTQWI3bVQ?oc=5",
+        "last_enrichment_attempt": "2026-12-19T23:04:41.293943+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Corinthians estreia contra o Vasco no Brasileirão de 2027",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Sat, 19 Dec 2026 22:11:07 GMT",
+        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/19/corinthians-estreia-contra-o-vasco-no-brasileirao-de-2027-diz-tabela-da-cbf.ghtm",
+        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/19/corinthians-estreia-contra-o-vasco-no-brasileirao-de-2027-diz-tabela-da-cbf.ghtm",
+        "image": "https://conteudo.imguol.com.br/c/esporte/2e/2026/10/24/bidu-do-corinthians-e-andres-gomez-do-vasco-brigam-pela-bola-durante-jogo-do-brasileirao-1792884363307_v2_615x300.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQR1RLRklqdUYzNkFEMkZta255TTI0Vlc4bFVSRW1nR0lsakxWc3NRNXUyUDhmMEdfaGM4VUlJTGZ4Y1ByMGxYT1dELXVidXFackNHempsV05XUkd3dG1oa2hxd09vamlyejM4c2xfaGQ1SHh4OWR6N2x0aDI5UHI5YmUzd2s5NkVxV3pCQ2trSndJUzhLRjVlakx4NjFSUHYxa1gyODEybzd2cjFZYzBLbmFjdDBNdl9WMllmNVppODFrU0E3R3VHQU1MR0ZJT0tMVHE5LUlWaUdCeldUWXU1VQ?oc=5",
+        "last_enrichment_attempt": "2026-12-19T23:04:43.479944+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Corinthians x Red Bull Bragantino - Brasileirão 2027",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -12,7 +148,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Marcelinho Carioca cobra autoridades e critica gestão do Corinthians",
@@ -27,7 +164,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Marcelinho dispara contra gestão do Corinthians e cobra intervenção das autoridades",
@@ -1483,130 +1621,6 @@
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JZEQzbFl1aTcxSkluM082d1YybjZuRnhSNmpJZ2ozZzdZS0JPNjB3YzdBU0lieWZFYUFoQVhuUEc0T3dLc0wwcG5FVUFnbTdsS0g2N3RCR0l6dw?oc=5",
         "last_enrichment_attempt": "2026-12-19T20:05:57.867954+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians termina 2026 na liderança de ranking de títulos da CBF; confira a lista",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Thu, 17 Dec 2026 17:15:45 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546212/corinthians-termina-2026-na-lideranca-de-ranking-de-titulos-da-cbf-confira-a-lista",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546212/corinthians-termina-2026-na-lideranca-de-ranking-de-titulos-da-cbf-confira-a-lista",
-        "image": null,
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOFZXM1p2SUZTallwRjhvRkdESDRyZ0FsbXhiUTg1LUlhSzBFVE1lcVM0RFlrd0FSRHowaEtNMHRvYXJUUkJFVGV4cDFLWG9wMFVaaTdzMTVNT3pucHVKNncwNWhQMWZsZTVxUng5ZDFkQV8zZ25ZaHZSS1E1UDg2cjZxV3JRUFNtSHVUQWltemtRYm9lMmxmTWx0LWJQczVZbTUxUzdkMTFtWjZTNTIyYmVEUHoxNTdldWNpamNSbnBIeWJBQnlzektaQTdDY0xWSWEyNVNyUVQ?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:58.082298+00:00",
-        "enrichment_status": [
-            "modern",
-            "image_HTTPError"
-        ]
-    },
-    {
-        "title": "Alan Patrick no Corinthians? O que sabemos sobre negócio que pode envolver até troca por joia",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Thu, 17 Dec 2026 16:55:00 GMT",
-        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17650821/alan-patrick-no-corinthians-o-que-sabemos-sobre-negocio-que-pode-envolver-ate-troca-por-joia",
-        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17650821/alan-patrick-no-corinthians-o-que-sabemos-sobre-negocio-que-pode-envolver-ate-troca-por-joia",
-        "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0728%2Fr1524578_1296x729_16%2D9.jpg",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQlU2VmlYRXQ3LXJQZW9pZXloYXUxWHBlbm1fMWZGVGdWZTFMWVplZ0hzNVRLVFNJbW1GRnQyZ0JSWThlZnE3c3cyc3BYazZfT0hHNnZGWTVSdUNIaGVqUDF4TTVLd1lCWmFLZW1uNnd0YVRBY3k0RHBuS3JiUVRZR3dnbnVBU1BpMVVvd3NoeEZKVUNZQTVYMGZhd1AxZkJQeUxlNE5FVDRDRGxvSmYyVkZ5ellERWQwcXR0OERPTjZ3SnA4M2VWaVRMNFE3ZXVLVjI5dnpjY3k1bDEzeXl1OGFjZUNuekljUl9qSVdB?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:58.377228+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians e Napoli ficam perto de acordo por André",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Thu, 17 Dec 2026 16:20:55 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/17/corinthians-e-napoli-ficam-perto-de-acordo-por-andre.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/17/corinthians-e-napoli-ficam-perto-de-acordo-por-andre.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/54/2026/12/09/andre-pode-deixar-o-corinthians-por-decisao-judicial-1796866513628_v2_615x300.jpg",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVVtcG45Q2NvcnlHelphendtX25lbzFDeGxnZkhCR0tiQ1hzcGRXY3JVZnFaOFRTLXRmeGh5MC1lUlpSSnZ2ZDZiRVFjSThybzJZdVEtTDU1SWJma2ZsbFY4bEdUcFVPWWp4TWNEUWxma0FiYnUwWGlKMjljTFBKUkx4V1Q4OUdUZVBRd1F6NGVxRldRc0hsaXoxVTBvVEFROFo2eDJpODZ6TWRWLWY0aUdwWktxTngxSHlic3N4QVE0QQ?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:06:01.064805+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians avança em negociação com Napoli por André Luiz; veja valores",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Thu, 17 Dec 2026 16:15:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546219/corinthians-avanca-em-negociacao-com-napoli-por-andre-luiz-veja-valores",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546219/corinthians-avanca-em-negociacao-com-napoli-por-andre-luiz-veja-valores",
-        "image": null,
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeUJlMjliNUxYc0hPLWQwUy1HODR5WFhaejhxbTc2N0VGWW9WTDg1TEFmcjlmWm9vSUhVVndoNktRWm8zUW9UZUdjTldIVGxrU0M1WHJwaFFmRlFaVElmakgtR1dTOXhqZG51bmtHRU9uV19GNlBKbk9WLTFvMWVLNTNuLWtkd3BuLTlZeHpsZDRIRXg4SlFSODVFeVNCZmN5WjVFdmY1cmctVWowYkRoWUt3VFpOcUY5dllwZVh5X2hsNldxZGE5YlFn?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:58.607296+00:00",
-        "enrichment_status": [
-            "modern",
-            "image_HTTPError"
-        ]
-    },
-    {
-        "title": "Corinthians acerta venda de André ao Napoli por 10 milhões de euros",
-        "source": "R7 Esportes",
-        "language": "Portuguese",
-        "published": "Thu, 17 Dec 2026 16:11:54 GMT",
-        "link": "https://esportes.r7.com/jogada-10/corinthians-acerta-venda-de-andre-ao-napoli-por-10-milhoes-de-euros-17122026/",
-        "publisher_url": "https://esportes.r7.com/jogada-10/corinthians-acerta-venda-de-andre-ao-napoli-por-10-milhoes-de-euros-17122026/",
-        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/6KDF4QMKJRBV7FOY44XG4KNJHI.jpeg?smart=true&auth=8d4d4879dcc82443d5d1cc51d202e1c48c21a4fdc0a369c70abcdd865cb1c9c6&width=1200&height=630",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWURMU3RaTWdrYXVic010bl9LQi11NFFkNWpzZkF2V1FXaDRqZ0dPdXhfc0lVUnBoeTB0bllJTmFkd3dYR2RoQWVvZDNSTzU2MDZ5Zm9GZmVLNmRQYXZBNzdIOTY2bHRneDZTQzRUV0pYTmxGc0x5Ym1uYzNUREh0NVZHTWc1d2wtRGJtbnFzeHQyamtoUlZZQnlCMTRxdUZPOVdFcDdaeWxLa1RjNmhVcw?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:59.395990+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Napoli avança em negociação por André mesmo depois de reduzir proposta ao Corinthians",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Thu, 17 Dec 2026 15:35:58 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/17/napoli-avanca-em-negociacao-por-andre-mesmo-depois-de-reduzir-proposta-ao-corinthians.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/17/napoli-avanca-em-negociacao-por-andre-mesmo-depois-de-reduzir-proposta-ao-corinthians.ghtml",
-        "image": "https://s2-ge.glbimg.com/vvpupnh2pyCO8dxSQcbdXviHA9M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/I/XlB2RgQY2dITdwIHMS9g/248862.jpg",
-        "related_sources": [],
-        "discovery_url": null,
-        "last_enrichment_attempt": ""
-    },
-    {
-        "title": "Andrés Sanchez promete devolver R$ 480 mil ao Corinthians, mas ironiza Armando Mendonça: 'Ele é réu, espero que se notifique'",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Thu, 17 Dec 2026 15:32:00 GMT",
-        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17650294/corinthians-andres-sanchez-promete-devolver-rs-480-mil-ironiza-armando-mendonca-ele-e-reu-espero-que-se-notifique",
-        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17650294/corinthians-andres-sanchez-promete-devolver-rs-480-mil-ironiza-armando-mendonca-ele-e-reu-espero-que-se-notifique",
-        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0717%2Fr1037400_1296x729_16%2D9.jpg",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSS1SNjdsNEZWT0dfNDJtX25iZWZ1ZVFaWk9qd3VOVDNJcG9TcWttejNUbFNxdF9NQUVuWVNfUVJNcWcyaEtwZndxSHBmNkJTNE5fTnZZMnhuVVo5ZDVsNG93ODVhY05DR3VDSm8ybnNFWTZlWVAyTVRZTVdXYnFJemhhbVg2R2xYd3FEdzJtbndfYXc5dkRVeHpBd1JBTGlZZ2dQbUNQMktISEFBTl9pWVY2Y09NNHNSUjZ6X3Rsams1S0M5dDhJU1JDb2FnbmlFbWNudm5HSnNSWjdWWHRKdFlKN0JlTmNwc0drbndKWlVrenNyRlJMLXlIbERmOW93WkVyWl9pTEJYQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:59.851151+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians acerta venda de André ao Napoli",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Thu, 17 Dec 2026 15:26:00 GMT",
-        "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17650229/corinthians-acerta-venda-andre-napoli",
-        "publisher_url": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17650229/corinthians-acerta-venda-andre-napoli",
-        "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0530%2Fr1665957_1296x729_16%2D9.jpg",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORWxyUVBTTHBDSHpRV0JydXpnMjRhWVFSZkNjV3ZpTmFlX2VGa01hTDFMazhjaVZIbXBKN1duUXh3amJuaFhidnFEejdKZGY2LVJCcWEyd3dPLUtOZHNKSlRRUmdSUU4zakJDdUJEYTMyTl9sczk2cTBWaWs1X1l1Y3JXN3d0VlZSd0pKWnYxak9GY0lHR1RiTHFvajFOY0NxVWMyUWp2U2U1UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:06:00.016713+00:00",
         "enrichment_status": [
             "modern",
             "photo_found"
