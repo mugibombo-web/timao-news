@@ -1,4 +1,5 @@
-# Timao News - Direct Feed Collector v0.9
+
+# Timao News - Direct Feed Collector v1.0
 
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -9,16 +10,20 @@ import unicodedata
 
 from pathlib import Path
 from email.utils import parsedate_to_datetime
+from datetime import datetime, timezone, timedelta
+from urllib.parse import urlsplit, urlunsplit
 
 BASE = Path(__file__).resolve().parent
 OUTPUT_FILE = BASE / "direct_news.json"
 
+RETENTION_DAYS = 7
+MAX_ARTICLES = 100
+
 feeds = {
+    "GE Corinthians": "https://pox.globo.com/rss/ge/futebol/times/corinthians/",
     "GE Esportes": "https://pox.globo.com/rss/ge/",
     "Gazeta Esportiva": "https://www.gazetaesportiva.com/feed/"
 }
-
-# Unwanted news categories
 
 excluded_words = [
     "copinha",
@@ -26,6 +31,9 @@ excluded_words = [
     "categorias de base",
     "categoria de base",
     "futebol de base",
+    "base do corinthians",
+    "time de base",
+    "equipe de base",
     "feminino",
     "feminina",
     "brabas",
@@ -44,15 +52,21 @@ excluded_words = [
     "e-sports",
     "esports",
     "volei",
-    "handebol"
+    "handebol",
+    "ex-corinthians",
+    "ex corinthians",
+    "ex-jogador do corinthians",
+    "ex-atacante do corinthians",
+    "ex-meia do corinthians",
+    "ex-zagueiro do corinthians",
+    "ex-goleiro do corinthians",
+    "ex-tecnico do corinthians"
 ]
 
 
-# Normalize text for easier filtering
-
 def normalize(text):
 
-    text = unicodedata.normalize("NFKD", text)
+    text = unicodedata.normalize("NFKD", text or "")
 
     text = "".join(
         char for char in text
@@ -62,23 +76,23 @@ def normalize(text):
     return text.lower()
 
 
-# Check if article belongs to the men's team
-
 def valid_article(title, link):
 
     text = normalize(title + " " + link)
+    text = re.sub(r"[-_/]+", " ", text)
 
     if "corinthians" not in text:
         return False
 
     for word in excluded_words:
 
+        word = re.sub(r"[-_/]+", " ", normalize(word))
+
         if re.search(
-            r"\b" + re.escape(word) + r"\b", text
+            r"\b" + re.escape(word) + r"\b",
+            text
         ):
             return False
-
-    # Exclude youth age groups
 
     if re.search(
         r"\b(?:sub|under|u)[\s_-]*\d{1,2}\b",
@@ -89,7 +103,26 @@ def valid_article(title, link):
     return True
 
 
-# Find article image
+def clean_link(link):
+
+    parts = urlsplit(link.strip())
+
+    return urlunsplit((
+        parts.scheme,
+        parts.netloc.lower(),
+        parts.path.rstrip("/"),
+        "",
+        ""
+    ))
+
+
+def clean_title(title):
+
+    title = normalize(title)
+    title = re.sub(r"[^\w\s]", "", title)
+
+    return " ".join(title.split())
+
 
 def get_image(article):
 
@@ -122,29 +155,132 @@ def get_image(article):
     return None
 
 
-# Sort articles by publication date
-
 def article_date(article):
 
+    published = article.get("published", "")
+
     try:
-        return parsedate_to_datetime(
-            article["published"]
-        ).timestamp()
+
+        date = parsedate_to_datetime(published)
+
+        if date.tzinfo is None:
+            date = date.replace(tzinfo=timezone.utc)
+
+        return date.timestamp()
 
     except Exception:
-        return 0
+
+        try:
+
+            date = datetime.fromisoformat(
+                published.replace("Z", "+00:00")
+            )
+
+            if date.tzinfo is None:
+                date = date.replace(tzinfo=timezone.utc)
+
+            return date.timestamp()
+
+        except Exception:
+            return 0
 
 
-# Start news collection
+def load_existing_news():
 
-news = []
-seen_links = set()
-rejected = 0
+    if not OUTPUT_FILE.exists():
+        return []
+
+    try:
+
+        with open(
+            OUTPUT_FILE, "r", encoding="utf-8"
+        ) as file:
+
+            data = json.load(file)
+
+        if isinstance(data, list):
+            return [
+                item for item in data
+                if isinstance(item, dict)
+            ]
+
+    except Exception as error:
+
+        print("DATABASE READ ERROR:", error)
+        raise
+
+    return []
+
 
 print("==============================")
-print("TIMAO NEWS - VERSION 0.9")
+print("TIMAO NEWS - VERSION 1.0")
 print("MEN'S PROFESSIONAL FOOTBALL")
 print("==============================")
+
+now = datetime.now(timezone.utc)
+
+cutoff = (
+    now - timedelta(days=RETENTION_DAYS)
+).timestamp()
+
+existing_news = load_existing_news()
+
+news = []
+seen_links = {}
+seen_titles = {}
+
+rejected = 0
+new_articles = 0
+successful_feeds = 0
+
+
+def add_article(article):
+
+    title = article.get("title", "")
+    link = article.get("link", "")
+
+    if not title or not link:
+        return False
+
+    if not valid_article(title, link):
+        return False
+
+    if article_date(article) < cutoff:
+        return False
+
+    link_key = clean_link(link)
+    title_key = clean_title(title)
+
+    existing = seen_links.get(link_key)
+
+    if existing is None:
+        existing = seen_titles.get(title_key)
+
+    if existing is not None:
+
+        if not existing.get("image") and article.get("image"):
+            existing["image"] = article["image"]
+
+        return False
+
+    news.append(article)
+
+    seen_links[link_key] = article
+    seen_titles[title_key] = article
+
+    return True
+
+
+# Restore previous news
+
+for article in existing_news:
+    add_article(article)
+
+print("Previous articles:", len(existing_news))
+print("Retained articles:", len(news))
+
+
+# Collect new articles
 
 for source, url in feeds.items():
 
@@ -155,7 +291,9 @@ for source, url in feeds.items():
 
         request = urllib.request.Request(
             url,
-            headers={"User-Agent": "Mozilla/5.0"}
+            headers={
+                "User-Agent": "Mozilla/5.0"
+            }
         )
 
         with urllib.request.urlopen(
@@ -167,6 +305,8 @@ for source, url in feeds.items():
         root = ET.fromstring(data)
 
         articles = root.findall(".//item")
+
+        successful_feeds += 1
 
         print("CONNECTION SUCCESSFUL!")
         print("Articles available:", len(articles))
@@ -184,14 +324,9 @@ for source, url in feeds.items():
                 rejected += 1
                 continue
 
-            if not link or link in seen_links:
-                continue
-
-            seen_links.add(link)
-
             image = get_image(article)
 
-            news.append({
+            item = {
                 "title": title,
                 "source": source,
                 "language": "Portuguese",
@@ -199,23 +334,18 @@ for source, url in feeds.items():
                 "link": link,
                 "publisher_url": link,
                 "image": image
-            })
+            }
 
-            accepted += 1
+            if add_article(item):
 
-            print()
-            print("Headline:", title)
-            print("Source:", source)
-            print("Link:", link)
+                accepted += 1
+                new_articles += 1
 
-            if image:
-                print("IMAGE FOUND!")
-                print(image)
-            else:
-                print("No image available.")
+                print()
+                print("NEW HEADLINE:", title)
+                print("Image found:", bool(image))
 
-        print()
-        print("Accepted articles:", accepted)
+        print("New articles accepted:", accepted)
 
     except Exception as error:
 
@@ -224,41 +354,59 @@ for source, url in feeds.items():
     time.sleep(3)
 
 
-# Sort newest articles first
+# Sort strictly by publication date
 
-news.sort(key=article_date, reverse=True)
+news.sort(
+    key=article_date,
+    reverse=True
+)
+
+news = news[:MAX_ARTICLES]
 
 
-# Save separate database
+# Save safely
 
-if news:
+if successful_feeds > 0:
 
-    with open(
-        OUTPUT_FILE, "w", encoding="utf-8"
-    ) as file:
+    if news:
 
-        json.dump(
-            news,
-            file,
-            ensure_ascii=False,
-            indent=4
-        )
+        temporary_file = OUTPUT_FILE.with_suffix(".tmp")
 
-    print("Saved to:", OUTPUT_FILE.name)
+        with open(
+            temporary_file, "w", encoding="utf-8"
+        ) as file:
+
+            json.dump(
+                news,
+                file,
+                ensure_ascii=False,
+                indent=4
+            )
+
+        temporary_file.replace(OUTPUT_FILE)
+
+        print("Saved to:", OUTPUT_FILE.name)
+
+    else:
+
+        print("No matching news. Existing file preserved.")
 
 else:
 
-    print("No matching news. Existing file preserved.")
+    print("All feeds failed. Existing database preserved.")
 
 
 images_found = sum(
-    1 for article in news if article["image"]
+    1 for article in news
+    if article.get("image")
 )
 
 print()
 print("==============================")
 print("COLLECTION COMPLETE")
-print("Articles accepted:", len(news))
+print("Successful feeds:", successful_feeds)
+print("New articles:", new_articles)
+print("Total articles:", len(news))
 print("Articles rejected:", rejected)
 print("Images found:", images_found)
 print("==============================")
