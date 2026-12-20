@@ -1,5 +1,35 @@
 [
     {
+        "title": "Corinthians x Palmeiras (18 de set, 2027) Ao vivo",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 00:51:41 GMT",
+        "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946702/palmeiras-corinthians",
+        "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946702/palmeiras-corinthians",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUEl6cGVDcnlMTkxwUlVOS2pRWXpFaWExT1ExeWtRdzZ2U2tQTi15Qlg1cHZOMUZsSDBnOVJhZ0dtRUpDTDNxTXJ2QW03eWUxRTV0VXhXekkwQWxmbmdQdmdaeXdTYl9vS1BSMVpPZ0Q2VUs1RTJjbUNGLXlwb0ZnZU43cUlvaWs?oc=5",
+        "last_enrichment_attempt": "2026-12-20T00:58:22.225866+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
+    },
+    {
+        "title": "Corinthians dobra a média de gols com Seedorf e se torna o clube que mais marcou no período",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 19 Dec 2026 23:32:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546266/corinthians-dobra-a-media-de-gols-com-seedorf-e-se-torna-o-clube-que-mais-marcou-no-periodo",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546266/corinthians-dobra-a-media-de-gols-com-seedorf-e-se-torna-o-clube-que-mais-marcou-no-periodo",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN2JIeG5aX2xFTHpHbHpKTlZxZldWX0FZUXZua0RtM2xoaWpIMFFnemRRYmlzb0xvUGZxcW1NTXJjQjdqVVVwSG1ZSmxMRGpHUFV4N1JzWUVsYzI1NEczUnhDcWVjWjlFN1lyc29fdnhyT2ZyTmV3MmpPY2dBNEVyZ0NUbC0zdmNtZ0JGS3c4TmdXb2xTRHZSNWVhVk1KY2I3N1loaktjZ1hLLUVnSlpPNTBLcUJIOW9pVlhzekh6amJsc3ZpR29QOTlaM2M4X1ZXUEtoWGFkWE9fOU5RZ2FhRnRHM1Y?oc=5",
+        "last_enrichment_attempt": "2026-12-20T00:58:22.206658+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Torcedores realizam último protesto de 2026 e cobram Intervenção Judicial no Corinthians",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -1591,37 +1621,5 @@
         "related_sources": [],
         "discovery_url": null,
         "last_enrichment_attempt": ""
-    },
-    {
-        "title": "Corinthians e Napoli ficam perto de acordo por André! Fábio Lázaro traz detalhes",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Thu, 17 Dec 2026 18:27:53 GMT",
-        "link": "https://www.uol.com.br/flash/?c=6b2429a917267a0f1249a6b9",
-        "publisher_url": "https://www.uol.com.br/flash/?c=6b2429a917267a0f1249a6b9",
-        "image": "https://thumb.mais.uol.com.br/null.webp,https://thumb.mais.uol.com.br/null.jpg",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KcnhsVWRacVphNDVvREJPZFZZYk1COUpyQmRySU0xaVhZRktJOHp0cXNTb1NSRVAzQkdJSGstUklic2V6aTJhRzl3NldCOHNYRTJqQkFCdW5sTGtKb0M4VUoxbHdheWs?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:57.878026+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians oficializa renovação de patrocínio com Banco BMG",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Thu, 17 Dec 2026 18:27:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546229/corinthians-oficializa-renovacao-de-patrocinio-com-banco-bmg",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546229/corinthians-oficializa-renovacao-de-patrocinio-com-banco-bmg",
-        "image": null,
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVW5UbFpJRmt5TWRvQmlhSExWdjNNM2NIN3U5akJNVUpod2RBLVFXY1lsME5TYVlvM3dwNzVMdDlGQnNlSkRrVnNRY3NQZmU1LTVOSTgtZV9FODJkRWFDRU9TQzdrekxhNzQ4N28zcnUyV3AyenQ0OEQwQnMxVmZQOTVueDhjR2JvdzAxMktIUC1iYlJLa2d6LVV5S3RRWVJuMkh2ZWxPa1Y2SjZwb01hT01Zemo4Um1xeGxJ?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:56.664098+00:00",
-        "enrichment_status": [
-            "modern",
-            "image_HTTPError"
-        ]
     }
 ]
