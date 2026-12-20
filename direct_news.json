@@ -42,7 +42,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Fortaleza x Corinthians (20 de mar, 2027) Ao vivo",
@@ -508,9 +509,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546346/torcedores-realizam-ultimo-protesto-de-2026-e-cobram-intervencao-judicial-no-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORkVNTGhCZE1vc2s4Z0NKdHR1dWRqczd2cUIyNXRxVm14QUtsQmFTWE81ZnV6RkNCeDlpM3BoVTV2VExZRE1oWVcwenVEdzd0dkVTTWdQQXZWNUVqR2gtT3Z1NnpCRUMyTUZmLS01Mi1GbENMZWptTnU0Wlg2YnR3TnpNeWhQMklMNm1ET3E4Q3hLNmVjd1FNSVJuRE40dlVXOGo1WVkzbHBrbEs2cnV4Y1FRT3FmNzBjV01WMENON3o4WXBEQUV1djN1WGhOY3dodnVMYkNRS3VnRUdXQmJ2WQ?oc=5",
-        "last_enrichment_attempt": "2026-12-19T23:36:46.858284+00:00",
+        "last_enrichment_attempt": "2026-12-20T05:40:50.866319+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -524,9 +524,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546336/pivo-se-despede-do-corinthians-e-destaca-sonho-realizado-de-representar-o-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ3RNUE4wOERTZVdabGxEZml5U1FzbU9jYTFxclJaZnp5R0dNQ1JscXhCQV9Fbi1uU1VEY0RWVGJzOXNzcVhGOURDdFU0T1I4NzRqYkh0ZGxJMHBzR3NJYVllZjJ6YUhoanAtWTRNbVVpQzF1ZldXT3hEbWc1bk1jZFNSNU5SYkpmTE0zZDBKbXczcTRtOVg0TVdaU1otSy1Kc2N0UnZadkludEcyLXdPSVd6Yms3dGlnUDRZeE9nNXVWYlA4UGFCdzM1V3NEY1g0bF9NaA?oc=5",
-        "last_enrichment_attempt": "2026-12-19T23:36:46.869784+00:00",
+        "last_enrichment_attempt": "2026-12-20T05:40:50.860258+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -548,9 +547,8 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQll3LU9McW5mZ3hSSDFWcW1fNVQ0c0d6RHJ0VnlYNG1uWm4tbGF3aWNXU01FSDFDS0RFMGF2dzFDTGhsSDRSd0tEMGxJTDJxZUNZdS1Balh0ejVEaTMtdmFhdmQ5T1NXc3hDaEdCWU9HZDVjeVUxRGNsRkh1dVFLdVJXMGtUUnRO?oc=5",
-        "last_enrichment_attempt": "2026-12-19T23:04:40.972942+00:00",
+        "last_enrichment_attempt": "2026-12-20T05:40:50.871469+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ]
     },
@@ -571,7 +569,41 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcEZxVTN6Q3M2R3h4Mk0xZ1ZlMl9zVmlvOUZDeW5XYzRqYWVfQkFJejc4LUFzTHdlLWQzaE1NbkpfYV9YNjlMZEFDX3JWZnB0VVJVMDJWcXc0djlXM21wcTBSQVNUZzZ3Tld2VEk4U3NOd3VQWGxFVXB6UnBPcWFrQUhtNA?oc=5",
-        "last_enrichment_attempt": "2026-12-19T23:04:40.987397+00:00",
+        "last_enrichment_attempt": "2026-12-20T05:40:50.867573+00:00",
+        "enrichment_status": [
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Vila Nova x Corinthians - Brasileirão 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 19 Dec 2026 22:39:12 GMT",
+        "link": "https://www.meutimao.com.br/jogo/9253/brasileirao-2027/vila_nova-x-corinthians",
+        "publisher_url": "https://www.meutimao.com.br/jogo/9253/brasileirao-2027/vila_nova-x-corinthians",
+        "image": null,
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Corinthians x Vila Nova - Brasileirão 2027",
+                "link": "https://www.meutimao.com.br/jogo/9247/brasileirao-2027/corinthians-x-vila_nova",
+                "published": "Sat, 19 Dec 2026 22:16:54 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Corinthians x Vila Nova - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS1VlLWhkVkhLMVRmVFFkVUVJSWg5WHdNYTJmQmY2aUdEbVFMR0FKbW5IUHIyS2s3TGliSDRoYklmcEc5eHFIcWlfWVBSMm5HZElKYjJWX2FrY0ZZb3RTbHFTWWJpeEg3N254dTZPdFdBM3d3NjFCdFlnUTlNYkRYRHZBdW4?oc=5",
+                "published": "Sat, 19 Dec 2026 22:16:54 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Flamengo x Corinthians - Brasileirão 2027",
+                "link": "https://www.meutimao.com.br/jogo/9249/brasileirao-2027/flamengo-x-corinthians",
+                "published": "Sat, 19 Dec 2026 22:16:52 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeXV6Qk15VTE5TFV4OUhaZXgwOXFLUXppcl8yZ3huajVfNW9GV1hZVUFqbThZWFBEcUgzcnhrT0lNYkhScUFETFltLUR1eWhFTW43NlRINUNaN0JHUVVHRUJlNDZSc0FyMEotRTBRMUdBX3NyMUJjemFaZnBsTGJHRnp3R24?oc=5",
+        "last_enrichment_attempt": "2026-12-20T05:40:51.059229+00:00",
         "enrichment_status": [
             "modern",
             "image_HTTPError"
@@ -607,6 +639,12 @@
                 "title": "Corinthians x Red Bull Bragantino - Brasileirão 2027",
                 "link": "https://www.meutimao.com.br/jogo/9240/brasileirao-2027/corinthians-x-red_bull_bragantino",
                 "published": "Sat, 19 Dec 2026 22:06:29 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Corinthians x Red Bull Bragantino - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd1UyYmI4V3NZOEZXUXl0Sl8zMW1oNGRWREZiSHU2ek1yUDExdkVLd0hyR050eGNSX0xSLUhZU0hEMlhicEJNLXRvbTQ1X2hZc0NqeUFmNTc5SmxvS2l6LURvaGRtSW5vR0dZTjhWc2hJeE1QbzMxNGJ6VlVZd0VrUlZFa2V1S3c5UVVXWWVLWGF4Zw?oc=5",
+                "published": "Sat, 19 Dec 2026 22:06:29 GMT"
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPekc4LUw1TDV3SHNBQ2NGMDFPUU1DMnlRTTdvX2hfZW5uWVNuX2Z0VzAzRHNKTGp6MHptQ2dOalFqU3Fnc2VLOXFXN0lKV0dRbG1lTm5OMVNIa3lxcEJvUUJOZGRHd0NYVTc4cUxtdThnVEo2ZWtkQ3NvUFFiZUxyY2pKb241b1FydmxXSGZoZzd2UQ?oc=5",
@@ -625,9 +663,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogo/9264/brasileirao-2027/corinthians-x-fortaleza",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcFN6cUlvMml3TGNSVlA3bzE5UzFod1VlYldkbDhQMm15cHdwLWttZklGczZXaFNKcjA4YUlKM0ZQaUNMRGs1UzhaNXJac2xwaW5id21ZNTF0VGZNbEwyWjZGS24tV2ZjRGFTeDk0Q2ZFaFdkYXdwc0RBdUc0aG5ZRlVoUWE?oc=5",
-        "last_enrichment_attempt": "2026-12-19T23:04:40.985612+00:00",
+        "last_enrichment_attempt": "2026-12-20T05:40:50.905593+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -641,41 +678,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogo/9245/brasileirao-2027/bahia-x-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40UWZlenpvRUlETVo3VHZDVTU5QWxnYU93UjNlZm0zVDFieDI3dG1iS0VHbzdJZkd0OElmWFJXcFE4ZWk2U1JmQzRVZklrNUpzMzh5ZkdKcU5UZXBzeWFVSXlIaHJCOVJ0Tmt4WW1lbDlBRTU4Rmp2N3NGNDFXVHM?oc=5",
-        "last_enrichment_attempt": "2026-12-19T23:04:40.970887+00:00",
+        "last_enrichment_attempt": "2026-12-20T05:40:50.905949+00:00",
         "enrichment_status": [
-            "modern",
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians x Vila Nova - Brasileirão 2027",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sat, 19 Dec 2026 22:16:54 GMT",
-        "link": "https://www.meutimao.com.br/jogo/9247/brasileirao-2027/corinthians-x-vila_nova",
-        "publisher_url": "https://www.meutimao.com.br/jogo/9247/brasileirao-2027/corinthians-x-vila_nova",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS1VlLWhkVkhLMVRmVFFkVUVJSWg5WHdNYTJmQmY2aUdEbVFMR0FKbW5IUHIyS2s3TGliSDRoYklmcEc5eHFIcWlfWVBSMm5HZElKYjJWX2FrY0ZZb3RTbHFTWWJpeEg3N254dTZPdFdBM3d3NjFCdFlnUTlNYkRYRHZBdW4?oc=5",
-        "last_enrichment_attempt": "2026-12-19T23:04:41.235196+00:00",
-        "enrichment_status": [
-            "modern",
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Flamengo x Corinthians - Brasileirão 2027",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sat, 19 Dec 2026 22:16:52 GMT",
-        "link": "https://www.meutimao.com.br/jogo/9249/brasileirao-2027/flamengo-x-corinthians",
-        "publisher_url": "https://www.meutimao.com.br/jogo/9249/brasileirao-2027/flamengo-x-corinthians",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVE0wTHRLTlRRR2M2VHVyYi1pRTFBQTd4Mm01d1dFb0VSVHNNQURqV3h1YkNuZEZoZUVHenlodDJ5a2s4NEwyTjhOSGsxOU03SGVNa0FMbENKVzZWa1dlS2k1anAzbjJyUzB5Uk9pWFYxZGpmTjBaUDlzemRudF9YM013WQ?oc=5",
-        "last_enrichment_attempt": "2026-12-19T23:04:41.348571+00:00",
-        "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -689,9 +693,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546343/corinthians-conhece-tabela-base-do-campeonato-brasileiro-de-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOXZaSldDaEJDblRBOWRnZV81N3AzSF9ULXlpRWJBdGFoN3B6cF9mTU5yWUhoWTRSbHYwV1VHdE52SnY5UHBWZlpTTHEtUXBpUGdNUzFnVGNUcExKZWVvZ0EwdURfZGZwTUgwdWtwQTRUTjEwb3J3WFRjbTU4NUQ1cXlKVFpfZk9QVExDRll2S1JoQ3AyazF0aU52eHJPTXRZdW1yYkVZaDRCSlZQQURGU1hUQlpUbEc2T0NTQWI3bVQ?oc=5",
-        "last_enrichment_attempt": "2026-12-19T23:04:41.293943+00:00",
+        "last_enrichment_attempt": "2026-12-20T05:40:50.934000+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -709,7 +712,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Marcelinho Carioca cobra autoridades e critica gestão do Corinthians",
@@ -1598,5 +1602,14 @@
             "modern",
             "photo_found"
         ]
+    },
+    {
+        "title": "Betão revela pedido inusitado de Tévez nos tempos de Corinthians",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Fri, 18 Dec 2026 15:15:25 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc2pFYmEyd2dvOU1qVnJ2RDg1UVdtOG5aTS1GTFh4RlhVVXA2T2F3blRuS2otV2VrcnNiMVJna0NnUm0tWlFUQ2R3Q0U4Q0tSZFVrY3JMekJ4T0lES1NhRzJubDQyRUNEZ3J6VG53SHBDM3NwdUhfV1hNSnJWZ2NTdlQ5VUpTTjVhZHZWTTk5U1dxdlVLZTFfUVZZM09jcDR2M1pEQXNfSi1SQQ?oc=5",
+        "publisher_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc2pFYmEyd2dvOU1qVnJ2RDg1UVdtOG5aTS1GTFh4RlhVVXA2T2F3blRuS2otV2VrcnNiMVJna0NnUm0tWlFUQ2R3Q0U4Q0tSZFVrY3JMekJ4T0lES1NhRzJubDQyRUNEZ3J6VG53SHBDM3NwdUhfV1hNSnJWZ2NTdlQ5VUpTTjVhZHZWTTk5U1dxdlVLZTFfUVZZM09jcDR2M1pEQXNfSi1SQQ?oc=5",
+        "image": null
     }
 ]
