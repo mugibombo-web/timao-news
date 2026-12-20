@@ -1,5 +1,35 @@
 [
     {
+        "title": "Corinthians terá clássico no início do Brasileirão 2027",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 12:03:34 GMT",
+        "link": "https://www.lance.com.br/corinthians/corinthians-tera-classico-no-inicio-do-brasileirao-2027.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/corinthians-tera-classico-no-inicio-do-brasileirao-2027.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Seedorf-Corinthians-scaled-aspect-ratio-512-320.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNHYxY2VjY2FwS1RjdU1SWHd3WWszNFMxTFVqOFNKU1lDTEIwY1JTekNaOVV3MUlTNkhGX2JpdjQ0b3lZNkNIWWxUa0Ewak4tNzBpSm5RWXd3UjRlalRNQ2VnOFJrRkZDWklOeHc2SHl5RDhITUt6NERrVGdNX0dKMVJNcE03MVhfdFBGemlBeGhxY19IWng2UGtoczQ0QQ?oc=5",
+        "last_enrichment_attempt": "2026-12-20T12:53:36.555179+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "Presidente eleito do Corinthians discute proposta milionária para ampliar naming rights da Arena",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 11:30:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546351/presidente-eleito-do-corinthians-discute-proposta-milionaria-para-ampliar-naming-rights-da-arena",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546351/presidente-eleito-do-corinthians-discute-proposta-milionaria-para-ampliar-naming-rights-da-arena",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZW9hWVNfazE1d1F0b1dTaXk3bTBUTlF4SWY5V0J5UVJEU1lnZEw5N0Y0Y2IwRjRuaWZwMTdBZDlSN05VVU1yOTItNC1lWlBmLWdtRWpzcDVvUmZ5aXpfLWFZUVpYQ0ZBRkhoeEhFNUlYLVV5X09DU2RFZTRqNVZSdGlKTEhyMzF0bTNCOWtsX0NIXzdaOUl3Mmh5Nng3d1VxQnIxY0Q2WURWQWRZV1A1VXhlS2l5cUc5b21MTnRQbWxlVkpwNk1lT2daOURIaGtpNEhoRlpOZmNQLW1xam5xa0dFTDFudVhZdzg0?oc=5",
+        "last_enrichment_attempt": "2026-12-20T12:53:36.297791+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Herói de 1990, Tupãzinho revela como Corinthians desbancou o favorito São Paulo",
         "source": "LANCE!",
         "language": "Portuguese",
@@ -12,7 +42,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians termina ano com ataque pouco produtivo e artilheiros de futuro incerto",
@@ -581,7 +612,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546346/torcedores-realizam-ultimo-protesto-de-2026-e-cobram-intervencao-judicial-no-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORkVNTGhCZE1vc2s4Z0NKdHR1dWRqczd2cUIyNXRxVm14QUtsQmFTWE81ZnV6RkNCeDlpM3BoVTV2VExZRE1oWVcwenVEdzd0dkVTTWdQQXZWNUVqR2gtT3Z1NnpCRUMyTUZmLS01Mi1GbENMZWptTnU0Wlg2YnR3TnpNeWhQMklMNm1ET3E4Q3hLNmVjd1FNSVJuRE40dlVXOGo1WVkzbHBrbEs2cnV4Y1FRT3FmNzBjV01WMENON3o4WXBEQUV1djN1WGhOY3dodnVMYkNRS3VnRUdXQmJ2WQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T05:40:50.866319+00:00",
+        "last_enrichment_attempt": "2026-12-20T12:53:36.288723+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -596,7 +627,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546336/pivo-se-despede-do-corinthians-e-destaca-sonho-realizado-de-representar-o-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ3RNUE4wOERTZVdabGxEZml5U1FzbU9jYTFxclJaZnp5R0dNQ1JscXhCQV9Fbi1uU1VEY0RWVGJzOXNzcVhGOURDdFU0T1I4NzRqYkh0ZGxJMHBzR3NJYVllZjJ6YUhoanAtWTRNbVVpQzF1ZldXT3hEbWc1bk1jZFNSNU5SYkpmTE0zZDBKbXczcTRtOVg0TVdaU1otSy1Kc2N0UnZadkludEcyLXdPSVd6Yms3dGlnUDRZeE9nNXVWYlA4UGFCdzM1V3NEY1g0bF9NaA?oc=5",
-        "last_enrichment_attempt": "2026-12-20T05:40:50.860258+00:00",
+        "last_enrichment_attempt": "2026-12-20T12:53:36.304017+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -619,7 +650,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQll3LU9McW5mZ3hSSDFWcW1fNVQ0c0d6RHJ0VnlYNG1uWm4tbGF3aWNXU01FSDFDS0RFMGF2dzFDTGhsSDRSd0tEMGxJTDJxZUNZdS1Balh0ejVEaTMtdmFhdmQ5T1NXc3hDaEdCWU9HZDVjeVUxRGNsRkh1dVFLdVJXMGtUUnRO?oc=5",
-        "last_enrichment_attempt": "2026-12-20T05:40:50.871469+00:00",
+        "last_enrichment_attempt": "2026-12-20T12:53:36.313662+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -641,7 +672,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcEZxVTN6Q3M2R3h4Mk0xZ1ZlMl9zVmlvOUZDeW5XYzRqYWVfQkFJejc4LUFzTHdlLWQzaE1NbkpfYV9YNjlMZEFDX3JWZnB0VVJVMDJWcXc0djlXM21wcTBSQVNUZzZ3Tld2VEk4U3NOd3VQWGxFVXB6UnBPcWFrQUhtNA?oc=5",
-        "last_enrichment_attempt": "2026-12-20T05:40:50.867573+00:00",
+        "last_enrichment_attempt": "2026-12-20T12:53:36.326204+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -681,9 +712,8 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeXV6Qk15VTE5TFV4OUhaZXgwOXFLUXppcl8yZ3huajVfNW9GV1hZVUFqbThZWFBEcUgzcnhrT0lNYkhScUFETFltLUR1eWhFTW43NlRINUNaN0JHUVVHRUJlNDZSc0FyMEotRTBRMUdBX3NyMUJjemFaZnBsTGJHRnp3R24?oc=5",
-        "last_enrichment_attempt": "2026-12-20T05:40:51.059229+00:00",
+        "last_enrichment_attempt": "2026-12-20T12:53:36.330396+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ]
     },
@@ -740,7 +770,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogo/9264/brasileirao-2027/corinthians-x-fortaleza",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcFN6cUlvMml3TGNSVlA3bzE5UzFod1VlYldkbDhQMm15cHdwLWttZklGczZXaFNKcjA4YUlKM0ZQaUNMRGs1UzhaNXJac2xwaW5id21ZNTF0VGZNbEwyWjZGS24tV2ZjRGFTeDk0Q2ZFaFdkYXdwc0RBdUc0aG5ZRlVoUWE?oc=5",
-        "last_enrichment_attempt": "2026-12-20T05:40:50.905593+00:00",
+        "last_enrichment_attempt": "2026-12-20T12:53:36.328450+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -755,7 +785,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogo/9245/brasileirao-2027/bahia-x-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40UWZlenpvRUlETVo3VHZDVTU5QWxnYU93UjNlZm0zVDFieDI3dG1iS0VHbzdJZkd0OElmWFJXcFE4ZWk2U1JmQzRVZklrNUpzMzh5ZkdKcU5UZXBzeWFVSXlIaHJCOVJ0Tmt4WW1lbDlBRTU4Rmp2N3NGNDFXVHM?oc=5",
-        "last_enrichment_attempt": "2026-12-20T05:40:50.905949+00:00",
+        "last_enrichment_attempt": "2026-12-20T12:53:36.346815+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -770,7 +800,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546343/corinthians-conhece-tabela-base-do-campeonato-brasileiro-de-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOXZaSldDaEJDblRBOWRnZV81N3AzSF9ULXlpRWJBdGFoN3B6cF9mTU5yWUhoWTRSbHYwV1VHdE52SnY5UHBWZlpTTHEtUXBpUGdNUzFnVGNUcExKZWVvZ0EwdURfZGZwTUgwdWtwQTRUTjEwb3J3WFRjbTU4NUQ1cXlKVFpfZk9QVExDRll2S1JoQ3AyazF0aU52eHJPTXRZdW1yYkVZaDRCSlZQQURGU1hUQlpUbEc2T0NTQWI3bVQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T05:40:50.934000+00:00",
+        "last_enrichment_attempt": "2026-12-20T12:53:36.342874+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1604,41 +1634,6 @@
         "last_enrichment_attempt": "2026-12-20T08:47:36.974264+00:00",
         "enrichment_status": [
             "image_HTTPError"
-        ]
-    },
-    {
-        "title": "Homem forte da gestão Stabile, superintendente da Arena é desligado do Corinthians ",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Fri, 18 Dec 2026 16:45:44 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/18/homem-forte-da-gestao-stabile-superintendente-da-arena-e-desligado-do-corinthians.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/18/homem-forte-da-gestao-stabile-superintendente-da-arena-e-desligado-do-corinthians.ghtml",
-        "image": "https://s2-ge.glbimg.com/c0OgvUdDJknzXG2WU6fyEn7L368=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/4/C/WkvFF8SwCUtcISEpFHNg/whatsapp-image-2025-01-08-at-15.52.36.jpeg",
-        "related_sources": [],
-        "discovery_url": null,
-        "last_enrichment_attempt": ""
-    },
-    {
-        "title": "Willian José no Corinthians? O que sabemos sobre futuro do jogador para 2027",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Fri, 18 Dec 2026 16:15:58 GMT",
-        "link": "https://www.espn.com.br/video/clipe/_/id/17654558",
-        "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17654558",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/evc__20261218_no_event_name_d713c4e7_fcbd_4ed1_b53738/evc__20261218_no_event_name_d713c4e7_fcbd_4ed1_b53738.jpg",
-        "related_sources": [
-            {
-                "source": "ESPN Brasil",
-                "title": "Willian José no Corinthians? O que sabemos sobre futuro do jogador para 2027",
-                "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6dFNfTmJQTV9hZEhsalFNOVVHWUhQTHYwaE9OcHNCX1lGWXRmVUxGQ0hiYmw5M1ZzNHVad0dSVjV4NGpUY0Z1N1NrZkh3WUhIVGVEOXNQdHZMVlk?oc=5",
-                "published": "Fri, 18 Dec 2026 16:15:58 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ha1NVU3Q5c3NyX09RTXU4OW5FRGJ2ekNqUGl5R3pUTjhpQzQ4cXpNOTUzU2FtMWJUTDJIbmw1R1hGY0ZTb3Bzc0o5aDhzckpScXVmZWFVV3BXU1ZrS3c?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:49.005795+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
         ]
     }
 ]
