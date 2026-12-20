@@ -30,6 +30,21 @@
         "related_sources": []
     },
     {
+        "title": "Santos x Corinthians (23 de out, 2027) Ao vivo",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 01:50:24 GMT",
+        "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946661/corinthians-santos",
+        "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946661/corinthians-santos",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaG9PekF5OVNQUkFMeUdvNDhWcVNPV0o4M1BlOUV6Nm5kVmVEc2VsbGZ0eGo4T1Bwc09EYUJBVW1CQ3dHaEJncl9VM3hYT3VWalRTb1pIVDBKT2RfX1dyV290dm1BempJTHNEamE0cGgya0F6Vks5eFA3SHlBWEk5ck9wWQ?oc=5",
+        "last_enrichment_attempt": "2026-12-20T04:45:03.198980+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
+    },
+    {
         "title": "Fortaleza x Corinthians (20 de mar, 2027) Ao vivo",
         "source": "ESPN Brasil",
         "language": "Portuguese",
@@ -340,7 +355,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Títulos de Arthur Afro pelo Corinthians",
@@ -578,6 +594,29 @@
         "related_sources": []
     },
     {
+        "title": "Red Bull Bragantino x Corinthians - Brasileirão 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 19 Dec 2026 22:36:56 GMT",
+        "link": "https://www.meutimao.com.br/jogo/9261/brasileirao-2027/red_bull_bragantino-x-corinthians",
+        "publisher_url": "https://www.meutimao.com.br/jogo/9261/brasileirao-2027/red_bull_bragantino-x-corinthians",
+        "image": null,
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Corinthians x Red Bull Bragantino - Brasileirão 2027",
+                "link": "https://www.meutimao.com.br/jogo/9240/brasileirao-2027/corinthians-x-red_bull_bragantino",
+                "published": "Sat, 19 Dec 2026 22:06:29 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPekc4LUw1TDV3SHNBQ2NGMDFPUU1DMnlRTTdvX2hfZW5uWVNuX2Z0VzAzRHNKTGp6MHptQ2dOalFqU3Fnc2VLOXFXN0lKV0dRbG1lTm5OMVNIa3lxcEJvUUJOZGRHd0NYVTc4cUxtdThnVEo2ZWtkQ3NvUFFiZUxyY2pKb241b1FydmxXSGZoZzd2UQ?oc=5",
+        "last_enrichment_attempt": "2026-12-20T04:45:03.092229+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Corinthians x Fortaleza - Brasileirão 2027",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -671,22 +710,6 @@
             "modern",
             "photo_found"
         ]
-    },
-    {
-        "title": "Corinthians x Red Bull Bragantino - Brasileirão 2027",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sat, 19 Dec 2026 22:06:29 GMT",
-        "link": "https://www.meutimao.com.br/jogo/9240/brasileirao-2027/corinthians-x-red_bull_bragantino",
-        "publisher_url": "https://www.meutimao.com.br/jogo/9240/brasileirao-2027/corinthians-x-red_bull_bragantino",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd1UyYmI4V3NZOEZXUXl0Sl8zMW1oNGRWREZiSHU2ek1yUDExdkVLd0hyR050eGNSX0xSLUhZU0hEMlhicEJNLXRvbTQ1X2hZc0NqeUFmNTc5SmxvS2l6LURvaGRtSW5vR0dZTjhWc2hJeE1QbzMxNGJ6VlVZd0VrUlZFa2V1S3c5UVVXWWVLWGF4Zw?oc=5",
-        "last_enrichment_attempt": "2026-12-19T22:09:46.275227+00:00",
-        "enrichment_status": [
-            "modern",
-            "image_HTTPError"
-        ],
-        "related_sources": []
     },
     {
         "title": "Marcelinho Carioca cobra autoridades e critica gestão do Corinthians",
@@ -1571,22 +1594,6 @@
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPS084NGw4akFuVjk3b2l0OHJzcWN5MVdtbVhHZlNVakhYVWVOQlJQZ3dqMS0wSUhUVEhEQ1o5QThJMEk4RmtXT09TSUh5dU5tQ2VmWFVNbjJmZG9NYVpDd1FPMmlrbWhMZnhtaS1oeTRyMjBoLXJkaEdXWmpPTkFZdVlTRnRrS2dKUTEzVm1TNjU2b01FR2VVc0t6NlZadXBZRDVTcHJjRmR1VkFGOU5iVFJhcW16bk1tbXFya0F5cUItakZnU3JyWFhOWUh6SW1FNzM3X05jZGplUEdPR0NtVjl6cnhmdw?oc=5",
         "last_enrichment_attempt": "2026-12-19T20:05:49.257200+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Betão revela pedido inusitado de Tévez nos tempos de Corinthians",
-        "source": "LANCE!",
-        "language": "Portuguese",
-        "published": "Fri, 18 Dec 2026 15:15:25 GMT",
-        "link": "https://www.lance.com.br/corinthians/betao-revela-pedido-inusitado-de-tevez-nos-tempos-de-corinthians.html",
-        "publisher_url": "https://www.lance.com.br/corinthians/betao-revela-pedido-inusitado-de-tevez-nos-tempos-de-corinthians.html",
-        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Betao-aspect-ratio-512-320-1.jpeg",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc2pFYmEyd2dvOU1qVnJ2RDg1UVdtOG5aTS1GTFh4RlhVVXA2T2F3blRuS2otV2VrcnNiMVJna0NnUm0tWlFUQ2R3Q0U4Q0tSZFVrY3JMekJ4T0lES1NhRzJubDQyRUNEZ3J6VG53SHBDM3NwdUhfV1hNSnJWZ2NTdlQ5VUpTTjVhZHZWTTk5U1dxdlVLZTFfUVZZM09jcDR2M1pEQXNfSi1SQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:49.287177+00:00",
         "enrichment_status": [
             "modern",
             "photo_found"
