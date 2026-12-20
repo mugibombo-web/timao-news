@@ -1,5 +1,47 @@
 [
     {
+        "title": "Saída em janeiro e 50% de uma venda: entenda o acordo entre Corinthians e Yuri Alberto",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 23:05:15 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/20/saida-em-janeiro-e-50percent-de-uma-venda-entenda-o-acordo-entre-corinthians-e-yuri-alberto.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/20/saida-em-janeiro-e-50percent-de-uma-venda-entenda-o-acordo-entre-corinthians-e-yuri-alberto.ghtml",
+        "image": "https://s2-ge.glbimg.com/fgBBgI0lNSHh-N_qepdGjZlrsow=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/t/emU0rmT8qb7MP6lzfZkw/rib2586.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
+        "title": "Presidente do Corinthians comenta visita ao MP-SP e discute possibilidade de intervenção",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 23:05:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546305/presidente-do-corinthians-comenta-visita-ao-mp-sp-e-discute-possibilidade-de-intervencao",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546305/presidente-do-corinthians-comenta-visita-ao-mp-sp-e-discute-possibilidade-de-intervencao",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZEppelQ1MVpnWGFCVGtMcVl0VzRyLXNNOE5HQ1JEX3ZRSXlHNTBIWUtWcEI0cVJka1BrQ1J0TGZHaUtFTnRBS1ppLTVxaUxSdzFoQUFRQVVpcWU1MV8ydm82Sm9CbWJOc2NvMng3dHhEU1l6alY2a3NuRGZGeVBQbGctVGQ2blpOX29qU0VSdVpJLWhoTDlmN1hCZ3lJT2NXTm5TWUdzZHUtRXREZUtORXh1aHBqYzU5UkFxRnNla1Yzc0s5QjhTQ19RQ1JaQzZlMllCRnBOQm1DcWVZc1J1OA?oc=5",
+        "last_enrichment_attempt": "2026-12-20T23:45:08.267244+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Corinthians faz acordo com Yuri Alberto, e atacante se despede: 'Jamais deixaria o clube pela porta dos fundos'",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 22:57:03 GMT",
+        "link": "https://www.espn.com.br/video/clipe/_/id/17663363",
+        "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17663363",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UQjhvQ1RmSnNkb1c2c1FOdi12WllVSUtiT0dtTG5CbFU3Z051YkY2OWhRcE1hemV3ZVVHNXdTeVN5YkhUWV8za2Q1WWplRzJSeVNGSW5tMUJabklPcFE?oc=5",
+        "last_enrichment_attempt": "2026-12-20T23:45:08.367334+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
+    },
+    {
         "title": "Yuri Alberto se despede do Corinthians depois de acordo: \"Não sairia pela porta dos fundos\"",
         "source": "GE Corinthians",
         "language": "Portuguese",
@@ -24,7 +66,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Yuri Alberto se despede do Corinthians e manda recado à torcida: 'Jamais'",
@@ -39,7 +82,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians anuncia saída de Yuri Alberto e tem até 4 de janeiro para vender o atacante",
@@ -56,7 +100,9 @@
                 "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUktURE1oVFJJZ0g2SnF1YnhxSXBkLUplWXpSZ1V2MjVoWUlnYmc2MWlyMzFGSTRkb3A5QXN6Q0NFanluWmJwblN3VEFoRjZqVjNpTGxsY012N1Z6ZHNqUWVRSnE0UzdWOFdJYmRkM0ZicjgteXhyWVZMZks0Q18yOUV4ajhZZU5Md2wzbWI0V3ZkZ0VoS09TV2liSGI3Nm4xYjB0V1liX2QwTV9BMGhYa3JuQkVaUEhFZHBZQjJtWTFHUnBPTVVRQ1Q0WHlCY1gtdDdYcm15WFJ6R0JxV3ExN1FTNi1LbzM0ZnZtZVhDTDA?oc=5",
                 "published": "Sun, 20 Dec 2026 22:01:00 GMT"
             }
-        ]
+        ],
+        "discovery_url": null,
+        "last_enrichment_attempt": ""
     },
     {
         "title": "Corinthians e Yuri Alberto fecham acordo para evitar rescisão: 'Jamais sairia pelos fundos'",
@@ -71,6 +117,22 @@
         "enrichment_status": [
             "modern",
             "photo_found"
+        ],
+        "related_sources": []
+    },
+    {
+        "title": "Ídolo do Corinthians relembra gol histórico diante do rival em 1990",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 22:06:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546359/idolo-do-corinthians-relembra-gol-historico-diante-do-rival-em-1990",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546359/idolo-do-corinthians-relembra-gol-historico-diante-do-rival-em-1990",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN3RnTzZ1emE3eUNpSkJzNElpZnZ2REktV25KOWdBMmN1dXZJRVdNYmcwRmEzMjdQZWhpOWJPWDNPQjUyLWtrdjdxZGxXSUtHQXd3dHFwTXJwOWt5YXVwOUFqWk9HMm1SaWFPck91cG0tcEtIQ2JOMnVld0NIY2ItTl8yeFAxWXdIS2tUNGJzekJVODZfVkQ3LXA5VU1uWDNsdTN2bTU1OG5LZ0NuZlJTaWpIX2I0dUY5TlgtTXRQa2FWaDFr?oc=5",
+        "last_enrichment_attempt": "2026-12-20T23:45:08.269708+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
         ]
     },
     {
@@ -83,7 +145,14 @@
         "image": "https://s2-ge.glbimg.com/D5b4MVtbeKyJOk6F10GemWTOzJA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/B/GAvcLsQAmKACsAho1gqg/agif26100720321712.jpg",
         "discovery_url": null,
         "last_enrichment_attempt": "",
-        "related_sources": []
+        "related_sources": [
+            {
+                "source": "GE Esportes",
+                "title": "Corinthians e Yuri Alberto fecham acordo para encerrar briga judicial",
+                "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/20/corinthians-e-yuri-alberto-se-aproximam-de-acordo-para-evitar-rescisao-de-contrato.ghtml",
+                "published": "Sun, 20 Dec 2026 19:33:16 -0000"
+            }
+        ]
     },
     {
         "title": "Corinthians fecha acordo com Yuri Alberto para afastar dívida de R$164 milhões",
@@ -98,7 +167,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians perde Yuri Alberto. Ele abriu mão de receber R$ 19 milhões em atrasos. E mais R$ 145 milhões até 2030. Não quer o Flamengo. Busca clube europeu",
@@ -113,7 +183,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Acabou a novela. Corinthians perde Yuri Alberto. Jogador abriu mão de receber R$ 19 milhões em atrasos. E mais R$ 145 milhões até 2030. Zenit mantém os 50%",
@@ -128,7 +199,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Yuri Alberto se despede do Corinthians após acordo realizado com o clube",
@@ -143,7 +215,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Estafe de Yuri vê acordo com Corinthians como liberação; jogador agradece",
@@ -158,7 +231,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Yuri Alberto chega a acordo com Corinthians, abre mão de R$ 164 milhões e prepara saída do clube",
@@ -173,7 +247,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians anuncia acordo com Yuri Alberto e acerta saída do atacante em janeiro",
@@ -212,7 +287,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians chega a acordo com Yuri Alberto e evita rombo milionário; saiba os detalhes",
@@ -227,7 +303,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians e Yuri Alberto se aproximam de acordo para evitar rescisão de contrato",
@@ -513,6 +590,21 @@
         ]
     },
     {
+        "title": "Ficha técnica de Mirassol x Corinthians - Brasileirão 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 17:51:41 GMT",
+        "link": "https://www.meutimao.com.br/ficha-tecnica/9254/brasileirao-2027/mirassol-x-corinthians",
+        "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9254/brasileirao-2027/mirassol-x-corinthians",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWWVaNHFVVU8td1Z6c2VxSE96Sy10NjloLVJQRms0cGp4T3YxVE54cFEyc0tCVGVEV0MwODQ0V3pBNF82WTJNTnJlNTAzeWUzSHU4SEYwSlpxUkpiblV3MTNFUUZ6QVZqQkRDYkRJNFh5Uk53eEtlUVE3UU40aFRSYm1ZUUUzUjJOZ1BGX1BQbw?oc=5",
+        "last_enrichment_attempt": "2026-12-20T23:45:08.268143+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Ficha técnica de Novorizontino x Corinthians - Brasileirão 2027",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -572,9 +664,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546315/corinthians-deve-encarar-mudancas-radicais-no-setor-ofensivo-para-a-temporada-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdm5qSEJ3ckpUcmFtamdQVFFUUEloSmJOQ05tNVllcDU4N25mZ201X0RFVnp4eE80YmdKR0NBYlNuY2d4VnFOd3Y0RWFlRmhmbXlJOVpkeDQwSUZlcVlodFRtU3MxblByczNnZ3pPZFYwbFpycTdtb3RFZWdnNDVOZnJJR2hEcnFXVUhtajRtcFp4NkNzbWVUVFdYNEJpZzROWFlJWFI5ZG95SzhIYXc1MmxGSjdUQ2lBc1o0X2hQelhsaHZKT3o2Y0xYUEItdEw1RW5sR3lfRGg?oc=5",
-        "last_enrichment_attempt": "2026-12-20T16:59:59.534045+00:00",
+        "last_enrichment_attempt": "2026-12-20T23:45:08.313625+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -604,9 +695,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546317/ex-zagueiro-acredita-que-carlos-tevez-pode-assumir-o-comando-tecnico-do-corinthians-no-futuro",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVUNjU0NWU1dRQWpDZ1lObmxpQzExaWxXUEdXWVFiTTZiUkJSemhKZ3E1di1XN1dROGtiSHFzZ0FsTWtSVktXaXhIdVlFMUZaWG5YVGM5bkZWc0Q1RHdXeTZIUVkwR3gzNjN1dlQxOFc5bUl4akg1REQ1eWZoSmxDdGpqamtSLXpNVzZTd001V0tCb1Y2NWVqanRPT2I4TFB0SzdMbWplT2pUbzNfZDlwekprT1Z2RHEwbnZTUDBaSThtcDV0aW93ZkhEY0hKaTFuNG54SUhkcjJ2a1B3VDNIMnlHaTRiNnc?oc=5",
-        "last_enrichment_attempt": "2026-12-20T16:59:59.538871+00:00",
+        "last_enrichment_attempt": "2026-12-20T23:45:08.301849+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -1111,7 +1201,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946732/fortaleza-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd3pJSS0xaTBMR3h1aW52d3lZWDN1eFlpdkpWU09Ic0FHOGJQbUxDSlYyUzZJRFE4Q3pBNWhaUUhlX3hPQUI5bllHcXJnUVhYZHhuSmx6elVMbGs4bTdQeUJKNGxPMG45NFBySW5UQ0Fta0hMMjFBQzBtSEs1OVlIaklwLU8ydk0?oc=5",
-        "last_enrichment_attempt": "2026-12-20T16:59:59.487681+00:00",
+        "last_enrichment_attempt": "2026-12-20T23:45:08.366082+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1524,7 +1614,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546331/corinthians-reajusta-taxa-de-manutencao-do-clube-social",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS193QXNkMjdPNjNTdHkzczBtMWxONHo0VFZSNEVCVEtkQjJCN19QUXhmVjl2UTd5VDYtY205R1Job3ctblBWVVVfMjdDYVBRMGhOX1N1S3MxNnZNc0dMWlJJOU9EdFdXZ3RtaHdQbXdIQjhYYzljTVh2WHpIV2FwMGVZQjNTREtVSU9ab3hObkRIMW5xbEtjXzd3aXk5emYzRXpGRWpQZEMtNVJPNHFUS2dMWVA?oc=5",
-        "last_enrichment_attempt": "2026-12-20T16:59:59.382222+00:00",
+        "last_enrichment_attempt": "2026-12-20T23:45:08.349815+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1623,90 +1713,6 @@
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUHNwNlQ5ZzRRRWFkOFdhQ3Z4VDRLUGN4bzNfUzJNNEJUWjZzcFBhNEsyRmdMY2lMOVQ2SHVmR1NQb1M5a0Zmd1IyemV5VW9PdFBaZUVuLUhwV25nN2lQODBxNXp1TEl5UWFsZGMwQ29FenU4ZW91SVhRTHppYTEwcXpzSlMwYkZLWmstUmFIUC1reHY1RDRVbi1YNVNXblYxRVBJVGtjNGxTZ0dnTGNQUk1rSm55SGNMNmliZ3NVaDZmWm5vMmJoX0xPUEV4TkdVdEVOUkxzSHhXMm5td1M4Rzdna0NtZS1NUXVr?oc=5",
         "last_enrichment_attempt": "2026-12-20T20:59:06.557120+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ]
-    },
-    {
-        "title": "Corinthians terá reapresentação dividida em grupos; titulares voltarão aos treinos em janeiro",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sat, 19 Dec 2026 17:23:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546328/corinthians-tera-reapresentacao-dividida-em-grupos-titulares-voltarao-aos-treinos-em-janeiro",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546328/corinthians-tera-reapresentacao-dividida-em-grupos-titulares-voltarao-aos-treinos-em-janeiro",
-        "image": null,
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOVVEc0FuMTFRNzJ6OE1lVFNtWmhNd0hiSzF0YTZLazluSi0wWk0yNWZRLUF1NU5hemE4aDBSUUpOaWtuWFB1aXRLRV9WV1hkQlVZLUtSZzRVVUhaeDJUdHk2NnJTUHBROTJIUUpiT2k2UXJlMVR3ZDR2dk1sOG5teHY1ZlNKS1l2bGVWRG1oazVBMm0tNk5BaERKTlMzQU1Rck1yN0wwd2pzdXEwWlZqX0F1WjZ5ZXl5cDVzVV9CV0tkODZLbGl0UXh6Wmh3MHBUaGZSeDV3ZDN6YmJFdmtnMVFudHBEZw?oc=5",
-        "last_enrichment_attempt": "2026-12-20T20:59:06.544229+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ]
-    },
-    {
-        "title": "Corinthians empresta Pedro Raul ao Inter sem opção de compra",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Sat, 19 Dec 2026 17:22:20 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/19/corinthians-empresta-pedro-raul-ao-inter-sem-opcao-de-compra.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/19/corinthians-empresta-pedro-raul-ao-inter-sem-opcao-de-compra.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/9d/2026/07/18/pedro-raul-pode-deixar-o-corinthians-nesta-janela-de-transferencias-1784408612948_v2_615x300.jpg",
-        "related_sources": [
-            {
-                "source": "BOL",
-                "title": "Corinthians empresta Pedro Raul ao Inter sem opção de compra",
-                "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGd2VGU4UUVqZ09zc1Y1b05LRjN0cnRqSTZWX0x2eW5CQXZuVnNxWmNVX2RYelRlOF9aMFJ1MmZKWDZxV3JLVUR3ZVdUT0FSTE5FcnBLRVlMRU4tMzltQm0zTTV4cEV4VkUyRTFicVJEcFdCQVBqMzFoX01VMk4xQUpNOU9HMmRNS0pZdldCNm05RUYzTktsMkFKUjA5RHgxUU05ZXhva2lIYjFVVk5DaDA0X3PSAbQBQVVfeXFMTURndlRlOFFFamdPc3NWNW9OS0YzdHJ0akk2Vl9MdnluQkF2blZzcVpjVV9kWHpUZThfWjBSdTJmSlg2cVdyS1VEd2VXVE9BUkxORXJwS0VZTEVOLTM5bUJtM001eHBFeFZFMkUxYnFSRHBXQkFQajMxaF9NVTJOMUFKTTlPRzJkTUtKWXZXQjZtOUVGM05LbDJBSlIwOUR4MVFNOWV4b2tpSGIxVVZOQ2gwNF9z?oc=5",
-                "published": "Sat, 19 Dec 2026 17:22:20 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWjctUEp2Z1JYakVkQVliYzhZRExmSWxHOTMtbWlxVHFYUGZwZEM5QWJOLUFROHI1TEVBQlhPNjdaMFlnX0VqREtCenNFajVqbDNKc3M5SmF3TlZkR1ZPRFpLc3BScER4eEdEWW5DbjgwMVlpTzJ5THpTTEd1NUt4bkkwcFp6emRyZG9sUzRmVFVZLWNjVTM1dE9pd3Z2R0xCZEc3cHNJUXoxVHM1bW5KSU1Xdm1yM2FTNGE3cEdDZFFHOVJiUzhucVBadno?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:39.379570+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians: Marcelinho Carioca dispara contra diretoria do clube: 'Enquanto ninguém for preso, nada vai mudar'",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Sat, 19 Dec 2026 16:47:01 GMT",
-        "link": "https://www.espn.com.br/video/clipe/_/id/17657844",
-        "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17657844",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/Hu_261219_Br_futebol_marcelinho_critica_diretoria_corinthians_interview/Hu_261219_Br_futebol_marcelinho_critica_diretoria_corinthians_interview.jpg",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53ZHVfOWhsSVhfUGdJdnBHcDB2T1Nod2JQdV9MdC13eVY1aVR2ODRLS1ZaeUx4MjhtTktKeGxyNm8tNEUwYXZGV1c5OFlCQWxuVnFBaGVNQ0lmUkc0eWc?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:39.668195+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians acerta empréstimo de Pedro Raul para clube da Série B",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sat, 19 Dec 2026 16:40:55 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546324/corinthians-acerta-emprestimo-de-pedro-raul-para-clube-da-serie-b",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546324/corinthians-acerta-emprestimo-de-pedro-raul-para-clube-da-serie-b",
-        "image": null,
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaXJPY2Y1d3pfRzlQT0pwQTZEVmJKZ1BrOXRkUTRyRklEM1FjTm1XOElnMTdvRWJ0N1VubjZYTTkxU240RjlDaVprZUpwTWJxd1BwQzczWFJCWHl0UzQ0dkRnUGEwV2hYTy1Dd0xQWGhBTXBRQnNpN213RktRdEJWTl8yeENHQ0lTdFgtRHdWNWxVbFFvN2thZDJfX3pzRXNhRjZ4aUMyZXI2MVQ4eldmY295b0VLVFZ2SXFqSGMxZGlqZw?oc=5",
-        "last_enrichment_attempt": "2026-12-20T20:59:06.560538+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ]
-    },
-    {
-        "title": "Autor de gol do título mundial do Corinthians explica fala sobre troféu mais importante de carreira",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sat, 19 Dec 2026 16:34:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546314/autor-de-gol-do-titulo-mundial-do-corinthians-explica-fala-sobre-trofeu-mais-importante-de-carreira",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546314/autor-de-gol-do-titulo-mundial-do-corinthians-explica-fala-sobre-trofeu-mais-importante-de-carreira",
-        "image": null,
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNW5laURWeFBGclRqRTM2d0NhbFlOcTJyckVab1E5OHliUnhhV24yXzJ3NGxvTTlOVG9Bc0ZDNUxCR1BVLXJaTHdvd2kzdmFfa3hkeFJrSWsyN0JWZWhSNE5UZzRXTjVySFVwMjlnVjhVaFRjd01fMzV4UUVObDdGWEFLLWhKZzFKSHVzaVRrRkZYN1lnLUhpeFQ1VTJfYVg2S3VSM2JadVhIcVluSGswNkVBWjRNUXFTSS1qZU5zc2hXb0NqTzdhZmZEU1VQMWZYX0dGQ0JOOEg5V0psbUVvTHlUQ0ljaXdISlZWUGNTVQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T20:59:06.622233+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
