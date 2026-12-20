@@ -10,7 +10,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:35.649923+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Corinthians x Grêmio (1 de dez, 2027) Ao vivo",
@@ -23,7 +25,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:35.414373+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Fortaleza x Corinthians (20 de mar, 2027) Ao vivo",
@@ -36,7 +40,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:35.682357+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Novorizontino x Corinthians (25 de ago, 2027) Ao vivo",
@@ -49,7 +55,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:35.531424+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Corinthians x Vitória (5 de jun, 2027) Ao vivo",
@@ -62,7 +70,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:36.495423+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Corinthians x Fluminense (3 de fev, 2027) Ao vivo",
@@ -75,7 +85,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:36.313630+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Corinthians x Santos (8 de mai, 2027) Ao vivo",
@@ -88,7 +100,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:36.324484+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Corinthians x Mirassol (27 de out, 2027) Ao vivo",
@@ -101,7 +115,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:36.663831+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Corinthians x Bragantino (17 de fev, 2027) Ao vivo",
@@ -114,7 +130,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:37.296297+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Corinthians x São Paulo (14 de ago, 2027) Ao vivo",
@@ -127,7 +145,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:37.340185+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Corinthians x Atlético-MG (4 de ago, 2027) Ao vivo",
@@ -140,7 +160,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:37.583417+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Corinthians x Cruzeiro (22 de mai, 2027) Ao vivo",
@@ -153,7 +175,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:37.762708+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Corinthians x Bahia (11 de set, 2027) Ao vivo",
@@ -180,7 +204,8 @@
         "last_enrichment_attempt": "2026-12-20T02:45:38.124646+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null
     },
     {
         "title": "Corinthians x Vasco (28 de jul, 2027) Ao vivo",
@@ -193,7 +218,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:38.169232+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Corinthians x Juventude (24 de abr, 2027) Ao vivo",
@@ -206,7 +233,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:38.412192+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Corinthians x Novorizontino (13 de mar, 2027) Ao vivo",
@@ -219,7 +248,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:38.670594+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Corinthians x Athletico-PR (20 de nov, 2027) Ao vivo",
@@ -232,7 +263,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:38.906292+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Corinthians x Coritiba (31 de mar, 2027) Ao vivo",
@@ -245,7 +278,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:39.222484+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Grêmio x Corinthians (16 de jun, 2027) Ao vivo",
@@ -258,7 +293,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:39.150529+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Coritiba x Corinthians (4 de set, 2027) Ao vivo",
@@ -271,7 +308,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:39.434051+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Cruzeiro x Corinthians (3 de nov, 2027) Ao vivo",
@@ -284,6 +323,23 @@
         "last_enrichment_attempt": "2026-12-20T02:45:39.969804+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
+        ],
+        "discovery_url": null,
+        "related_sources": []
+    },
+    {
+        "title": "Corinthians x Fortaleza (1 de set, 2027) Ao vivo",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 01:50:22 GMT",
+        "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946732/fortaleza-corinthians",
+        "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946732/fortaleza-corinthians",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd3pJSS0xaTBMR3h1aW52d3lZWDN1eFlpdkpWU09Ic0FHOGJQbUxDSlYyUzZJRFE4Q3pBNWhaUUhlX3hPQUI5bllHcXJnUVhYZHhuSmx6elVMbGs4bTdQeUJKNGxPMG45NFBySW5UQ0Fta0hMMjFBQzBtSEs1OVlIaklwLU8ydk0?oc=5",
+        "last_enrichment_attempt": "2026-12-20T03:45:30.357995+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
         ]
     },
     {
@@ -297,7 +353,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:39.910403+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Fiel não apoia que meia emprestado ao Corinthians permaneça na equipe para 2027",
@@ -310,7 +368,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:40.138246+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Corinthians x Flamengo (16 de out, 2027) Ao vivo",
@@ -339,7 +399,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:40.530818+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "MP pede condenação de presidente do Corinthians no Caso Nike, diz site",
@@ -663,9 +725,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546331/corinthians-reajusta-taxa-de-manutencao-do-clube-social",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS193QXNkMjdPNjNTdHkzczBtMWxONHo0VFZSNEVCVEtkQjJCN19QUXhmVjl2UTd5VDYtY205R1Job3ctblBWVVVfMjdDYVBRMGhOX1N1S3MxNnZNc0dMWlJJOU9EdFdXZ3RtaHdQbXdIQjhYYzljTVh2WHpIV2FwMGVZQjNTREtVSU9ab3hObkRIMW5xbEtjXzd3aXk5emYzRXpGRWpQZEMtNVJPNHFUS2dMWVA?oc=5",
-        "last_enrichment_attempt": "2026-12-19T21:36:49.884927+00:00",
+        "last_enrichment_attempt": "2026-12-20T03:45:29.939089+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -1480,7 +1541,9 @@
         "last_enrichment_attempt": "2026-12-20T02:45:40.989686+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Movimentos mantêm protesto por intervenção no Corinthians após Justiça liberar posse de Janikian",
@@ -1524,29 +1587,6 @@
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc2pFYmEyd2dvOU1qVnJ2RDg1UVdtOG5aTS1GTFh4RlhVVXA2T2F3blRuS2otV2VrcnNiMVJna0NnUm0tWlFUQ2R3Q0U4Q0tSZFVrY3JMekJ4T0lES1NhRzJubDQyRUNEZ3J6VG53SHBDM3NwdUhfV1hNSnJWZ2NTdlQ5VUpTTjVhZHZWTTk5U1dxdlVLZTFfUVZZM09jcDR2M1pEQXNfSi1SQQ?oc=5",
         "last_enrichment_attempt": "2026-12-19T20:05:49.287177+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Justiça libera provisoriamente a posse de Sergio Janikian no Corinthians",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Fri, 18 Dec 2026 15:15:00 GMT",
-        "link": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/18/justica-libera-provisoriamente-a-posse-de-sergio-janikian-no-corinthians.htm",
-        "publisher_url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/18/justica-libera-provisoriamente-a-posse-de-sergio-janikian-no-corinthians.htm",
-        "image": "https://conteudo.imguol.com.br/c/_layout/v3/logo-30-anos/share-30-anos.png",
-        "related_sources": [
-            {
-                "source": "BOL",
-                "title": "Justiça libera provisoriamente a posse de Sergio Janikian no Corinthians",
-                "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUzd2MlVpSHBwQVBvNWp5amEwYTRLWEJMeXRIMGp3dWVXMlZtLXJHcDkwNjNUM2g1NWJnTzV5ZnR4bmZid1NXbFk4a0JSZG1tcXN5dGtpb2NZYnl1XzVyWUQwb3FvdDJ6aGNEMXhSODJFWUdfVGZGWlJPdkxWM1IySWE0YjRrTWJMNU0yRU5DeV9oRUdUVDA4UVR5bzdZakRKTzB2M0xKcUw0R0E2TWJ0QXdjSFBMSEE5VmZYY0ZlQ3JNaFBl0gHEAUFVX3lxTE5TN3YyVWlIcHBBUG81anlqYTBhNEtYQkx5dEgwand1ZVcyVm0tckdwOTA2M1QzaDU1YmdPNXlmdHhuZmJ3U1dsWThrQlJkbW1xc3l0a2lvY1lieXVfNXJZRDBvcW90MnpoY0QxeFI4MkVZR19UZkZaUk92TFYzUjJJYTRiNGtNYkw1TTJFTkN5X2hFR1RUMDhRVHlvN1lqREpPMHYzTEpxTDRHQTZNYnRBd2NIUExIQTlWZlhjRmVDck1oUGU?oc=5",
-                "published": "Fri, 18 Dec 2026 15:15:00 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONmY4TEx3YVdqRjllODdNbkJZUHVYTUNBV244S2hfVWRYaUxmS25JekVRLXF5a1JjWDVRN0NrMjZsWm5RTE42ZWJZSm1fTGlKdFc3bW9tVVpQbkxBckhvT3dqZ3hRY09KSmVmSDk5Q0RycERITnJhUzVJVDRDMTBqNUdhSDBWZkdIaUZIM2wzSnIwMWU2ZEM2Y2VYekQ1R2xLblRsSDdkV2tfM3FWbXNtaTNEckhfZGt0a3RGYlJVM2ZSeFV3N3lqUzFQTTA3SEVIbEtZRjRjbnBnVTQ?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:53.019926+00:00",
         "enrichment_status": [
             "modern",
             "photo_found"
