@@ -1,5 +1,237 @@
 [
     {
+        "title": "Ficha técnica de Corinthians x Coritiba - Brasileirão 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 17:51:43 GMT",
+        "link": "https://www.meutimao.com.br/ficha-tecnica/9244/brasileirao-2027/corinthians-x-coritiba",
+        "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9244/brasileirao-2027/corinthians-x-coritiba",
+        "image": null,
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Corinthians x Novorizontino - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTlhOSmpJR1hGaW5RT05aSGxGcUpOUHJsbUhSZlp3b1V1SDF1X19qNlZFT0VWWk1qYlp2Rko0aVBCWUg4b2U1NXl4YkNvZjM3M2xuSXJmbUJDbFdEQWdhMEJXb3UxcHVaMk9xWnBuU0JUbDludTQxTEt5NjI5MVhNTzJWenVxdGJfV2tTZVZHY1ZKS21jWEE?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:39 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Corinthians x Fortaleza - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWGl4cXFaNUxXNVlNUERabWR2bGVHZ0R4SkQxWDVEOXY2dFVMbV9RVDVCM0NPZmtqdGh1S2Y2elF2aE9jZW40dHY5NVNHUDJ2a1h5MnUxZlAxWlRNZ1JnUmFEX3J6LXB5MEM5YWRCemltQXlMd0tIczU4ZVZIOXdLdk5uY2pnN1hsZ3g2UjV0blA?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:43 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Novorizontino x Corinthians - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUpEdGFOT0VxQVdFME9aYXEwWVdBQTNZY0I2WEN6M0VrbUNKZmNxNWllbjRjR3pud0puTGNndzNlR0x5ZFFKYnFqZmhZU2FuRm8wVFNnbkFna2Q4UU1Ua2xjY0hRNmJ1N0UteWNqaWxJTC1rbEVCOUQzbDRPMEE2NFQ1VkZKcUFkS2FDNzJLdzJDdEdnZnc?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:40 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Coritiba x Corinthians - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeF9xUTlPMTV1QTF4QkdXQmpCSUFDeHNSMzhWaV9sX2NzZ3hjUk44bTBEMVJUVmJDZ3ZPakRFWENpZzhkV1dDelBxR2t3VUVsSEhmRUhCSXoybzRiTXFNMzNpUS1RNXhRVS01ZnE3aUlWeUJnRE5NRVFzWUxfXzd1QU1ySlpOamtlS0ZPMVF4RQ?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:40 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Mirassol x Corinthians - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWWVaNHFVVU8td1Z6c2VxSE96Sy10NjloLVJQRms0cGp4T3YxVE54cFEyc0tCVGVEV0MwODQ0V3pBNF82WTJNTnJlNTAzeWUzSHU4SEYwSlpxUkpiblV3MTNFUUZ6QVZqQkRDYkRJNFh5Uk53eEtlUVE3UU40aFRSYm1ZUUUzUjJOZ1BGX1BQbw?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:41 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Santos x Corinthians - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSDA0cXBrMms5ME5PLUkzbm9KSWlzeEN4N3JlaDJrQW1jS1dnbjRHVjN1a1ZIZzVELW5oY3ZhUnFOR28yYk56d1dCVG1LSGJBd2NYZWtwb3VMSm9qaWFTVlZpUzZ1cUNZc2VGM3p2MEl0UFowY2lOa0RtU3NnYlRxM3plT1dURjZ0WUpxMw?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:41 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Vitória x Corinthians - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeGFwQ3NJRTlOUzZWV2tnaGJTX3UxbTNaamNCNmEtWldIR2dxQjBCOEg3RktYUHBFM1oteU1NNk1XMS0tR29kZ0k2Zjd3Y1VlZ0NIeklUUUF1VzIwY3NXNFRqUU9ybHl5VmJjYlM2ZzBYYmxjdXJJNjRJSERhbl90YTY2eWNLN2VrUUp3cnRB?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:41 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Corinthians x São Paulo - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSGJqYjYwYzlOMldJYnhVVm5qV2MwMFYyTDZxQ0ktNTBZT3g0eW11ODNFSHdUbklSaTh1dllnMHhwLXpuclRMdHNqNWkzb0x3bWpfLVdIQlhqM29aWjVZV3NyNXFFRjQ0WWJMT2xUbVJHWW5WM1FKMUFnb3V2SXNMTmtCd3FlU1BjLUQ4bzJuZkY?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:40 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Corinthians x Bahia - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSThVdUM2WVdLQmxTU3Nwa016T1RIR1ZUQ041cHFpNXpUMEQ2eWh2VzFHaFVXeWxyYkdVQUtWb29MZFB1aVM0aFhseC1aeVRqSWdTYnVVRXM5OWI2bWstYmZsNnZud2lNLXI1QWtYLTNJc29uT3daZ0tLX2Z5LUY3d0RVdG1aVnZNNEpz?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:40 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Corinthians x Santos - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUWphNm9KenlNc0tmV3RUWDRaOFoxUUlVSFNmQk5wYkVpUlViNU51V1F3bHZBaDVlMWUtVWVfbUtKSFFrejU1T0pqU0tueVRyWk84Z2NxUUNuUXBUZnFKUGRBWHg4Sm5QcVBoOU5sS2JwYlJMQXhCQmRxWlM1Nlp0cEVhYWpKTlJpSzBXLQ?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:39 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdG5yVkZmMFBiT3MzX0x3aVRQVEZ3Wm9ybVlBQmtKQ3hETE5MYUE0RjFfdm1mUDVSTlN1alRZblBKRjlfcnN3R1l3NjFkV1FqeG1tQjRFUHdRVHVQNTd4Q3FWQWNsUFZHZWNObWQxR1hid1ZHOGhxZ2hNNWZ0cHhkVmNtcnUzZGl3cThmZDV3RQ?oc=5",
+        "last_enrichment_attempt": "2026-12-20T17:54:53.533102+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Ficha técnica de Flamengo x Corinthians - Brasileirão 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 17:51:43 GMT",
+        "link": "https://www.meutimao.com.br/ficha-tecnica/9249/brasileirao-2027/flamengo-x-corinthians",
+        "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9249/brasileirao-2027/flamengo-x-corinthians",
+        "image": null,
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Vasco da Gama x Corinthians - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN2dweGY5Ry1RU0dSNktzQXNRSm91MEJrYUx5NkRuYld3NktmdXpKMjlNQzhLUVlZZ0tzbUJMbU1MdzNpM2FVOFVGV0tJSWdDcGVFbEtSdU1TTW96d1JLcTA5dkxpREY1YjFkTWxsQTdsMHFGdndSM3E5bi1KbldCcnA5QnE1SmlZeHp4ak1CTGlvdUdQSkE?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:39 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Atlético-MG x Corinthians - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZWJSVGgxandWM281YzNYcWRlRUlvTzMxbURtYUl1TE10clMyNzlFZFdaM3VGcklRVko4MkJYdExxX1dqdXJ5eGgtbURvX3pRXzY3VjdMTnRZSnptb3h6YXNXdjdGM3hVY0FOUVFNSW9HSWwyTWpTYmdXNUdLdHZ6ejY2elRWYXd6d3BHRHJ0UHBsMms?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:40 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Cruzeiro x Corinthians - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnNMY2dlS0FYbThZN2JRcVl5enRHVERfNUwxaGt2TTlJSjVXTUJ2VXBvckk5REszdHBqT09sOG94SU1oNHJhZ3pQR0pCdEFXcU9ncnM3M0hCcGRlN05PazBGRy1LTHVJSEpSUnZEY1VtWjctTUlYRW9neWF6ZExfSlBQNEw0Q084NU0wd3Vtbw?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:41 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Fluminense x Corinthians - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOFFQMnl1Z0tUdGVranRnUEhVTUxXby1kTEpMWEVEbHdXcDRtN1A4Y1FZZm9UVzR3YzRHMGhadHFmYVBTSHdRTkRvTmEyNXJsUm1jbWNzdVVVQUtwVUxBcktOZjlaNEIxb0VPSFVUSHRkQkd2MWFtWWltMmkydkZwdnFXZjRpeEs3U3pFSXJCQUxDdw?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:42 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Palmeiras x Corinthians - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaE5TWTFvM1dqdG52TVZ0X0FndU4xazRtQ1Z0dTREQXU5RzBrRHR3aERmVEhESHd2bjdUOC01M0dhOERLZkkyVDQ1TnN0Ry1pLXE2eXhFY19nTDM0M1pfWmF6M0ozM0ZWRmVJX0xoT2gtTWd5alJncnFKNUoweUkyMml5aG9JMW9Dc082OW1OVTM?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:41 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlNSRVpMeEZPSDhPZTV5OU81RzNpRWhHejRVdXc1cWRTZ0ZERUstY0VrM1Jwb1Z6bWs1Sm52d1ZocUQwdkNvR0IyaVc0UC05RnI4amJlQXJzNXFKWnVQZmdnZzhlVU9CSHN4VWFESEFaZklUR3l1WmtWRVVVOVF6Uko2cVNpWGdWYXVYdG1HQQ?oc=5",
+        "last_enrichment_attempt": "2026-12-20T17:54:53.529431+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Ficha técnica de Corinthians x Athletico-PR - Brasileirão 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 17:51:43 GMT",
+        "link": "https://www.meutimao.com.br/ficha-tecnica/9272/brasileirao-2027/corinthians-x-athletico-pr",
+        "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9272/brasileirao-2027/corinthians-x-athletico-pr",
+        "image": null,
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Corinthians x Atlético-MG - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUURhNHd3Y0xBN2ZQSEcwSWY1LTM0ZkFybUl4QWg0MG9RcmEzOTFXZUJISHh4QjdhcEx3WW15RTQ3dE53QXQ1ZmxUNjFmTG1JZDJzSFZoVFh5TUpGQ1JaZWo4cTRLdEdSekxMOFJodld6dXlnX0lBcWNjSVcxR25PWnJuQTA5R2dUZXQyNy1JTzNjdkE?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:40 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEJXVnZyVVdEYk8xR1p5VVN6dG1vN3BpN1NYNXFYRDZWbWhvcHlwaW0yb0EzOXRvSDc2c0xETkFGUk9xb3o0V3o5MTM2X09RQmhOR3VLam5RYlZhS2xZblJ2eEJ6T1NjV21yOE1fS25NS1NWcVVvSFNYTkFsams1aDVheVdoZlJJYUI0RW9rd1hqTGxX?oc=5",
+        "last_enrichment_attempt": "2026-12-20T17:54:53.523344+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Ficha técnica de Corinthians x Vasco da Gama - Brasileirão 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 17:51:43 GMT",
+        "link": "https://www.meutimao.com.br/ficha-tecnica/9258/brasileirao-2027/corinthians-x-vasco_da_gama",
+        "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9258/brasileirao-2027/corinthians-x-vasco_da_gama",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb2tsbEpSd3lxbTEzMUYySm4zSTdUeFozWXBqWUctdDVROVZXMGFkZVZLTVFqN2lpTUNoTDhqdnllSlE2bk5fUXZTU1k3eFROSWp1VVNsWlBhY2RLLUdlWHZNc0VOWUEzYzVyWW9vMGFtOWVsTmFmc2ZFRmQzbnY3ZUhGSmxRR0FrRHFmYnJhRTE5aUVVUVE?oc=5",
+        "last_enrichment_attempt": "2026-12-20T17:54:53.539226+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Ficha técnica de Red Bull Bragantino x Corinthians - Brasileirão 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 17:51:42 GMT",
+        "link": "https://www.meutimao.com.br/ficha-tecnica/9261/brasileirao-2027/red_bull_bragantino-x-corinthians",
+        "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9261/brasileirao-2027/red_bull_bragantino-x-corinthians",
+        "image": null,
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Corinthians x Red Bull Bragantino - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWXZ1OVJ4bDVwS3gyOVZ1V0lMRTVsOEJka1pSMFpWTU1SVThwU0xzV1dBd3B5UlhfMWlOeHkwVG91SEVPbHZEMncxUjBpd1ZMMWJrV3JwQ2hHYUlDTGFoSzMxeHRrbldudVpkWEg5OVI1NDFIRUNkQk5QcmhLdk9YbzN0ZXhyeGg1RGNRRzN3bG1wZ2xYTXV0T2pUMjR5UQ?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:42 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbHBUYlhlSlhnejdQUlRiRFZkWUtkdGxxMFFxZjVaa3dMZHdRc0dfaGlfNXBxQWNHU1Vab2V1SE9IMWJadlZQZG5LUGw3eTVkT0VSOThMUDhzTGxQcTg2ZG9YajgzQ05oLUdTSGNqSEZEY1VORUJkY2dEX0JoYVhhZDNqdTZfZTgwSDlXWFMzTHZQTnNXdmtXYWgtUlNKZw?oc=5",
+        "last_enrichment_attempt": "2026-12-20T17:54:53.763545+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Ficha técnica de Corinthians x Juventude - Brasileirão 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 17:51:39 GMT",
+        "link": "https://www.meutimao.com.br/ficha-tecnica/9248/brasileirao-2027/corinthians-x-juventude",
+        "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9248/brasileirao-2027/corinthians-x-juventude",
+        "image": null,
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Corinthians x Fluminense - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa1hNWjYxZ203bGlWRm1wRm5QYnUyZlZPZ01YNGdJRU11UmNlM2ZkcWNta2h1bExWRWkwbGN5eWwyMTVDM0dkVVRteWR6V19ZeVVJdzl0YnduaUdReDZScV9iMjExV1dZb0cxUm04Tk1DYWUxVDk0TGJMTlh2YnFRVGpoWEZNajM4b2NpcW5ZeGdvdw?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:39 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWExEeVNjNTRyd0FfeEUwdWlGWmtibFpXc2l5TDh5OVRwNzZOTzY5TU9VQ3Jfc3d4dF81SjVhcUJFbEE1TzFETzFXRG1BY1J2bUpjcUluaW1ERThZSVVGdEpUU0ZDbGxlUTNUTnVmajVQeVQxZ0NYUVhnUHdTaUtfT01KajF6cW5HNlhheElRbEY?oc=5",
+        "last_enrichment_attempt": "2026-12-20T17:54:53.735082+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Ariel Godoi fala em \"sonho realizado\" ao se despedir do Corinthians",
+        "source": "InfoTimao",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 17:15:52 GMT",
+        "link": "https://www.infotimao.com.br/post/ariel-godoi-despedida-corinthians-homenagem-pai",
+        "publisher_url": "https://www.infotimao.com.br/post/ariel-godoi-despedida-corinthians-homenagem-pai",
+        "image": "https://static.wixstatic.com/media/9d39e6_7e1c402d93824f30823a572fc15617c1~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+    },
+    {
+        "title": "Presidente do Corinthians explica notificação a ex-dirigentes e rebate Andrés Sanchez",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 17:02:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546303/presidente-do-corinthians-explica-notificacao-a-ex-dirigentes-e-rebate-andres-sanchez",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546303/presidente-do-corinthians-explica-notificacao-a-ex-dirigentes-e-rebate-andres-sanchez",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOUQ4MTFxZEZ4UkNKSmFvbENyUlBROWRnN2NrYUhJSUVxNlZVR1g0c3NBanhPWEN2aExndmxwU3o0Nzd6RzAyVnZBTU92WmNnczNBUjVTc3MtejFMSld2MWwxU2V0MUNkMXpSY1dLYnRnQ01sQU1LZFl0MkszcXN2ZExOQWMzZFA2NklpRUttMkRReDk5dmE5a0RFRGVWaVFDQzBMZWVLeFYzbVlzUHhBNHNyMVpLd0d4YnBVdmpIWkZIdXdoQ3l1bWxCVnIwbVppWHVILWo5RUUtVmlz?oc=5",
+        "last_enrichment_attempt": "2026-12-20T17:54:53.768468+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Corinthians deve encarar mudanças radicais no setor ofensivo para a temporada 2027",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -12,7 +244,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Depay pode ser o único remanescente do ataque do Corinthians em 2027",
@@ -42,7 +275,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Presidente do Corinthians abre o jogo sobre Yuri Alberto: 'Ponto final'",
@@ -218,7 +452,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946661/corinthians-santos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaG9PekF5OVNQUkFMeUdvNDhWcVNPV0o4M1BlOUV6Nm5kVmVEc2VsbGZ0eGo4T1Bwc09EYUJBVW1CQ3dHaEJncl9VM3hYT3VWalRTb1pIVDBKT2RfX1dyV290dm1BempJTHNEamE0cGgya0F6Vks5eFA3SHlBWEk5ck9wWQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T11:38:23.971478+00:00",
+        "last_enrichment_attempt": "2026-12-20T17:54:53.954938+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -826,7 +1060,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPekc4LUw1TDV3SHNBQ2NGMDFPUU1DMnlRTTdvX2hfZW5uWVNuX2Z0VzAzRHNKTGp6MHptQ2dOalFqU3Fnc2VLOXFXN0lKV0dRbG1lTm5OMVNIa3lxcEJvUUJOZGRHd0NYVTc4cUxtdThnVEo2ZWtkQ3NvUFFiZUxyY2pKb241b1FydmxXSGZoZzd2UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T11:38:23.949225+00:00",
+        "last_enrichment_attempt": "2026-12-20T17:54:53.793458+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1468,137 +1702,6 @@
         "last_enrichment_attempt": "2026-12-20T14:54:13.492081+00:00",
         "enrichment_status": [
             "image_HTTPError"
-        ]
-    },
-    {
-        "title": "Justiça de SP libera posse de Sergio Janikian no Corinthians",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Fri, 18 Dec 2026 19:31:04 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/corinthians-efeito-suspensivo-posse-presidente.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/corinthians-efeito-suspensivo-posse-presidente.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/56/2026/11/30/sergio-janikian-comandara-o-corinthians-entre-2027-e-2029-1796010005029_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVTdkbWRTSmlPTExnNTNfR2ZJX18yN2JXRmlybllzMWxHOFl1U3JXaXAtYzRwRXZlT1BwcExxYVhDaEFzd2xqeWl2dUxndzFjcnh4MTdJSklibDhtNmNEc1VQbEZYVkxKRU1acFhzb1FJajJrWUcxcXg1Zk9uZmsybDViYUx3aGhYcTd6d3JVQWhRYlFDYzE5cmZkbUJ3M3ZmSWw5R0lqa01oeE81VnFKd2kzaTRRYVlpbEE?oc=5",
-        "last_enrichment_attempt": "2026-12-20T13:57:29.532890+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians fecha patrocínio de R$ 24 milhões e quase dobra valor de espaço no peito da camisa ",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Fri, 18 Dec 2026 19:20:04 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/18/corinthians-fecha-patrocinio-de-r-24-milhoes-e-quase-dobra-valor-do-escudeto-na-camisa.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/18/corinthians-fecha-patrocinio-de-r-24-milhoes-e-quase-dobra-valor-do-escudeto-na-camisa.ghtml",
-        "image": "https://s2-ge.glbimg.com/CEGMbHg81Q6GMwFJdt2EPSDUdIk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/k/lcPyivT9ycBp7qMWp18Q/hv6csu2xqaaxjac.jpg",
-        "related_sources": [],
-        "discovery_url": null,
-        "last_enrichment_attempt": ""
-    },
-    {
-        "title": "Guerrero explica por que comparou Mundial do Corinthians ao título pelo Alianza",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Fri, 18 Dec 2026 19:12:00 GMT",
-        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17654837/guerrero-explica-espn-por-que-comparou-mundial-corinthians-titulo-peruano-alianza-sonho-crianca",
-        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17654837/guerrero-explica-espn-por-que-comparou-mundial-corinthians-titulo-peruano-alianza-sonho-crianca",
-        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0505%2Fr1488504_1296x729_16%2D9.jpg",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVkFZUWdjUDNsYXFDZktueDlkTGdWX0NZZVAtWnFqb2NYNTM0MkJmSnBRS29meVlneUVPdzRiT1RvazZkenFIVFhaV1hmX0drbkNnYXBDVmhSVkYtVE4xMTBwRGVJYjlYNjVEWlBqcGZyMDBGZGItaVdTUEQ1Nmw4RkJJdlh6WkFYaWd1V0VlaC1pTDFEUlh4M0dlMWdwX1lEdzgyeWE3THdUeTRoWDV6d2xfSmpsNDVtX1E0R09ab0F6YlFIa24yS2l6czZHaXhnaE04bnhzak1Rb1M4WE1hM0RDdTFuNGhsMTBrR3ZzaTR2dw?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:44.676251+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians e Inter não chegam a acordo para cessão de Pedro Raul",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Fri, 18 Dec 2026 18:20:26 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/negociacao-entre-inter-e-corinthians-por-pedro-raul-nao-avanca.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/negociacao-entre-inter-e-corinthians-por-pedro-raul-nao-avanca.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/6d/2026/08/10/pedro-raul-comemora-gol-marcado-pelo-corinthians-contra-o-bragantino-no-brasileirao-1786367607178_v2_615x300.jpg",
-        "related_sources": [
-            {
-                "source": "BOL",
-                "title": "Corinthians e Inter não chegam a acordo para cessão de Pedro Raul",
-                "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeGItMDJiS1NKMXgwQ2lVRUcxaVFZajk2Yjc4YXVXMVdlbTN5YWRseUVMRzZaTll1VEpPd2hvMFlkRGRiYko4bkhzcUU3M2hfcFhkSDNYZTdkUEhqd29CMnVFSm1OU2ljTFA4Qi1Dcm84OUF5Z1lpaENoTTlOU1REdHVuTFVJdWJ3NWVlNnRwbko0NkRIamJzR2pBUlo2S2hvN1EyOFRRR2tlTlVydENwRDR3QmpSMTDSAbcBQVVfeXFMUHhiLTAyYktTSjF4MENpVUVHMWlRWWo5NmI3OGF1VzFXZW0zeWFkbHlFTEc2Wk5ZdVRKT3dobzBZZERkYmJKOG5Ic3FFNzNoX3BYZEgzWGU3ZFBIandvQjJ1RUptTlNpY0xQOEItQ3JvODlBeWdZaWhDaE05TlNURHR1bkxVSXVidzVlZTZ0cG5KNDZESGpic0dqQVJaNktobzdRMjhUUUdrZU5VcnRDcEQ0d0JqUjEw?oc=5",
-                "published": "Fri, 18 Dec 2026 18:20:26 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQzhCcTdTNTIwdHRaWWZXNzZhZmxSMEFXZ2VwbmdJelllUGd2TUc0WWZSY0Z0alFoYmlGMlpLU2F4S3NkOEVnZVpmQW1WY2dSQ1UtUEpvdUEwSWNYcEdCU3pFLThpWW4xbUxmS1oxQldMWjNSdkhfZHV2NFZLNzlHSHhLbUc3RkswQzVaU2FIVkxTTi1HRXBrQTZvbkYtU2t3WG9VNnhiLXhkdDdWYWM4ZGtPOFAxNmx4dVBlNGlqRV9uTzNzR2JTV2FKSFdtQnc?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:48.039620+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Inter mira atacante do Corinthians, mas impõe condição para contratação",
-        "source": "LANCE!",
-        "language": "Portuguese",
-        "published": "Fri, 18 Dec 2026 17:58:02 GMT",
-        "link": "https://www.lance.com.br/futebol-nacional/presidente-do-internacional-revela-interesse-em-pedro-raul-do-corinthians.html",
-        "publisher_url": "https://www.lance.com.br/futebol-nacional/presidente-do-internacional-revela-interesse-em-pedro-raul-do-corinthians.html",
-        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Pedro-Raul-aspect-ratio-512-320.jpg",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOE9GUUphYlliWHZxT3ZIT19Cb3J4T1V0Qld1QUhJdEE1Q0R1bmNMWVhCdWh4S3NROTMtSDI2QnVDWTMwV3JYUjNwbjk1SUNCa1lxY2JXQ0FlM1V1WFVTNHczY0pleTRJdl9rRURMVXJGaUFNVDlGa0hucmF2OVlidTlldDdjbDIyNkdBM2VHOFNuTjZmbHZnNmg2TERoMXgtZ1BLSDNVMkdwOVFxSjZlMUZ3TE1qY0hndmFGWA?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:45.472325+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Mundial com Corinthians ou título peruano com Alianza? À ESPN, Guerrero compara conquistas e explica frase que causou polêmica",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Fri, 18 Dec 2026 17:56:59 GMT",
-        "link": "https://www.espn.com.br/video/clipe?id=17654899",
-        "publisher_url": "https://www.espn.com.br/video/clipe?id=17654899",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/Hu_261218_BR_futebol_guerrero_titulos_mundial_corinthians_ou_alianza_lima_peruano_interview/Hu_261218_BR_futebol_guerrero_titulos_mundial_corinthians_ou_alianza_lima_peruano_interview.jpg",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zWTZPOWFBcm1sTC1DRUY4NGQ4NHRVSHg1T0hCM3p2d0tuN1g1MVp3UGhCWUVrSFFNV3NZMjNGMF9YX2ctOG5DU1lrcURoSkZkaXI4cEo2Y3dhdGc?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:45.849965+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "André no Napoli: com acordo verbal, Corinthians ainda tenta reduzir forma de pagamento da venda",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Fri, 18 Dec 2026 17:46:00 GMT",
-        "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17654630/andre-napoli-acordo-verbal-corinthians-ainda-tenta-reduzir-forma-pagamento-venda",
-        "publisher_url": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17654630/andre-napoli-acordo-verbal-corinthians-ainda-tenta-reduzir-forma-pagamento-venda",
-        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1218%2Fr1761633_1296x729_16%2D9.jpg",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVkdHODZxekRJT1JKb2ZUZkgxMXFTWVlYZ2RXLTdZdWtvaFBrOXY0NnhuUzB4V2hnd0RnNlJ4VXpaaWtpZnJ6RnZlbzA5VzNGNjVCYnBQM0Y4R1RhU0tHN2NwSUV6QUF6TU1EdE0wZm1MS2o0XzFRUC16cHlHaUhROWU1UlVqTUF2ZTlJSW5xSzdHMmw5LXUwb3JSOThoMnE2WGlwTUNWTnl3MVVzeExyWFRDb2JsZUpmUmV6WUZ4ODBTbVVjQUdLQ1QwOHJfQVRQLVltUmlYbzhoaFhISWhBU0p5aw?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:46.041457+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians promove saída de dirigentes, e mudanças atingem até a Neo Química Arena",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Fri, 18 Dec 2026 17:45:00 GMT",
-        "link": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/18/corinthians-promove-saida-de-dirigentes-e-mudancas-atingem-ate-a-neo-quimica-arena.htm",
-        "publisher_url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/18/corinthians-promove-saida-de-dirigentes-e-mudancas-atingem-ate-a-neo-quimica-arena.htm",
-        "image": "https://conteudo.imguol.com.br/c/_layout/v3/logo-30-anos/share-30-anos.png",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZnkzd3F5VE9CaXhGemRYczBsN0t1clM2dF93M09IQUQ1a0l4cUZCZmJpM2k0VnVGVC1aaGw4MnpoMElnSWtsU2RxOVNGNDJXbXJHYktETXJ5cXVSVVp6a2hzX254ZmtTcHJOdHNaOEM4dEpRQ2F6SW5BVDFReVVjazFFNVdPM0RzcXdja2tIZDdVcFdnejVMajB1bWhjamxnQTN2RDA0eUtMZ3dxN0NmblBmNXIzY3kzWHRqczlyb1dxdHRlazJZTHF3WFVaaGU5dndxMTZneXhld1ozRDRLb1otUmg0bDBj?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:48.244766+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
         ]
     }
 ]
