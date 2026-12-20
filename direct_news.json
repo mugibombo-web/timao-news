@@ -1,12 +1,30 @@
 [
     {
+        "title": "Herói de 1990, Tupãzinho revela como Corinthians desbancou o favorito São Paulo",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 11:00:00 GMT",
+        "link": "https://www.lance.com.br/corinthians/heroi-de-1990-tupazinho-revela-como-corinthians-desbancou-o-favorito-sao-paulo.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/heroi-de-1990-tupazinho-revela-como-corinthians-desbancou-o-favorito-sao-paulo.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Tupanzinho-Corinthians-aspect-ratio-512-320.jpeg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVmx2T2x3QkdxQVgwMGMzQk93a2tLSWRXWmlCNEx6SzRtSlJVSHZUMGV2M2pydHI4RTRLZzRNLUppU3V1UTAxNmRTTFREdjRFWWlKN1Itbk9Xc2ZMam5nVTdMemtFY2NOUnp4eGxXQ083TUpXQjZkRjBFYXhOZXREOFRwbHhDU19IY28wZzVmWjZwdHpaLXlLcHNWNFFLQ1JBV2ppLUNoeE5LNTE5VE5tcDhhNGx0Wm5LeU5kRA?oc=5",
+        "last_enrichment_attempt": "2026-12-20T11:38:24.114648+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Corinthians termina ano com ataque pouco produtivo e artilheiros de futuro incerto",
         "source": "Gazeta Esportiva",
         "language": "Portuguese",
         "published": "Sun, 20 Dec 2026 10:00:34 +0000",
         "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-ataque-baixa-produtividade-artilheiros-2026/",
         "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-ataque-baixa-produtividade-artilheiros-2026/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/251503.webp"
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/251503.webp",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Corinthians e Inter esbarram em salário e condições para negociar Gui Negão",
@@ -77,9 +95,8 @@
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946661/corinthians-santos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaG9PekF5OVNQUkFMeUdvNDhWcVNPV0o4M1BlOUV6Nm5kVmVEc2VsbGZ0eGo4T1Bwc09EYUJBVW1CQ3dHaEJncl9VM3hYT3VWalRTb1pIVDBKT2RfX1dyV290dm1BempJTHNEamE0cGgya0F6Vks5eFA3SHlBWEk5ck9wWQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T04:45:03.198980+00:00",
+        "last_enrichment_attempt": "2026-12-20T11:38:23.971478+00:00",
         "enrichment_status": [
-            "modern",
             "no_image_metadata"
         ],
         "related_sources": []
@@ -709,9 +726,8 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPekc4LUw1TDV3SHNBQ2NGMDFPUU1DMnlRTTdvX2hfZW5uWVNuX2Z0VzAzRHNKTGp6MHptQ2dOalFqU3Fnc2VLOXFXN0lKV0dRbG1lTm5OMVNIa3lxcEJvUUJOZGRHd0NYVTc4cUxtdThnVEo2ZWtkQ3NvUFFiZUxyY2pKb241b1FydmxXSGZoZzd2UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T04:45:03.092229+00:00",
+        "last_enrichment_attempt": "2026-12-20T11:38:23.949225+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ]
     },
@@ -1623,21 +1639,6 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
-    },
-    {
-        "title": "Movimentos mantêm protesto por intervenção no Corinthians após Justiça liberar posse de Janikian",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Fri, 18 Dec 2026 15:32:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546272/movimentos-mantem-protesto-por-intervencao-no-corinthians-apos-justica-liberar-posse-de-janikian",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546272/movimentos-mantem-protesto-por-intervencao-no-corinthians-apos-justica-liberar-posse-de-janikian",
-        "image": null,
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQTVKNWhRYUpPT0w3T3RqS0xJV2dCcE5Mb0xDQUtOSHB6WFVTeERWS0h5ZFpNajdHNER6b1A3eTFkbVZnVWJ3NkhrTVN6WGdLZnpEOHo0UXl1Ung4RXdIenR1emRtRlFfQmY3RnBaRXJRQjJHcGVmTWR6bFdlT3FpdFRVMkxEeVRhSy1wQlBCdUpKQ1hBUWpGVC1LR21ZN044ZV8ydmY2aHNMbkN0bnNreHlLTGtIZFJVREZrLUZGVGY4c3AzbEthQmphWkpUajFHdWd0dFhGU2YxdzZDV0xacS14ZE5sMHRhbmI0?oc=5",
-        "last_enrichment_attempt": "2026-12-20T08:47:36.982035+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
         ]
     }
 ]
