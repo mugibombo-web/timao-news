@@ -1,5 +1,31 @@
 [
     {
+        "title": "Depay pode ser o único remanescente do ataque do Corinthians em 2027",
+        "source": "R7 Esportes",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 15:37:21 GMT",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaFhiUjBGRFE1THljRHNESXdSaWtZelozbGpDYXk3RXNaQlpiUlBYMWZTZ1lHWHFlcUZSMnFEcUpNV05GcW9hY0NLUDBXUTdGNDlRbFQyWkd3VTJNSVBtY1lQVmVaWXJIajZWZm9SMHhTNnZGb2JOaEluOUdDQ1dHX1NwRkVaX244ZlN2MVBLYkZfTF9odFFJYlpsR1poa3BPQ1dLdEt6cUwtNFI0V2V1NTVn?oc=5",
+        "publisher_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaFhiUjBGRFE1THljRHNESXdSaWtZelozbGpDYXk3RXNaQlpiUlBYMWZTZ1lHWHFlcUZSMnFEcUpNV05GcW9hY0NLUDBXUTdGNDlRbFQyWkd3VTJNSVBtY1lQVmVaWXJIajZWZm9SMHhTNnZGb2JOaEluOUdDQ1dHX1NwRkVaX244ZlN2MVBLYkZfTF9odFFJYlpsR1poa3BPQ1dLdEt6cUwtNFI0V2V1NTVn?oc=5",
+        "image": null,
+        "last_enrichment_attempt": "2026-12-20T15:42:23.916975+00:00",
+        "enrichment_status": [
+            "decoder_HTTPError"
+        ]
+    },
+    {
+        "title": "Presidente do Corinthians abre o jogo sobre Yuri Alberto: 'Ponto final'",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 14:54:28 GMT",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM3dwOFlOdHh6RWtPel80UVlhU0RWVEdvVTExZmdmOExpbWlUdzNqVF8wZHdKdE1qcjJhTjR2azRuX0Nac2YtcUlXdC0ydzJmNHAwLU1ySk95M1FiVXdseEdjVFFpcTFFaFVpc01wY3lDWmJ1LWdwWWVnOW8ycmlhandYQ1lzQWNabkJSUjRaTDVvWjNxcDhPd2lBcWxxOU8yRU5Wai0tVlRKU3VOT09hMGQxeXJmYzF4YlVDU01xVE1mR2JrUlNVRnRWb0ZrRG8?oc=5",
+        "publisher_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM3dwOFlOdHh6RWtPel80UVlhU0RWVEdvVTExZmdmOExpbWlUdzNqVF8wZHdKdE1qcjJhTjR2azRuX0Nac2YtcUlXdC0ydzJmNHAwLU1ySk95M1FiVXdseEdjVFFpcTFFaFVpc01wY3lDWmJ1LWdwWWVnOW8ycmlhandYQ1lzQWNabkJSUjRaTDVvWjNxcDhPd2lBcWxxOU8yRU5Wai0tVlRKU3VOT09hMGQxeXJmYzF4YlVDU01xVE1mR2JrUlNVRnRWb0ZrRG8?oc=5",
+        "image": null,
+        "last_enrichment_attempt": "2026-12-20T15:42:23.996194+00:00",
+        "enrichment_status": [
+            "decoder_HTTPError"
+        ]
+    },
+    {
         "title": "Matheuzinho lidera ranking de desarmes do Corinthians na temporada de 2026",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -12,7 +38,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians termina como vice-campeão em torneio de beach soccer na Costa Rica",
@@ -1581,38 +1608,6 @@
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXJMOVZNME9PWmg3M09tbkRvRHUxMVJFbl9NNGM3RFdxaHAzZllvbVFnaTRIUU1SRkhPdTVzLWJyVTk2cDYwTlVVMGxHNGZ2RllfVUlXbkg3blVuaV9EUng3b2JfZWVfU3VPUWhuY2R5SnZkZlRLQ296eTllMHYweVdkTlp0dXllOWUwWkl5a2M2dFR6M2dwNmh5cjlYUlpIejdzc1EwTVJfSkpQYjU3QUs3bUk?oc=5",
         "last_enrichment_attempt": "2026-12-19T20:05:48.298331+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Justiça libera posse de Sérgio Janikian e muda cenário político no Corinthians",
-        "source": "R7 Esportes",
-        "language": "Portuguese",
-        "published": "Fri, 18 Dec 2026 17:02:22 GMT",
-        "link": "https://esportes.r7.com/jogada-10/justica-libera-posse-de-sergio-janikian-e-muda-cenario-politico-no-corinthians-18122026/",
-        "publisher_url": "https://esportes.r7.com/jogada-10/justica-libera-posse-de-sergio-janikian-e-muda-cenario-politico-no-corinthians-18122026/",
-        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/YYVODUMANZBQ3IW3BZLBXWVLTM.jpeg?smart=true&auth=b4c3a6b2c556b324155bc853d1f1ade124fbb6ba818a66caba8b3f9c4f3c65e8&width=1200&height=630",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOGRtY3lfUWNwTTB4X0VWZzJxR04wSEFibGRxaFVDM2Nib1ZhZmdQOURtYUF1bWIzSkN3TjY3aTY0OE1TYXB0eHpKQndrWnlSa1VMRmxGU0JCR2dIYTVwbHg4c0JzeHZvWWtFOFRZaHZfbmlaWmduaElGam9uc3otN09YdXJoSFA4czNnd1pNdTdBTUgxVnpSTm5WYjd4QTVaR1Z5d214YVFYRF9mQzFCMEllMW85Ym9qOTZYY0NLNA?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:48.835830+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians rescinde contrato de três dirigentes em transição de gestão",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Fri, 18 Dec 2026 17:02:12 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/dirigentes-corinthians-demissao.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/dirigentes-corinthians-demissao.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/d8/2026/11/28/sergio-janikian-durante-periodo-de-votacao-no-parque-sao-jorge-1795899856767_v2_615x300.jpg",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeEhOeUhJSU80TWk0MFctZnA3TkFWUEdxVmVQRG52S00xaW8wWXIzYlBWeVlyeDI1Q0hwc0NLbTBENXdhbFJudEtFdDhHbUJjaHZWd09iYmo3MDFIckZPSTVxWThKeUsxTFFrNzVORFdnYWtfa1ZHU2lqLVZMNW1ldmg3ZFFCME52WkRtaDBqbDZySnBGVGN5Ykg0eGpfaUxhbXROeFhn?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:51.143284+00:00",
         "enrichment_status": [
             "modern",
             "photo_found"
