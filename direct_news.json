@@ -600,6 +600,12 @@
                 "title": "Flamengo x Corinthians - Brasileirão 2027",
                 "link": "https://www.meutimao.com.br/jogo/9249/brasileirao-2027/flamengo-x-corinthians",
                 "published": "Sat, 19 Dec 2026 22:16:52 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Flamengo x Corinthians - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVE0wTHRLTlRRR2M2VHVyYi1pRTFBQTd4Mm01d1dFb0VSVHNNQURqV3h1YkNuZEZoZUVHenlodDJ5a2s4NEwyTjhOSGsxOU03SGVNa0FMbENKVzZWa1dlS2k1anAzbjJyUzB5Uk9pWFYxZGpmTjBaUDlzemRudF9YM013WQ?oc=5",
+                "published": "Sat, 19 Dec 2026 22:16:52 GMT"
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeXV6Qk15VTE5TFV4OUhaZXgwOXFLUXppcl8yZ3huajVfNW9GV1hZVUFqbThZWFBEcUgzcnhrT0lNYkhScUFETFltLUR1eWhFTW43NlRINUNaN0JHUVVHRUJlNDZSc0FyMEotRTBRMUdBX3NyMUJjemFaZnBsTGJHRnp3R24?oc=5",
@@ -1608,8 +1614,15 @@
         "source": "LANCE!",
         "language": "Portuguese",
         "published": "Fri, 18 Dec 2026 15:15:25 GMT",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc2pFYmEyd2dvOU1qVnJ2RDg1UVdtOG5aTS1GTFh4RlhVVXA2T2F3blRuS2otV2VrcnNiMVJna0NnUm0tWlFUQ2R3Q0U4Q0tSZFVrY3JMekJ4T0lES1NhRzJubDQyRUNEZ3J6VG53SHBDM3NwdUhfV1hNSnJWZ2NTdlQ5VUpTTjVhZHZWTTk5U1dxdlVLZTFfUVZZM09jcDR2M1pEQXNfSi1SQQ?oc=5",
-        "publisher_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc2pFYmEyd2dvOU1qVnJ2RDg1UVdtOG5aTS1GTFh4RlhVVXA2T2F3blRuS2otV2VrcnNiMVJna0NnUm0tWlFUQ2R3Q0U4Q0tSZFVrY3JMekJ4T0lES1NhRzJubDQyRUNEZ3J6VG53SHBDM3NwdUhfV1hNSnJWZ2NTdlQ5VUpTTjVhZHZWTTk5U1dxdlVLZTFfUVZZM09jcDR2M1pEQXNfSi1SQQ?oc=5",
-        "image": null
+        "link": "https://www.lance.com.br/corinthians/betao-revela-pedido-inusitado-de-tevez-nos-tempos-de-corinthians.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/betao-revela-pedido-inusitado-de-tevez-nos-tempos-de-corinthians.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Betao-aspect-ratio-512-320-1.jpeg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc2pFYmEyd2dvOU1qVnJ2RDg1UVdtOG5aTS1GTFh4RlhVVXA2T2F3blRuS2otV2VrcnNiMVJna0NnUm0tWlFUQ2R3Q0U4Q0tSZFVrY3JMekJ4T0lES1NhRzJubDQyRUNEZ3J6VG53SHBDM3NwdUhfV1hNSnJWZ2NTdlQ5VUpTTjVhZHZWTTk5U1dxdlVLZTFfUVZZM09jcDR2M1pEQXNfSi1SQQ?oc=5",
+        "last_enrichment_attempt": "2026-12-20T06:55:44.671216+00:00",
+        "related_sources": [],
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
     }
 ]
