@@ -1,5 +1,20 @@
 [
     {
+        "title": "Corinthians deve encarar mudanças radicais no setor ofensivo para a temporada 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 16:04:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546315/corinthians-deve-encarar-mudancas-radicais-no-setor-ofensivo-para-a-temporada-2027",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546315/corinthians-deve-encarar-mudancas-radicais-no-setor-ofensivo-para-a-temporada-2027",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdm5qSEJ3ckpUcmFtamdQVFFUUEloSmJOQ05tNVllcDU4N25mZ201X0RFVnp4eE80YmdKR0NBYlNuY2d4VnFOd3Y0RWFlRmhmbXlJOVpkeDQwSUZlcVlodFRtU3MxblByczNnZ3pPZFYwbFpycTdtb3RFZWdnNDVOZnJJR2hEcnFXVUhtajRtcFp4NkNzbWVUVFdYNEJpZzROWFlJWFI5ZG95SzhIYXc1MmxGSjdUQ2lBc1o0X2hQelhsaHZKT3o2Y0xYUEItdEw1RW5sR3lfRGg?oc=5",
+        "last_enrichment_attempt": "2026-12-20T16:59:59.534045+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Depay pode ser o único remanescente do ataque do Corinthians em 2027",
         "source": "R7 Esportes",
         "language": "Portuguese",
@@ -10,6 +25,23 @@
         "last_enrichment_attempt": "2026-12-20T15:42:23.916975+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
+        ],
+        "discovery_url": null,
+        "related_sources": []
+    },
+    {
+        "title": "Ex-zagueiro acredita que Carlos Tévez pode assumir o comando técnico do Corinthians no futuro",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 20 Dec 2026 15:05:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546317/ex-zagueiro-acredita-que-carlos-tevez-pode-assumir-o-comando-tecnico-do-corinthians-no-futuro",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546317/ex-zagueiro-acredita-que-carlos-tevez-pode-assumir-o-comando-tecnico-do-corinthians-no-futuro",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVUNjU0NWU1dRQWpDZ1lObmxpQzExaWxXUEdXWVFiTTZiUkJSemhKZ3E1di1XN1dROGtiSHFzZ0FsTWtSVktXaXhIdVlFMUZaWG5YVGM5bkZWc0Q1RHdXeTZIUVkwR3gzNjN1dlQxOFc5bUl4akg1REQ1eWZoSmxDdGpqamtSLXpNVzZTd001V0tCb1Y2NWVqanRPT2I4TFB0SzdMbWplT2pUbzNfZDlwekprT1Z2RHEwbnZTUDBaSThtcDV0aW93ZkhEY0hKaTFuNG54SUhkcjJ2a1B3VDNIMnlHaTRiNnc?oc=5",
+        "last_enrichment_attempt": "2026-12-20T16:59:59.538871+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
         ]
     },
     {
@@ -23,7 +55,9 @@
         "last_enrichment_attempt": "2026-12-20T15:42:23.996194+00:00",
         "enrichment_status": [
             "decoder_HTTPError"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Matheuzinho lidera ranking de desarmes do Corinthians na temporada de 2026",
@@ -497,7 +531,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946732/fortaleza-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd3pJSS0xaTBMR3h1aW52d3lZWDN1eFlpdkpWU09Ic0FHOGJQbUxDSlYyUzZJRFE4Q3pBNWhaUUhlX3hPQUI5bllHcXJnUVhYZHhuSmx6elVMbGs4bTdQeUJKNGxPMG45NFBySW5UQ0Fta0hMMjFBQzBtSEs1OVlIaklwLU8ydk0?oc=5",
-        "last_enrichment_attempt": "2026-12-20T10:39:09.281554+00:00",
+        "last_enrichment_attempt": "2026-12-20T16:59:59.487681+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -895,7 +929,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546331/corinthians-reajusta-taxa-de-manutencao-do-clube-social",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS193QXNkMjdPNjNTdHkzczBtMWxONHo0VFZSNEVCVEtkQjJCN19QUXhmVjl2UTd5VDYtY205R1Job3ctblBWVVVfMjdDYVBRMGhOX1N1S3MxNnZNc0dMWlJJOU9EdFdXZ3RtaHdQbXdIQjhYYzljTVh2WHpIV2FwMGVZQjNTREtVSU9ab3hObkRIMW5xbEtjXzd3aXk5emYzRXpGRWpQZEMtNVJPNHFUS2dMWVA?oc=5",
-        "last_enrichment_attempt": "2026-12-20T10:39:09.192565+00:00",
+        "last_enrichment_attempt": "2026-12-20T16:59:59.382222+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1562,52 +1596,6 @@
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZnkzd3F5VE9CaXhGemRYczBsN0t1clM2dF93M09IQUQ1a0l4cUZCZmJpM2k0VnVGVC1aaGw4MnpoMElnSWtsU2RxOVNGNDJXbXJHYktETXJ5cXVSVVp6a2hzX254ZmtTcHJOdHNaOEM4dEpRQ2F6SW5BVDFReVVjazFFNVdPM0RzcXdja2tIZDdVcFdnejVMajB1bWhjamxnQTN2RDA0eUtMZ3dxN0NmblBmNXIzY3kzWHRqczlyb1dxdHRlazJZTHF3WFVaaGU5dndxMTZneXhld1ozRDRLb1otUmg0bDBj?oc=5",
         "last_enrichment_attempt": "2026-12-19T20:05:48.244766+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians: 'clube e André vão dividir igualmente 10 milhões de euros do Napoli', diz Joanna",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Fri, 18 Dec 2026 17:30:12 GMT",
-        "link": "https://www.uol.com.br/flash/?c=6b256da417267a60ba49a8e5",
-        "publisher_url": "https://www.uol.com.br/flash/?c=6b256da417267a60ba49a8e5",
-        "image": "https://thumb.mais.uol.com.br/17433901.webp,https://thumb.mais.uol.com.br/17433901.jpg",
-        "related_sources": [
-            {
-                "source": "UOL",
-                "title": "Joanna De Assis: André e Corinthians vão dividir igualmente 10 milhões de euros do Napoli",
-                "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQm1WMzRteXVQcWZMdzY4QnZpSDBmaFViTTdreVBLODZpbDRiOEt4RmFvLXZ5c1FxaGsxQnBLWV95eWw1bGUyRDdQckVrNG5HWEh6NFZIM2FOcDNkdjRaX2VFbFZRVllfbmZ0M096WjNSYW9GNFZsVUNGQl94MTVJM3JKM215ZVFvYXVYc3B3eGd4MlRoeVc2eV85aFRLaElZUmZxc3FaNm9ud2ZTQU9qWHl3TUVwZU5laEhjV1Z0cExZMXZhTndpQ0dkMk9uSXZ6NlpzSWRWMU5Hdw?oc=5",
-                "published": "Fri, 18 Dec 2026 14:00:31 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ITTZpUUFOWFRvRkc0Smg3eGtmNG5td3JoRGl6V2ZmLTd5Z0lDUTAtMWV1ekRrRHNkVmR3OGFlUlRwX3Ffc3BGNEVrdmNjUElueXBlY0dDTXJhYWZZalp4bFhaZ1RzMFU?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:48.399431+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians anuncia saída de três executivos em meio à transição de gestão",
-        "source": "R7 Esportes",
-        "language": "Portuguese",
-        "published": "Fri, 18 Dec 2026 17:14:23 GMT",
-        "link": "https://esportes.r7.com/lance/corinthians-anuncia-saida-de-tres-executivos-em-meio-a-transicao-de-gestao-18122026/",
-        "publisher_url": "https://esportes.r7.com/lance/corinthians-anuncia-saida-de-tres-executivos-em-meio-a-transicao-de-gestao-18122026/",
-        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/GPMY3N44YRE2RJUMJ2XI4MLQ6M.jpg?smart=true&auth=88e9451aa0ffe631f340df0a4356277e936400f5f0b8720434af7aad8558e768&width=1200&height=630",
-        "related_sources": [
-            {
-                "source": "LANCE!",
-                "title": "Corinthians anuncia saída de três executivos em meio à transição de gestão",
-                "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNEZkV0FEN0hKYzlZQ2VrWmNRWFFyU20yRWlMTHdfdXdHQ0lFbDZ6TXBHWEJsU2NZWi0xVmFnTnNSOXZ6ZV82RF9GWlMyQklzN2RQTmVNV3J2SmlGY0VybHlJMTEyNEFZeU9HMUpWQ3VaMVdXbi1iMmo5VHlEbjViUWEzTlc5c0x1Y2tfX254OUhzNU9haDRJRWJDaHZVRXN0UVNSWkhrcHU0RkFacElxb1V6bTBIdDQ?oc=5",
-                "published": "Fri, 18 Dec 2026 16:55:05 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXJMOVZNME9PWmg3M09tbkRvRHUxMVJFbl9NNGM3RFdxaHAzZllvbVFnaTRIUU1SRkhPdTVzLWJyVTk2cDYwTlVVMGxHNGZ2RllfVUlXbkg3blVuaV9EUng3b2JfZWVfU3VPUWhuY2R5SnZkZlRLQ296eTllMHYweVdkTlp0dXllOWUwWkl5a2M2dFR6M2dwNmh5cjlYUlpIejdzc1EwTVJfSkpQYjU3QUs3bUk?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:48.298331+00:00",
         "enrichment_status": [
             "modern",
             "photo_found"
