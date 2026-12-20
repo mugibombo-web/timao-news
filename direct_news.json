@@ -30,7 +30,10 @@
         "published": "Sun, 20 Dec 2026 19:00:38 GMT",
         "link": "https://www.infotimao.com.br/post/corinthians-tabela-brasileirao-2027-jogos-datas-classicos",
         "publisher_url": "https://www.infotimao.com.br/post/corinthians-tabela-brasileirao-2027-jogos-datas-classicos",
-        "image": "https://static.wixstatic.com/media/9d39e6_5acbb7db6908413c8640deb8f39b20a6~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+        "image": "https://static.wixstatic.com/media/9d39e6_5acbb7db6908413c8640deb8f39b20a6~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Corinthians no Brasileirão 2027: veja quando o time estreia, as datas dos clássicos e a reta final",
@@ -195,6 +198,12 @@
                 "title": "Ficha técnica de Bahia x Corinthians - Brasileirão 2027",
                 "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEJSOUlxWjl2cG11bGdOSmhuMjVOTGdIS2l0NVdISzB3NGhSOHRQNkUwNlM0dWtCaV9YM3Jtb3hNRXlMcVgyQ3lxQlF3RGx3bkRSUk5lN0JRM05nZHRiVVYyUWliX0RBcG5IaXRBY0tSb0RadGZaZ0JPeG1OaFRvS0VPM21BX3lRb2lv?oc=5",
                 "published": "Sun, 20 Dec 2026 17:51:42 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Grêmio x Corinthians - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHp4b2wzLTh1bzdES0w3bWVoRkdRZEY2bkZYR3pmZGVWUEd4YVFxa2hSaEM3c2wzdXdBd3hZWHY1aTVGbzd2WE5CTjgtZWdYREdPSFp5TlVUWXBXdVRyak1NdktNUkxYamliN2xEY2p2R0hGdzVOYkRtVEl1Rkhrd2l2N2dFYUx0aVBLdg?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:41 GMT"
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlNSRVpMeEZPSDhPZTV5OU81RzNpRWhHejRVdXc1cWRTZ0ZERUstY0VrM1Jwb1Z6bWs1Sm52d1ZocUQwdkNvR0IyaVc0UC05RnI4amJlQXJzNXFKWnVQZmdnZzhlVU9CSHN4VWFESEFaZklUR3l1WmtWRVVVOVF6Uko2cVNpWGdWYXVYdG1HQQ?oc=5",
@@ -440,9 +449,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546316/matheuzinho-lidera-ranking-de-desarmes-do-corinthians-na-temporada-de-2026",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVFY3YXpqRkU1TW9rbE02WlktcktyWDJYeDBrUDhXU3JLZEw5VjRuYUh1SkZqaENqbE84cWFpZHNQZzNLbkJtZzVNX1RmNEY4SnlqcmNyT0xPcGg4VDJydEhvX3RPMVhZbk9ZNG9xN3NqX0l3aDJHd1puTlh6UTB2ZkFMeExRRzBwR19nZmhHYXk4Y0NzcEhZcmEzUFU4WGhOTTdxLWJ4YXNPQlh0LUxNaEhXWHdHeVRJUUN2SDNJcnppWFBOcDNYLUVHOTQ1QQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T14:54:13.190003+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.264165+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -456,9 +464,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546352/corinthians-termina-como-vice-campeao-em-torneio-de-beach-soccer-na-costa-rica",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSGo1ZV9FYU9YaE1FZzl3aC12Y3pQUGZaTko3eXZIX3RCLVNhTDRLTkhPNndLTnY2UGIyQXl5eTUwX2FfNmpBSlVFVmNpbDJaNU53NzlHRklmc083ZWItZi1PREJuc3ZNTXM5d205T2h4WXo5alR3YUVqLXBZOXUtaml6MS0wYVJXeUpVQXlidlpoVHRPQ0RvZVlnTHBXSjhnNVRuYnVoN3lzVVJVclpSb0M1S3dkWWEzU1ozQjhmQllxVEpfYUNGWEdvdTk1OTQ0d2Vv?oc=5",
-        "last_enrichment_attempt": "2026-12-20T13:57:26.258505+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.272840+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -558,7 +565,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946678/corinthians-juventude",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946678/corinthians-juventude",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.125515+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.287610+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -573,7 +580,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946612/gremio-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946612/gremio-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.120653+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.288814+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -603,7 +610,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946915/corinthians-fortaleza",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946915/corinthians-fortaleza",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.123961+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.290446+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -618,7 +625,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946740/corinthians-novorizontino",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946740/corinthians-novorizontino",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.142479+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.310121+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -633,7 +640,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946812/vitoria-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946812/vitoria-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.147697+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.310954+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -648,7 +655,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946972/fluminense-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946972/fluminense-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.146203+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.310512+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -663,7 +670,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946852/santos-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946852/santos-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.199643+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.312098+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -678,7 +685,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946652/mirassol-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946652/mirassol-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.199237+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.360538+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -693,7 +700,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946952/red-bull-bragantino-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946952/red-bull-bragantino-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.199029+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.360912+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -708,7 +715,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946752/sao-paulo-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946752/sao-paulo-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.250460+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.361275+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -723,7 +730,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946772/atletico-mg-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946772/atletico-mg-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.249266+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.360135+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -738,7 +745,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946832/cruzeiro-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946832/cruzeiro-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.249745+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.397231+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -767,7 +774,7 @@
                 "published": "Sun, 20 Dec 2026 00:51:41 GMT"
             }
         ],
-        "last_enrichment_attempt": "2026-12-20T14:54:13.251046+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.398262+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -781,7 +788,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946792/vasco-da-gama-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946792/vasco-da-gama-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.274061+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.397103+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -796,7 +803,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946872/juventude-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946872/juventude-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.273213+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.397902+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -811,7 +818,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946932/novorizontino-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946932/novorizontino-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.272284+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.420840+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -826,7 +833,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946632/athletico-paranaense-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946632/athletico-paranaense-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.273556+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.420540+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -841,7 +848,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946912/coritiba-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946912/coritiba-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.306149+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.422545+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -856,7 +863,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946798/corinthians-gremio",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946798/corinthians-gremio",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.308607+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.424116+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -871,7 +878,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946717/corinthians-coritiba",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946717/corinthians-coritiba",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.309039+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.445830+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -886,7 +893,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946639/corinthians-cruzeiro",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946639/corinthians-cruzeiro",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.303169+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.444256+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -916,7 +923,7 @@
         "link": "https://www.meutimao.com.br/jogador-do-corinthians/arthur-afro/titulos",
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/arthur-afro/titulos",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.334673+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.475027+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -931,7 +938,7 @@
         "link": "https://www.meutimao.com.br/noticias-do-corinthians/546320/fiel-nao-apoia-que-meia-emprestado-ao-corinthians-permaneca-na-equipe-para-2027",
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546320/fiel-nao-apoia-que-meia-emprestado-ao-corinthians-permaneca-na-equipe-para-2027",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.342362+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.473332+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -947,7 +954,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946672/flamengo-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMEN2QkE4a25JTFlBQlZOSEtzclA1dFpUckY4V0Y1X2NmckhRMFNqd3l5eGNDc3RzT25LQnduRlRqY0pQcFpHZDBqZ0RETlRscEZ4TWE2R2lDVEc5c2tyd1pneUhHc3gxRGkyQkhMU0lSRktPdmt3YU5nV0EzV3o0S3UwUXdfZw?oc=5",
-        "last_enrichment_attempt": "2026-12-20T13:57:26.226364+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.467687+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -961,7 +968,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946941/corinthians-sao-paulo",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946941/corinthians-sao-paulo",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T14:54:13.349614+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.466486+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -993,7 +1000,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/victor-michell/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Uc1V6OWZ3QTlHMS1tcm1KQ2FrZ3hBWVo4NVJXdnJmRjJXQ1dVcUc3b1pNaDJUWGJaTTdnejJxTzdCb2lCZnFuX2Q5Qlk5b3pNYWlfS2FsOWtvREFLUl82ekhwRER6cEtVLTVfUTlrTTNBTkNuYkFIaDlHOWVkQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T13:57:26.128618+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.510295+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1008,7 +1015,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946983/corinthians-vasco-da-gama",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdWlobVFMandSTjlHYk11eHNFQ1J3Wl8xNWJzTWhRcjVncFo1bmVORUJyc3dseVhxOGRfUjk1MFlCY19fY1gwYmtPc3RqM2YxdjNYLVdXc2tCbmFSaEtQZFVxa01IbzJLZWxveXI2Q21ENVU4TGEtT0dzdTVHUVRNaHhsVkxHNEQ5V3QwQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T13:57:26.225982+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.499513+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1023,7 +1030,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546339/fixo-se-despede-do-corinthians-apos-superar-grave-lesao-e-ganhar-espaco-na-temporada",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVkV5V2k2Y0pwZG40SFJMSXo5VFBrQ0FtS09zSXlDX3prUlRuSGF4Nm1BWml2YlUtNWpWcDhoc0JmcVdwVThfMVRaRXJHZjBaN01URTJKWDNnZHFyMzBOLWlJc1BsaW4wV2phY1J2OVZxUXk4N0RkUHF1dGo4SjRfemU1LVRPYUFJR1lBZ2lJRE1ndWRBamlMa0FEbnA1cTlCa0JveThtQnpjN1dsOU9weGcwRjZkX0d2RFlFVEZ5dGlKaEdwRDdDbnNIb3VJQXBncnI3QVQ4MFIzNDQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T13:57:26.160213+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.515831+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1038,7 +1045,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546266/corinthians-dobra-a-media-de-gols-com-seedorf-e-se-torna-o-clube-que-mais-marcou-no-periodo",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN2JIeG5aX2xFTHpHbHpKTlZxZldWX0FZUXZua0RtM2xoaWpIMFFnemRRYmlzb0xvUGZxcW1NTXJjQjdqVVVwSG1ZSmxMRGpHUFV4N1JzWUVsYzI1NEczUnhDcWVjWjlFN1lyc29fdnhyT2ZyTmV3MmpPY2dBNEVyZ0NUbC0zdmNtZ0JGS3c4TmdXb2xTRHZSNWVhVk1KY2I3N1loaktjZ1hLLUVnSlpPNTBLcUJIOW9pVlhzekh6amJsc3ZpR29QOTlaM2M4X1ZXUEtoWGFkWE9fOU5RZ2FhRnRHM1Y?oc=5",
-        "last_enrichment_attempt": "2026-12-20T13:57:26.192611+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.512342+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1355,7 +1362,7 @@
         "image": null,
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQndFTEN2NHVnekJFdkoxaDVLdzdFWG9paDc3LXhUdUw2ZHN5dzY0UVZvazRjWHlYMEtwcS1rS2VlQUpncUIxb205V2x0VE9hRTZ3V05DWGJhT1ZjTnVUXzlyc1RNSFl6RzdCaWIySVF1VmdJZW5xd1ZkTGF5Qi01aFBHUjNtM2RLYnNjTlNVc0lyYXAxNXZ1bzN1c01MUk1mOGtEcVZFQlFMWWI5YUpPSzRaMFU0UnpsSS1famJHMU81UjhubXFKZ0h5Rk5TMk9uM0xNRi1sNGxNZWJRbTBUaWxVYkYycWQ1V3d0OFFCbw?oc=5",
-        "last_enrichment_attempt": "2026-12-20T14:54:13.337929+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.538031+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1398,7 +1405,7 @@
         "image": null,
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUHNwNlQ5ZzRRRWFkOFdhQ3Z4VDRLUGN4bzNfUzJNNEJUWjZzcFBhNEsyRmdMY2lMOVQ2SHVmR1NQb1M5a0Zmd1IyemV5VW9PdFBaZUVuLUhwV25nN2lQODBxNXp1TEl5UWFsZGMwQ29FenU4ZW91SVhRTHppYTEwcXpzSlMwYkZLWmstUmFIUC1reHY1RDRVbi1YNVNXblYxRVBJVGtjNGxTZ0dnTGNQUk1rSm55SGNMNmliZ3NVaDZmWm5vMmJoX0xPUEV4TkdVdEVOUkxzSHhXMm5td1M4Rzdna0NtZS1NUXVr?oc=5",
-        "last_enrichment_attempt": "2026-12-20T14:54:13.371165+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.557120+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1413,7 +1420,7 @@
         "image": null,
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOVVEc0FuMTFRNzJ6OE1lVFNtWmhNd0hiSzF0YTZLazluSi0wWk0yNWZRLUF1NU5hemE4aDBSUUpOaWtuWFB1aXRLRV9WV1hkQlVZLUtSZzRVVUhaeDJUdHk2NnJTUHBROTJIUUpiT2k2UXJlMVR3ZDR2dk1sOG5teHY1ZlNKS1l2bGVWRG1oazVBMm0tNk5BaERKTlMzQU1Rck1yN0wwd2pzdXEwWlZqX0F1WjZ5ZXl5cDVzVV9CV0tkODZLbGl0UXh6Wmh3MHBUaGZSeDV3ZDN6YmJFdmtnMVFudHBEZw?oc=5",
-        "last_enrichment_attempt": "2026-12-20T14:54:13.383596+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.544229+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1467,7 +1474,7 @@
         "image": null,
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaXJPY2Y1d3pfRzlQT0pwQTZEVmJKZ1BrOXRkUTRyRklEM1FjTm1XOElnMTdvRWJ0N1VubjZYTTkxU240RjlDaVprZUpwTWJxd1BwQzczWFJCWHl0UzQ0dkRnUGEwV2hYTy1Dd0xQWGhBTXBRQnNpN213RktRdEJWTl8yeENHQ0lTdFgtRHdWNWxVbFFvN2thZDJfX3pzRXNhRjZ4aUMyZXI2MVQ4eldmY295b0VLVFZ2SXFqSGMxZGlqZw?oc=5",
-        "last_enrichment_attempt": "2026-12-20T14:54:13.374746+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.560538+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1482,7 +1489,7 @@
         "image": null,
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNW5laURWeFBGclRqRTM2d0NhbFlOcTJyckVab1E5OHliUnhhV24yXzJ3NGxvTTlOVG9Bc0ZDNUxCR1BVLXJaTHdvd2kzdmFfa3hkeFJrSWsyN0JWZWhSNE5UZzRXTjVySFVwMjlnVjhVaFRjd01fMzV4UUVObDdGWEFLLWhKZzFKSHVzaVRrRkZYN1lnLUhpeFQ1VTJfYVg2S3VSM2JadVhIcVluSGswNkVBWjRNUXFTSS1qZU5zc2hXb0NqTzdhZmZEU1VQMWZYX0dGQ0JOOEg5V0psbUVvTHlUQ0ljaXdISlZWUGNTVQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T14:54:13.382226+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.622233+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1529,7 +1536,7 @@
         "image": null,
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOFdXdHZYUVktMjBBMXdnTkdaX3F6YnVHclUwUDB4bU9hR0RSVDltQjBJUWF4eEl5SklCRjdnanZHUWdfaTVuUmJFRXNWYXJWc05HYXNXdzBJMmpDN3dJYUdxbkZZM2xlUng2clVNRjVqWlhWY2NDY3BrUzdMQnY4cGVGRUk5eVBLdG4zQzQ0eXI5b2R6OHI0TU1kcGVMWG1VQnFsTnlsY0pRR0tNNlNUMm9XbzJld3BHWGRKdnJia0V4bUlOUGo2eWxqenV6MjVYVFFrRUJWVVlOTE53cmY4M3dndUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T14:54:13.416235+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.581533+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1544,7 +1551,7 @@
         "image": null,
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYWR4eDkxeTljUVRzYWl2RkpVeVppUkpLNDhMTEZxdmZHYWt4c19fSkhRS0RMd3dkbmw5ZFA0YnZvTkpLdTdlTGdtNmhJcGVXd0xnTkxPak9uZ1hQdTY5UV9PZFgzY0p3OVM4Ml9QX1RLTUtQR3RFejEtdGtrVV9IS0dqNng3MVlMRVJRdTR4aXoxaTAzNWxMY2RPVUVnT0JsQ2t4QnZCWjVvVnE5cXMxOHk3ZmVwUzhoVTFkZUFlc0VfbXpmZHJHMDdVZGVyNkd1RkZRaWFvTEo5T0NPUlpnS2ticFFhZzBE?oc=5",
-        "last_enrichment_attempt": "2026-12-20T14:54:13.415680+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.605598+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1559,7 +1566,7 @@
         "image": null,
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOFkwaENJUEtyLUg1WmlpU01NVW9lM01TbDM2Sjc5NURBd3hLd05Va0VaTEQyOTI5b3dNTnhiMzdpWl96dHd4R2o3REl2cTdoSFRZZFppcGtzOEVhVTdOLThTSThfNEdfb242dlNkdDdseXZjbTFOdDJiYk1UaXk3aHJwVFZBbmVKMDhxWDFwY1NBYV9nZ1Z0cFJSOWVlWm9zZXAzSXZfU1RlaHFLLVBLbHZPOU1CaGdNNHJ0QUZrbVllTXhMa3JMVHJpbXktM3U2MkpB?oc=5",
-        "last_enrichment_attempt": "2026-12-20T14:54:13.425064+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.591393+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1574,7 +1581,7 @@
         "image": null,
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLWl3Zlp3Vnk4dllBaWJ4OXVXdjFHdlFMZnQ0UEFiWXZHdFRaelBMMGdvSy00QS14STFQUmR6b0g5NVZLN2M2Ykl6a2FaSGZsMDJwZl9wQXpoZG5aMnZkNzE3REIyUXhhQmNrczVQVGgxOVEydVBsMDEtQ1VBM09kbThoWDhHMUpyS2liT1RCTS1ma3lXX2ZQOVJpY05vNzZIX2Y4N0RLRlNzaVZlSDNtMTQ3RGJDcWhfWTBnbUViR2FQYWUyemJEeUc3UEZHLWZIUlJMZlRuTVFJSmN3MFBNVTFoNA?oc=5",
-        "last_enrichment_attempt": "2026-12-20T14:54:13.415034+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.621785+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1677,7 +1684,7 @@
         "image": null,
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeW80WkozT1hwMnJHVjdDRGVTSXlNaFBvcUVrMXZzTGhxRlh4aVREeFpZWThlOHJuS211NF9rQjZMdHB6c0dteHV3SGw5VHFoMWRIVGYxSUg1MTNuOUF0aTlNS1A2VEpKalE2bzRwWkE2ZEs5UHpjXzR5MktVWXgtR3Q2RGFvc25USGZqUHNZYkhiZDkzRllneTJDanZvdmZzMEEwT2JuR1E1MjY2cUNQUVQ5Qm5EaVNmbXd6cHBxeTlGTEhGRGZxWmVrSUZRWkxSVWJXanhja3F1RVhEMTZlbkZHOC1SUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T14:54:13.455032+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.619449+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1692,7 +1699,7 @@
         "image": null,
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRjNhOGxJTl9GZ0JaclNLMXpHUFA2ZXJ3U1NFRzFma0pVVE9QNWNLdEZTaFJkQUFUd0xZRE1EclkwczJvVWNkSERUbUp0dkJTeTF2aEh4WGNQYlRkY1UyUEVQbVVwSFp6YUphUUl3aVBEMjBuWDhvaEN1anJtOHBGaDFTcl81U1ZtT19HeUJJamY3ajFNU25QajEwNW9jeXh0WlFHNWx0TlVrV3NjSEJaUTNOLWdFdkUtUzJjdnRPOEE3LU9nOGRrX19scU9QUDQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T14:54:13.454364+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.643141+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1719,7 +1726,7 @@
         "image": null,
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORUJMYUcyaEVDbnNZU1ZZeUpFLXgxdlh0WVVNVjJlMTdIRHNOTlRMb1o2THQ0dGZWQW9uRk5zTUtnWWEtSWVsWjVyWTVCSy1TbjNGS29hLTRTOC11WGRId2RhSnZDaE9DOFBtYk5MYno0eUttN3lOZFdFOUxHclJkTTdhZTQ0SDYydUFVUUhEY3dkYVNKVTVyMzUzekc3bVlwQ094VmRWY0ZIdmhSV2NIZTJrQXpfOFdBcW1pQXRjc3VSTjdZeFB6VFl6RUR2bFE2NFVreElB?oc=5",
-        "last_enrichment_attempt": "2026-12-20T14:54:13.453581+00:00",
+        "last_enrichment_attempt": "2026-12-20T20:59:06.659033+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
