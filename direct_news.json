@@ -1,5 +1,37 @@
 [
     {
+        "title": "MP pede condenação de Armando Mendonça no caso Nike e indenização ao Corinthians",
+        "source": "InfoTimao",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 02:29:43 GMT",
+        "link": "https://www.infotimao.com.br/post/corinthians-mp-pede-condenacao-armando-mendonca-caso-nike",
+        "publisher_url": "https://www.infotimao.com.br/post/corinthians-mp-pede-condenacao-armando-mendonca-caso-nike",
+        "image": "https://static.wixstatic.com/media/9d39e6_64153781a94945c1ad952186a1f576ab~mv2.jpg/v1/fit/w_1000,h_808,al_c,q_80/file.png",
+        "related_sources": [
+            {
+                "source": "GE Corinthians",
+                "title": "Caso Nike: MP pede condenação de Armando Mendonça por irregularidades no Corinthians",
+                "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/20/caso-nike-ministerio-publico-pede-condenacao-de-armando-mendonca-por-supostos-crimes-no-corinthians.ghtml",
+                "published": "Sun, 20 Dec 2026 19:23:20 -0000"
+            }
+        ]
+    },
+    {
+        "title": "Corinthians chega a acordo com Yuri Alberto e exalta condições financeiras do acerto; veja detalhes",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 02:03:31 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546377/corinthians-chega-a-acordo-com-yuri-alberto-e-exalta-condicoes-financeiras-do-acerto-veja-detalhes",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546377/corinthians-chega-a-acordo-com-yuri-alberto-e-exalta-condicoes-financeiras-do-acerto-veja-detalhes",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNREdVdnNUalBELXNxdy00T0FNY1NDTXZueW5obWJEdUxSSHhXUkViUUFfRDcxOWRpU0ZITkEtTEt6YTlDbGI1SUhfQkNUNnJuV1hwSXBrLXdsd3hVYVZ6NTRsTFRoY0tDd1Vrc1RIb0Z0NXhNVk9ob3hlcUZDLUFGcEYzY3Y2am1hWjBvMUFBdDB2a2VNbmt1QUpKcHNjejc0TWFzYVViUFVobmE5ZGt3RGdmZGdJQ1g0bUVveGdrdkd6eUdFZEQ0ZmlHa2lqb0owU3VWanhubV9hYTVTbE5LTWc2RFAtMk5sNXZKcm1n?oc=5",
+        "last_enrichment_attempt": "2026-12-21T02:39:18.946917+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Marcelinho Carioca avalia situação do Corinthians e cobra mais responsabilidade dos dirigentes",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -12,7 +44,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians anuncia acordo para saída de Yuri Alberto e encerra disputa judicial",
@@ -27,7 +60,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians volta a estrear no Brasileirão contra uma equipe carioca; veja o retrospecto recente",
@@ -42,7 +76,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Saída em janeiro e 50% de uma venda: entenda o acordo entre Corinthians e Yuri Alberto",
@@ -369,18 +404,6 @@
         "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/20/corinthians-e-yuri-alberto-se-aproximam-de-acordo-para-evitar-rescisao-de-contrato.ghtml",
         "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/20/corinthians-e-yuri-alberto-se-aproximam-de-acordo-para-evitar-rescisao-de-contrato.ghtml",
         "image": "https://s2-ge.glbimg.com/D5b4MVtbeKyJOk6F10GemWTOzJA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/B/GAvcLsQAmKACsAho1gqg/agif26100720321712.jpg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Caso Nike: MP pede condenação de Armando Mendonça por irregularidades no Corinthians",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Sun, 20 Dec 2026 19:23:20 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/20/caso-nike-ministerio-publico-pede-condenacao-de-armando-mendonca-por-supostos-crimes-no-corinthians.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/20/caso-nike-ministerio-publico-pede-condenacao-de-armando-mendonca-por-supostos-crimes-no-corinthians.ghtml",
-        "image": "https://s2-ge.glbimg.com/jtJzCw8aKqVeofeSfOJmrkrieA8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/k/sGBdVzRNKRR6HBEG851A/img-4777.jpg",
         "discovery_url": null,
         "last_enrichment_attempt": "",
         "related_sources": []
@@ -829,7 +852,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546351/presidente-eleito-do-corinthians-discute-proposta-milionaria-para-ampliar-naming-rights-da-arena",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZW9hWVNfazE1d1F0b1dTaXk3bTBUTlF4SWY5V0J5UVJEU1lnZEw5N0Y0Y2IwRjRuaWZwMTdBZDlSN05VVU1yOTItNC1lWlBmLWdtRWpzcDVvUmZ5aXpfLWFZUVpYQ0ZBRkhoeEhFNUlYLVV5X09DU2RFZTRqNVZSdGlKTEhyMzF0bTNCOWtsX0NIXzdaOUl3Mmh5Nng3d1VxQnIxY0Q2WURWQWRZV1A1VXhlS2l5cUc5b21MTnRQbWxlVkpwNk1lT2daOURIaGtpNEhoRlpOZmNQLW1xam5xa0dFTDFudVhZdzg0?oc=5",
-        "last_enrichment_attempt": "2026-12-20T19:43:14.759382+00:00",
+        "last_enrichment_attempt": "2026-12-21T02:39:18.919193+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1424,7 +1447,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546346/torcedores-realizam-ultimo-protesto-de-2026-e-cobram-intervencao-judicial-no-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORkVNTGhCZE1vc2s4Z0NKdHR1dWRqczd2cUIyNXRxVm14QUtsQmFTWE81ZnV6RkNCeDlpM3BoVTV2VExZRE1oWVcwenVEdzd0dkVTTWdQQXZWNUVqR2gtT3Z1NnpCRUMyTUZmLS01Mi1GbENMZWptTnU0Wlg2YnR3TnpNeWhQMklMNm1ET3E4Q3hLNmVjd1FNSVJuRE40dlVXOGo1WVkzbHBrbEs2cnV4Y1FRT3FmNzBjV01WMENON3o4WXBEQUV1djN1WGhOY3dodnVMYkNRS3VnRUdXQmJ2WQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T19:43:14.760450+00:00",
+        "last_enrichment_attempt": "2026-12-21T02:39:18.922091+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1439,7 +1462,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546336/pivo-se-despede-do-corinthians-e-destaca-sonho-realizado-de-representar-o-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ3RNUE4wOERTZVdabGxEZml5U1FzbU9jYTFxclJaZnp5R0dNQ1JscXhCQV9Fbi1uU1VEY0RWVGJzOXNzcVhGOURDdFU0T1I4NzRqYkh0ZGxJMHBzR3NJYVllZjJ6YUhoanAtWTRNbVVpQzF1ZldXT3hEbWc1bk1jZFNSNU5SYkpmTE0zZDBKbXczcTRtOVg0TVdaU1otSy1Kc2N0UnZadkludEcyLXdPSVd6Yms3dGlnUDRZeE9nNXVWYlA4UGFCdzM1V3NEY1g0bF9NaA?oc=5",
-        "last_enrichment_attempt": "2026-12-20T19:43:14.755564+00:00",
+        "last_enrichment_attempt": "2026-12-21T02:39:18.932196+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1462,7 +1485,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQll3LU9McW5mZ3hSSDFWcW1fNVQ0c0d6RHJ0VnlYNG1uWm4tbGF3aWNXU01FSDFDS0RFMGF2dzFDTGhsSDRSd0tEMGxJTDJxZUNZdS1Balh0ejVEaTMtdmFhdmQ5T1NXc3hDaEdCWU9HZDVjeVUxRGNsRkh1dVFLdVJXMGtUUnRO?oc=5",
-        "last_enrichment_attempt": "2026-12-20T19:43:14.742526+00:00",
+        "last_enrichment_attempt": "2026-12-21T02:39:18.950662+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1484,7 +1507,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcEZxVTN6Q3M2R3h4Mk0xZ1ZlMl9zVmlvOUZDeW5XYzRqYWVfQkFJejc4LUFzTHdlLWQzaE1NbkpfYV9YNjlMZEFDX3JWZnB0VVJVMDJWcXc0djlXM21wcTBSQVNUZzZ3Tld2VEk4U3NOd3VQWGxFVXB6UnBPcWFrQUhtNA?oc=5",
-        "last_enrichment_attempt": "2026-12-20T19:43:14.783557+00:00",
+        "last_enrichment_attempt": "2026-12-21T02:39:18.935223+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1524,7 +1547,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeXV6Qk15VTE5TFV4OUhaZXgwOXFLUXppcl8yZ3huajVfNW9GV1hZVUFqbThZWFBEcUgzcnhrT0lNYkhScUFETFltLUR1eWhFTW43NlRINUNaN0JHUVVHRUJlNDZSc0FyMEotRTBRMUdBX3NyMUJjemFaZnBsTGJHRnp3R24?oc=5",
-        "last_enrichment_attempt": "2026-12-20T19:43:14.794965+00:00",
+        "last_enrichment_attempt": "2026-12-21T02:39:18.956643+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1582,7 +1605,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogo/9264/brasileirao-2027/corinthians-x-fortaleza",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcFN6cUlvMml3TGNSVlA3bzE5UzFod1VlYldkbDhQMm15cHdwLWttZklGczZXaFNKcjA4YUlKM0ZQaUNMRGs1UzhaNXJac2xwaW5id21ZNTF0VGZNbEwyWjZGS24tV2ZjRGFTeDk0Q2ZFaFdkYXdwc0RBdUc0aG5ZRlVoUWE?oc=5",
-        "last_enrichment_attempt": "2026-12-20T19:43:14.807900+00:00",
+        "last_enrichment_attempt": "2026-12-21T02:39:18.964321+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1597,7 +1620,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogo/9245/brasileirao-2027/bahia-x-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40UWZlenpvRUlETVo3VHZDVTU5QWxnYU93UjNlZm0zVDFieDI3dG1iS0VHbzdJZkd0OElmWFJXcFE4ZWk2U1JmQzRVZklrNUpzMzh5ZkdKcU5UZXBzeWFVSXlIaHJCOVJ0Tmt4WW1lbDlBRTU4Rmp2N3NGNDFXVHM?oc=5",
-        "last_enrichment_attempt": "2026-12-20T19:43:14.798851+00:00",
+        "last_enrichment_attempt": "2026-12-21T02:39:18.964752+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1612,7 +1635,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546343/corinthians-conhece-tabela-base-do-campeonato-brasileiro-de-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOXZaSldDaEJDblRBOWRnZV81N3AzSF9ULXlpRWJBdGFoN3B6cF9mTU5yWUhoWTRSbHYwV1VHdE52SnY5UHBWZlpTTHEtUXBpUGdNUzFnVGNUcExKZWVvZ0EwdURfZGZwTUgwdWtwQTRUTjEwb3J3WFRjbTU4NUQ1cXlKVFpfZk9QVExDRll2S1JoQ3AyazF0aU52eHJPTXRZdW1yYkVZaDRCSlZQQURGU1hUQlpUbEc2T0NTQWI3bVQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T19:43:14.836655+00:00",
+        "last_enrichment_attempt": "2026-12-21T02:39:18.978699+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1714,21 +1737,6 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
-    },
-    {
-        "title": "Presidente do Corinthians fala sobre possível saída de dupla do ataque e revela luta por Kaio César",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sat, 19 Dec 2026 18:33:41 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546308/presidente-do-corinthians-fala-sobre-possivel-saida-de-dupla-do-ataque-e-revela-luta-por-kaio-cesar",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546308/presidente-do-corinthians-fala-sobre-possivel-saida-de-dupla-do-ataque-e-revela-luta-por-kaio-cesar",
-        "image": null,
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQndFTEN2NHVnekJFdkoxaDVLdzdFWG9paDc3LXhUdUw2ZHN5dzY0UVZvazRjWHlYMEtwcS1rS2VlQUpncUIxb205V2x0VE9hRTZ3V05DWGJhT1ZjTnVUXzlyc1RNSFl6RzdCaWIySVF1VmdJZW5xd1ZkTGF5Qi01aFBHUjNtM2RLYnNjTlNVc0lyYXAxNXZ1bzN1c01MUk1mOGtEcVZFQlFMWWI5YUpPSzRaMFU0UnpsSS1famJHMU81UjhubXFKZ0h5Rk5TMk9uM0xNRi1sNGxNZWJRbTBUaWxVYkYycWQ1V3d0OFFCbw?oc=5",
-        "last_enrichment_attempt": "2026-12-20T20:59:06.538031+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
         ]
     }
 ]
