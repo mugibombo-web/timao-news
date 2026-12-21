@@ -1,5 +1,50 @@
 [
     {
+        "title": "Marcelinho Carioca avalia situação do Corinthians e cobra mais responsabilidade dos dirigentes",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 01:01:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546365/marcelinho-carioca-avalia-situacao-do-corinthians-e-cobra-mais-responsabilidade-dos-dirigentes",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546365/marcelinho-carioca-avalia-situacao-do-corinthians-e-cobra-mais-responsabilidade-dos-dirigentes",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUkJmN2hKQXFuS2JGeTJwRnhHdWhXdkoxaUJ5ajVzdXV2cnpmR2J1Mlp5S3FFNnNUSnlPZ1hVcUNlMU0xMDRJbkwwMERnV1p0Q3gyLUl0amtBczVzYjlkRkhRdE1KYTNjUWx4cGN1QnNEVWxDWngxZ2RjdHFEeUxQdUxHeThsQkZDT3pGUGh5QlZpdFp1cHl4c2wzZFI1bGthQS1YeXJDMlAyUHNtY1otOG9FaDhOeUNDSHdEWWw1MU94b1ItU3lFcWtFZXR3Rl96akx4UUZ1dFBPRnZhaDBma2hwQXdlelBx?oc=5",
+        "last_enrichment_attempt": "2026-12-21T01:32:19.862209+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Corinthians anuncia acordo para saída de Yuri Alberto e encerra disputa judicial",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 00:03:34 GMT",
+        "link": "https://www.uol.com.br/flash/?c=6b286b6ac1f0380319ee375b",
+        "publisher_url": "https://www.uol.com.br/flash/?c=6b286b6ac1f0380319ee375b",
+        "image": "https://conteudo.imguol.com.br/c/flash/geral/8d/2026/12/20/corinthians-anuncia-saida-de-yuri-alberto-1797811090028_v2_1080x1350.png",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tcFVKRHhpTVljRnhUdGdpZXlZZTJzbmNoMGQ3VUgtN3ppdlMzRmlNSTRodDdyMFRVWVRidGRyNnliZ2JVUGE3dUR4SnRtZ05sOFkwTHd1cUFUWkRuYS1JQWlpdkEwczQ?oc=5",
+        "last_enrichment_attempt": "2026-12-21T01:32:22.063082+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "Corinthians volta a estrear no Brasileirão contra uma equipe carioca; veja o retrospecto recente",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 00:03:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546362/corinthians-volta-a-estrear-no-brasileirao-contra-uma-equipe-carioca-veja-o-retrospecto-recente",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546362/corinthians-volta-a-estrear-no-brasileirao-contra-uma-equipe-carioca-veja-o-retrospecto-recente",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcXgxalFMV09LQXVXb0NiaU0tZ0NuWDcyYWpGai1DSzhtcXFmM25mWnVBdmNreU5oWVlIY2VDTGJjeVl4ZVR2UFRIeHhXZWhzVDRDdFQ5M282bWhuemRDNlhZQnRZVkI4a0k5U2Y3Y1V6WkZCY3h4SWdpS0pFdk96dEY1TDdqTDIyMW0wN25tcDRLZzlCSUZFZFlTZlFzY2pxZEtSTW5xR3E4bnZBLTJYMS1ydEJJLWk0RkJZNkY2cWY1TVVfTXI4MGl5a2hNZDZMaUI3cWJLXzUzRkRsMEZmcnItWWlqckRJQWc?oc=5",
+        "last_enrichment_attempt": "2026-12-21T01:32:19.842851+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Saída em janeiro e 50% de uma venda: entenda o acordo entre Corinthians e Yuri Alberto",
         "source": "GE Corinthians",
         "language": "Portuguese",
@@ -24,7 +69,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians faz acordo com Yuri Alberto, e atacante se despede: 'Jamais deixaria o clube pela porta dos fundos'",
@@ -39,7 +85,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Yuri Alberto se despede do Corinthians depois de acordo: \"Não sairia pela porta dos fundos\"",
@@ -133,7 +180,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians e Yuri Alberto fecham acordo para encerrar briga judicial",
@@ -232,7 +280,14 @@
             "modern",
             "photo_found"
         ],
-        "related_sources": []
+        "related_sources": [
+            {
+                "source": "BOL",
+                "title": "Estafe de Yuri vê acordo com Corinthians como liberação; jogador agradece",
+                "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTEpjNnE1S2JieXlTODlSU1UwUFJDSWFzak4wbGpqQkhrcnFDa1R1cHFiV25nY0NKVU90Y1VnUHIzWVFYOVViejdGUm5uTkwybExzZ2MwWE5aWGdZZFkzQnllbmhGNl9Wb2RCdDJkcEJOQnVFX1l5TmFQeWhjYjQ2TnkzQ0NDeTV6MWhkZlhkeXFrZDJqcVHSAZYBQVVfeXFMTkxKYzZxNUtiYnl5Uzg5UlNVMFBSQ0lhc2pOMGxqakJIa3JxQ2tUdXBxYlduZ2NDSlVPdGNVZ1ByM1lRWDlVYno3RlJubk5MMmxMc2djMFhOWlhnWWRZM0J5ZW5oRjZfVm9kQnQyZHBCTkJ1RV9ZeU5hUHloY2I0Nk55M0NDQ3k1ejFoZGZYZHlxa2QyanFR?oc=5",
+                "published": "Sun, 20 Dec 2026 21:41:30 GMT"
+            }
+        ]
     },
     {
         "title": "Yuri Alberto chega a acordo com Corinthians, abre mão de R$ 164 milhões e prepara saída do clube",
@@ -514,9 +569,8 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlNSRVpMeEZPSDhPZTV5OU81RzNpRWhHejRVdXc1cWRTZ0ZERUstY0VrM1Jwb1Z6bWs1Sm52d1ZocUQwdkNvR0IyaVc0UC05RnI4amJlQXJzNXFKWnVQZmdnZzhlVU9CSHN4VWFESEFaZklUR3l1WmtWRVVVOVF6Uko2cVNpWGdWYXVYdG1HQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T17:54:53.529431+00:00",
+        "last_enrichment_attempt": "2026-12-21T01:32:19.823799+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ]
     },
@@ -537,9 +591,8 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEJXVnZyVVdEYk8xR1p5VVN6dG1vN3BpN1NYNXFYRDZWbWhvcHlwaW0yb0EzOXRvSDc2c0xETkFGUk9xb3o0V3o5MTM2X09RQmhOR3VLam5RYlZhS2xZblJ2eEJ6T1NjV21yOE1fS25NS1NWcVVvSFNYTkFsams1aDVheVdoZlJJYUI0RW9rd1hqTGxX?oc=5",
-        "last_enrichment_attempt": "2026-12-20T17:54:53.523344+00:00",
+        "last_enrichment_attempt": "2026-12-21T01:32:19.839690+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ]
     },
@@ -552,9 +605,8 @@
         "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9258/brasileirao-2027/corinthians-x-vasco_da_gama",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb2tsbEpSd3lxbTEzMUYySm4zSTdUeFozWXBqWUctdDVROVZXMGFkZVZLTVFqN2lpTUNoTDhqdnllSlE2bk5fUXZTU1k3eFROSWp1VVNsWlBhY2RLLUdlWHZNc0VOWUEzYzVyWW9vMGFtOWVsTmFmc2ZFRmQzbnY3ZUhGSmxRR0FrRHFmYnJhRTE5aUVVUVE?oc=5",
-        "last_enrichment_attempt": "2026-12-20T17:54:53.539226+00:00",
+        "last_enrichment_attempt": "2026-12-21T01:32:19.857466+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": [
@@ -583,9 +635,8 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbHBUYlhlSlhnejdQUlRiRFZkWUtkdGxxMFFxZjVaa3dMZHdRc0dfaGlfNXBxQWNHU1Vab2V1SE9IMWJadlZQZG5LUGw3eTVkT0VSOThMUDhzTGxQcTg2ZG9YajgzQ05oLUdTSGNqSEZEY1VORUJkY2dEX0JoYVhhZDNqdTZfZTgwSDlXWFMzTHZQTnNXdmtXYWgtUlNKZw?oc=5",
-        "last_enrichment_attempt": "2026-12-20T17:54:53.763545+00:00",
+        "last_enrichment_attempt": "2026-12-21T01:32:19.869171+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ]
     },
@@ -602,6 +653,14 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
+        ],
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Ficha técnica de Coritiba x Corinthians - Brasileirão 2027",
+                "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeF9xUTlPMTV1QTF4QkdXQmpCSUFDeHNSMzhWaV9sX2NzZ3hjUk44bTBEMVJUVmJDZ3ZPakRFWENpZzhkV1dDelBxR2t3VUVsSEhmRUhCSXoybzRiTXFNMzNpUS1RNXhRVS01ZnE3aUlWeUJnRE5NRVFzWUxfXzd1QU1ySlpOamtlS0ZPMVF4RQ?oc=5",
+                "published": "Sun, 20 Dec 2026 17:51:40 GMT"
+            }
         ]
     },
     {
@@ -613,9 +672,8 @@
         "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9263/brasileirao-2027/novorizontino-x-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUpEdGFOT0VxQVdFME9aYXEwWVdBQTNZY0I2WEN6M0VrbUNKZmNxNWllbjRjR3pud0puTGNndzNlR0x5ZFFKYnFqZmhZU2FuRm8wVFNnbkFna2Q4UU1Ua2xjY0hRNmJ1N0UteWNqaWxJTC1rbEVCOUQzbDRPMEE2NFQ1VkZKcUFkS2FDNzJLdzJDdEdnZnc?oc=5",
-        "last_enrichment_attempt": "2026-12-20T18:50:37.837932+00:00",
+        "last_enrichment_attempt": "2026-12-21T01:32:19.879265+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": [
@@ -648,9 +706,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546303/presidente-do-corinthians-explica-notificacao-a-ex-dirigentes-e-rebate-andres-sanchez",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOUQ4MTFxZEZ4UkNKSmFvbENyUlBROWRnN2NrYUhJSUVxNlZVR1g0c3NBanhPWEN2aExndmxwU3o0Nzd6RzAyVnZBTU92WmNnczNBUjVTc3MtejFMSld2MWwxU2V0MUNkMXpSY1dLYnRnQ01sQU1LZFl0MkszcXN2ZExOQWMzZFA2NklpRUttMkRReDk5dmE5a0RFRGVWaVFDQzBMZWVLeFYzbVlzUHhBNHNyMVpLd0d4YnBVdmpIWkZIdXdoQ3l1bWxCVnIwbVppWHVILWo5RUUtVmlz?oc=5",
-        "last_enrichment_attempt": "2026-12-20T17:54:53.768468+00:00",
+        "last_enrichment_attempt": "2026-12-21T01:32:19.908418+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -873,7 +930,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946661/corinthians-santos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaG9PekF5OVNQUkFMeUdvNDhWcVNPV0o4M1BlOUV6Nm5kVmVEc2VsbGZ0eGo4T1Bwc09EYUJBVW1CQ3dHaEJncl9VM3hYT3VWalRTb1pIVDBKT2RfX1dyV290dm1BempJTHNEamE0cGgya0F6Vks5eFA3SHlBWEk5ck9wWQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T17:54:53.954938+00:00",
+        "last_enrichment_attempt": "2026-12-21T01:32:20.074903+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1511,7 +1568,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPekc4LUw1TDV3SHNBQ2NGMDFPUU1DMnlRTTdvX2hfZW5uWVNuX2Z0VzAzRHNKTGp6MHptQ2dOalFqU3Fnc2VLOXFXN0lKV0dRbG1lTm5OMVNIa3lxcEJvUUJOZGRHd0NYVTc4cUxtdThnVEo2ZWtkQ3NvUFFiZUxyY2pKb241b1FydmxXSGZoZzd2UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T17:54:53.793458+00:00",
+        "last_enrichment_attempt": "2026-12-21T01:32:19.897610+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1670,49 +1727,6 @@
         "related_sources": [],
         "discovery_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQndFTEN2NHVnekJFdkoxaDVLdzdFWG9paDc3LXhUdUw2ZHN5dzY0UVZvazRjWHlYMEtwcS1rS2VlQUpncUIxb205V2x0VE9hRTZ3V05DWGJhT1ZjTnVUXzlyc1RNSFl6RzdCaWIySVF1VmdJZW5xd1ZkTGF5Qi01aFBHUjNtM2RLYnNjTlNVc0lyYXAxNXZ1bzN1c01MUk1mOGtEcVZFQlFMWWI5YUpPSzRaMFU0UnpsSS1famJHMU81UjhubXFKZ0h5Rk5TMk9uM0xNRi1sNGxNZWJRbTBUaWxVYkYycWQ1V3d0OFFCbw?oc=5",
         "last_enrichment_attempt": "2026-12-20T20:59:06.538031+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ]
-    },
-    {
-        "title": "Corinthians busca acordo com empresário e Napoli para receber ao menos 50% da venda de André",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Sat, 19 Dec 2026 18:26:40 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/19/corinthians-busca-acordo-com-empresario-e-napoli-para-receber-ao-menos-50percent-da-venda-de-andre.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/19/corinthians-busca-acordo-com-empresario-e-napoli-para-receber-ao-menos-50percent-da-venda-de-andre.ghtml",
-        "image": "https://s2-ge.glbimg.com/rAl-Kl5NvluPQ7cdd-BYWaqpgUU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/3/fLBbTeTZ6Bo2aaaWQITA/agif26051420002298.jpg",
-        "related_sources": [],
-        "discovery_url": null,
-        "last_enrichment_attempt": ""
-    },
-    {
-        "title": "'Por isso Flamengo e Palmeiras deitam e rolam': Marcelinho desabafa sobre Corinthians e defende atletas por rescisão",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Sat, 19 Dec 2026 17:35:00 GMT",
-        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17657741/por-isso-flamengo-palmeiras-deitam-rolam-marcelinho-desabafo-fortissimo-crise-financeira-corinthians-defende-atletas-pediram-rescisao",
-        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17657741/por-isso-flamengo-palmeiras-deitam-rolam-marcelinho-desabafo-fortissimo-crise-financeira-corinthians-defende-atletas-pediram-rescisao",
-        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1016%2Fr1731676_1296x729_16%2D9.jpg",
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPNF8wZW5JdVRSV2stS0lVTFFjLVV1Um1sLUhJMzdSc0tERGdHMUloZUZZNi1VeWdBR3dsejV1Ym1UU0g1QnRJRG9LTDdzTzBZRTNoYlVPWUpndjdueW5PdjhFRHFsc0NleEdIZkZFV3VlaHZhWUxJOFVoeGszWDduRWdkLXpJR0xGaURKd2lRTzBsN29sb3hXRDh0aHU5dnVxaUhFWGtKRUc1Um40d3l2c0ZIZWZLYzFoZU5FSmpwX3pmY3lwbWpFNnV6UW13dGY3djJvdkFnM0J6SjJaZG55MklVWm10dS1tX2tHNU1Yd2VHOEdhNjVCbE0yX2ZUTnlFNER2WUdmdTdQOXZCQjJDdG5SRVZWb2dDQUJ1TVVHdmIyTnpr?oc=5",
-        "last_enrichment_attempt": "2026-12-19T20:05:39.086549+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Armando Mendonça detalha acordos financeiros do Corinthians e explica decisões enquanto interino",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sat, 19 Dec 2026 17:31:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546306/armando-mendonca-detalha-acordos-financeiros-do-corinthians-e-explica-decisoes-enquanto-interino",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546306/armando-mendonca-detalha-acordos-financeiros-do-corinthians-e-explica-decisoes-enquanto-interino",
-        "image": null,
-        "related_sources": [],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUHNwNlQ5ZzRRRWFkOFdhQ3Z4VDRLUGN4bzNfUzJNNEJUWjZzcFBhNEsyRmdMY2lMOVQ2SHVmR1NQb1M5a0Zmd1IyemV5VW9PdFBaZUVuLUhwV25nN2lQODBxNXp1TEl5UWFsZGMwQ29FenU4ZW91SVhRTHppYTEwcXpzSlMwYkZLWmstUmFIUC1reHY1RDRVbi1YNVNXblYxRVBJVGtjNGxTZ0dnTGNQUk1rSm55SGNMNmliZ3NVaDZmWm5vMmJoX0xPUEV4TkdVdEVOUkxzSHhXMm5td1M4Rzdna0NtZS1NUXVr?oc=5",
-        "last_enrichment_attempt": "2026-12-20T20:59:06.557120+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
