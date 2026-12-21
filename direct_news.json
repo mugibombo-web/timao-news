@@ -9,12 +9,14 @@
         "image": "https://static.wixstatic.com/media/9d39e6_64153781a94945c1ad952186a1f576ab~mv2.jpg/v1/fit/w_1000,h_808,al_c,q_80/file.png",
         "related_sources": [
             {
-                "source": "GE Corinthians",
+                "source": "GE Esportes",
                 "title": "Caso Nike: MP pede condenação de Armando Mendonça por irregularidades no Corinthians",
                 "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/20/caso-nike-ministerio-publico-pede-condenacao-de-armando-mendonca-por-supostos-crimes-no-corinthians.ghtml",
                 "published": "Sun, 20 Dec 2026 19:23:20 -0000"
             }
-        ]
+        ],
+        "discovery_url": null,
+        "last_enrichment_attempt": ""
     },
     {
         "title": "Corinthians chega a acordo com Yuri Alberto e exalta condições financeiras do acerto; veja detalhes",
@@ -29,7 +31,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Marcelinho Carioca avalia situação do Corinthians e cobra mais responsabilidade dos dirigentes",
@@ -121,7 +124,14 @@
             "modern",
             "no_image_metadata"
         ],
-        "related_sources": []
+        "related_sources": [
+            {
+                "source": "ESPN Brasil",
+                "title": "Corinthians faz acordo com Yuri Alberto, e atacante se despede: 'Jamais deixaria o clube pela porta dos fundos'",
+                "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtbUdhWnN1eHROYzlrY1RBaC0tbkltVEJjeUNMMXdseXZNZUE4OU16S1NqRjFQendFLTJjQTk1ai1jbzhLU2p1NWFpQVIyRVMzQTVCSTlrWTVIN1k?oc=5",
+                "published": "Sun, 20 Dec 2026 22:57:03 GMT"
+            }
+        ]
     },
     {
         "title": "Yuri Alberto se despede do Corinthians depois de acordo: \"Não sairia pela porta dos fundos\"",
@@ -806,7 +816,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546316/matheuzinho-lidera-ranking-de-desarmes-do-corinthians-na-temporada-de-2026",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVFY3YXpqRkU1TW9rbE02WlktcktyWDJYeDBrUDhXU3JLZEw5VjRuYUh1SkZqaENqbE84cWFpZHNQZzNLbkJtZzVNX1RmNEY4SnlqcmNyT0xPcGg4VDJydEhvX3RPMVhZbk9ZNG9xN3NqX0l3aDJHd1puTlh6UTB2ZkFMeExRRzBwR19nZmhHYXk4Y0NzcEhZcmEzUFU4WGhOTTdxLWJ4YXNPQlh0LUxNaEhXWHdHeVRJUUN2SDNJcnppWFBOcDNYLUVHOTQ1QQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T20:59:06.264165+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.313389+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -821,7 +831,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546352/corinthians-termina-como-vice-campeao-em-torneio-de-beach-soccer-na-costa-rica",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSGo1ZV9FYU9YaE1FZzl3aC12Y3pQUGZaTko3eXZIX3RCLVNhTDRLTkhPNndLTnY2UGIyQXl5eTUwX2FfNmpBSlVFVmNpbDJaNU53NzlHRklmc083ZWItZi1PREJuc3ZNTXM5d205T2h4WXo5alR3YUVqLXBZOXUtaml6MS0wYVJXeUpVQXlidlpoVHRPQ0RvZVlnTHBXSjhnNVRuYnVoN3lzVVJVclpSb0M1S3dkWWEzU1ozQjhmQllxVEpfYUNGWEdvdTk1OTQ0d2Vv?oc=5",
-        "last_enrichment_attempt": "2026-12-20T20:59:06.272840+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.305840+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -922,7 +932,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946678/corinthians-juventude",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946678/corinthians-juventude",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.287610+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.462637+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -937,7 +947,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946612/gremio-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946612/gremio-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.288814+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.461675+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -967,7 +977,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946915/corinthians-fortaleza",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946915/corinthians-fortaleza",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.290446+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.462276+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -982,7 +992,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946740/corinthians-novorizontino",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946740/corinthians-novorizontino",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.310121+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.464046+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -997,7 +1007,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946812/vitoria-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946812/vitoria-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.310954+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.539051+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1012,7 +1022,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946972/fluminense-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946972/fluminense-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.310512+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.539668+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1027,7 +1037,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946852/santos-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946852/santos-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.312098+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.539551+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1042,7 +1052,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946652/mirassol-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946652/mirassol-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.360538+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.537741+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1057,7 +1067,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946952/red-bull-bragantino-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946952/red-bull-bragantino-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.360912+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.641354+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1072,7 +1082,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946752/sao-paulo-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946752/sao-paulo-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.361275+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.640082+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1087,7 +1097,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946772/atletico-mg-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946772/atletico-mg-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.360135+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.643495+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1102,7 +1112,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946832/cruzeiro-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946832/cruzeiro-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.397231+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.645327+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1146,7 +1156,7 @@
                 "published": "Sun, 20 Dec 2026 00:51:41 GMT"
             }
         ],
-        "last_enrichment_attempt": "2026-12-20T20:59:06.398262+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.752463+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1160,7 +1170,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946792/vasco-da-gama-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946792/vasco-da-gama-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.397103+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.751594+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1175,7 +1185,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946872/juventude-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946872/juventude-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.397902+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.751407+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1190,7 +1200,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946932/novorizontino-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946932/novorizontino-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.420840+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.753266+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1205,7 +1215,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946632/athletico-paranaense-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946632/athletico-paranaense-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.420540+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.862425+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1220,7 +1230,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946912/coritiba-corinthians",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946912/coritiba-corinthians",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.422545+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.865315+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1235,7 +1245,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946798/corinthians-gremio",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946798/corinthians-gremio",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.424116+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.862057+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1250,7 +1260,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946717/corinthians-coritiba",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946717/corinthians-coritiba",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.445830+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.863057+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1265,7 +1275,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946639/corinthians-cruzeiro",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946639/corinthians-cruzeiro",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.444256+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:11.009520+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1310,7 +1320,7 @@
         "link": "https://www.meutimao.com.br/jogador-do-corinthians/arthur-afro/titulos",
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/arthur-afro/titulos",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.475027+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.929748+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1325,7 +1335,7 @@
         "link": "https://www.meutimao.com.br/noticias-do-corinthians/546320/fiel-nao-apoia-que-meia-emprestado-ao-corinthians-permaneca-na-equipe-para-2027",
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546320/fiel-nao-apoia-que-meia-emprestado-ao-corinthians-permaneca-na-equipe-para-2027",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.473332+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.901296+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1341,7 +1351,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946672/flamengo-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMEN2QkE4a25JTFlBQlZOSEtzclA1dFpUckY4V0Y1X2NmckhRMFNqd3l5eGNDc3RzT25LQnduRlRqY0pQcFpHZDBqZ0RETlRscEZ4TWE2R2lDVEc5c2tyd1pneUhHc3gxRGkyQkhMU0lSRktPdmt3YU5nV0EzV3o0S3UwUXdfZw?oc=5",
-        "last_enrichment_attempt": "2026-12-20T20:59:06.467687+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:11.008599+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1355,7 +1365,7 @@
         "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946941/corinthians-sao-paulo",
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946941/corinthians-sao-paulo",
         "image": null,
-        "last_enrichment_attempt": "2026-12-20T20:59:06.466486+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:11.012819+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1387,7 +1397,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/victor-michell/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Uc1V6OWZ3QTlHMS1tcm1KQ2FrZ3hBWVo4NVJXdnJmRjJXQ1dVcUc3b1pNaDJUWGJaTTdnejJxTzdCb2lCZnFuX2Q5Qlk5b3pNYWlfS2FsOWtvREFLUl82ekhwRER6cEtVLTVfUTlrTTNBTkNuYkFIaDlHOWVkQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T20:59:06.510295+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:10.972824+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1402,7 +1412,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946983/corinthians-vasco-da-gama",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdWlobVFMandSTjlHYk11eHNFQ1J3Wl8xNWJzTWhRcjVncFo1bmVORUJyc3dseVhxOGRfUjk1MFlCY19fY1gwYmtPc3RqM2YxdjNYLVdXc2tCbmFSaEtQZFVxa01IbzJLZWxveXI2Q21ENVU4TGEtT0dzdTVHUVRNaHhsVkxHNEQ5V3QwQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T20:59:06.499513+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:11.073626+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1417,7 +1427,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546339/fixo-se-despede-do-corinthians-apos-superar-grave-lesao-e-ganhar-espaco-na-temporada",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVkV5V2k2Y0pwZG40SFJMSXo5VFBrQ0FtS09zSXlDX3prUlRuSGF4Nm1BWml2YlUtNWpWcDhoc0JmcVdwVThfMVRaRXJHZjBaN01URTJKWDNnZHFyMzBOLWlJc1BsaW4wV2phY1J2OVZxUXk4N0RkUHF1dGo4SjRfemU1LVRPYUFJR1lBZ2lJRE1ndWRBamlMa0FEbnA1cTlCa0JveThtQnpjN1dsOU9weGcwRjZkX0d2RFlFVEZ5dGlKaEdwRDdDbnNIb3VJQXBncnI3QVQ4MFIzNDQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T20:59:06.515831+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:11.056590+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1432,7 +1442,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546266/corinthians-dobra-a-media-de-gols-com-seedorf-e-se-torna-o-clube-que-mais-marcou-no-periodo",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN2JIeG5aX2xFTHpHbHpKTlZxZldWX0FZUXZua0RtM2xoaWpIMFFnemRRYmlzb0xvUGZxcW1NTXJjQjdqVVVwSG1ZSmxMRGpHUFV4N1JzWUVsYzI1NEczUnhDcWVjWjlFN1lyc29fdnhyT2ZyTmV3MmpPY2dBNEVyZ0NUbC0zdmNtZ0JGS3c4TmdXb2xTRHZSNWVhVk1KY2I3N1loaktjZ1hLLUVnSlpPNTBLcUJIOW9pVlhzekh6amJsc3ZpR29QOTlaM2M4X1ZXUEtoWGFkWE9fOU5RZ2FhRnRHM1Y?oc=5",
-        "last_enrichment_attempt": "2026-12-20T20:59:06.512342+00:00",
+        "last_enrichment_attempt": "2026-12-21T03:58:11.054785+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
