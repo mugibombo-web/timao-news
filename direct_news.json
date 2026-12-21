@@ -1,5 +1,50 @@
 [
     {
+        "title": "Livre do Timão, Yuri Alberto vai para o Flamengo ou para a Europa?",
+        "source": "R7 Esportes",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 14:22:51 GMT",
+        "link": "https://esportes.r7.com/prisma/blog-do-nicola/livre-do-timao-yuri-alberto-vai-para-o-flamengo-ou-para-a-europa-21122026/",
+        "publisher_url": "https://esportes.r7.com/prisma/blog-do-nicola/livre-do-timao-yuri-alberto-vai-para-o-flamengo-ou-para-a-europa-21122026/",
+        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/JA7VPTO2IVCTBM4A2DK4DCO3MI.jpeg?smart=true&auth=e1f7cd5943700df6294c09c4525d9d4c8e0b1570f5cfb4f3117562df67448e93&width=1200&height=630",
+        "discovery_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGIyVzA2bmcxUk5NZWhTTGhpSm15YmpOSTVEV3A4bWNhOXg1c0RlaXpvYXVvRWFfQ2dUb0xMR2tOam1JYmRvaWhHZm92VUpWMWx5ckkyX0phU0dZS1N5MzFuRks5LUpjeDJsNFhtYVFYV2cwS0RGbzMtT2Uzc3ptekhrcFM2X0toc1lFeEpMSWZmQTh5U0hPTnc5dC1VNkpTdkRrWVloSEVHc3UydFpLT0ItZTk3OUVFZXN3eA?oc=5",
+        "last_enrichment_attempt": "2026-12-21T15:01:09.379932+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "OPINIÃO: Corinthians e Manchester United têm muito em comum (e não é nada bom)",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 14:21:50 GMT",
+        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17665133/opiniao-corinthians-manchester-united-tem-muito-comum-nao-nada-bom",
+        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17665133/opiniao-corinthians-manchester-united-tem-muito-comum-nao-nada-bom",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSHBpbjZ3MU5YLU1QRXQ4N0ZCV0U3YTJTZHlGTmlHQVZLRlRfUmo3TTc0ZDhQXzhiU2JZSDR3WWFtTGpSdVhVTWJGVm9NMEpDMVNSdURNMlBrU3F6WEhuREl1cEw4NGxTV0tCU2xVa2xtS3BMdFFLNDlzcTJmc283aXFPN1p2bmNId2JxMVd1WG5QQjR1LXN2MUNlbVl6dFFWbmtEb3F2ZXZvOU9iN3hIN0d1bW1SVWpPS09JTGNwd1BZeDJmbDhWXzNyTQ?oc=5",
+        "last_enrichment_attempt": "2026-12-21T15:01:09.150457+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
+    },
+    {
+        "title": "Vai carregar nas costas? Colunistas debatem Memphis sem Yuri no Corinthians",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 14:05:38 GMT",
+        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/21/memphis-vai-ter-que-carregar-o-time-nas-costas-diz-mauro-cezar.ghtm",
+        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/21/memphis-vai-ter-que-carregar-o-time-nas-costas-diz-mauro-cezar.ghtm",
+        "image": "https://conteudo.imguol.com.br/c/esporte/ee/2026/11/25/memphis-depay-jogador-do-corinthians-durante-partida-contra-o-atletico-mg-1795654954369_v2_615x300.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONXFZcGZrVUdFeVBaS1pHaG9neGtEMllydkZPdDZkT3FJR2tnRk9XU1J0NE9iTDFObmxRQTIxR3VrNGNEcHRyUFpzdkhGSGVOX0g1WEZKUk81WU05U3l4Wl85ZGtsNi0yRzduc2dPVU1wUVMzM19YWkxMWV81cTYyYVdNdmxpLW1CZFJIQkFxVGw2VXdQWVZRcm9XVzBFcEdMcEMtaTR1Vk9jRm1zZ25jQnJKTGkyaTl2anBsUGlCQVJRaS03amJXZmJqdS1tRTA?oc=5",
+        "last_enrichment_attempt": "2026-12-21T15:01:11.365831+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Acordo com Yuri Alberto foi bom para o Corinthians? Colunistas debatem",
         "source": "UOL",
         "language": "Portuguese",
@@ -12,7 +57,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Yuri Alberto se despede do Corinthians e manda recado à torcida",
@@ -27,7 +73,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Xodó da Fiel a 'traidor': relembre a passagem de Yuri Alberto pelo Corinthians",
@@ -42,7 +89,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Exclusivo: Corinthians negocia naming rights da arena com montadora e banco",
@@ -57,7 +105,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians transformar acordo com Yuri Alberto em algo positivo é uma obra de arte, diz Mauro Cezar",
@@ -72,7 +121,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Arnaldo Ribeiro: 'O Corinthians hoje é um clube refém e indefeso'",
@@ -87,7 +137,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "De supercampeão a quase rebaixado: como foi o 2026 do Corinthians",
@@ -102,7 +153,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Mauro: Corinthians transformar acordo com Yuri em positivo é obra de arte",
@@ -149,7 +201,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Títulos de Juan Carlos pelo Corinthians",
@@ -268,9 +321,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/rafa-japa/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTUmFrQVRjeTZYTEZLMmVLWFZTa2pIVUY1ZHF3T0JSN3lUQnkwVGctZlYzSEVaMTVzbmx3b3F1Vm9CR2RpZnBvR0IxZUtZNFdKcEg5LVd2SjhXRjk1c1RkSHRGcUhTQkJaQk8tQm5IcFZRTjd5T3Jn?oc=5",
-        "last_enrichment_attempt": "2026-12-21T08:42:21.037269+00:00",
+        "last_enrichment_attempt": "2026-12-21T15:01:08.944937+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -319,7 +371,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546377/corinthians-chega-a-acordo-com-yuri-alberto-e-exalta-condicoes-financeiras-do-acerto-veja-detalhes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNREdVdnNUalBELXNxdy00T0FNY1NDTXZueW5obWJEdUxSSHhXUkViUUFfRDcxOWRpU0ZITkEtTEt6YTlDbGI1SUhfQkNUNnJuV1hwSXBrLXdsd3hVYVZ6NTRsTFRoY0tDd1Vrc1RIb0Z0NXhNVk9ob3hlcUZDLUFGcEYzY3Y2am1hWjBvMUFBdDB2a2VNbmt1QUpKcHNjejc0TWFzYVViUFVobmE5ZGt3RGdmZGdJQ1g0bUVveGdrdkd6eUdFZEQ0ZmlHa2lqb0owU3VWanhubV9hYTVTbE5LTWc2RFAtMk5sNXZKcm1n?oc=5",
-        "last_enrichment_attempt": "2026-12-21T08:42:20.818943+00:00",
+        "last_enrichment_attempt": "2026-12-21T15:01:09.013711+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -334,7 +386,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546365/marcelinho-carioca-avalia-situacao-do-corinthians-e-cobra-mais-responsabilidade-dos-dirigentes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUkJmN2hKQXFuS2JGeTJwRnhHdWhXdkoxaUJ5ajVzdXV2cnpmR2J1Mlp5S3FFNnNUSnlPZ1hVcUNlMU0xMDRJbkwwMERnV1p0Q3gyLUl0amtBczVzYjlkRkhRdE1KYTNjUWx4cGN1QnNEVWxDWngxZ2RjdHFEeUxQdUxHeThsQkZDT3pGUGh5QlZpdFp1cHl4c2wzZFI1bGthQS1YeXJDMlAyUHNtY1otOG9FaDhOeUNDSHdEWWw1MU94b1ItU3lFcWtFZXR3Rl96akx4UUZ1dFBPRnZhaDBma2hwQXdlelBx?oc=5",
-        "last_enrichment_attempt": "2026-12-21T08:42:20.822344+00:00",
+        "last_enrichment_attempt": "2026-12-21T15:01:09.035106+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -365,7 +417,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546362/corinthians-volta-a-estrear-no-brasileirao-contra-uma-equipe-carioca-veja-o-retrospecto-recente",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcXgxalFMV09LQXVXb0NiaU0tZ0NuWDcyYWpGai1DSzhtcXFmM25mWnVBdmNreU5oWVlIY2VDTGJjeVl4ZVR2UFRIeHhXZWhzVDRDdFQ5M282bWhuemRDNlhZQnRZVkI4a0k5U2Y3Y1V6WkZCY3h4SWdpS0pFdk96dEY1TDdqTDIyMW0wN25tcDRLZzlCSUZFZFlTZlFzY2pxZEtSTW5xR3E4bnZBLTJYMS1ydEJJLWk0RkJZNkY2cWY1TVVfTXI4MGl5a2hNZDZMaUI3cWJLXzUzRkRsMEZmcnItWWlqckRJQWc?oc=5",
-        "last_enrichment_attempt": "2026-12-21T08:42:20.850640+00:00",
+        "last_enrichment_attempt": "2026-12-21T15:01:09.155599+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -885,7 +937,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlNSRVpMeEZPSDhPZTV5OU81RzNpRWhHejRVdXc1cWRTZ0ZERUstY0VrM1Jwb1Z6bWs1Sm52d1ZocUQwdkNvR0IyaVc0UC05RnI4amJlQXJzNXFKWnVQZmdnZzhlVU9CSHN4VWFESEFaZklUR3l1WmtWRVVVOVF6Uko2cVNpWGdWYXVYdG1HQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-21T08:42:20.858850+00:00",
+        "last_enrichment_attempt": "2026-12-21T15:01:09.230315+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -913,7 +965,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEJXVnZyVVdEYk8xR1p5VVN6dG1vN3BpN1NYNXFYRDZWbWhvcHlwaW0yb0EzOXRvSDc2c0xETkFGUk9xb3o0V3o5MTM2X09RQmhOR3VLam5RYlZhS2xZblJ2eEJ6T1NjV21yOE1fS25NS1NWcVVvSFNYTkFsams1aDVheVdoZlJJYUI0RW9rd1hqTGxX?oc=5",
-        "last_enrichment_attempt": "2026-12-21T08:42:20.877663+00:00",
+        "last_enrichment_attempt": "2026-12-21T15:01:09.217984+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -927,7 +979,7 @@
         "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9258/brasileirao-2027/corinthians-x-vasco_da_gama",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb2tsbEpSd3lxbTEzMUYySm4zSTdUeFozWXBqWUctdDVROVZXMGFkZVZLTVFqN2lpTUNoTDhqdnllSlE2bk5fUXZTU1k3eFROSWp1VVNsWlBhY2RLLUdlWHZNc0VOWUEzYzVyWW9vMGFtOWVsTmFmc2ZFRmQzbnY3ZUhGSmxRR0FrRHFmYnJhRTE5aUVVUVE?oc=5",
-        "last_enrichment_attempt": "2026-12-21T08:42:20.888431+00:00",
+        "last_enrichment_attempt": "2026-12-21T15:01:09.269984+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -957,7 +1009,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbHBUYlhlSlhnejdQUlRiRFZkWUtkdGxxMFFxZjVaa3dMZHdRc0dfaGlfNXBxQWNHU1Vab2V1SE9IMWJadlZQZG5LUGw3eTVkT0VSOThMUDhzTGxQcTg2ZG9YajgzQ05oLUdTSGNqSEZEY1VORUJkY2dEX0JoYVhhZDNqdTZfZTgwSDlXWFMzTHZQTnNXdmtXYWgtUlNKZw?oc=5",
-        "last_enrichment_attempt": "2026-12-21T08:42:20.905677+00:00",
+        "last_enrichment_attempt": "2026-12-21T15:01:09.264323+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -993,7 +1045,7 @@
         "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9263/brasileirao-2027/novorizontino-x-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUpEdGFOT0VxQVdFME9aYXEwWVdBQTNZY0I2WEN6M0VrbUNKZmNxNWllbjRjR3pud0puTGNndzNlR0x5ZFFKYnFqZmhZU2FuRm8wVFNnbkFna2Q4UU1Ua2xjY0hRNmJ1N0UteWNqaWxJTC1rbEVCOUQzbDRPMEE2NFQ1VkZKcUFkS2FDNzJLdzJDdEdnZnc?oc=5",
-        "last_enrichment_attempt": "2026-12-21T08:42:20.920085+00:00",
+        "last_enrichment_attempt": "2026-12-21T15:01:09.311944+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1042,7 +1094,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546303/presidente-do-corinthians-explica-notificacao-a-ex-dirigentes-e-rebate-andres-sanchez",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOUQ4MTFxZEZ4UkNKSmFvbENyUlBROWRnN2NrYUhJSUVxNlZVR1g0c3NBanhPWEN2aExndmxwU3o0Nzd6RzAyVnZBTU92WmNnczNBUjVTc3MtejFMSld2MWwxU2V0MUNkMXpSY1dLYnRnQ01sQU1LZFl0MkszcXN2ZExOQWMzZFA2NklpRUttMkRReDk5dmE5a0RFRGVWaVFDQzBMZWVLeFYzbVlzUHhBNHNyMVpLd0d4YnBVdmpIWkZIdXdoQ3l1bWxCVnIwbVppWHVILWo5RUUtVmlz?oc=5",
-        "last_enrichment_attempt": "2026-12-21T08:42:20.950210+00:00",
+        "last_enrichment_attempt": "2026-12-21T15:01:09.380566+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1165,7 +1217,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546351/presidente-eleito-do-corinthians-discute-proposta-milionaria-para-ampliar-naming-rights-da-arena",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZW9hWVNfazE1d1F0b1dTaXk3bTBUTlF4SWY5V0J5UVJEU1lnZEw5N0Y0Y2IwRjRuaWZwMTdBZDlSN05VVU1yOTItNC1lWlBmLWdtRWpzcDVvUmZ5aXpfLWFZUVpYQ0ZBRkhoeEhFNUlYLVV5X09DU2RFZTRqNVZSdGlKTEhyMzF0bTNCOWtsX0NIXzdaOUl3Mmh5Nng3d1VxQnIxY0Q2WURWQWRZV1A1VXhlS2l5cUc5b21MTnRQbWxlVkpwNk1lT2daOURIaGtpNEhoRlpOZmNQLW1xam5xa0dFTDFudVhZdzg0?oc=5",
-        "last_enrichment_attempt": "2026-12-21T08:42:20.956520+00:00",
+        "last_enrichment_attempt": "2026-12-21T15:01:09.353403+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1266,7 +1318,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946661/corinthians-santos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaG9PekF5OVNQUkFMeUdvNDhWcVNPV0o4M1BlOUV6Nm5kVmVEc2VsbGZ0eGo4T1Bwc09EYUJBVW1CQ3dHaEJncl9VM3hYT3VWalRTb1pIVDBKT2RfX1dyV290dm1BempJTHNEamE0cGgya0F6Vks5eFA3SHlBWEk5ck9wWQ?oc=5",
-        "last_enrichment_attempt": "2026-12-21T08:42:21.206987+00:00",
+        "last_enrichment_attempt": "2026-12-21T15:01:09.425432+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1643,52 +1695,6 @@
             "image_HTTPError"
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR0Fvb0NqVElmeVA3TUJPemFmUXkzRzdPLWxITV9NWVVQbS10SVR6WEhJRnVBMmhWRDFwMUF1Y09QbFZ3UTJGMWwzT3h1UXJvMGJLVGdpQXRjY01wQVU5dktkUmdoRTIyTWtqQkpyM0tXcTZvNXExTm5vLWN3QzZnRi16dUNST21IY3FqZFV5TWxhanVPREtpcXBCYlNMdXB3OW4xdlNlYk1Td05NU3hoWkZyc29uWVBKZVBwUEk3ZEd3a3YyWXRSSFBBMHI0X2h1SlRzRQ?oc=5",
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians x Flamengo (16 de out, 2027) Ao vivo",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Sun, 20 Dec 2026 01:09:43 GMT",
-        "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946672/flamengo-corinthians",
-        "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946672/flamengo-corinthians",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMEN2QkE4a25JTFlBQlZOSEtzclA1dFpUckY4V0Y1X2NmckhRMFNqd3l5eGNDc3RzT25LQnduRlRqY0pQcFpHZDBqZ0RETlRscEZ4TWE2R2lDVEc5c2tyd1pneUhHc3gxRGkyQkhMU0lSRktPdmt3YU5nV0EzV3o0S3UwUXdfZw?oc=5",
-        "last_enrichment_attempt": "2026-12-21T10:02:35.573539+00:00",
-        "enrichment_status": [
-            "no_image_metadata"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "São Paulo x Corinthians (10 de mar, 2027) Ao vivo",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Sun, 20 Dec 2026 01:01:28 GMT",
-        "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946941/corinthians-sao-paulo",
-        "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946941/corinthians-sao-paulo",
-        "image": null,
-        "last_enrichment_attempt": "2026-12-21T10:02:35.610890+00:00",
-        "enrichment_status": [
-            "no_image_metadata"
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcVd4SWtqVzJjVlAydG1mbEkzLXRndmdHd3ItMjh0dnFVU3gyZ21mc21VcUpEUXBtcDYzNUlObmlPZDY2RGFmX2FibEhGTko2NlRhMFU0QjBuUGZUei1MaUQ3ekdmV1p2U0VrTWp0SWxNSXFXZ3JyU1VWMXNNOUxQNXdObkdBeU0?oc=5",
-        "related_sources": []
-    },
-    {
-        "title": "MP pede condenação de presidente do Corinthians no Caso Nike, diz site",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Sun, 20 Dec 2026 00:56:31 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/19/mp-pede-condenacao-de-presidente-do-corinthians-no-caso-nike.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/19/mp-pede-condenacao-de-presidente-do-corinthians-no-caso-nike.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/bf/2026/11/09/armando-mendonca-e-vice-presidente-do-corinthians-desde-2024-1794278485307_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG14Qmk5VmtQb0dyb215akwwcTlESWE2XzlYQWRZeF9ZVUVSNjktNHJ4NTF6eEtqa3hIUGdoX2x5NXl5aFpHcERXWXVtTEgyOEM4QzFzYVVlYTNnMC1iWmdCS3hSaURNZmphdzdkVFRGQVJXclJ0aXZMcUNtQ2hQYVJ2UkRNUHBhQ3lySGw3X0lGV3JYdnUwbUlWVzE0LS1CWTNkWHhITmZYZ3BPS1ZhMTBwUVpQQ0c2bzkzdENzRE0xWmcxOThHU0NDdTQ?oc=5",
-        "last_enrichment_attempt": "2026-12-20T01:50:51.062613+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
         "related_sources": []
     }
 ]
