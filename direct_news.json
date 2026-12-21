@@ -1,5 +1,20 @@
 [
     {
+        "title": "Do título à luta contra o Z-4: a montanha-russa do Corinthians em 2026",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 10:00:00 GMT",
+        "link": "https://www.lance.com.br/corinthians/do-titulo-a-luta-contra-o-z-4-a-montanha-russa-do-corinthians-em-2026.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/do-titulo-a-luta-contra-o-z-4-a-montanha-russa-do-corinthians-em-2026.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Memphis-Depay-scaled-aspect-ratio-512-320.jpeg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUm1jRzBPeENVZkNwbkhzc1QzeTZuM3NtcUhqbUxXd1ktRXdNOGZ1TFl2RUltVkFvOEYxbEpoRVZCVm5LeXBBMzZTejkzT0t5TVVjX19fQXVlTlYtd0w3SC1DOF9vVWZydlVZRDlXTDdoT0JZM0hSSDl5dUZVV184Rk14b19Da2xlVTQtQVRDaTZIYVRkbGFham11a2N5cVc3WnhqN3ZydEF2SElNTFRjbw?oc=5",
+        "last_enrichment_attempt": "2026-12-21T10:57:32.065914+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Corinthians e Yuri têm acordo para venda, mas prazo curto afasta ofertas",
         "source": "UOL",
         "language": "Portuguese",
@@ -12,7 +27,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Yuri Alberto prioriza Europa, mas não descarta seguir no Brasil depois de acordo com Corinthians",
@@ -1724,20 +1740,5 @@
         "enrichment_status": [
             "image_HTTPError"
         ]
-    },
-    {
-        "title": "Corinthians x Fortaleza - Brasileirão 2027",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sat, 19 Dec 2026 22:36:42 GMT",
-        "link": "https://www.meutimao.com.br/jogo/9264/brasileirao-2027/corinthians-x-fortaleza",
-        "publisher_url": "https://www.meutimao.com.br/jogo/9264/brasileirao-2027/corinthians-x-fortaleza",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcFN6cUlvMml3TGNSVlA3bzE5UzFod1VlYldkbDhQMm15cHdwLWttZklGczZXaFNKcjA4YUlKM0ZQaUNMRGs1UzhaNXJac2xwaW5id21ZNTF0VGZNbEwyWjZGS24tV2ZjRGFTeDk0Q2ZFaFdkYXdwc0RBdUc0aG5ZRlVoUWE?oc=5",
-        "last_enrichment_attempt": "2026-12-21T08:42:21.122224+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
     }
 ]
