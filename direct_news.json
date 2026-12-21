@@ -12,7 +12,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians e Yuri têm acordo para venda, mas prazo curto afasta ofertas",
@@ -421,7 +422,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546382/yuri-alberto-se-despede-do-corinthians-apos-acordo-realizado-com-o-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVS1ROHZYNGVnZUtLVTJFZUNRalg0Ul8wTTVQZTI3aGNfRHU5Z1R6SGx4Z3N0T1FaLTBHQ2tMeWtLM0lGYUQ1ejJCdmFKcHA0dmZwRGpQMWs0QlBaWW9kbjZOQjVGVFZGWjdCV21lYkladjVlN3ViTjlkcjNnSU94cENIb2pUQ2wyMGlKaHZuTFRIRGtJLU9iaWRzdjAzUnhTNlhkTVFHVWNBWXA0d2k0N3Rod1hqU1VLNks4MGhPVXprVlRxQk1PZ25taw?oc=5",
-        "last_enrichment_attempt": "2026-12-21T05:02:20.257141+00:00",
+        "last_enrichment_attempt": "2026-12-21T11:51:52.040572+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -515,7 +516,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546377/corinthians-chega-a-acordo-com-yuri-alberto-e-evita-rombo-milionario-saiba-os-detalhes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ2VabXR3WU1pUF8wQ0RHN2hQeWhaSW5PcVo4NXBjWWdhZ2tuUFJ5dDZieDFQX3M1RHgtbklITmNTX1hiWE8wNTF1VWhsenRlZWtFZEc2cElkT3pHWU9EekYzYVNtNG00VHEtbW5qT3ZENHQ1T2xIdUtQbWtVX1hwRGRyV0VNU3YzSFZLNFY1YzQxWHpNbTk0a09mbTBqQU5NaFRqYWxXYmkzYVJ0VHRxRWxkYTlVRTQ4ZGgzdXY2SzFyMFlnOFp6eEdsbjFOR2U2b0NIVEVzUDk2SnRxaVE?oc=5",
-        "last_enrichment_attempt": "2026-12-21T05:02:20.310007+00:00",
+        "last_enrichment_attempt": "2026-12-21T11:51:52.024855+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -628,7 +629,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzdnYUxHZ2F0MFkwZmNjYklLS1d2S3NMNU0xUUExSEU5SXR1amVWSHhhVW9USkloSlZkaTY1YzRrNE9pYW9PMGwtOGxhUWI5QjFRQm9WVUNFclRMRUdEalBFTHgyajN2ZWFVclNrMzBpajdzNldQMDZrR2FlV0tKSGlFQmY3UFlCaU1WWQ?oc=5",
-        "last_enrichment_attempt": "2026-12-21T05:02:20.347358+00:00",
+        "last_enrichment_attempt": "2026-12-21T11:51:52.028201+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -858,9 +859,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/gui-matheus/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PLVM5bUhfNzFqS21ETTgxV0VUeXJyVV9hNzg1eGpSZ0Z5SDF2SEpjQ1lsNV8tcUpJX2pldWRPUkZObVBxSmY4dWJOd2RMc1NVWlFBWlZEc0RXanpPTHN6eGJsZGduWFNCWlRnUUhGeDFZX1hJUmJFUXRn?oc=5",
-        "last_enrichment_attempt": "2026-12-21T05:02:20.809774+00:00",
+        "last_enrichment_attempt": "2026-12-21T11:51:52.035201+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
