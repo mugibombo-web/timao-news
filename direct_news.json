@@ -1,5 +1,17 @@
 [
     {
+        "title": "Yuri Alberto prioriza Europa, mas não descarta seguir no Brasil depois de acordo com Corinthians",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 07:00:00 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/yuri-alberto-prioriza-europa-mas-nao-descarta-seguir-no-brasil-depois-de-acordo-com-corinthians.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/yuri-alberto-prioriza-europa-mas-nao-descarta-seguir-no-brasil-depois-de-acordo-com-corinthians.ghtml",
+        "image": "https://s2-ge.glbimg.com/BBAUwKGxn_Mx1rcCBB2HfMxdBkY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/1/SAeAmeQIq8Ppkq2Plh5g/a0fd7f1b-3b18-4488-9ff0-dbdff4d1816d.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
         "title": "Corinthians pode ser rebaixado? Presidente atualiza situação de transfer bans",
         "source": "R7",
         "language": "Portuguese",
@@ -12,7 +24,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Exclusivo: Armando Mendonça, presidente do Corinthians, destrincha finanças do clube e projeta 2027",
@@ -27,7 +40,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "grupo city define proposta por breno bidon, do corinthians - R7 Esportes",
@@ -42,7 +56,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "MP pede condenação de Armando Mendonça no caso Nike e indenização ao Corinthians",
@@ -781,7 +796,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Presidente do Corinthians explica notificação a ex-dirigentes e rebate Andrés Sanchez",
@@ -1714,22 +1730,6 @@
         "image": "https://conteudo.imguol.com.br/c/esporte/2e/2026/10/24/bidu-do-corinthians-e-andres-gomez-do-vasco-brigam-pela-bola-durante-jogo-do-brasileirao-1792884363307_v2_615x300.jpg",
         "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQR1RLRklqdUYzNkFEMkZta255TTI0Vlc4bFVSRW1nR0lsakxWc3NRNXUyUDhmMEdfaGM4VUlJTGZ4Y1ByMGxYT1dELXVidXFackNHempsV05XUkd3dG1oa2hxd09vamlyejM4c2xfaGQ1SHh4OWR6N2x0aDI5UHI5YmUzd2s5NkVxV3pCQ2trSndJUzhLRjVlakx4NjFSUHYxa1gyODEybzd2cjFZYzBLbmFjdDBNdl9WMllmNVppODFrU0E3R3VHQU1MR0ZJT0tMVHE5LUlWaUdCeldUWXU1VQ?oc=5",
         "last_enrichment_attempt": "2026-12-19T23:04:43.479944+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Marcelinho Carioca cobra autoridades e critica gestão do Corinthians",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Sat, 19 Dec 2026 22:00:56 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/19/marcelinho-cobra-autoridades-e-critica-gestao-do-corinthians-em-jogo-beneficente.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/19/marcelinho-cobra-autoridades-e-critica-gestao-do-corinthians-em-jogo-beneficente.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/bd/2025/03/13/marcelinho-carioca-detona-memphis-depay-do-corinthians-por-ganhar-r-4-milhoes-por-mes-e-dar-dois-chutes-no-jogo-contra-o-barcelona-de-guayaquil-equ-1741875351390_v2_615x300.png",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZzlZTDRQbndUWGZsb09UbllNRjQzaGp6Y0ZPaXZLUkgtVENYV3ZlUTdIVU80S2xpY2dUYzdYcEFSNDhiV2F3MmhMVlViYm5yLWNOT1NjRGJOQ1MzNURFVXZ4Vm5acFJwZEd1dnQ0UTl5c1luZ0V4VjNrRFFsbWQ0S2E1NjZ1VzRpM3NteW1TVVd6cU8ydzEyRUNfYlJSQXB1N2NfSU1fQmZhc0JjVF9zbUpHbDdsVUZsUEl0cjNENGRrbWloZHRJbnJRdkx6azZPWnZCRU1PMTdrRlpqbWxuN0k4VWpCb00?oc=5",
-        "last_enrichment_attempt": "2026-12-19T22:09:47.180130+00:00",
         "enrichment_status": [
             "modern",
             "photo_found"
