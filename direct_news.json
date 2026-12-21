@@ -1,5 +1,32 @@
 [
     {
+        "title": "Corinthians chega a 5 meses de imagem atrasada, mas espera quitar em 2026",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 20:23:16 GMT",
+        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/21/corinthians-chega-a-5-meses-de-imagem-atrasada-mas-espera-quitar-em-2026.ghtm",
+        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/21/corinthians-chega-a-5-meses-de-imagem-atrasada-mas-espera-quitar-em-2026.ghtm",
+        "image": "https://conteudo.imguol.com.br/c/esporte/38/2026/12/21/elenco-do-corinthians-nao-recebe-direitos-de-imagem-desde-junho-1797884559239_v2_615x300.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdURMUHEyWXZLTU1CNTBpclQyVlR4djFWTzBZR09ialdjY0Y3blozb0psSGU1dTR2bkdTM082VGtNWkdvbFpDU1BkX0ppZXB3UG42Sk16amxMNWVPdHUxMUZ0OWFMQXBVRGFRUjNNQUlyeUZMUGNMVG1fNlcxWWwwMXZEcFcyUUdydHJpTXBJeWE2TnFfckhJYWlGcEc5UEVNRDh0aGlIMGdZRFE4RHRFZm1WLWcwb3AwV0ROdGVraDMxTU05VGVzaXFhZS0ydTd4d3J4VS1tZjdpaHV3?oc=5",
+        "last_enrichment_attempt": "2026-12-21T20:46:26.970853+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "Gui Negão, do Corinthians, acerta termos com o Novorizontino, mas ainda espera oferta da Turquia",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 20:17:49 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/gui-negao-do-corinthians-acerta-termos-com-o-novorizontino-mas-ainda-espera-oferta-da-turquia.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/gui-negao-do-corinthians-acerta-termos-com-o-novorizontino-mas-ainda-espera-oferta-da-turquia.ghtml",
+        "image": "https://s2-ge.glbimg.com/LIJ5nyJztH6vJtThFclN_YyBEoY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/T/q7jMTESeSoYLbAjmgANQ/90.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
         "title": "Advogado de Yuri Alberto revela bastidores de acordo com Corinthians e destaca postura do atacante",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -12,7 +39,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Amor, críticas e redenção: a passagem de Yuri Alberto pelo Corinthians",
@@ -27,7 +55,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "'Corinthians não tem certeza se Zenit aceitará acordo com Yuri', diz Samir Carvalho",
@@ -103,7 +132,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians não paga direitos de imagem e chega a cinco meses de atraso com jogadores",
@@ -270,7 +300,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Ex-companheiro prevê retorno de Carlos Tévez ao Corinthians como treinador",
@@ -425,9 +456,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546386/xodo-da-fiel-a-traidor-relembre-a-passagem-de-yuri-alberto-pelo-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV0pLVHUzc3hJbnRQTThGWFVGOE9UV2JtN3NrZ0FNYlp0aGtnTjl4OXNNZzlxcEYzWUE1amE0NWJhWGFialpsN0JRa0lkQ3hpYmRRQ2V3cV9EX1o1Wmc3YnY3MVg4Z2dOQnVZekZoUjFRNjBGTVNoNE5zNVBWcU5yQkZvazM4YzlxelpHazV2bzdrbjg1SGZQU0hXYW5CVFhtMERKV19TemRmVjd2SW96bkh5dnQtdy1jWW9kamtIVm92MXJkbHM5Y201Z3RVZ2M?oc=5",
-        "last_enrichment_attempt": "2026-12-21T14:07:20.661445+00:00",
+        "last_enrichment_attempt": "2026-12-21T20:46:23.367964+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -489,9 +519,8 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131200/de-supercampeao-a-quase-rebaixado-como-foi-o-2026-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMk4tV3VTcTRRZW9KYVQzVVlWWVhKU3VjRHFQeW44ZUJvczl3ZDFDYUFFMUhIcFl0QzFNbnFvdEFoa2J0Y19XWXVzaGRIb3ZJOE92dExPbl80Z28yNzN3MWNITzRGVTFQSmd5WGwwOUlMb010Ykl2bFRjZHhhWXJfbHk5NUNUSTJqZTlKZ3Z2N1l6dktMaWpwbWNLTE8welN2czJTWDJlMTVlSkk0TGRzTmQ0WnJOSExBXzBQUFJB?oc=5",
-        "last_enrichment_attempt": "2026-12-21T14:07:21.110762+00:00",
+        "last_enrichment_attempt": "2026-12-21T20:46:23.369299+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -536,9 +565,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546392/onefan-responde-corinthians-e-pode-cobrar-quase-r-30-milhoes-por-rescisao-contratual",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYVZnbVpEeTJWUDlNOUF0aVNFVlJOZ2J3Uy11TFJmM0FlMmwtdjJ3V2R4ZFFXOUU4TmREVUVMeGtFSk0xVjQtemk4WldZcGNOTmRGSkR6Z3lRcHptMG5qaGZMSHZEb3VRbk5XN25uNG10eENqSE0yNXpneTZ2UlJaeVF6c0ZMLWFCQ2lPUVNmaWo4OVpRaEQteUI0N0NYd3FxVkhvNGpTZmdITllod0R5TGo1OUp3cW1KdE9LenBPUGhSQ1dSenc4SU9TWXZtVHMwaHVJMXZmTUltX1U?oc=5",
-        "last_enrichment_attempt": "2026-12-21T14:07:21.402830+00:00",
+        "last_enrichment_attempt": "2026-12-21T20:46:23.392739+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -1676,36 +1704,6 @@
         "enrichment_status": [
             "no_image_metadata"
         ],
-        "related_sources": []
-    },
-    {
-        "title": "Fortaleza x Corinthians (20 de mar, 2027) Ao vivo",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Sun, 20 Dec 2026 01:50:23 GMT",
-        "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946915/corinthians-fortaleza",
-        "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946915/corinthians-fortaleza",
-        "image": null,
-        "last_enrichment_attempt": "2026-12-21T16:53:18.919230+00:00",
-        "enrichment_status": [
-            "no_image_metadata"
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWDlGRHE3dTFiMHpGRXFuMk1YZ1JjYVVYTzdueFg5eUZSY2hLZmVxYk80U1JhWXVWZm1vRl9UYkc1bTQwbWtvOHN0OEFoSDFMRVlaenJDTEdSZnNKTkdMN1BmNVh3dUpXNzl6eU9LaFQ0el9PUzZBY21sRVpBN2lDcHVGOGc0VWM?oc=5",
-        "related_sources": []
-    },
-    {
-        "title": "Novorizontino x Corinthians (25 de ago, 2027) Ao vivo",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Sun, 20 Dec 2026 01:50:23 GMT",
-        "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946740/corinthians-novorizontino",
-        "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946740/corinthians-novorizontino",
-        "image": null,
-        "last_enrichment_attempt": "2026-12-21T16:53:18.917045+00:00",
-        "enrichment_status": [
-            "no_image_metadata"
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWTNqSDVRRkdscTJHeEQ5Uy1iSVFvSjMzNUNVYTVsRmZDS25mUDVGLW81U1cwLTFpdEJ6M3JKUmxjemhRUE04ZWdyQTFuSFk4aFZSXy1OTjYxNWZ0NURadi1ZeWdaM3ZvcEVkM2lkei16YWFNRFdwUkQ4aktjV296OUVGTEIxajNycUM0bg?oc=5",
         "related_sources": []
     }
 ]
