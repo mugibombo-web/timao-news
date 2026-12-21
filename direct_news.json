@@ -1,5 +1,50 @@
 [
     {
+        "title": "Ex-companheiro prevê retorno de Carlos Tévez ao Corinthians como treinador",
+        "source": "R7 Esportes",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 15:17:43 GMT",
+        "link": "https://esportes.r7.com/jogada-10/ex-companheiro-preve-retorno-de-carlos-tevez-ao-corinthians-como-treinador-21122026/",
+        "publisher_url": "https://esportes.r7.com/jogada-10/ex-companheiro-preve-retorno-de-carlos-tevez-ao-corinthians-como-treinador-21122026/",
+        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/U2WIYCBKENGRJKE7YSYPIQIBXA.jpeg?smart=true&auth=837fb9cdb46157edf4c4d8cdf68158b2c482f6f6ac03484089224932fe8a3090&width=1200&height=630",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPek9FS0RvZ1Zxd3UwSkJRQ2E4dVF6czNvMmR6U3NDVGh4cFlIb0pJX0owd1QxdjE3U01WazZzYXh5RzNSNk01WnhfX01oRUVqdUx6YVhpZTI3WGJPLVMtZHo4bUNqbE9kV2l0cGVpU25fSWluRlR5UFF4UUM3R2dBWHV2Z3kxUUFqVnBoY2Zvc1lGRWk5WG5zNWVHLXJPQkRablQ3elFITVR6aHhERHFfUTN3b2UxVkFQUEE?oc=5",
+        "last_enrichment_attempt": "2026-12-21T15:53:58.465392+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "Corinthians fecha acordo com Yuri Alberto e OneFan ameaça cobrar R$ 28 milhões",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 15:00:00 GMT",
+        "link": "https://www.meutimao.com.br/videos-do-corinthians/131206/corinthians-fecha-acordo-com-yuri-alberto-e-onefan-ameaca-cobrar-r-28-milhoes",
+        "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131206/corinthians-fecha-acordo-com-yuri-alberto-e-onefan-ameaca-cobrar-r-28-milhoes",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRUhDVDFoc00zc19HVFFKQWM0RW5BSDBvSy1jZnhaNkI0cmdtdHZ1UXN3ME9LZm1qWGxKZDBBSHRzVC13Q2ZtLWNVVl9iUjBmaXptVXk1NEt5X0MtR3ZWUFRLaU9NazFNZzlFWmM0UF9IWjBMUGcxOWxVODI2SDlISEMwZUZ4VXdzaW83U01SZGszb3ZPYTZQQkRhaTRfbWMwNGZPQV9oSjBuUjZ0djAzRXlfaWtxOGpSNlByNHNxWHA5U2RKU2dPcWZJaldfODg?oc=5",
+        "last_enrichment_attempt": "2026-12-21T15:53:58.362810+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Ídolo do Corinthians defende jogadores que foram à Justiça",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 15:00:00 GMT",
+        "link": "https://www.lance.com.br/corinthians/idolo-do-corinthians-sai-em-defesa-de-jogadores-que-acionaram-o-clube-na-justica.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/idolo-do-corinthians-sai-em-defesa-de-jogadores-que-acionaram-o-clube-na-justica.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Marcelinho-Carioca-aspect-ratio-512-320.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcnVRak5vLWM2dVhTaDl2cDJKdjJzQXRhR2hFcGVDamxOQ0JRaG9oc0w2NkRQQXJiczlqcnRZSWVMa1NCUEdkU3doVWZYdEpCOTVYT1pfdkZlZ29aOG5OZDBvR0c5R2lsRTJZa2l3bmYxM242LTFhc0dNSEx6Zi1BTTJKcmhQRWw0Qld6TE5FUm9lT2tEaEVfOWJDd09NU2JzTXdZN2FfblRUOHgtdGRvSFZsY3lRT2xOQkc5Wmxoaw?oc=5",
+        "last_enrichment_attempt": "2026-12-21T15:53:58.425997+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Livre do Timão, Yuri Alberto vai para o Flamengo ou para a Europa?",
         "source": "R7 Esportes",
         "language": "Portuguese",
@@ -12,7 +57,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "OPINIÃO: Corinthians e Manchester United têm muito em comum (e não é nada bom)",
@@ -27,7 +73,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Vai carregar nas costas? Colunistas debatem Memphis sem Yuri no Corinthians",
@@ -42,7 +89,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Acordo com Yuri Alberto foi bom para o Corinthians? Colunistas debatem",
@@ -263,6 +311,21 @@
         "discovery_url": null,
         "last_enrichment_attempt": "",
         "related_sources": []
+    },
+    {
+        "title": "Títulos de Léo Saraiva pelo Corinthians",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 04:37:03 GMT",
+        "link": "https://www.meutimao.com.br/jogador-do-corinthians/leo-saraiva/titulos",
+        "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/leo-saraiva/titulos",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pVC1jM0JaMTJKc3hnQ3RHVFdBeVNXNktKUzF1b3FIODFnT2xxT09aZWxXZ2h3UHRwWE1SU0Z0ZUIwMDFzamZhS1JfaXMwOWFkb2p5MExpR05tYWNJZDljMmU4STV4ZUI3bnFONkFyM2lPVVl0MVR4TFRB?oc=5",
+        "last_enrichment_attempt": "2026-12-21T15:53:58.369050+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Corinthians pode ser rebaixado? Presidente atualiza situação de transfer bans",
@@ -1635,66 +1698,6 @@
             "no_image_metadata"
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZG1aQk9qVGxfUGlpWnpkY2ctVmlzd185YnZ6c1R4V1I5dnhnTk84MktJYkhUNlVPWWhFcGRncUFHWEcwWk04RW9sWUItVWdha0V5QmxvVXYwOU40OW1tXzZxVEZVbVpQaVpIUXVvMUFGVmt4XzZvTVZRdHB1aFZCMXJPRWNSQQ?oc=5",
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians x Fortaleza (1 de set, 2027) Ao vivo",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Sun, 20 Dec 2026 01:50:22 GMT",
-        "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946732/fortaleza-corinthians",
-        "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946732/fortaleza-corinthians",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd3pJSS0xaTBMR3h1aW52d3lZWDN1eFlpdkpWU09Ic0FHOGJQbUxDSlYyUzZJRFE4Q3pBNWhaUUhlX3hPQUI5bllHcXJnUVhYZHhuSmx6elVMbGs4bTdQeUJKNGxPMG45NFBySW5UQ0Fta0hMMjFBQzBtSEs1OVlIaklwLU8ydk0?oc=5",
-        "last_enrichment_attempt": "2026-12-21T13:02:35.613950+00:00",
-        "enrichment_status": [
-            "no_image_metadata"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Atlético-MG x Corinthians (10 de fev, 2027) Ao vivo",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Sun, 20 Dec 2026 01:50:22 GMT",
-        "link": "https://www.espn.com.br/futebol/partida/_/jogoId/401946959/corinthians-atletico-mg",
-        "publisher_url": "https://www.espn.com.br/futebol/partida/_/jogoId/401946959/corinthians-atletico-mg",
-        "image": "https://s.secure.espncdn.com/stitcher/sports/soccer/bra.1/events/401946959.png?templateId=espn.com.share.1",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQzEwTWNmUGpKRm9EekdRTUVTOVdpaURYUUpxZU9WZFBtTGIzU013RF9abjN2MGwxNUI1OHZsN3lyYmhibVdpNnIyUURZQVdkbHJQYjBVb2tVbVQzcnh2Y3k4eU5hdWdRUmtDNmlOSUJ5QUdkeGdqQ2x5OXFXUG5aRHIxOUxaZUgtNkE?oc=5",
-        "last_enrichment_attempt": "2026-12-20T22:50:12.077714+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Títulos de Arthur Afro pelo Corinthians",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 20 Dec 2026 01:37:43 GMT",
-        "link": "https://www.meutimao.com.br/jogador-do-corinthians/arthur-afro/titulos",
-        "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/arthur-afro/titulos",
-        "image": null,
-        "last_enrichment_attempt": "2026-12-21T10:02:35.575558+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12T3NoZlBmZVlOQmhCYXFOekQtX0tFS0ctcnFaOU9DYVp5dlBTQVZfNWRkcm9VMDdtUnVXX2VuWjBRZmt2U1lVMDJWdHp5RG1jQ2dTdDhzYmJHaXNrMS1sNG5rQWw1NUFoOHdCTVJHTFBXVTB6UnIxZ3R3?oc=5",
-        "related_sources": []
-    },
-    {
-        "title": "Fiel não apoia que meia emprestado ao Corinthians permaneça na equipe para 2027",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 20 Dec 2026 01:29:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546320/fiel-nao-apoia-que-meia-emprestado-ao-corinthians-permaneca-na-equipe-para-2027",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546320/fiel-nao-apoia-que-meia-emprestado-ao-corinthians-permaneca-na-equipe-para-2027",
-        "image": null,
-        "last_enrichment_attempt": "2026-12-21T10:02:35.561525+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR0Fvb0NqVElmeVA3TUJPemFmUXkzRzdPLWxITV9NWVVQbS10SVR6WEhJRnVBMmhWRDFwMUF1Y09QbFZ3UTJGMWwzT3h1UXJvMGJLVGdpQXRjY01wQVU5dktkUmdoRTIyTWtqQkpyM0tXcTZvNXExTm5vLWN3QzZnRi16dUNST21IY3FqZFV5TWxhanVPREtpcXBCYlNMdXB3OW4xdlNlYk1Td05NU3hoWkZyc29uWVBKZVBwUEk3ZEd3a3YyWXRSSFBBMHI0X2h1SlRzRQ?oc=5",
         "related_sources": []
     }
 ]
