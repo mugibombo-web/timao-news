@@ -653,11 +653,11 @@
         "published": "Mon, 21 Dec 2026 14:21:50 GMT",
         "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17665133/opiniao-corinthians-manchester-united-tem-muito-comum-nao-nada-bom",
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17665133/opiniao-corinthians-manchester-united-tem-muito-comum-nao-nada-bom",
-        "image": null,
+        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1221%2Fr1762801_1296x729_16%2D9.jpg",
         "discovery_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSHBpbjZ3MU5YLU1QRXQ4N0ZCV0U3YTJTZHlGTmlHQVZLRlRfUmo3TTc0ZDhQXzhiU2JZSDR3WWFtTGpSdVhVTWJGVm9NMEpDMVNSdURNMlBrU3F6WEhuREl1cEw4NGxTV0tCU2xVa2xtS3BMdFFLNDlzcTJmc283aXFPN1p2bmNId2JxMVd1WG5QQjR1LXN2MUNlbVl6dFFWbmtEb3F2ZXZvOU9iN3hIN0d1bW1SVWpPS09JTGNwd1BZeDJmbDhWXzNyTQ?oc=5",
-        "last_enrichment_attempt": "2026-12-21T21:45:51.782049+00:00",
+        "last_enrichment_attempt": "2026-12-22T03:55:29.068634+00:00",
         "enrichment_status": [
-            "no_image_metadata"
+            "photo_found"
         ],
         "related_sources": []
     },
@@ -964,7 +964,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/rafa-japa/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTUmFrQVRjeTZYTEZLMmVLWFZTa2pIVUY1ZHF3T0JSN3lUQnkwVGctZlYzSEVaMTVzbmx3b3F1Vm9CR2RpZnBvR0IxZUtZNFdKcEg5LVd2SjhXRjk1c1RkSHRGcUhTQkJaQk8tQm5IcFZRTjd5T3Jn?oc=5",
-        "last_enrichment_attempt": "2026-12-21T21:45:52.120673+00:00",
+        "last_enrichment_attempt": "2026-12-22T03:55:29.031558+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1014,7 +1014,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546377/corinthians-chega-a-acordo-com-yuri-alberto-e-exalta-condicoes-financeiras-do-acerto-veja-detalhes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNREdVdnNUalBELXNxdy00T0FNY1NDTXZueW5obWJEdUxSSHhXUkViUUFfRDcxOWRpU0ZITkEtTEt6YTlDbGI1SUhfQkNUNnJuV1hwSXBrLXdsd3hVYVZ6NTRsTFRoY0tDd1Vrc1RIb0Z0NXhNVk9ob3hlcUZDLUFGcEYzY3Y2am1hWjBvMUFBdDB2a2VNbmt1QUpKcHNjejc0TWFzYVViUFVobmE5ZGt3RGdmZGdJQ1g0bUVveGdrdkd6eUdFZEQ0ZmlHa2lqb0owU3VWanhubV9hYTVTbE5LTWc2RFAtMk5sNXZKcm1n?oc=5",
-        "last_enrichment_attempt": "2026-12-21T21:45:52.141802+00:00",
+        "last_enrichment_attempt": "2026-12-22T03:55:29.029605+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1029,7 +1029,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546365/marcelinho-carioca-avalia-situacao-do-corinthians-e-cobra-mais-responsabilidade-dos-dirigentes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUkJmN2hKQXFuS2JGeTJwRnhHdWhXdkoxaUJ5ajVzdXV2cnpmR2J1Mlp5S3FFNnNUSnlPZ1hVcUNlMU0xMDRJbkwwMERnV1p0Q3gyLUl0amtBczVzYjlkRkhRdE1KYTNjUWx4cGN1QnNEVWxDWngxZ2RjdHFEeUxQdUxHeThsQkZDT3pGUGh5QlZpdFp1cHl4c2wzZFI1bGthQS1YeXJDMlAyUHNtY1otOG9FaDhOeUNDSHdEWWw1MU94b1ItU3lFcWtFZXR3Rl96akx4UUZ1dFBPRnZhaDBma2hwQXdlelBx?oc=5",
-        "last_enrichment_attempt": "2026-12-21T21:45:52.184965+00:00",
+        "last_enrichment_attempt": "2026-12-22T03:55:29.029098+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1060,7 +1060,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546362/corinthians-volta-a-estrear-no-brasileirao-contra-uma-equipe-carioca-veja-o-retrospecto-recente",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcXgxalFMV09LQXVXb0NiaU0tZ0NuWDcyYWpGai1DSzhtcXFmM25mWnVBdmNreU5oWVlIY2VDTGJjeVl4ZVR2UFRIeHhXZWhzVDRDdFQ5M282bWhuemRDNlhZQnRZVkI4a0k5U2Y3Y1V6WkZCY3h4SWdpS0pFdk96dEY1TDdqTDIyMW0wN25tcDRLZzlCSUZFZFlTZlFzY2pxZEtSTW5xR3E4bnZBLTJYMS1ydEJJLWk0RkJZNkY2cWY1TVVfTXI4MGl5a2hNZDZMaUI3cWJLXzUzRkRsMEZmcnItWWlqckRJQWc?oc=5",
-        "last_enrichment_attempt": "2026-12-21T21:45:52.248945+00:00",
+        "last_enrichment_attempt": "2026-12-22T03:55:29.055673+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1580,7 +1580,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlNSRVpMeEZPSDhPZTV5OU81RzNpRWhHejRVdXc1cWRTZ0ZERUstY0VrM1Jwb1Z6bWs1Sm52d1ZocUQwdkNvR0IyaVc0UC05RnI4amJlQXJzNXFKWnVQZmdnZzhlVU9CSHN4VWFESEFaZklUR3l1WmtWRVVVOVF6Uko2cVNpWGdWYXVYdG1HQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-21T21:45:52.290814+00:00",
+        "last_enrichment_attempt": "2026-12-22T03:55:29.055008+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1608,7 +1608,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEJXVnZyVVdEYk8xR1p5VVN6dG1vN3BpN1NYNXFYRDZWbWhvcHlwaW0yb0EzOXRvSDc2c0xETkFGUk9xb3o0V3o5MTM2X09RQmhOR3VLam5RYlZhS2xZblJ2eEJ6T1NjV21yOE1fS25NS1NWcVVvSFNYTkFsams1aDVheVdoZlJJYUI0RW9rd1hqTGxX?oc=5",
-        "last_enrichment_attempt": "2026-12-21T21:45:52.351956+00:00",
+        "last_enrichment_attempt": "2026-12-22T03:55:29.059407+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1622,7 +1622,7 @@
         "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9258/brasileirao-2027/corinthians-x-vasco_da_gama",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb2tsbEpSd3lxbTEzMUYySm4zSTdUeFozWXBqWUctdDVROVZXMGFkZVZLTVFqN2lpTUNoTDhqdnllSlE2bk5fUXZTU1k3eFROSWp1VVNsWlBhY2RLLUdlWHZNc0VOWUEzYzVyWW9vMGFtOWVsTmFmc2ZFRmQzbnY3ZUhGSmxRR0FrRHFmYnJhRTE5aUVVUVE?oc=5",
-        "last_enrichment_attempt": "2026-12-21T21:45:52.378918+00:00",
+        "last_enrichment_attempt": "2026-12-22T03:55:29.083959+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1652,7 +1652,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbHBUYlhlSlhnejdQUlRiRFZkWUtkdGxxMFFxZjVaa3dMZHdRc0dfaGlfNXBxQWNHU1Vab2V1SE9IMWJadlZQZG5LUGw3eTVkT0VSOThMUDhzTGxQcTg2ZG9YajgzQ05oLUdTSGNqSEZEY1VORUJkY2dEX0JoYVhhZDNqdTZfZTgwSDlXWFMzTHZQTnNXdmtXYWgtUlNKZw?oc=5",
-        "last_enrichment_attempt": "2026-12-21T21:45:52.476546+00:00",
+        "last_enrichment_attempt": "2026-12-22T03:55:29.081687+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1688,7 +1688,7 @@
         "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9263/brasileirao-2027/novorizontino-x-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUpEdGFOT0VxQVdFME9aYXEwWVdBQTNZY0I2WEN6M0VrbUNKZmNxNWllbjRjR3pud0puTGNndzNlR0x5ZFFKYnFqZmhZU2FuRm8wVFNnbkFna2Q4UU1Ua2xjY0hRNmJ1N0UteWNqaWxJTC1rbEVCOUQzbDRPMEE2NFQ1VkZKcUFkS2FDNzJLdzJDdEdnZnc?oc=5",
-        "last_enrichment_attempt": "2026-12-21T21:45:52.506777+00:00",
+        "last_enrichment_attempt": "2026-12-22T03:55:29.089918+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
