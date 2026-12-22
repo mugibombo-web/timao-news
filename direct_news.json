@@ -1,5 +1,32 @@
 [
     {
+        "title": "Jogadores do Corinthians não queriam reapresentação neste ano devido a atrasos salariais",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 22:26:27 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/corinthians-muda-data-da-reapresentacao-elenco-queria-voltar-so-em-2027-devido-a-atrasos-salariais.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/corinthians-muda-data-da-reapresentacao-elenco-queria-voltar-so-em-2027-devido-a-atrasos-salariais.ghtml",
+        "image": "https://s2-ge.glbimg.com/rEaaYCqtHRcj6726MqJ46O1Z5cA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/x/ZcZ9ToSp6cU2p5cyFOGg/249855.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
+        "title": "Atraso salarial faz Corinthians marcar reapresentação do elenco para uma semana antes da estreia no Paulistão",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 22:21:20 GMT",
+        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17669438/corinthians-anuncia-reapresentacao-elenco-uma-semana-antes-estreia-paulistao",
+        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17669438/corinthians-anuncia-reapresentacao-elenco-uma-semana-antes-estreia-paulistao",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRVhGVkxGLUl0X1ZXYjFhcG9Rd1JxZkZpVkEzVnV0NGxoQjB4VlVkaUdWcHU2X1JBRkFRTWJnRVlNNGZvVDZubUV1bjVxak9kZnM3RkdaRmR1REdlYV96X0lwaU5VYWxFOENBaG1jaVBDMVpVbTkyZ3pCOEZ4bFU5am0yRDJHQ0JNc2Z0MzNhbzdTOVVhelpac0dyZ09qdnVYYlRnOGVZZWdiWk1CdHVNaTVucXdBQ2tEdncyOUlkNnJaWmZ3Rm4xTUVXVThpZTJYZjFURktFR0Y?oc=5",
+        "last_enrichment_attempt": "2026-12-22T22:44:17.511368+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
+    },
+    {
         "title": "Presidente do Cuiabá rebate presidente do Corinthians e cobra clube por dívida de Raniele",
         "source": "UOL",
         "language": "Portuguese",
@@ -12,7 +39,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Boletim UOL em 8: a equipe de Trabuco e a dívida do Corinthians",
@@ -25,7 +53,9 @@
         "last_enrichment_attempt": "2026-12-22T21:42:39.894368+00:00",
         "enrichment_status": [
             "unknown_publisher"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Corinthians abre frentes para novo acordo do nome do estádio",
@@ -40,7 +70,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians define planos para Memphis Depay em 2027 e não trabalha com rescisão",
@@ -363,7 +394,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Seedorf pede ao Corinthians prioridade na renovação de quarteto; veja os nomes",
@@ -390,7 +422,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Lázaro: Corinthians cogita romper com Memphis e prioriza pagar grupo todo",
@@ -455,6 +488,21 @@
             "no_image_metadata"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Corinthians não paga vale-alimentação dos funcionários e elenco pode ão se reapresentar; ENTENDA",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 16:28:24 GMT",
+        "link": "https://www.espn.com.br/video/clip/_/id/17668306",
+        "publisher_url": "https://www.espn.com.br/video/clip/_/id/17668306",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tbGtCdFhzSzhRYkhiTXhRX3JWMFMtRnFsODY2d0VvR2pocVFKWlhHckdIc1BZYVM0LWhMVXVuSWZGc3BQcFd0WE9PRVZSYTVaek9TM2hGWnpZYkxK?oc=5",
+        "last_enrichment_attempt": "2026-12-22T22:44:17.512068+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
     },
     {
         "title": "Corinthians prega otimismo, e André Ramalho pode renovar contrato",
@@ -597,9 +645,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546457/presidente-eleito-do-corinthians-critica-yuri-alberto-e-lamenta-saida-sem-retorno-financeiro",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU0JRX05rY3Q0dEZ6cWtwTzFfckFjU2twQkhSUTZ3OXU1X2s4N2xMMDdualh1RE9XeVJ1bGNUamVKUHJ4Yk9KNGQ3cThFYnNQdUJwUXNiNDh3aEpZUDRCRFFRMUl4LWxRWk1rM1BySm1lTEhablpEVk5yZnZiSld1ZjRNMi00N0NjUDdIalprb0VDYy1SNy04ZjVoSlltY3lFRjgzU081elV6SUtGVXBfVmtQQU5yTE5JYnVEVngxLUF1VXFqOWE2RGlBMG1xRXpHbU1aVWRUdmprUTdQZGM5b3hwaHNjZw?oc=5",
-        "last_enrichment_attempt": "2026-12-22T15:53:47.154531+00:00",
+        "last_enrichment_attempt": "2026-12-22T22:44:17.384481+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -613,9 +660,8 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131211/corinthians-negocia-com-gigante-chinesa-andre-ramalho-perto-de-renovar-janikian-promete-dinheiro",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNenQxX1dVdzNnam9NMVNmYXY0dXc0R2tXMGEyQ28tenVhanp5ajBFbW50ck1UMFcxM1YtdXp0ejZSaFVFdVpwYVVfeU1WbFVGNjlVSWZrZ2MzWE13eUt1dG1QTE04dVpCVVlLV2VzbHVSZ0d1eTdtZzhMZk5uY2ZZNkZEV2VEQ1duUnNOME5iQXBRSTJTZHJlV2steUNQZERHM1VxLXZMZUI2YXlEME1hNTVBTXEwdmRSZ0VyenNlcTRnMG92TUlxalJzdmNHYVJ0QmVHU2tUSjNRRmZhcjdCUXJTMjJJbVhB?oc=5",
-        "last_enrichment_attempt": "2026-12-22T15:53:47.251033+00:00",
+        "last_enrichment_attempt": "2026-12-22T22:44:17.422756+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -707,6 +753,21 @@
             "photo_found"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Títulos de Felipe Enzo pelo Corinthians",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 14:24:53 GMT",
+        "link": "https://www.meutimao.com.br/jogador-do-corinthians/felipe-enzo/titulos",
+        "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/felipe-enzo/titulos",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhRkZPUndvMHNuNEhCbDhxM09xMmFZb2VpZExJb203VS04LW5Eb0JSdjZ1U1UyVnhNdE82MXgwamlUMjBuMWd4cHRJUTZPWW5EeGRZemdDMXJzN2ZubDA4TnpzQWh4YkxhSkFBSUpqSTM5VnFBVjlHNzJ3?oc=5",
+        "last_enrichment_attempt": "2026-12-22T22:44:17.583867+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "De saída do Corinthians, lateral Hugo tem proposta do futebol japonês",
@@ -1029,7 +1090,14 @@
             "modern",
             "photo_found"
         ],
-        "related_sources": []
+        "related_sources": [
+            {
+                "source": "BOL",
+                "title": "Fernando Alba é confirmado como diretor de futebol do Corinthians",
+                "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeFc2aFpCb2lWUnhfUUxEa25mTUpHbXRRRkprNWVtazYzeXpqY2tMZlhPMjZDVk1rS2sxZXgtVFhDYlNsd2l1MnRqTFhSbEp6WkhPTWdORXZWVVZ1RlljeThyLVQ1N3hFM21qSjc1S29mZk9RajVtWE5RdTNLdHNRUWZ5SjFscG5MS1dDRXpzTnlsbEM3Rlg2Zjg1elBmYTBlX3NGSkF2Unp6dEo4N1hxQnNyRmNlRDk5V0llSFc1VVB0d9IBwgFBVV95cUxQeFc2aFpCb2lWUnhfUUxEa25mTUpHbXRRRkprNWVtazYzeXpqY2tMZlhPMjZDVk1rS2sxZXgtVFhDYlNsd2l1MnRqTFhSbEp6WkhPTWdORXZWVVZ1RlljeThyLVQ1N3hFM21qSjc1S29mZk9RajVtWE5RdTNLdHNRUWZ5SjFscG5MS1dDRXpzTnlsbEM3Rlg2Zjg1elBmYTBlX3NGSkF2Unp6dEo4N1hxQnNyRmNlRDk5V0llSFc1VVB0dw?oc=5",
+                "published": "Tue, 22 Dec 2026 00:10:23 GMT"
+            }
+        ]
     },
     {
         "title": "Presidente eleito do Corinthians confirma reunião com a Hypera Pharma e a oferta de R$ 680 milhões",
@@ -1129,7 +1197,14 @@
             "modern",
             "photo_found"
         ],
-        "related_sources": []
+        "related_sources": [
+            {
+                "source": "BOL",
+                "title": "Corinthians 'corrige' bandeira do Atlético-MG em foto de Medina no tetra",
+                "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1RveW1BQXNCRFU1NmJRQVdFVEhuRnNUd253ZTExRjNkajMtWWNEbFUyVFlha09SR0d3RTZEX0tRTFBOSVZHRDFfNHJvbmRWS29ib2c3S21HVHhQOGFyZjQ2T244M0ZPTkhBdVhwNXQ4NGVPV3NoRzF6bGU3YkFEdEZqUUloMFVtb1o5QW1qWUp3Ymt0a1JUOFVHd1NPY0Zib2czaVRpSGJDVXdHRlpTLW5sRmNIaS1fYXlUbDhB0gHCAUFVX3lxTE1zb1FwQjJIUlZiRWx1c21NMEc3dVBIRDdMZ0lXVGpoNXVjdUdZVXVTQ29JcGZCUWhYS0VEd015NnlzSVByVGpLbE9TMFhhNVd2eV9vUTlHVHJuZmZXQWFmejRUbXZxSWNYaWdYdG9mWUY4SFZhcWtoQkdLem5SMW5acWdsQ1BhOUkxejY0dHV1Zi13cFBfcTRNazlQZFcxOFZnYTgtNG1iVzc0WDBfOXRORkFST2djd1pDWFRIQjJPRndn?oc=5",
+                "published": "Mon, 21 Dec 2026 23:04:59 GMT"
+            }
+        ]
     },
     {
         "title": "Corinthians atrasa vale-alimentação de Natal e parcela do 13º salário dos funcionários",
@@ -1473,63 +1548,6 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians alinha condições com Novorizontino e encaminha empréstimo de Gui Negão",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 16:33:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546413/corinthians-alinha-condicoes-com-novorizontino-e-encaminha-emprestimo-de-gui-negao",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546413/corinthians-alinha-condicoes-com-novorizontino-e-encaminha-emprestimo-de-gui-negao",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM00zWWV6ZWR6cHBjYWVqQ0MwV3VxZDNIWjNqdk5HYmNkUVgwQVpVck5KdmhJUXdzUmdwRW1jeXRxQk40WUdOSnNPVWVoMXhuQURlWmVJSkhXcXVacFg4TlFuZnYtMWU2YUNHendmTVl5a2pEWVlYamJNSU9MSmdVdDdtZE1DZ2ZjcjMtRjRSUzhjV0Z3NTFrN3d6dy1aRkQ1OGFVblJqaWJXZkZMTXJhZm83a1MtNmN1Rlp6OG94aDdOVXZuei1HajJkQlVxVW9wVUIwYjNzZHA?oc=5",
-        "last_enrichment_attempt": "2026-12-22T18:56:14.284164+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians encaminha venda de Duda Sampaio ao Kansas City por R$ 6,37 milhões",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 16:16:05 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/corinthians-encaminha-venda-de-duda-sampaio-ao-kansas-city-por-r-637-milhoes.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/corinthians-encaminha-venda-de-duda-sampaio-ao-kansas-city-por-r-637-milhoes.ghtml",
-        "image": "https://s2-ge.glbimg.com/WCOKss1OOkjupVbSlhboKPOhAzM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/I/N/JULqQCSKmHcC5mO8wBJA/54672749686-1a282f3684-o.jpg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Nova composição do Conselho do Corinthians reúne figuras conhecidas, dirigentes e ex-jogadores",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 16:03:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546290/nova-composicao-do-conselho-do-corinthians-reune-figuras-conhecidas-dirigentes-e-ex-jogadores",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546290/nova-composicao-do-conselho-do-corinthians-reune-figuras-conhecidas-dirigentes-e-ex-jogadores",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeE5weHpCc1hsV29iczBWRjJFUk5ldnlDU1V6ZU51c0JPSUswME1iQXZlNjF4cEszblZGVExtN0Z3M04zdHEtMXZSYkw0VUMzUFQ2MU1OaldUQnk5WUZXWi1QX0RlM0dQUkxhbEpnOHJha2MybFZaVklyaVQwUHBRTG0waG1yb2F3UlJabUNYbGVfMzlfbTRteU80dGpZNTJJRGVJWEo2MURHSEhzdGh3WnJLT0NTVWctRFgwa19PX3VtUlJEenRqdGpXWlRGVDJSOFcwcXVjUU9hQUNRUDVwVW55LUFNNVk?oc=5",
-        "last_enrichment_attempt": "2026-12-22T18:56:14.342407+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Advogado de Yuri Alberto abre o jogo após acordo com Corinthians: 'Valores não são tudo na vida'",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 15:57:00 GMT",
-        "link": "https://www.espn.com.br/video/clip/_/id/17665469",
-        "publisher_url": "https://www.espn.com.br/video/clip/_/id/17665469",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IWHk1cUd6MXBiUk9pdTZrcmJJTkY2bHJVNEpkQmNTc1ZQa045bFZlX3kyY3BkVW0zNGd2OWNuWE1lTFhfcy1QWUNrQTQ3VWFzTWFjdmhPaDlkaEI2?oc=5",
-        "last_enrichment_attempt": "2026-12-22T14:55:48.782365+00:00",
-        "enrichment_status": [
-            "no_image_metadata"
         ],
         "related_sources": []
     }
