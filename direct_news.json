@@ -1,5 +1,47 @@
 [
     {
+        "title": "Janikian vê Yuri pela porta dos fundos do Corinthians: 'Ingratidão absurda'",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 01:22:40 GMT",
+        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/21/janikian-ve-yuri-pela-porta-dos-fundos-do-corinthians-ingratidao-absurda.ghtm",
+        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/21/janikian-ve-yuri-pela-porta-dos-fundos-do-corinthians-ingratidao-absurda.ghtm",
+        "image": "https://conteudo.imguol.com.br/c/esporte/13/2026/12/21/yuri-alberto-encerrou-sua-trajetoria-no-corinthians-apos-quatro-temporadas-1797902105899_v2_615x300.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOUd1N29QNnBOOUJvS1R6cmFRT3JKNlJHdmNpVW1QeWRxa0VvenREY1pWVDhlaDNfZ0lBQkRhM0FfMWtCdFczbVVyS3ZkSGd0bFNzV3BIN3AxZ1Rwb1hoNFFNdU9naGxkR1k2NlZ0bExhYzcwTFMyWXVnd2l0dzFjWnJRWjF1aUF1M3hDQTZ0bXE0UndzQUZQTmN1S3pabE1WN2tTZEpzQVhBVHFUQ0JLVXVpbE50blM0NGxTY2ZiZGx5amxYRm5XdjNMMnd2ejRyMmp0RjQ1Qzc2Uk9F?oc=5",
+        "last_enrichment_attempt": "2026-12-22T02:07:00.903951+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "Janikian confirma Fernando Alba como novo diretor estatutário de futebol do Corinthians",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 01:10:00 GMT",
+        "link": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/21/janikian-confirma-fernando-alba-como-novo-diretor-estatutario-de-futebol-do-corinthians.htm",
+        "publisher_url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/21/janikian-confirma-fernando-alba-como-novo-diretor-estatutario-de-futebol-do-corinthians.htm",
+        "image": "https://conteudo.imguol.com.br/c/_layout/v3/logo-30-anos/share-30-anos.png",
+        "discovery_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNLXo1M3l3Ukx0Q0U0cmcyUWpJbEdzUHdJbHZLT3NqSG5IeC05aXFqT2JKX2M5NzNDMUp1Si1YWjRaMkpnRl9rc0VSNlVfRGRzSGlrbUpSbHZyYWc1MVpOanNSaXhDbXBMNUtGbFNqV0FBYkNid2hfVThNcUdWN0M3Vk45bERqUHc4Ykk1eXowTHpleGJoTW5RYlBLUjFHZ19QbGxrOGJORmpIaVRBSXc1UkM0SmR4dTdLRldvQWZLT2c5SEFrLVk5ZERmTEw0cjM5ZUthdFlPOTUwNlBDWFJ4dG1RMUZjaTF0bkR3aENvZw?oc=5",
+        "last_enrichment_attempt": "2026-12-22T02:07:01.260670+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "Presidente eleito do Corinthians quer venda de naming rights da Arena por mais de R$ 1 bilhão",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 00:59:47 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/presidente-eleito-do-corinthians-quer-venda-de-naming-rights-da-arena-por-mais-de-r-1-bilhao.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/presidente-eleito-do-corinthians-quer-venda-de-naming-rights-da-arena-por-mais-de-r-1-bilhao.ghtml",
+        "image": "https://s2-ge.glbimg.com/MEzSXG_QDU1jhACGrsB0JkAdesM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/z/a9Yh44T8qvXfrG0u8eFw/rib4356.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
         "title": "Corinthians terá o retorno de Lúcio Blanco como administrador da Neo Química Arena",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -12,7 +54,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Fernando Alba é confirmado como diretor de futebol do Corinthians",
@@ -27,7 +70,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Presidente eleito do Corinthians confirma reunião com a Hypera Pharma e a oferta de R$ 680 milhões",
@@ -42,7 +86,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Presidente eleito do Corinthians critica postura de Yuri Alberto: \"Ingratidão absurda dele\"",
@@ -245,9 +290,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546420/advogado-de-yuri-alberto-revela-bastidores-de-acordo-com-corinthians-e-destaca-postura-do-atacante",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMTlSSE0tdHVWSE1hX3A1Q1hBdlRTRjZYVTZBaTRsS3RrZ2lyODBZUFFTU3R0Z1lCd0hCZDVvWVZqX25JQ2FEQ1ZNeWRfc01GR1hWUzJ5SEdQTGFYdnNwSEs3bTVQUWtQaTVpdE05aV9CRlhPdnhldmFfR3dQWkNobzZGcXQwcEhxUllZZkFpX0Nab1lGekNBV3ZZbjJKWWtkN0x4OUt5b2oxajRhOW41S0dpUzVhVG95aGo5allqQUIzdWJYUjY0d1JTU1lZSjd4YkFQbFV6RExKOG1RWjhiRlZpbDI4M1lod1lZN3Nn?oc=5",
-        "last_enrichment_attempt": "2026-12-21T19:49:35.628495+00:00",
+        "last_enrichment_attempt": "2026-12-22T02:06:57.927145+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -338,9 +382,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/matheus-rodrigues-alemao/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcS0tQ2xRczZGTlNwcDJsVnc1MmFYazZhMHVrVUFlVWJwNlJheFlac09TLS11UlAzbk9aMERacWlXMFA5RXFwRmtoaFRjUjJpc0JEM1UtNkxxZkJZOWhnUlRnMUVDVnZFd1puX3ZLdHoyTFNZdHhyZlBEd3J2Ri1QV3JqTTNfSXVHNFhN?oc=5",
-        "last_enrichment_attempt": "2026-12-21T19:49:35.623272+00:00",
+        "last_enrichment_attempt": "2026-12-22T02:06:57.919332+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -517,9 +560,8 @@
         "publisher_url": "https://www.espn.com.br/video/clip/_/id/17665469",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IWHk1cUd6MXBiUk9pdTZrcmJJTkY2bHJVNEpkQmNTc1ZQa045bFZlX3kyY3BkVW0zNGd2OWNuWE1lTFhfcy1QWUNrQTQ3VWFzTWFjdmhPaDlkaEI2?oc=5",
-        "last_enrichment_attempt": "2026-12-21T19:49:35.599750+00:00",
+        "last_enrichment_attempt": "2026-12-22T02:06:58.239158+00:00",
         "enrichment_status": [
-            "modern",
             "no_image_metadata"
         ],
         "related_sources": []
@@ -768,7 +810,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131205/corinthians-e-yuri-alberto-entram-em-acordo-amigavel-para-encerramento-de-contrato",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYk0zclBKLWdDMU1QYXg1bEJNbU5XNXg0N1E3aWViNEpWV3JIbmpYcWdyQzBtSXBTNXc5dTVIdUdIYXEwRlBPSkVqR3JoUmNsekFOYzNYVmRvMkhsRWlyQjJKWjE4NVBjbVYxbzBFZGtGZVV5NUozc3NNV2NVcHk0MEdtR1RzRFhiOUdKR3FiWlVWUVEyMnBQckI5SDR3NU5PbXRDajFZZDYwUkpKVHdyNmZfZEN1U3pkVEgzbmNlbkRTR2stYmNzV3QyRWJwQnVQdnRvZjdR?oc=5",
-        "last_enrichment_attempt": "2026-12-21T19:49:35.646672+00:00",
+        "last_enrichment_attempt": "2026-12-22T02:06:58.100401+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -798,7 +840,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/juan-carlos/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yM1cycEhsZE1KaVU0TTI1QU5uQ0xyWVJqcTUtRVN6QmVQUUFLbktiOERGb2RRdDRranp3ODNJMVUwaVhjX1dYX2Y1b3V6WFhNaEY4bXVNYldZUUkyUXlsRGtuZVhOWkE4T0J1Ty13N21mWEt1cFRwc2Fn?oc=5",
-        "last_enrichment_attempt": "2026-12-21T19:49:35.662020+00:00",
+        "last_enrichment_attempt": "2026-12-22T02:06:58.145289+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1043,7 +1085,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546305/presidente-do-corinthians-comenta-visita-ao-mp-sp-e-discute-possibilidade-de-intervencao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZEppelQ1MVpnWGFCVGtMcVl0VzRyLXNNOE5HQ1JEX3ZRSXlHNTBIWUtWcEI0cVJka1BrQ1J0TGZHaUtFTnRBS1ppLTVxaUxSdzFoQUFRQVVpcWU1MV8ydm82Sm9CbWJOc2NvMng3dHhEU1l6alY2a3NuRGZGeVBQbGctVGQ2blpOX29qU0VSdVpJLWhoTDlmN1hCZ3lJT2NXTm5TWUdzZHUtRXREZUtORXh1aHBqYzU5UkFxRnNla1Yzc0s5QjhTQ19RQ1JaQzZlMllCRnBOQm1DcWVZc1J1OA?oc=5",
-        "last_enrichment_attempt": "2026-12-21T19:49:35.665574+00:00",
+        "last_enrichment_attempt": "2026-12-22T02:06:58.185449+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1058,7 +1100,7 @@
         "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17663363",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UQjhvQ1RmSnNkb1c2c1FOdi12WllVSUtiT0dtTG5CbFU3Z051YkY2OWhRcE1hemV3ZVVHNXdTeVN5YkhUWV8za2Q1WWplRzJSeVNGSW5tMUJabklPcFE?oc=5",
-        "last_enrichment_attempt": "2026-12-21T19:49:35.683594+00:00",
+        "last_enrichment_attempt": "2026-12-22T02:06:58.239564+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1159,7 +1201,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546359/idolo-do-corinthians-relembra-gol-historico-diante-do-rival-em-1990",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN3RnTzZ1emE3eUNpSkJzNElpZnZ2REktV25KOWdBMmN1dXZJRVdNYmcwRmEzMjdQZWhpOWJPWDNPQjUyLWtrdjdxZGxXSUtHQXd3dHFwTXJwOWt5YXVwOUFqWk9HMm1SaWFPck91cG0tcEtIQ2JOMnVld0NIY2ItTl8yeFAxWXdIS2tUNGJzekJVODZfVkQ3LXA5VU1uWDNsdTN2bTU1OG5LZ0NuZlJTaWpIX2I0dUY5TlgtTXRQa2FWaDFr?oc=5",
-        "last_enrichment_attempt": "2026-12-21T19:49:35.692641+00:00",
+        "last_enrichment_attempt": "2026-12-22T02:06:58.280866+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1622,7 +1664,7 @@
         "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9254/brasileirao-2027/mirassol-x-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWWVaNHFVVU8td1Z6c2VxSE96Sy10NjloLVJQRms0cGp4T3YxVE54cFEyc0tCVGVEV0MwODQ0V3pBNF82WTJNTnJlNTAzeWUzSHU4SEYwSlpxUkpiblV3MTNFUUZ6QVZqQkRDYkRJNFh5Uk53eEtlUVE3UU40aFRSYm1ZUUUzUjJOZ1BGX1BQbw?oc=5",
-        "last_enrichment_attempt": "2026-12-21T19:49:35.699992+00:00",
+        "last_enrichment_attempt": "2026-12-22T02:06:58.279760+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1656,47 +1698,5 @@
                 "published": "Sun, 20 Dec 2026 17:51:40 GMT"
             }
         ]
-    },
-    {
-        "title": "Ariel Godoi fala em \"sonho realizado\" ao se despedir do Corinthians",
-        "source": "InfoTimao",
-        "language": "Portuguese",
-        "published": "Sun, 20 Dec 2026 17:15:52 GMT",
-        "link": "https://www.infotimao.com.br/post/ariel-godoi-despedida-corinthians-homenagem-pai",
-        "publisher_url": "https://www.infotimao.com.br/post/ariel-godoi-despedida-corinthians-homenagem-pai",
-        "image": "https://static.wixstatic.com/media/9d39e6_7e1c402d93824f30823a572fc15617c1~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Títulos de Gui Matheus pelo Corinthians",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 20 Dec 2026 17:11:30 GMT",
-        "link": "https://www.meutimao.com.br/jogador-do-corinthians/gui-matheus/titulos",
-        "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/gui-matheus/titulos",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PLVM5bUhfNzFqS21ETTgxV0VUeXJyVV9hNzg1eGpSZ0Z5SDF2SEpjQ1lsNV8tcUpJX2pldWRPUkZObVBxSmY4dWJOd2RMc1NVWlFBWlZEc0RXanpPTHN6eGJsZGduWFNCWlRnUUhGeDFZX1hJUmJFUXRn?oc=5",
-        "last_enrichment_attempt": "2026-12-22T01:03:15.677282+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Presidente do Corinthians explica notificação a ex-dirigentes e rebate Andrés Sanchez",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 20 Dec 2026 17:02:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546303/presidente-do-corinthians-explica-notificacao-a-ex-dirigentes-e-rebate-andres-sanchez",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546303/presidente-do-corinthians-explica-notificacao-a-ex-dirigentes-e-rebate-andres-sanchez",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOUQ4MTFxZEZ4UkNKSmFvbENyUlBROWRnN2NrYUhJSUVxNlZVR1g0c3NBanhPWEN2aExndmxwU3o0Nzd6RzAyVnZBTU92WmNnczNBUjVTc3MtejFMSld2MWwxU2V0MUNkMXpSY1dLYnRnQ01sQU1LZFl0MkszcXN2ZExOQWMzZFA2NklpRUttMkRReDk5dmE5a0RFRGVWaVFDQzBMZWVLeFYzbVlzUHhBNHNyMVpLd0d4YnBVdmpIWkZIdXdoQ3l1bWxCVnIwbVppWHVILWo5RUUtVmlz?oc=5",
-        "last_enrichment_attempt": "2026-12-21T21:45:52.557788+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
     }
 ]
