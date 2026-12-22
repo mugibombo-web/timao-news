@@ -1,5 +1,55 @@
 [
     {
+        "title": "Matheus Bidu acelera processo e inicia fisioterapia nas férias para ficar à disposição do Corinthians",
+        "source": "GE Esportes",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 19:48:19 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/matheus-bidu-acelera-processo-e-inicia-fisioterapia-nas-ferias-para-ficar-a-disposicao-do-corinthians.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/matheus-bidu-acelera-processo-e-inicia-fisioterapia-nas-ferias-para-ficar-a-disposicao-do-corinthians.ghtml",
+        "image": "https://s2-ge.glbimg.com/J7kILkfV2YEDjaA0hJIR9Xg86-c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/U/Vu6apqQL2I5lyLPsL48w/746b3f06-2758-4598-abc2-f6153d41df78.jpg"
+    },
+    {
+        "title": "Corinthians define data para reapresentação do elenco em 2027",
+        "source": "Gazeta Esportiva",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 19:41:44 +0000",
+        "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/",
+        "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-reapresentacao-temporada-2027/",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/11/Foto-Evander-Portilho-Agencia-Corinthians.webp"
+    },
+    {
+        "title": "Seedorf pede, e Corinthians vai reintegrar lateral sem espaço com Diniz",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 19:36:39 GMT",
+        "link": "https://www.lance.com.br/corinthians/seedorf-pede-e-corinthians-vai-reintegrar-lateral-sem-espaco-com-diniz.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/seedorf-pede-e-corinthians-vai-reintegrar-lateral-sem-espaco-com-diniz.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Leo-Mana-Treino-aspect-ratio-512-320.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcWhBenNIYjJTYnY1V2VTUl9pTDFTX2FZQWdxQW1qX3FpYktBVzNoTWVQTFlUOU9paHA5MmNSZHhiM1AyQ1FkZWllSUVxNEc3RkZFdEhJbGM1V0hHZ2I1LTJXQ25ydGI5OVZCTnoxX3NXSEJwVlpxSmpaXzVTSzdTMmpIWTQ5Vm5nN0pjTmRwdDM0WlVYaFhSVnltT3d4SWtVajkwbjdaVW9RMUF6OGRsdWVR?oc=5",
+        "last_enrichment_attempt": "2026-12-22T19:54:28.940537+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "Presidente do Cuiabá rebate Armando Mendonça e cobra dívida do Corinthians",
+        "source": "Gazeta Esportiva",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 19:09:20 +0000",
+        "link": "https://www.gazetaesportiva.com/times/corinthians/cuiaba-cobra-corinthians-divida-raniele/",
+        "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/cuiaba-cobra-corinthians-divida-raniele/",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/06/SnapInsta.to_497346107_18503231578050138_3522214413675223482_n.webp",
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Presidente do Cuiabá rebate falas de Armando Mendonça sobre dívida com o Corinthians",
+                "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSWFrYUd5T3NvOUtKRTVROG1GaTZxWE9XUm51RWFMenF5VXZldHRNQUNEZlBCSVJwLVFQb0hCNFU5bUc1SFQxTEpWQzJQSFNnVFNOTTNybFR0aEVSenkteTIyY2dmZERGTHZkaUlNdFdvYWk1NFR6Ynd6ZmczOVN5V041amdBNEszSVVyZmppTWFzNV9JZnVpXy1xc0RFa1d1T0Z4NHZfOXVGaGxKMVBfR05zR2NiYnFpZV95ckxVYm8xVWEzaS1EX19NR3NjRTFMVGNXR29Db1F1SEk?oc=5",
+                "published": "Tue, 22 Dec 2026 19:06:00 GMT"
+            }
+        ]
+    },
+    {
         "title": "Tabela do Paulistão: datas, horários e onde assistir aos jogos de Corinthians, Palmeiras, São Paulo e Santos",
         "source": "ESPN Brasil",
         "language": "Portuguese",
@@ -12,7 +62,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Presidente eleito do Corinthians critica postura de Yuri Alberto em saída do clube",
@@ -27,7 +78,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "'Nova diretoria do Corinthians pode romper contrato com Memphis pensando no lado financeiro', diz Lázaro",
@@ -42,7 +94,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Diretora do Corinthians contesta versão de presidente eleito e nega aviso prévio sobre saída",
@@ -57,7 +110,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Cristiano Dresch rebate presidente do Corinthians: \"Daqui uns dias ele vai desaparecer\"",
@@ -84,7 +138,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians encaminha renovação de André Ramalho e negocia permanência de outros jogadores",
@@ -93,7 +148,10 @@
         "published": "Tue, 22 Dec 2026 17:51:17 GMT",
         "link": "https://www.infotimao.com.br/post/corinthians-andre-ramalho-renovacao-contrato-2027",
         "publisher_url": "https://www.infotimao.com.br/post/corinthians-andre-ramalho-renovacao-contrato-2027",
-        "image": "https://static.wixstatic.com/media/9d39e6_12e65f7389394f4590450d13abfc1448~mv2.jpg/v1/fit/w_1000,h_842,al_c,q_80/file.png"
+        "image": "https://static.wixstatic.com/media/9d39e6_12e65f7389394f4590450d13abfc1448~mv2.jpg/v1/fit/w_1000,h_842,al_c,q_80/file.png",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Corinthians alega desgaste físico e emocional e adia reapresentação do elenco para 2027",
@@ -301,7 +359,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "limpa faz folha salarial do corinthians despencar - R7 Esportes",
@@ -316,7 +375,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Empresário de André Luiz detalha acerto com o Napoli e comenta sobre saída do Corinthians",
@@ -608,9 +668,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546453/presidente-eleito-do-corinthians-dialoga-com-executivo-de-gigante-chinesa-por-naming-rights-da-arena",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaG9vNHdIRHNyRHNjTTU2YlItaDRIdlNSWTRJcnRMZFR4SUlMTlVvR25scTZHcjlQbDRnMWtYUkdLRlE3dkh6WURsU2REeUF5eUlaWUJyaVlJZzBJXzlBT3NwUHpnUzhFZXBmanJXLVBnOHZ1QTRXMUFYSHhZWDUzcjdOM1F5XzZROUdyQS05cE9wNGhxY2YzdjBhVU5rb3MwOGFESlZZWFdZWkE1LVE1WGxZSmU5SndONzdBSS1pczhlM3hDNlJPYXNxVS13S1RDc2tCZmhJRkdpZjJsdGlud1M3TTBYWFJmY0VhUFNDX2Q?oc=5",
-        "last_enrichment_attempt": "2026-12-22T13:41:16.744408+00:00",
+        "last_enrichment_attempt": "2026-12-22T19:54:28.044182+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -667,9 +726,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546446/corinthians-acredita-que-aviso-previo-evitara-multa-da-onefan-ticketmaster-deve-entrar-em-agosto",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLWdIajhGbUhpZldhTFN4RHJpYnBOZ2toRHg2Q3NLUGFQSXZrblYxWURiV281TGZPNEZYNlhBZWl3Nk1HUTdiazVYZXN4VWxfUUEzQXl0aHZjOUdCbkFsMDh2cG5zQUhhNG45dTlCMkJ1eUt6Q1ZjRTV4SnZFN0k3UHRJcWxQbWxySUNubTNkQ2t2WVk4MUw3RVdBLU5hbmFyeHZOdi0zYXBYaEl4WXFaUFFCZkVkOEQ3M2wxR1JjUUVhLVlFaURscGR1V2xwaUQ4SW9NVUUyWUtIcmcwbWI1SXhablNlVzRmQnZZ?oc=5",
-        "last_enrichment_attempt": "2026-12-22T13:41:16.728397+00:00",
+        "last_enrichment_attempt": "2026-12-22T19:54:28.043830+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -810,7 +868,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546433/corinthians-tera-o-retorno-de-lucio-blanco-como-administrador-da-neo-quimica-arena",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObElMeUdITXFFNWdWTGFRcTlfZFlzRGNRcW5Sb2E1Y2dpQ0lOSWZhSkdVQmJrQS1NaFlRZjZPMEZ4YkFNOVl4QVFDb2JsTVpWSE9xRWRYa1MyMnhtMXFfZVRwNkFVUjkyTUxPb08zcTc4dW5uRGhXNFpsWWx3dG5UaHlDQzFtOFltRDljNlZOMXFxSUZGdkdBcnVkeHRYZU5UQTQyY3FmQjdHOXhCSDF6d1J0T05RRzJFLVFNN3RzMjU1Z2JWMm83VTJZSVBrVFdLM2xFcVFzNEo?oc=5",
-        "last_enrichment_attempt": "2026-12-22T13:41:16.739537+00:00",
+        "last_enrichment_attempt": "2026-12-22T19:54:28.072479+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -825,9 +883,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546433/lucio-blanco-retorna-ao-corinthians-como-administrador-da-neo-quimica-arena",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQkEtRnRoWWdjUGJnb0NOS09fRDJyMk5TYUhDRDVaZHI5TExNVW90V2d2ZEctMzk0Q3lKRC1IdGtqcUJWaE5Lb1pvOEhwR0hUdGlxR280SlJ0T0FxQlFpU0V5eEFiUmZNMURsRVRTdmtqZHBJNDJ0Z2NkSlA4UkJ6TmxER0NnT0VxUU5Ebk5PMWhaaUV5bG9SdDVuMlBoemxlZFBfY1Qxczg3enVMbUpBbWdIbG9QRk1KbEtLanUwdEJWNkM4UG8zSDRENnd2b28?oc=5",
-        "last_enrichment_attempt": "2026-12-22T13:41:16.923965+00:00",
+        "last_enrichment_attempt": "2026-12-22T19:54:28.069766+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -857,7 +914,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546438/presidente-eleito-do-corinthians-confirma-reuniao-com-a-hypera-pharma-e-a-oferta-de-r-680-milhoes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPclM5Z2o3QUtwQ2FkM1ZfQ24zcnRJM3lnZGxSaGdXaUdQNldhbkFza2hDREVlMWtwYm9Bb1hMbTdDZnlwRklyc3VSQUlQNXFVOFUxVXJjRm5nMkJnOEs4NXlBeXQ3bHJEUUJ4dGhxbDh3eGhjN2MwSXA5a1BRN0d6MXc3R0cxS3NzWENhUzV2czhSbUVuOHFsR2ZZdVFyNGpyZWxFbk4zRUlIVHkyV0pJbjdaTk1EVFUyWml3UVpyVmNuaHN2UlJKMHY2MWU1OFJkdEk3WmJncmhBekpoNnZoOEtXSFgwNjkyQWFPZA?oc=5",
-        "last_enrichment_attempt": "2026-12-22T13:41:16.781915+00:00",
+        "last_enrichment_attempt": "2026-12-22T19:54:28.097389+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1202,7 +1259,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546418/corinthians-chega-a-cinco-meses-de-atraso-no-pagamento-de-direitos-de-imagem-do-elenco",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaXJMYTFVMFYzQUg4SzBSYXNyYWZsWm9RQWdSZjEzV2piQlBnTjBlX3NoaW85WEtBWkVQODJ0Q0lXNjV3a1daRW9TaEhKa2twMFFCYWFjbllnU0NZZnNrQ1AwYmdlX1ZRQWlDRkdad1dsajNLNTBxTC1EQTJqRy1NVDJTMGJxY0RVdG05N0o0VXpFdGRVQ3lGT1A3M0J5endaaEdUUDBGX2tHaEtOYjBVanJoRUF0aEQ5T09ybVNGUlVpaVNFYlVQWWg4emRxSmhYaVRIeXYxckk2RU5nV1E?oc=5",
-        "last_enrichment_attempt": "2026-12-22T13:41:16.788329+00:00",
+        "last_enrichment_attempt": "2026-12-22T19:54:28.098495+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1232,7 +1289,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546417/saiba-detalhes-da-saida-de-duda-sampaio-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQWkyZDRyTW1QaUZlcnlsMW9XcGFxNE1oNVFad2V3ZGplZlQ5eGxPc29JS2VZTnJpTzJGQWZDTGZHMFQ5YkFuVXdDWHY2dzc1bHhfODZHOFhEY25mT3VKRUdYY3hoZzVSRXA4c2ZGVmtYNTBNNWZPdkxDaUt3eEZIanp4eXQzTGtWTmhVYkdSbnBLRExRYXQ3RVl3SGdpSFhQdXRyRWJZT3p5OTZxUWpOWVhocw?oc=5",
-        "last_enrichment_attempt": "2026-12-22T13:41:16.821885+00:00",
+        "last_enrichment_attempt": "2026-12-22T19:54:28.123158+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1399,7 +1456,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/keirrison-silva/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LUGtITUQ5eVh6VDFUY3NFMVh2SmdFcExjZG1zTkI5QzJudXNlaU9FZ2l3TU1uM0pEYU0yQ3RSd3dyXzRlY3hGbFBYcXh3T2JVX0JoT0diSm9rUmI1M2UxR0lrbDJkNFFQV25Oc0ZwNmpDYnNpbTdTZE4waFpMems?oc=5",
-        "last_enrichment_attempt": "2026-12-22T13:41:16.820437+00:00",
+        "last_enrichment_attempt": "2026-12-22T19:54:28.124718+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1462,69 +1519,6 @@
         "image": "https://conteudo.imguol.com.br/c/esporte/e6/2026/04/09/yuri-alberto-comemora-o-gol-do-corinthians-contra-o-platense-1775787353389_v2_615x300.jpg",
         "discovery_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLUppNDRtVWp4a004S2hyYklERVZoOWZGcjdrNXZKYnRLM0hBd3BUT2lvOG9mVWRUQU5wa3k1SXA3VHZtWkppZ0NTSzRzaFI2Um5mWmNEWXlrcnhpeTJRR0VBZEl3UDkzTkNuMjNWd2xONFByNDhYenhyVmE0SDJFaWt3MmhSX3d5RlJHRk83Tm1aT2ExYjdGdjc5ODJwTk1zR0hhYUl3OHM5dGN1SVNJdjlNM0dtSHBZeVRubmxaLUtPWUJjbHR4ZE1XRXZTSnRUdjRnV212Zw?oc=5",
         "last_enrichment_attempt": "2026-12-21T14:07:21.999442+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Yuri Alberto se despede do Corinthians e manda recado à torcida",
-        "source": "R7 Esportes",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 13:43:02 GMT",
-        "link": "https://esportes.r7.com/lance/yuri-alberto-se-despede-do-corinthians-e-manda-recado-a-torcida-jamais-21122026/",
-        "publisher_url": "https://esportes.r7.com/lance/yuri-alberto-se-despede-do-corinthians-e-manda-recado-a-torcida-jamais-21122026/",
-        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/EM7J6KTNWBGV7NFYS3XVJKSKYA.jpeg?smart=true&auth=6e6ef302ed65164b97c761c5c8a6c3454647a2f8c7322d9406accf422ae615c9&width=1200&height=630",
-        "discovery_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLWE2a2Q2c0thVXdwRnR3a3BsTVlxYVhfQ0Q0cHZpRnNNMURlRlgxMFhSZEpBU2lha2l4VEotcW9qUWZkdnNaQjhEaGw0SUttOFBPRzhXd2VJYlB4TzZBN0IxdU5mMV9UNkIwWVBxaW0zOXJhdHM4V2pyNjdKMUZlTWZXTDBwTjNLWUdoTGx1RHdESDk2OVkza2Z5S25jS0ptWTZRNFhLRTNqNjhQOGl3?oc=5",
-        "last_enrichment_attempt": "2026-12-21T14:07:20.726320+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Xodó da Fiel a 'traidor': relembre a passagem de Yuri Alberto pelo Corinthians",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 13:31:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546386/xodo-da-fiel-a-traidor-relembre-a-passagem-de-yuri-alberto-pelo-corinthians",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546386/xodo-da-fiel-a-traidor-relembre-a-passagem-de-yuri-alberto-pelo-corinthians",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV0pLVHUzc3hJbnRQTThGWFVGOE9UV2JtN3NrZ0FNYlp0aGtnTjl4OXNNZzlxcEYzWUE1amE0NWJhWGFialpsN0JRa0lkQ3hpYmRRQ2V3cV9EX1o1Wmc3YnY3MVg4Z2dOQnVZekZoUjFRNjBGTVNoNE5zNVBWcU5yQkZvazM4YzlxelpHazV2bzdrbjg1SGZQU0hXYW5CVFhtMERKV19TemRmVjd2SW96bkh5dnQtdy1jWW9kamtIVm92MXJkbHM5Y201Z3RVZ2M?oc=5",
-        "last_enrichment_attempt": "2026-12-22T15:53:47.298017+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Exclusivo: Corinthians negocia naming rights da arena com montadora e banco",
-        "source": "R7 Esportes",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 13:19:36 GMT",
-        "link": "https://esportes.r7.com/prisma/blog-do-nicola/exclusivo-corinthians-negocia-naming-rights-da-arena-com-montadora-e-banco-21122026/",
-        "publisher_url": "https://esportes.r7.com/prisma/blog-do-nicola/exclusivo-corinthians-negocia-naming-rights-da-arena-com-montadora-e-banco-21122026/",
-        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/2WXTLEIGZJDCXK5WLXX3NBHOSU.jpeg?smart=true&auth=03f35fe61d11b59539cef953d36aa8632a2594fe77376dbe84277d1a78ecde5e&width=1200&height=630",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMUxmRDlER3N6X0R4Uml6N3QteXhPUndZVUFJSGpuMkxRZUJWeUhGRzVTZEdsVHh5d3VBb21idVVuNm5OMGFJTjNVcUhKOHFTUW9IeGR2T0RvcWFTNVdsQ1NmZ0g0MmVKeks0blVIRmdPVkVKWDFpUUUxNEpNcnJmanBiU01EZ0JyS1BKVTNVWkoydGxHZy14QXNWSTVPTEFSaFYtSTNDeUs4QU5zelhlRXN4X05VRDFaNTRROVB6YVpiWGJ3eldpREN3?oc=5",
-        "last_enrichment_attempt": "2026-12-21T14:07:20.879898+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians transformar acordo com Yuri Alberto em algo positivo é uma obra de arte, diz Mauro Cezar",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 13:11:40 GMT",
-        "link": "https://www.uol.com.br/flash/?c=6b29258cefaa26147f6478a2",
-        "publisher_url": "https://www.uol.com.br/flash/?c=6b29258cefaa26147f6478a2",
-        "image": "https://thumb.mais.uol.com.br/17434168.webp,https://thumb.mais.uol.com.br/17434168.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyQmVVUnhMQmFNNTc2Q3paQTZaNmMzYUxCb1RjLXdWTEFaVFc4X2o0R1FuX0FQb3NMOGRrdElNNHRVeFVrMWpWMUlYX3dmOHcwODNjbEU0bnBEa0tQUUFObFRXb1ktMjA?oc=5",
-        "last_enrichment_attempt": "2026-12-21T14:07:21.744157+00:00",
         "enrichment_status": [
             "modern",
             "photo_found"
