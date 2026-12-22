@@ -12,7 +12,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Janikian confirma Fernando Alba como novo diretor estatutário de futebol do Corinthians",
@@ -27,7 +28,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Presidente eleito do Corinthians quer venda de naming rights da Arena por mais de R$ 1 bilhão",
@@ -716,7 +718,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546386/xodo-da-fiel-a-traidor-relembre-a-passagem-de-yuri-alberto-pelo-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV0pLVHUzc3hJbnRQTThGWFVGOE9UV2JtN3NrZ0FNYlp0aGtnTjl4OXNNZzlxcEYzWUE1amE0NWJhWGFialpsN0JRa0lkQ3hpYmRRQ2V3cV9EX1o1Wmc3YnY3MVg4Z2dOQnVZekZoUjFRNjBGTVNoNE5zNVBWcU5yQkZvazM4YzlxelpHazV2bzdrbjg1SGZQU0hXYW5CVFhtMERKV19TemRmVjd2SW96bkh5dnQtdy1jWW9kamtIVm92MXJkbHM5Y201Z3RVZ2M?oc=5",
-        "last_enrichment_attempt": "2026-12-21T20:46:23.367964+00:00",
+        "last_enrichment_attempt": "2026-12-22T02:59:21.825297+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -779,7 +781,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131200/de-supercampeao-a-quase-rebaixado-como-foi-o-2026-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMk4tV3VTcTRRZW9KYVQzVVlWWVhKU3VjRHFQeW44ZUJvczl3ZDFDYUFFMUhIcFl0QzFNbnFvdEFoa2J0Y19XWXVzaGRIb3ZJOE92dExPbl80Z28yNzN3MWNITzRGVTFQSmd5WGwwOUlMb010Ykl2bFRjZHhhWXJfbHk5NUNUSTJqZTlKZ3Z2N1l6dktMaWpwbWNLTE8welN2czJTWDJlMTVlSkk0TGRzTmQ0WnJOSExBXzBQUFJB?oc=5",
-        "last_enrichment_attempt": "2026-12-21T20:46:23.369299+00:00",
+        "last_enrichment_attempt": "2026-12-22T02:59:21.836934+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -825,7 +827,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546392/onefan-responde-corinthians-e-pode-cobrar-quase-r-30-milhoes-por-rescisao-contratual",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYVZnbVpEeTJWUDlNOUF0aVNFVlJOZ2J3Uy11TFJmM0FlMmwtdjJ3V2R4ZFFXOUU4TmREVUVMeGtFSk0xVjQtemk4WldZcGNOTmRGSkR6Z3lRcHptMG5qaGZMSHZEb3VRbk5XN25uNG10eENqSE0yNXpneTZ2UlJaeVF6c0ZMLWFCQ2lPUVNmaWo4OVpRaEQteUI0N0NYd3FxVkhvNGpTZmdITllod0R5TGo1OUp3cW1KdE9LenBPUGhSQ1dSenc4SU9TWXZtVHMwaHVJMXZmTUltX1U?oc=5",
-        "last_enrichment_attempt": "2026-12-21T20:46:23.392739+00:00",
+        "last_enrichment_attempt": "2026-12-22T02:59:21.830413+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
