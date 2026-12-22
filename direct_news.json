@@ -1,12 +1,42 @@
 [
     {
+        "title": "O Corinthians poderia aprender com o caso Yuri Alberto. Pelo visto, não vai",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 11:13:36 -0000",
+        "link": "https://ge.globo.com/blogs/blog-do-alliatti/post/2026/12/22/o-corinthians-poderia-aprender-com-o-caso-yuri-alberto-pelo-visto-nao-vai.ghtml",
+        "publisher_url": "https://ge.globo.com/blogs/blog-do-alliatti/post/2026/12/22/o-corinthians-poderia-aprender-com-o-caso-yuri-alberto-pelo-visto-nao-vai.ghtml",
+        "image": "https://s2-ge.glbimg.com/71h07K9OTm0TKXJTiZIayvoZf1k=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/u/v3stqQQ4KZ39TNkuOa0Q/agif26120220154316.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
+        "title": "Samir Carvalho: Corinthians avalia retorno de Cássio para 2027",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 11:11:59 GMT",
+        "link": "https://www.uol.com.br/esporte/colunas/samir-carvalho/2026/12/22/corinthians-avalia-retorno-de-cassio-para-2027.htm",
+        "publisher_url": "https://www.uol.com.br/esporte/colunas/samir-carvalho/2026/12/22/corinthians-avalia-retorno-de-cassio-para-2027.htm",
+        "image": "https://conteudo.imguol.com.br/c/esporte/17/2019/08/13/16122012---o-goleiro-cassio-levanta-a-taca-do-mundial-de-clubes-da-fifa-apos-o-corinthians-vencer-o-chelsea-1565740666155_v2_615x300.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0N1Q2NYckhQV3ZFalFzbUdiNng0Z3R5U0JPOUpHekxncXJGcFR2UGhETXl5Q0dSWU14X1VwSDdqdTJiYllpR2J5ekVUN3NsdnJrcUR1Rk1ZRjN4R0NtVG1ybEczTExVWEFvSjJuRzQtQXV3X0hpcnpuOTRqdmZoOXVDVkhabWYxZVRlLURkNU95bUtLTUVMYzExOWZteWs2eVotNy1STW5OSTNfbzZUYUFxODFsUQ?oc=5",
+        "last_enrichment_attempt": "2026-12-22T11:20:31.030608+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Do campo aos bastidores: apostas do Corinthians que não vingaram em 2026",
         "source": "Gazeta Esportiva",
         "language": "Portuguese",
         "published": "Tue, 22 Dec 2026 10:00:20 +0000",
         "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-apostas-nao-vingaram-2026/",
         "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-apostas-nao-vingaram-2026/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/251034.webp"
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/251034.webp",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Corinthians: Armando deixa master e arena com Janikian e mira dinheiro novo",
@@ -232,7 +262,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546421/corinthians-nao-recebeu-r-65-milhoes-negociados-por-janikian-interino-explica-ao-meu-timao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeWpCTUxHQXdjcl9SSGdLeDZUZERPUW00SjM4MXZKcVdIQV9KMW5JUTNrSWVvaThaVkQ2bmVhUEJxWTJFeGRFdG9pVnpYRUdqUk5hVHlDSEJZVkc0c0dwSkw2UDVwMktQcnloUlBqZmNMcV9yc0R4TFNrUTdycW9BZmZETkM1YVRZUkIyZ2ZwcUxGQ3c2NkUzSF8zRWZHZWFGcTRtMWVGUlBYcmk4MWhGbmgyTmYweC01MDFXQXpjaHhVNUgzbGdSSHdrZmItbVItSG9tZEFmMk5JMFZCTEFxR255SQ?oc=5",
-        "last_enrichment_attempt": "2026-12-22T04:55:50.594781+00:00",
+        "last_enrichment_attempt": "2026-12-22T11:20:28.902448+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -329,7 +359,14 @@
             "modern",
             "photo_found"
         ],
-        "related_sources": []
+        "related_sources": [
+            {
+                "source": "BOL",
+                "title": "Corinthians chega a 5 meses de imagem atrasada, mas espera quitar em 2026",
+                "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUFpjWi1EdG1OdjhGaVViTTBhZzV4aHZtVnVMODR6bWx1eWgzVTNqNXdZU2hKTHVkMWlhREZ3WTBBZ0dKOE5MQ2xQS0FvUDF5Y1ViUDFIWEoyeXcwUXFHUThlZkFZWXV6cGFGUGNhY2hHNWl4TUtOeW5DODgzZXc5TkdDVzZqeS11cUFTT3pqWDhSSTJnMGVXVW9ieUxhWEdBLXNrMjE1Nmhna1lVWEppcW5vbGlUZzM3OGZmVU11ZXdwX2l10gHEAUFVX3lxTE9QWmNaLUR0bU52OEZpVWJNMGFnNXhodm1WdUw4NHptbHV5aDNVM2o1d1lTaEpMdWQxaWFERndZMEFnR0o4TkxDbFBLQW9QMXljVWJQMUhYSjJ5dzBRcUdROGVmQVlZdXpwYUZQY2FjaEc1aXhNS055bkM4ODNldzlOR0NXNmp5LXVxQVNPempYOFJJMmcwZVdVb2J5TGFYR0Etc2syMTU2aGdrWVVYSmlxbm9saVRnMzc4ZmZVTXVld3BfaXU?oc=5",
+                "published": "Mon, 21 Dec 2026 20:23:16 GMT"
+            }
+        ]
     },
     {
         "title": "Gui Negão, do Corinthians, acerta termos com o Novorizontino, mas ainda espera oferta da Turquia",
@@ -624,7 +661,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131206/corinthians-fecha-acordo-com-yuri-alberto-e-onefan-ameaca-cobrar-r-28-milhoes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRUhDVDFoc00zc19HVFFKQWM0RW5BSDBvSy1jZnhaNkI0cmdtdHZ1UXN3ME9LZm1qWGxKZDBBSHRzVC13Q2ZtLWNVVl9iUjBmaXptVXk1NEt5X0MtR3ZWUFRLaU9NazFNZzlFWmM0UF9IWjBMUGcxOWxVODI2SDlISEMwZUZ4VXdzaW83U01SZGszb3ZPYTZQQkRhaTRfbWMwNGZPQV9oSjBuUjZ0djAzRXlfaWtxOGpSNlByNHNxWHA5U2RKU2dPcWZJaldfODg?oc=5",
-        "last_enrichment_attempt": "2026-12-22T04:55:50.635614+00:00",
+        "last_enrichment_attempt": "2026-12-22T11:20:28.909484+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -924,7 +961,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Yuri Alberto prioriza Europa, mas não descarta seguir no Brasil depois de acordo com Corinthians",
@@ -947,7 +985,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/leo-saraiva/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pVC1jM0JaMTJKc3hnQ3RHVFdBeVNXNktKUzF1b3FIODFnT2xxT09aZWxXZ2h3UHRwWE1SU0Z0ZUIwMDFzamZhS1JfaXMwOWFkb2p5MExpR05tYWNJZDljMmU4STV4ZUI3bnFONkFyM2lPVVl0MVR4TFRB?oc=5",
-        "last_enrichment_attempt": "2026-12-22T04:55:50.601517+00:00",
+        "last_enrichment_attempt": "2026-12-22T11:20:28.944830+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1554,109 +1592,5 @@
         "discovery_url": null,
         "last_enrichment_attempt": "",
         "related_sources": []
-    },
-    {
-        "title": "Ficha técnica de Flamengo x Corinthians - Brasileirão 2027",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 20 Dec 2026 17:51:43 GMT",
-        "link": "https://www.meutimao.com.br/ficha-tecnica/9249/brasileirao-2027/flamengo-x-corinthians",
-        "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9249/brasileirao-2027/flamengo-x-corinthians",
-        "image": null,
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "Ficha técnica de Vasco da Gama x Corinthians - Brasileirão 2027",
-                "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN2dweGY5Ry1RU0dSNktzQXNRSm91MEJrYUx5NkRuYld3NktmdXpKMjlNQzhLUVlZZ0tzbUJMbU1MdzNpM2FVOFVGV0tJSWdDcGVFbEtSdU1TTW96d1JLcTA5dkxpREY1YjFkTWxsQTdsMHFGdndSM3E5bi1KbldCcnA5QnE1SmlZeHp4ak1CTGlvdUdQSkE?oc=5",
-                "published": "Sun, 20 Dec 2026 17:51:39 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Ficha técnica de Atlético-MG x Corinthians - Brasileirão 2027",
-                "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZWJSVGgxandWM281YzNYcWRlRUlvTzMxbURtYUl1TE10clMyNzlFZFdaM3VGcklRVko4MkJYdExxX1dqdXJ5eGgtbURvX3pRXzY3VjdMTnRZSnptb3h6YXNXdjdGM3hVY0FOUVFNSW9HSWwyTWpTYmdXNUdLdHZ6ejY2elRWYXd6d3BHRHJ0UHBsMms?oc=5",
-                "published": "Sun, 20 Dec 2026 17:51:40 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Ficha técnica de Cruzeiro x Corinthians - Brasileirão 2027",
-                "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnNMY2dlS0FYbThZN2JRcVl5enRHVERfNUwxaGt2TTlJSjVXTUJ2VXBvckk5REszdHBqT09sOG94SU1oNHJhZ3pQR0pCdEFXcU9ncnM3M0hCcGRlN05PazBGRy1LTHVJSEpSUnZEY1VtWjctTUlYRW9neWF6ZExfSlBQNEw0Q084NU0wd3Vtbw?oc=5",
-                "published": "Sun, 20 Dec 2026 17:51:41 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Ficha técnica de Fluminense x Corinthians - Brasileirão 2027",
-                "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOFFQMnl1Z0tUdGVranRnUEhVTUxXby1kTEpMWEVEbHdXcDRtN1A4Y1FZZm9UVzR3YzRHMGhadHFmYVBTSHdRTkRvTmEyNXJsUm1jbWNzdVVVQUtwVUxBcktOZjlaNEIxb0VPSFVUSHRkQkd2MWFtWWltMmkydkZwdnFXZjRpeEs3U3pFSXJCQUxDdw?oc=5",
-                "published": "Sun, 20 Dec 2026 17:51:42 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Ficha técnica de Palmeiras x Corinthians - Brasileirão 2027",
-                "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaE5TWTFvM1dqdG52TVZ0X0FndU4xazRtQ1Z0dTREQXU5RzBrRHR3aERmVEhESHd2bjdUOC01M0dhOERLZkkyVDQ1TnN0Ry1pLXE2eXhFY19nTDM0M1pfWmF6M0ozM0ZWRmVJX0xoT2gtTWd5alJncnFKNUoweUkyMml5aG9JMW9Dc082OW1OVTM?oc=5",
-                "published": "Sun, 20 Dec 2026 17:51:41 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Ficha técnica de Vitória x Corinthians - Brasileirão 2027",
-                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeGFwQ3NJRTlOUzZWV2tnaGJTX3UxbTNaamNCNmEtWldIR2dxQjBCOEg3RktYUHBFM1oteU1NNk1XMS0tR29kZ0k2Zjd3Y1VlZ0NIeklUUUF1VzIwY3NXNFRqUU9ybHl5VmJjYlM2ZzBYYmxjdXJJNjRJSERhbl90YTY2eWNLN2VrUUp3cnRB?oc=5",
-                "published": "Sun, 20 Dec 2026 17:51:41 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Ficha técnica de Santos x Corinthians - Brasileirão 2027",
-                "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSDA0cXBrMms5ME5PLUkzbm9KSWlzeEN4N3JlaDJrQW1jS1dnbjRHVjN1a1ZIZzVELW5oY3ZhUnFOR28yYk56d1dCVG1LSGJBd2NYZWtwb3VMSm9qaWFTVlZpUzZ1cUNZc2VGM3p2MEl0UFowY2lOa0RtU3NnYlRxM3plT1dURjZ0WUpxMw?oc=5",
-                "published": "Sun, 20 Dec 2026 17:51:41 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Ficha técnica de Corinthians x Flamengo - Brasileirão 2027",
-                "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZjA2WXdPWUJEZzFPeVJibXJBRlB3cU5sTG5aTUpybi1LcGo3ZHgzMUQ3Q2xkZ1hremthQVJZREVoeWZ4djVzYnpzMkRvbE93MWJ4c0YxQVlaOG1iOFBMbzZZanBDUjl4R3VhNkVzbkx5NnVsYTdhZ2puQVFNY0tyQzNTOXV6OEtTUGF6Tms0MA?oc=5",
-                "published": "Sun, 20 Dec 2026 17:51:41 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Ficha técnica de Bahia x Corinthians - Brasileirão 2027",
-                "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEJSOUlxWjl2cG11bGdOSmhuMjVOTGdIS2l0NVdISzB3NGhSOHRQNkUwNlM0dWtCaV9YM3Jtb3hNRXlMcVgyQ3lxQlF3RGx3bkRSUk5lN0JRM05nZHRiVVYyUWliX0RBcG5IaXRBY0tSb0RadGZaZ0JPeG1OaFRvS0VPM21BX3lRb2lv?oc=5",
-                "published": "Sun, 20 Dec 2026 17:51:42 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Ficha técnica de Grêmio x Corinthians - Brasileirão 2027",
-                "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHp4b2wzLTh1bzdES0w3bWVoRkdRZEY2bkZYR3pmZGVWUEd4YVFxa2hSaEM3c2wzdXdBd3hZWHY1aTVGbzd2WE5CTjgtZWdYREdPSFp5TlVUWXBXdVRyak1NdktNUkxYamliN2xEY2p2R0hGdzVOYkRtVEl1Rkhrd2l2N2dFYUx0aVBLdg?oc=5",
-                "published": "Sun, 20 Dec 2026 17:51:41 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlNSRVpMeEZPSDhPZTV5OU81RzNpRWhHejRVdXc1cWRTZ0ZERUstY0VrM1Jwb1Z6bWs1Sm52d1ZocUQwdkNvR0IyaVc0UC05RnI4amJlQXJzNXFKWnVQZmdnZzhlVU9CSHN4VWFESEFaZklUR3l1WmtWRVVVOVF6Uko2cVNpWGdWYXVYdG1HQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-22T10:26:54.387999+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ]
-    },
-    {
-        "title": "Ficha técnica de Corinthians x Athletico-PR - Brasileirão 2027",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 20 Dec 2026 17:51:43 GMT",
-        "link": "https://www.meutimao.com.br/ficha-tecnica/9272/brasileirao-2027/corinthians-x-athletico-pr",
-        "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9272/brasileirao-2027/corinthians-x-athletico-pr",
-        "image": null,
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "Ficha técnica de Corinthians x Atlético-MG - Brasileirão 2027",
-                "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUURhNHd3Y0xBN2ZQSEcwSWY1LTM0ZkFybUl4QWg0MG9RcmEzOTFXZUJISHh4QjdhcEx3WW15RTQ3dE53QXQ1ZmxUNjFmTG1JZDJzSFZoVFh5TUpGQ1JaZWo4cTRLdEdSekxMOFJodld6dXlnX0lBcWNjSVcxR25PWnJuQTA5R2dUZXQyNy1JTzNjdkE?oc=5",
-                "published": "Sun, 20 Dec 2026 17:51:40 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Ficha técnica de Athletico-PR x Corinthians - Brasileirão 2027",
-                "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSHItN3RoY3RTajlCRDVsaF9oSkYzaV9HOExkdGZLaEM5UVY3aGZtZjlpNlRwWFNQWDMtVDFUaUZFdHI1ZlN6dnhmb3lIS2JpVDFIVTU2dEdEZHozd2k5UGstUGFDYmlsWldxRy1EOFpWbWE1Tzg5Mk1NR0xTaWQxajBfMjRyakFiSEVfM1hBWUZza2FP?oc=5",
-                "published": "Sun, 20 Dec 2026 17:51:42 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEJXVnZyVVdEYk8xR1p5VVN6dG1vN3BpN1NYNXFYRDZWbWhvcHlwaW0yb0EzOXRvSDc2c0xETkFGUk9xb3o0V3o5MTM2X09RQmhOR3VLam5RYlZhS2xZblJ2eEJ6T1NjV21yOE1fS25NS1NWcVVvSFNYTkFsams1aDVheVdoZlJJYUI0RW9rd1hqTGxX?oc=5",
-        "last_enrichment_attempt": "2026-12-22T03:55:29.059407+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ]
     }
 ]
