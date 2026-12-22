@@ -1,12 +1,58 @@
 [
     {
+        "title": "Presidente do Cuiabá rebate presidente do Corinthians e cobra clube por dívida de Raniele",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 21:22:21 GMT",
+        "link": "https://www.uol.com.br/flash/?c=6b2ae89629697db7ec5bc300",
+        "publisher_url": "https://www.uol.com.br/flash/?c=6b2ae89629697db7ec5bc300",
+        "image": "https://conteudo.imguol.com.br/c/flash/geral/f9/2026/12/22/presidente-do-cuiaba-volta-a-cobrar-corinthians-1797974462105_v2_1080x1350.png",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zMXNRR2lmTnFWV3dpODJBeUUwUEdnZFFXRGV0VC1ub0VDcWtEdmpmc3RIUEl2U3dOaVBQWjhQSzEtMHdtOXhyVmh6ZFdVQ2tJdjN1Y3FMczVtYkF3VG9IYzZHUF84Tnc?oc=5",
+        "last_enrichment_attempt": "2026-12-22T21:42:43.491864+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "Boletim UOL em 8: a equipe de Trabuco e a dívida do Corinthians",
+        "source": "UOL Notícias",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 21:03:15 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0plSnRlRzZIWXBxa01fcFh2RnVkM0U3b3pSc25nNTZqb2QwRXVwX1lCWjV3T2NvNk5TekxIbUxhTDZmYmJwNUVyUDJHUkxhNTRNQzExeTdzOUcyajRNTVNwSU9ia3dxeTRfc0dRcWNfbGx1eVBXaWpERHRpUWlnZHZuWXpybmJmMWcwejdhX29JUzJCYjFKbFA1dmV0TXVER1pYTUxQbklDY2hIUFA1RUJ2VjhMdWtuLUtkWHI0dmcyYXF2ZFVUeS1vOA?oc=5",
+        "publisher_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0plSnRlRzZIWXBxa01fcFh2RnVkM0U3b3pSc25nNTZqb2QwRXVwX1lCWjV3T2NvNk5TekxIbUxhTDZmYmJwNUVyUDJHUkxhNTRNQzExeTdzOUcyajRNTVNwSU9ia3dxeTRfc0dRcWNfbGx1eVBXaWpERHRpUWlnZHZuWXpybmJmMWcwejdhX29JUzJCYjFKbFA1dmV0TXVER1pYTUxQbklDY2hIUFA1RUJ2VjhMdWtuLUtkWHI0dmcyYXF2ZFVUeS1vOA?oc=5",
+        "image": null,
+        "last_enrichment_attempt": "2026-12-22T21:42:39.894368+00:00",
+        "enrichment_status": [
+            "unknown_publisher"
+        ]
+    },
+    {
+        "title": "Corinthians abre frentes para novo acordo do nome do estádio",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 21:00:00 GMT",
+        "link": "https://www.meutimao.com.br/videos-do-corinthians/131212/corinthians-abre-frentes-para-novo-acordo-do-nome-do-estadio",
+        "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131212/corinthians-abre-frentes-para-novo-acordo-do-nome-do-estadio",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3NPY1RxOVFDUDlqYUVRZHlwVDQ0c2cyaHpHTDdTVHlFMUZrU2hLMzNnLXpoS2lSM3llZlQwdWNTakVpREVLbEt0eklWeEdYR20yamVaWlVvODg1aTR0QW5iSnB6c1haOUNTQXY1ajIzM1g5QzRZWElUcUVLU2dSc1R3LThaY2p5Z2NBcklXSkJBcVo5ZG1tTXFjUDN6eVN5OEc5b1ROMklpcXN1b3BFY3hMU1N1cnBF?oc=5",
+        "last_enrichment_attempt": "2026-12-22T21:42:40.310110+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Corinthians define planos para Memphis Depay em 2027 e não trabalha com rescisão",
         "source": "InfoTimao",
         "language": "Portuguese",
         "published": "Tue, 22 Dec 2026 20:40:00 GMT",
         "link": "https://www.infotimao.com.br/post/corinthians-memphis-depay-planos-2027-seedorf-neymar",
         "publisher_url": "https://www.infotimao.com.br/post/corinthians-memphis-depay-planos-2027-seedorf-neymar",
-        "image": "https://static.wixstatic.com/media/9d39e6_4256d6ea4d854293aeef745008c52c54~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+        "image": "https://static.wixstatic.com/media/9d39e6_4256d6ea4d854293aeef745008c52c54~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Coletivo do Corinthians pede revogação de reajuste nas mensalidades para 2027",
@@ -21,7 +67,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Presidente do Cuiabá rebate Armando por dívida do Corinthians: 'Covardia'",
@@ -36,7 +83,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Matheus Bidu acelera processo e inicia fisioterapia nas férias para ficar à disposição do Corinthians",
@@ -303,6 +351,21 @@
         "related_sources": []
     },
     {
+        "title": "Corinthians atrasa novamente os salários e Natália Santana detona: “Diretoria incompetente”",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 17:09:00 GMT",
+        "link": "https://www.redetv.uol.com.br/videos/corinthians-atrasa-novamente-os-salarios-e-natalia-santana-detona-diretoria-incompetente/",
+        "publisher_url": "https://www.redetv.uol.com.br/videos/corinthians-atrasa-novamente-os-salarios-e-natalia-santana-detona-diretoria-incompetente/",
+        "image": "https://www.redetv.uol.com.br/wp-content/uploads/2026/12/corinthians-atrasa-novamente-os-salarios-e-natalia-santana-detona-diretoria-incompetente-1-780x439.webp",
+        "discovery_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcjR3dmxfcDhxUUstUHdaNG9JVE1fM000TEg4b09UXzJ1Z1VWNUVCakdYYlNMN0haLXoxSEotQ2hWVUhvMmNuMVRXZlZGLVZyc0R1NTFWTGhTSFFzODJPUzQtTmFIQm9ZcExENzFxV3pZUV85c1dJS2ZxM3g1eEh2enhwaDluMmdyNjgxa0IzYmlubWtCUVBQZVJ6akZzVlBxY1hJWktSMVFmNWt6M2pGMzMwVHJ2enRnN3Z5WWtaUFBZSF8y?oc=5",
+        "last_enrichment_attempt": "2026-12-22T21:42:41.334048+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Seedorf pede ao Corinthians prioridade na renovação de quarteto; veja os nomes",
         "source": "GE Corinthians",
         "language": "Portuguese",
@@ -313,6 +376,21 @@
         "discovery_url": null,
         "last_enrichment_attempt": "",
         "related_sources": []
+    },
+    {
+        "title": "Saiu pelas portas do fundo? Presidente do Corinthians acredita que Yuri Alberto foi ingrato",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 17:05:00 GMT",
+        "link": "https://www.redetv.uol.com.br/videos/saiu-pelas-portas-do-fundo-presidente-do-corinthians-acredita-que-yuri-alberto-foi-ingrato/",
+        "publisher_url": "https://www.redetv.uol.com.br/videos/saiu-pelas-portas-do-fundo-presidente-do-corinthians-acredita-que-yuri-alberto-foi-ingrato/",
+        "image": "https://www.redetv.uol.com.br/wp-content/uploads/2026/12/saiu-pelas-portas-do-fundo-presidente-do-corinthians-acredita-que-yuri-alberto-foi-ingrato-1-780x439.webp",
+        "discovery_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNHM5YWxfQ29KNU9lSk84ajQxbGgwRnZ0dkcxRVFQNHdNVUlRd0U1MFl2Zm9YNzNQWkJqZkpQSHRHb015RzZWTEd1ZHRadG1Ud0d4Z2hwOUduVmJqWDItLWdkTkdENjhWMFZicDJIMmtjRk9qd1Z4eTZxd0Zqd2IzUllZN25KS01FMlRjeU45N3F2N1RwNGx3cTRfSE90UzlVSUtBZHVVRUFFWmstWUQ5SUVkTl9NM21RWWRQS0hhU3ZMQnNnSmZZ?oc=5",
+        "last_enrichment_attempt": "2026-12-22T21:42:41.327892+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
     },
     {
         "title": "Lázaro: Corinthians cogita romper com Memphis e prioriza pagar grupo todo",
@@ -1155,7 +1233,14 @@
             "modern",
             "photo_found"
         ],
-        "related_sources": []
+        "related_sources": [
+            {
+                "source": "BOL",
+                "title": "Corinthians chega ao quinto mês de atraso no pagamento dos direitos de imagem",
+                "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZVBUTzk2YzFVb2JoTllCbDJlSEY1MjU1NUdQWjRJMF9TSG1EN2dsejZfQlhPdS14amhLbzJnLS1kTm0wQ0lYN0FpNFA0UTZiVHJWeFoxeW94Ym14UGp6SnhyazdoZHVXdTd6QmFUZDZudzhadlVKeHJwWGx5YTJRcThEUlI2VDkyWW92QWNmTlV1bTY5VXFxUjF2ZU9faVZHbzNCVXpPM1B5M3JOb28tam5vdFBnVmlzVG8xRmZQUklXRHBNckItdVpLVdIBywFBVV95cUxQZVBUTzk2YzFVb2JoTllCbDJlSEY1MjU1NUdQWjRJMF9TSG1EN2dsejZfQlhPdS14amhLbzJnLS1kTm0wQ0lYN0FpNFA0UTZiVHJWeFoxeW94Ym14UGp6SnhyazdoZHVXdTd6QmFUZDZudzhadlVKeHJwWGx5YTJRcThEUlI2VDkyWW92QWNmTlV1bTY5VXFxUjF2ZU9faVZHbzNCVXpPM1B5M3JOb28tam5vdFBnVmlzVG8xRmZQUklXRHBNckItdVpLVQ?oc=5",
+                "published": "Mon, 21 Dec 2026 20:45:00 GMT"
+            }
+        ]
     },
     {
         "title": "Corinthians chega a 5 meses de imagem atrasada, mas espera quitar em 2026",
@@ -1201,7 +1286,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546420/advogado-de-yuri-alberto-revela-bastidores-de-acordo-com-corinthians-e-destaca-postura-do-atacante",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMTlSSE0tdHVWSE1hX3A1Q1hBdlRTRjZYVTZBaTRsS3RrZ2lyODBZUFFTU3R0Z1lCd0hCZDVvWVZqX25JQ2FEQ1ZNeWRfc01GR1hWUzJ5SEdQTGFYdnNwSEs3bTVQUWtQaTVpdE05aV9CRlhPdnhldmFfR3dQWkNobzZGcXQwcEhxUllZZkFpX0Nab1lGekNBV3ZZbjJKWWtkN0x4OUt5b2oxajRhOW41S0dpUzVhVG95aGo5allqQUIzdWJYUjY0d1JTU1lZSjd4YkFQbFV6RExKOG1RWjhiRlZpbDI4M1lod1lZN3Nn?oc=5",
-        "last_enrichment_attempt": "2026-12-22T14:55:48.412327+00:00",
+        "last_enrichment_attempt": "2026-12-22T21:42:40.508056+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1264,7 +1349,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/matheus-rodrigues-alemao/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcS0tQ2xRczZGTlNwcDJsVnc1MmFYazZhMHVrVUFlVWJwNlJheFlac09TLS11UlAzbk9aMERacWlXMFA5RXFwRmtoaFRjUjJpc0JEM1UtNkxxZkJZOWhnUlRnMUVDVnZFd1puX3ZLdHoyTFNZdHhyZlBEd3J2Ri1QV3JqTTNfSXVHNFhN?oc=5",
-        "last_enrichment_attempt": "2026-12-22T14:55:48.525861+00:00",
+        "last_enrichment_attempt": "2026-12-22T21:42:40.527973+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1445,84 +1530,6 @@
         "last_enrichment_attempt": "2026-12-22T14:55:48.782365+00:00",
         "enrichment_status": [
             "no_image_metadata"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Ex-companheiro prevê retorno de Carlos Tévez ao Corinthians como treinador",
-        "source": "R7 Esportes",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 15:17:43 GMT",
-        "link": "https://esportes.r7.com/jogada-10/ex-companheiro-preve-retorno-de-carlos-tevez-ao-corinthians-como-treinador-21122026/",
-        "publisher_url": "https://esportes.r7.com/jogada-10/ex-companheiro-preve-retorno-de-carlos-tevez-ao-corinthians-como-treinador-21122026/",
-        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/U2WIYCBKENGRJKE7YSYPIQIBXA.jpeg?smart=true&auth=837fb9cdb46157edf4c4d8cdf68158b2c482f6f6ac03484089224932fe8a3090&width=1200&height=630",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPek9FS0RvZ1Zxd3UwSkJRQ2E4dVF6czNvMmR6U3NDVGh4cFlIb0pJX0owd1QxdjE3U01WazZzYXh5RzNSNk01WnhfX01oRUVqdUx6YVhpZTI3WGJPLVMtZHo4bUNqbE9kV2l0cGVpU25fSWluRlR5UFF4UUM3R2dBWHV2Z3kxUUFqVnBoY2Zvc1lGRWk5WG5zNWVHLXJPQkRablQ3elFITVR6aHhERHFfUTN3b2UxVkFQUEE?oc=5",
-        "last_enrichment_attempt": "2026-12-21T15:53:58.465392+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians fecha acordo com Yuri Alberto e OneFan ameaça cobrar R$ 28 milhões",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 15:00:00 GMT",
-        "link": "https://www.meutimao.com.br/videos-do-corinthians/131206/corinthians-fecha-acordo-com-yuri-alberto-e-onefan-ameaca-cobrar-r-28-milhoes",
-        "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131206/corinthians-fecha-acordo-com-yuri-alberto-e-onefan-ameaca-cobrar-r-28-milhoes",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRUhDVDFoc00zc19HVFFKQWM0RW5BSDBvSy1jZnhaNkI0cmdtdHZ1UXN3ME9LZm1qWGxKZDBBSHRzVC13Q2ZtLWNVVl9iUjBmaXptVXk1NEt5X0MtR3ZWUFRLaU9NazFNZzlFWmM0UF9IWjBMUGcxOWxVODI2SDlISEMwZUZ4VXdzaW83U01SZGszb3ZPYTZQQkRhaTRfbWMwNGZPQV9oSjBuUjZ0djAzRXlfaWtxOGpSNlByNHNxWHA5U2RKU2dPcWZJaldfODg?oc=5",
-        "last_enrichment_attempt": "2026-12-22T17:49:34.105600+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Ídolo do Corinthians defende jogadores que foram à Justiça",
-        "source": "LANCE!",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 15:00:00 GMT",
-        "link": "https://www.lance.com.br/corinthians/idolo-do-corinthians-sai-em-defesa-de-jogadores-que-acionaram-o-clube-na-justica.html",
-        "publisher_url": "https://www.lance.com.br/corinthians/idolo-do-corinthians-sai-em-defesa-de-jogadores-que-acionaram-o-clube-na-justica.html",
-        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Marcelinho-Carioca-aspect-ratio-512-320.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcnVRak5vLWM2dVhTaDl2cDJKdjJzQXRhR2hFcGVDamxOQ0JRaG9oc0w2NkRQQXJiczlqcnRZSWVMa1NCUEdkU3doVWZYdEpCOTVYT1pfdkZlZ29aOG5OZDBvR0c5R2lsRTJZa2l3bmYxM242LTFhc0dNSEx6Zi1BTTJKcmhQRWw0Qld6TE5FUm9lT2tEaEVfOWJDd09NU2JzTXdZN2FfblRUOHgtdGRvSFZsY3lRT2xOQkc5Wmxoaw?oc=5",
-        "last_enrichment_attempt": "2026-12-21T15:53:58.425997+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Títulos de Keirrison pelo Corinthians",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 14:53:54 GMT",
-        "link": "https://www.meutimao.com.br/jogador-do-corinthians/keirrison-silva/titulos",
-        "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/keirrison-silva/titulos",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LUGtITUQ5eVh6VDFUY3NFMVh2SmdFcExjZG1zTkI5QzJudXNlaU9FZ2l3TU1uM0pEYU0yQ3RSd3dyXzRlY3hGbFBYcXh3T2JVX0JoT0diSm9rUmI1M2UxR0lrbDJkNFFQV25Oc0ZwNmpDYnNpbTdTZE4waFpMems?oc=5",
-        "last_enrichment_attempt": "2026-12-22T19:54:28.124718+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Livre do Timão, Yuri Alberto vai para o Flamengo ou para a Europa?",
-        "source": "R7 Esportes",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 14:22:51 GMT",
-        "link": "https://esportes.r7.com/prisma/blog-do-nicola/livre-do-timao-yuri-alberto-vai-para-o-flamengo-ou-para-a-europa-21122026/",
-        "publisher_url": "https://esportes.r7.com/prisma/blog-do-nicola/livre-do-timao-yuri-alberto-vai-para-o-flamengo-ou-para-a-europa-21122026/",
-        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/JA7VPTO2IVCTBM4A2DK4DCO3MI.jpeg?smart=true&auth=e1f7cd5943700df6294c09c4525d9d4c8e0b1570f5cfb4f3117562df67448e93&width=1200&height=630",
-        "discovery_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGIyVzA2bmcxUk5NZWhTTGhpSm15YmpOSTVEV3A4bWNhOXg1c0RlaXpvYXVvRWFfQ2dUb0xMR2tOam1JYmRvaWhHZm92VUpWMWx5ckkyX0phU0dZS1N5MzFuRks5LUpjeDJsNFhtYVFYV2cwS0RGbzMtT2Uzc3ptekhrcFM2X0toc1lFeEpMSWZmQTh5U0hPTnc5dC1VNkpTdkRrWVloSEVHc3UydFpLT0ItZTk3OUVFZXN3eA?oc=5",
-        "last_enrichment_attempt": "2026-12-21T15:01:09.379932+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
         ],
         "related_sources": []
     }
