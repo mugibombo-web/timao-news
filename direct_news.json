@@ -1,5 +1,14 @@
 [
     {
+        "title": "Do campo aos bastidores: apostas do Corinthians que não vingaram em 2026",
+        "source": "Gazeta Esportiva",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 10:00:20 +0000",
+        "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-apostas-nao-vingaram-2026/",
+        "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-apostas-nao-vingaram-2026/",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/251034.webp"
+    },
+    {
         "title": "Corinthians: Armando deixa master e arena com Janikian e mira dinheiro novo",
         "source": "UOL",
         "language": "Portuguese",
@@ -12,7 +21,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Bastidores: entenda o que fez Yuri Alberto recuar de briga judicial e fechar acordo com o Corinthians",
@@ -902,6 +912,21 @@
         "related_sources": []
     },
     {
+        "title": "Corinthians e Yuri têm acordo por venda, mas não veem interessados no radar",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 08:30:00 GMT",
+        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/21/corinthians-yuri-alberto-acordo-venda-liberacao-de-graca.amp.htm",
+        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/21/corinthians-yuri-alberto-acordo-venda-liberacao-de-graca.amp.htm",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbGg5QzJ6bXFpa3dSdzdCX25xNDN2RjFXUUdqOERRUlNNM2NhM0hmUmJlb0ZsTkhGQWlXZnJfWElZSmtiRFNXUUdBZHd1ZUJzdFNRUTJfaTJNMXBYdFdUVzhiZlN2b1BQVkJtNGhCU1dUaEd0d05EVTBRUFBPYzdzcnd6eGJEMEl0TnY3c2p5REp4VzFyV2l6TlM0eGtQdWtXRDZ6WUlnMWhtaFhzdm9aSmpUMzRzakR6NkNzUmVsSWpKUGJCSVNaTUh4aw?oc=5",
+        "last_enrichment_attempt": "2026-12-22T10:26:56.396817+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
+    },
+    {
         "title": "Yuri Alberto prioriza Europa, mas não descarta seguir no Brasil depois de acordo com Corinthians",
         "source": "GE Corinthians",
         "language": "Portuguese",
@@ -985,7 +1010,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/rafa-japa/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTUmFrQVRjeTZYTEZLMmVLWFZTa2pIVUY1ZHF3T0JSN3lUQnkwVGctZlYzSEVaMTVzbmx3b3F1Vm9CR2RpZnBvR0IxZUtZNFdKcEg5LVd2SjhXRjk1c1RkSHRGcUhTQkJaQk8tQm5IcFZRTjd5T3Jn?oc=5",
-        "last_enrichment_attempt": "2026-12-22T03:55:29.031558+00:00",
+        "last_enrichment_attempt": "2026-12-22T10:26:54.287427+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1035,7 +1060,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546377/corinthians-chega-a-acordo-com-yuri-alberto-e-exalta-condicoes-financeiras-do-acerto-veja-detalhes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNREdVdnNUalBELXNxdy00T0FNY1NDTXZueW5obWJEdUxSSHhXUkViUUFfRDcxOWRpU0ZITkEtTEt6YTlDbGI1SUhfQkNUNnJuV1hwSXBrLXdsd3hVYVZ6NTRsTFRoY0tDd1Vrc1RIb0Z0NXhNVk9ob3hlcUZDLUFGcEYzY3Y2am1hWjBvMUFBdDB2a2VNbmt1QUpKcHNjejc0TWFzYVViUFVobmE5ZGt3RGdmZGdJQ1g0bUVveGdrdkd6eUdFZEQ0ZmlHa2lqb0owU3VWanhubV9hYTVTbE5LTWc2RFAtMk5sNXZKcm1n?oc=5",
-        "last_enrichment_attempt": "2026-12-22T03:55:29.029605+00:00",
+        "last_enrichment_attempt": "2026-12-22T10:26:54.298997+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1050,7 +1075,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546365/marcelinho-carioca-avalia-situacao-do-corinthians-e-cobra-mais-responsabilidade-dos-dirigentes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUkJmN2hKQXFuS2JGeTJwRnhHdWhXdkoxaUJ5ajVzdXV2cnpmR2J1Mlp5S3FFNnNUSnlPZ1hVcUNlMU0xMDRJbkwwMERnV1p0Q3gyLUl0amtBczVzYjlkRkhRdE1KYTNjUWx4cGN1QnNEVWxDWngxZ2RjdHFEeUxQdUxHeThsQkZDT3pGUGh5QlZpdFp1cHl4c2wzZFI1bGthQS1YeXJDMlAyUHNtY1otOG9FaDhOeUNDSHdEWWw1MU94b1ItU3lFcWtFZXR3Rl96akx4UUZ1dFBPRnZhaDBma2hwQXdlelBx?oc=5",
-        "last_enrichment_attempt": "2026-12-22T03:55:29.029098+00:00",
+        "last_enrichment_attempt": "2026-12-22T10:26:54.361716+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1081,7 +1106,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546362/corinthians-volta-a-estrear-no-brasileirao-contra-uma-equipe-carioca-veja-o-retrospecto-recente",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcXgxalFMV09LQXVXb0NiaU0tZ0NuWDcyYWpGai1DSzhtcXFmM25mWnVBdmNreU5oWVlIY2VDTGJjeVl4ZVR2UFRIeHhXZWhzVDRDdFQ5M282bWhuemRDNlhZQnRZVkI4a0k5U2Y3Y1V6WkZCY3h4SWdpS0pFdk96dEY1TDdqTDIyMW0wN25tcDRLZzlCSUZFZFlTZlFzY2pxZEtSTW5xR3E4bnZBLTJYMS1ydEJJLWk0RkJZNkY2cWY1TVVfTXI4MGl5a2hNZDZMaUI3cWJLXzUzRkRsMEZmcnItWWlqckRJQWc?oc=5",
-        "last_enrichment_attempt": "2026-12-22T03:55:29.055673+00:00",
+        "last_enrichment_attempt": "2026-12-22T10:26:54.361347+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1601,7 +1626,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlNSRVpMeEZPSDhPZTV5OU81RzNpRWhHejRVdXc1cWRTZ0ZERUstY0VrM1Jwb1Z6bWs1Sm52d1ZocUQwdkNvR0IyaVc0UC05RnI4amJlQXJzNXFKWnVQZmdnZzhlVU9CSHN4VWFESEFaZklUR3l1WmtWRVVVOVF6Uko2cVNpWGdWYXVYdG1HQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-22T03:55:29.055008+00:00",
+        "last_enrichment_attempt": "2026-12-22T10:26:54.387999+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1630,50 +1655,6 @@
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEJXVnZyVVdEYk8xR1p5VVN6dG1vN3BpN1NYNXFYRDZWbWhvcHlwaW0yb0EzOXRvSDc2c0xETkFGUk9xb3o0V3o5MTM2X09RQmhOR3VLam5RYlZhS2xZblJ2eEJ6T1NjV21yOE1fS25NS1NWcVVvSFNYTkFsams1aDVheVdoZlJJYUI0RW9rd1hqTGxX?oc=5",
         "last_enrichment_attempt": "2026-12-22T03:55:29.059407+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ]
-    },
-    {
-        "title": "Ficha técnica de Corinthians x Vasco da Gama - Brasileirão 2027",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 20 Dec 2026 17:51:43 GMT",
-        "link": "https://www.meutimao.com.br/ficha-tecnica/9258/brasileirao-2027/corinthians-x-vasco_da_gama",
-        "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9258/brasileirao-2027/corinthians-x-vasco_da_gama",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb2tsbEpSd3lxbTEzMUYySm4zSTdUeFozWXBqWUctdDVROVZXMGFkZVZLTVFqN2lpTUNoTDhqdnllSlE2bk5fUXZTU1k3eFROSWp1VVNsWlBhY2RLLUdlWHZNc0VOWUEzYzVyWW9vMGFtOWVsTmFmc2ZFRmQzbnY3ZUhGSmxRR0FrRHFmYnJhRTE5aUVVUVE?oc=5",
-        "last_enrichment_attempt": "2026-12-22T03:55:29.083959+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "Ficha técnica de Vasco da Gama x Corinthians - Brasileirão 2027",
-                "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN2dweGY5Ry1RU0dSNktzQXNRSm91MEJrYUx5NkRuYld3NktmdXpKMjlNQzhLUVlZZ0tzbUJMbU1MdzNpM2FVOFVGV0tJSWdDcGVFbEtSdU1TTW96d1JLcTA5dkxpREY1YjFkTWxsQTdsMHFGdndSM3E5bi1KbldCcnA5QnE1SmlZeHp4ak1CTGlvdUdQSkE?oc=5",
-                "published": "Sun, 20 Dec 2026 17:51:39 GMT"
-            }
-        ]
-    },
-    {
-        "title": "Ficha técnica de Red Bull Bragantino x Corinthians - Brasileirão 2027",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 20 Dec 2026 17:51:42 GMT",
-        "link": "https://www.meutimao.com.br/ficha-tecnica/9261/brasileirao-2027/red_bull_bragantino-x-corinthians",
-        "publisher_url": "https://www.meutimao.com.br/ficha-tecnica/9261/brasileirao-2027/red_bull_bragantino-x-corinthians",
-        "image": null,
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "Ficha técnica de Corinthians x Red Bull Bragantino - Brasileirão 2027",
-                "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWXZ1OVJ4bDVwS3gyOVZ1V0lMRTVsOEJka1pSMFpWTU1SVThwU0xzV1dBd3B5UlhfMWlOeHkwVG91SEVPbHZEMncxUjBpd1ZMMWJrV3JwQ2hHYUlDTGFoSzMxeHRrbldudVpkWEg5OVI1NDFIRUNkQk5QcmhLdk9YbzN0ZXhyeGg1RGNRRzN3bG1wZ2xYTXV0T2pUMjR5UQ?oc=5",
-                "published": "Sun, 20 Dec 2026 17:51:42 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbHBUYlhlSlhnejdQUlRiRFZkWUtkdGxxMFFxZjVaa3dMZHdRc0dfaGlfNXBxQWNHU1Vab2V1SE9IMWJadlZQZG5LUGw3eTVkT0VSOThMUDhzTGxQcTg2ZG9YajgzQ05oLUdTSGNqSEZEY1VORUJkY2dEX0JoYVhhZDNqdTZfZTgwSDlXWFMzTHZQTnNXdmtXYWgtUlNKZw?oc=5",
-        "last_enrichment_attempt": "2026-12-22T03:55:29.081687+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
