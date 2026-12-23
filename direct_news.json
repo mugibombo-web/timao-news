@@ -1,5 +1,14 @@
 [
     {
+        "title": "De Cacá a Donelli: veja o desempenho dos emprestados pelo Corinthians em 2026",
+        "source": "Gazeta Esportiva",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 10:00:23 +0000",
+        "link": "https://www.gazetaesportiva.com/times/corinthians/emprestados-corinthians-desempenho-2026/",
+        "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/emprestados-corinthians-desempenho-2026/",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/55682204458_e14a4d8fe3_3k.webp"
+    },
+    {
         "title": "Quem é o lateral sem espaço com Diniz que Seedorf quer recuperar no Corinthians?",
         "source": "LANCE!",
         "language": "Portuguese",
@@ -12,7 +21,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians fez força-tarefa para impedir novos casos na Justiça após Yuri",
@@ -194,7 +204,7 @@
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0plSnRlRzZIWXBxa01fcFh2RnVkM0U3b3pSc25nNTZqb2QwRXVwX1lCWjV3T2NvNk5TekxIbUxhTDZmYmJwNUVyUDJHUkxhNTRNQzExeTdzOUcyajRNTVNwSU9ia3dxeTRfc0dRcWNfbGx1eVBXaWpERHRpUWlnZHZuWXpybmJmMWcwejdhX29JUzJCYjFKbFA1dmV0TXVER1pYTUxQbklDY2hIUFA1RUJ2VjhMdWtuLUtkWHI0dmcyYXF2ZFVUeS1vOA?oc=5",
         "publisher_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0plSnRlRzZIWXBxa01fcFh2RnVkM0U3b3pSc25nNTZqb2QwRXVwX1lCWjV3T2NvNk5TekxIbUxhTDZmYmJwNUVyUDJHUkxhNTRNQzExeTdzOUcyajRNTVNwSU9ia3dxeTRfc0dRcWNfbGx1eVBXaWpERHRpUWlnZHZuWXpybmJmMWcwejdhX29JUzJCYjFKbFA1dmV0TXVER1pYTUxQbklDY2hIUFA1RUJ2VjhMdWtuLUtkWHI0dmcyYXF2ZFVUeS1vOA?oc=5",
         "image": null,
-        "last_enrichment_attempt": "2026-12-23T04:30:39.915571+00:00",
+        "last_enrichment_attempt": "2026-12-23T10:52:39.614312+00:00",
         "enrichment_status": [
             "unknown_publisher"
         ],
@@ -210,7 +220,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131212/corinthians-abre-frentes-para-novo-acordo-do-nome-do-estadio",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3NPY1RxOVFDUDlqYUVRZHlwVDQ0c2cyaHpHTDdTVHlFMUZrU2hLMzNnLXpoS2lSM3llZlQwdWNTakVpREVLbEt0eklWeEdYR20yamVaWlVvODg1aTR0QW5iSnB6c1haOUNTQXY1ajIzM1g5QzRZWElUcUVLU2dSc1R3LThaY2p5Z2NBcklXSkJBcVo5ZG1tTXFjUDN6eVN5OEc5b1ROMklpcXN1b3BFY3hMU1N1cnBF?oc=5",
-        "last_enrichment_attempt": "2026-12-23T04:30:40.131498+00:00",
+        "last_enrichment_attempt": "2026-12-23T10:52:39.740900+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1543,22 +1553,6 @@
         "last_enrichment_attempt": "2026-12-23T04:30:40.133952+00:00",
         "enrichment_status": [
             "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "'Corinthians não tem certeza se Zenit aceitará acordo com Yuri', diz Samir Carvalho",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 18:13:46 GMT",
-        "link": "https://www.uol.com.br/flash/?c=6b296c5a3e3e8a53b5ff1362",
-        "publisher_url": "https://www.uol.com.br/flash/?c=6b296c5a3e3e8a53b5ff1362",
-        "image": "https://thumb.mais.uol.com.br/17434259.webp,https://thumb.mais.uol.com.br/17434259.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56ZENJbGRBOWpqN3JPamlsNW5LazJFWTdkVG9BdmJfOHJhXzl6dVdGVnNEdzlRVkw5WkFZbHNfR1N5QjNJcHJmN2VaOTlpSTZnQ3dhcks5ZzBuUG9tZFljRG5BTGgzeWs?oc=5",
-        "last_enrichment_attempt": "2026-12-21T18:54:24.456817+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
         ],
         "related_sources": []
     }
