@@ -1,5 +1,50 @@
 [
     {
+        "title": "Zenit ameaça acionar Fifa contra Corinthians por Yuri Alberto",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 19:28:36 GMT",
+        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/zenit-ameaca-acionar-fifa-contra-corinthians-por-yuri-alberto.ghtm",
+        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/zenit-ameaca-acionar-fifa-contra-corinthians-por-yuri-alberto.ghtm",
+        "image": "https://conteudo.imguol.com.br/c/esporte/47/2026/12/20/yuri-alberto-chegou-a-um-acordo-para-deixar-o-corinthians-1797802203820_v2_615x300.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTVNOalVNSVBhenY0TjBjdWVsZk40a1RSSV81SW1JR1lZQWE0VGNOemVidmhjWUlDRXdBamppMkFTcEdNMDF6QmRaT193NFIwZ0VNSDY2Q2hfS2pQZ0pidmxwNkxqZXlILTJLN2pRV1VhY25ZRFhUZXJuQjdyYUxzNDgzVU01ODRtLXdVR3cwTEdjRGVWX2d3cTl0QjZjSXZNTmVXa1Q1Y0wtQWNWREQ1RkgxREZOREVMZHhTeXNCb3NYOG5UODBfekp0YVpvZw?oc=5",
+        "last_enrichment_attempt": "2026-12-23T19:52:01.924975+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "'Corinthians ainda não tem um time para 2027', analisa PVC",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 19:10:00 GMT",
+        "link": "https://www.uol.com.br/flash/?c=6b2c1c883d1a9709b1ae89b0",
+        "publisher_url": "https://www.uol.com.br/flash/?c=6b2c1c883d1a9709b1ae89b0",
+        "image": "https://thumb.mais.uol.com.br/17435071.webp,https://thumb.mais.uol.com.br/17435071.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VUmJTUnFJTTZSaGFCb2QtbmNTbUNjUkllSU5wOG1JUEZETHFHd3dtWk0tMUV0M0NYN0EtUjdLM1UwVkhoVHNEZExoQmwwSXFXenRPT3JxbXlqNmpYNExDRTZlVmxqSGc?oc=5",
+        "last_enrichment_attempt": "2026-12-23T19:52:03.965119+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "CEO do Zenit ameaça levar Corinthians à Fifa por situação de Yuri Alberto",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 19:01:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546534/ceo-do-zenit-ameaca-levar-corinthians-a-fifa-por-situacao-de-yuri-alberto",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546534/ceo-do-zenit-ameaca-levar-corinthians-a-fifa-por-situacao-de-yuri-alberto",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS0tKUWM3U2tjOUJRQmdPX1M1aVQ4RWFmeUhDYUowYUFLT1daY0RTZlB1eHVtdmw1MW1hd1V0V1pReEVVSDUtR2JrNGo2WllhQ3RROFE5NmxuSlRWNkc2UzBvWXBya3ZwbWk4NHVkc2NjWnl6eFpJM2R5QkNuTHQ3Z0ozYmpBb2hGRkp1UFNJNWY3bVpaNnVIN1U2czkyWHo0ekp5OUt4Ylp1a2JZU3pGOGZPWUI1NjZyQlhXSmhscUJkN180WWd2TEZ1SS0?oc=5",
+        "last_enrichment_attempt": "2026-12-23T19:52:01.946791+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "CEO do Zenit ameaça processar Corinthians na Fifa por Yuri Alberto",
         "source": "GE Corinthians",
         "language": "Portuguese",
@@ -24,7 +69,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "PVC: Corinthians não tem time, zero contratações e ainda perdendo jogadores",
@@ -39,7 +85,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Opinião - Marcelo Bechler: Corinthians: um ano inútil e que poderia ser trágico",
@@ -246,7 +293,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Gasto do Corinthians com Memphis Depay não tem título que pague! Casagrande dispara",
@@ -878,7 +926,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/murilo-mantovani/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQkdJMWxYMWJlOTRlME42ZDZFeGRfN2N6MDZ4TTBESkRqVlhBMXBrT3JiaE9SeEdSTDRYSl84ZkRPNGlFTnZGdUFzOElGWEpjaE1IZlZlSjNZNld2eXZJTGlOb0xkX0RXZDFMZFhXUllOZEdpU3hKbExHMHB2QlFEZA?oc=5",
-        "last_enrichment_attempt": "2026-12-23T13:00:35.147724+00:00",
+        "last_enrichment_attempt": "2026-12-23T19:52:01.955389+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1035,11 +1083,11 @@
         "published": "Tue, 22 Dec 2026 16:50:01 GMT",
         "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17668168/corinthians-atende-pedido-seedorf-encaminha-renovacao-zagueiro-reducao-salario-ataque-preocupa",
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17668168/corinthians-atende-pedido-seedorf-encaminha-renovacao-zagueiro-reducao-salario-ataque-preocupa",
-        "image": null,
+        "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1102%2Fr1740220_1296x729_16%2D9.jpg",
         "discovery_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUWZ5VDFCdmZLOGxpQjBIaFNGLVJGU05EaERoTUxkS1ZTNmJmRVhUSWpNSTBvamZ5a2JadHY2N2hvV3pSZURmN2d1MlVTYnotRmVOZThnM1lsR3l3Z2NvVmxSNnVwM1pILVd5eTNEZUIwdXdwaW1XTFFISWxrbHYzRjA3SjNRLXNqdDhsRUlZZGQ0NjItZ3hCbGo1RVI4VGtUMmdvSkxDY1dIWmhnLXhDa0Y3WU1FejRxdDZsSU9OODJmY21lYTRfblNZZU5CaGNSeWd4WEZ0S1Z1Q2dJYnZGY0Y4Y3poM19VYlk4c0hOa20?oc=5",
-        "last_enrichment_attempt": "2026-12-23T13:00:35.304750+00:00",
+        "last_enrichment_attempt": "2026-12-23T19:52:02.191328+00:00",
         "enrichment_status": [
-            "no_image_metadata"
+            "photo_found"
         ],
         "related_sources": []
     },
@@ -1052,7 +1100,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546472/corinthians-conhece-tabela-detalhada-da-primeira-fase-do-paulistao-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUjI3YktCU05MQnNZeU81SjQ3OGJWUHNIdVE3XzduUUlMSzhiR0hPYUZudU5pdzlzQ1lDQk5yNk0tUVdheTNwTHBHNjVGT1E2aG5ySTRGQzNEZkt0WEgwUThpdXg5SWZzLTlDMXRPZkpSNGFUYUJmYWphMTZXalFHOVExS0V4bFNvcGtMU016V3BJX3RrVlJuQ2F2dXM2NmRTdHVGR2lWcnZaZWdMQmxTZG1FZjhncDRoazNDY3Vvd1NwV1VkOUROd3RR?oc=5",
-        "last_enrichment_attempt": "2026-12-23T13:00:35.204319+00:00",
+        "last_enrichment_attempt": "2026-12-23T19:52:02.116593+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1065,11 +1113,11 @@
         "published": "Tue, 22 Dec 2026 16:29:05 GMT",
         "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17668167/corinthians-nao-paga-vale-alimentacao-funcionarios-tem-risco-jogadores-nao-se-reapresentarem",
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17668167/corinthians-nao-paga-vale-alimentacao-funcionarios-tem-risco-jogadores-nao-se-reapresentarem",
-        "image": null,
+        "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0528%2Fr1499436_1296x729_16%2D9.jpg",
         "discovery_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQ0NLNFRYRkU5dE5EQXNKYmRJVmRfWXZkRTRuVHhRbGRoM0dZdkJsM1RzMHo0WmRqSmtKSmpwNUpqS3FweHBwZ1g5NDA4ay1KY0RzWmp6RXRzWGtPY1RwcVZYLTR4M1dzTkNaMHJGZ2habWktblhZNWVnZXFLMkNpNWRPT3hMWm9qZ1NrS3gtZ2p6NkRScTN6Z2tlcTFWUFJXUi1ndnVMRFpJdkNINndqTmZOZUpxNkJCR2N0dVJrY2Z6cWRXMlBSTXNlS1JoODZLQWdEdV9CcnFSMEktT2Jwek9hOTh3bVM4WWZkY2Vn?oc=5",
-        "last_enrichment_attempt": "2026-12-23T13:00:35.304359+00:00",
+        "last_enrichment_attempt": "2026-12-23T19:52:02.302912+00:00",
         "enrichment_status": [
-            "no_image_metadata"
+            "photo_found"
         ],
         "related_sources": []
     },
@@ -1144,7 +1192,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546468/empresario-de-andre-luiz-detalha-acerto-com-o-napoli-e-comenta-sobre-saida-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU1RURHNsZjV0OVhUajBVX2RtS21xRWc0RkVEa1RHWmxRRUZiMUNkcEJ0Sy1Fd2NTNmJVWWRocnlHMW1UaFlaV3NRNDAzVGU2N3duRF9TVDV1NVhYVHcyX0ZCMWFoeVZRVEJEVUp2Sy1YOUVxQ3IteVh0Ujl0S19zRk5Yd19JMG41bVo3UG1zNjl4Z25iTzFBWHlaSjNsWE9jc19HNzN2SE45bHVVNEh4dFBrV0VNY0YzQjN6Z290U3ZHWElFVGFZc3MzUnc0dVoxNG9CMkNMTVI2Wl9GSG15SU5R?oc=5",
-        "last_enrichment_attempt": "2026-12-23T13:00:35.240049+00:00",
+        "last_enrichment_attempt": "2026-12-23T19:52:02.147462+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1514,49 +1562,6 @@
         "last_enrichment_attempt": "2026-12-23T14:58:45.509424+00:00",
         "enrichment_status": [
             "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians encaminha renovação contratual de André Ramalho; saiba os detalhes",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 11:30:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546448/corinthians-encaminha-renovacao-contratual-de-andre-ramalho-saiba-os-detalhes",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546448/corinthians-encaminha-renovacao-contratual-de-andre-ramalho-saiba-os-detalhes",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZXBKdjBEemtQLURmbFgtVzFzRnY2YnpUc3NER0pZdk9PX0JaXzNxb2JwTWQzeGhHa3ZvemVYc0VaYlFLUnB3eXJZTl9wU1M5RmxfOGl6ejNOX3hEV19sbHdEUlFkaW5ya2stNDNtSUJxUUh2V0E4VTNNbkZHUjFOOUVXZXlaWmhrWGU0OW9BREJYMzkzMzBkRXU3dm1rdEhwVFdUWGtHbmVBcnRvR1cwam03UjA2UzFsbUluYV9LQWN5TUpKMVAyOV84amdTeGZuWlE?oc=5",
-        "last_enrichment_attempt": "2026-12-23T14:04:11.494065+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "O Corinthians poderia aprender com o caso Yuri Alberto. Pelo visto, não vai",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 11:13:36 -0000",
-        "link": "https://ge.globo.com/blogs/blog-do-alliatti/post/2026/12/22/o-corinthians-poderia-aprender-com-o-caso-yuri-alberto-pelo-visto-nao-vai.ghtml",
-        "publisher_url": "https://ge.globo.com/blogs/blog-do-alliatti/post/2026/12/22/o-corinthians-poderia-aprender-com-o-caso-yuri-alberto-pelo-visto-nao-vai.ghtml",
-        "image": "https://s2-ge.glbimg.com/71h07K9OTm0TKXJTiZIayvoZf1k=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/u/v3stqQQ4KZ39TNkuOa0Q/agif26120220154316.jpg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Samir Carvalho: Corinthians avalia retorno de Cássio para 2027",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 11:11:59 GMT",
-        "link": "https://www.uol.com.br/esporte/colunas/samir-carvalho/2026/12/22/corinthians-avalia-retorno-de-cassio-para-2027.htm",
-        "publisher_url": "https://www.uol.com.br/esporte/colunas/samir-carvalho/2026/12/22/corinthians-avalia-retorno-de-cassio-para-2027.htm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/17/2019/08/13/16122012---o-goleiro-cassio-levanta-a-taca-do-mundial-de-clubes-da-fifa-apos-o-corinthians-vencer-o-chelsea-1565740666155_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0N1Q2NYckhQV3ZFalFzbUdiNng0Z3R5U0JPOUpHekxncXJGcFR2UGhETXl5Q0dSWU14X1VwSDdqdTJiYllpR2J5ekVUN3NsdnJrcUR1Rk1ZRjN4R0NtVG1ybEczTExVWEFvSjJuRzQtQXV3X0hpcnpuOTRqdmZoOXVDVkhabWYxZVRlLURkNU95bUtLTUVMYzExOWZteWs2eVotNy1STW5OSTNfbzZUYUFxODFsUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-22T11:20:31.030608+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
         ],
         "related_sources": []
     }
