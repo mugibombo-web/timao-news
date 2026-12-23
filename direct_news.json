@@ -1,5 +1,17 @@
 [
     {
+        "title": "Corinthians paga vale-alimentação de Natal aos funcionários com cinco dias de atraso",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 20:24:02 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/corinthians-paga-vale-alimentacao-de-natal-aos-funcionarios-com-cinco-dias-de-atraso.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/corinthians-paga-vale-alimentacao-de-natal-aos-funcionarios-com-cinco-dias-de-atraso.ghtml",
+        "image": "https://s2-ge.glbimg.com/jtJzCw8aKqVeofeSfOJmrkrieA8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/k/sGBdVzRNKRR6HBEG851A/img-4777.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
         "title": "Zenit ameaça acionar Fifa contra Corinthians por Yuri Alberto",
         "source": "UOL",
         "language": "Portuguese",
@@ -12,7 +24,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "'Corinthians ainda não tem um time para 2027', analisa PVC",
@@ -27,7 +40,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "CEO do Zenit ameaça levar Corinthians à Fifa por situação de Yuri Alberto",
@@ -42,7 +56,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "CEO do Zenit ameaça processar Corinthians na Fifa por Yuri Alberto",
@@ -55,6 +70,21 @@
         "discovery_url": null,
         "last_enrichment_attempt": "",
         "related_sources": []
+    },
+    {
+        "title": "Camisa do Corinthians 26/27: modelos, preços e onde comprar",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 18:17:24 GMT",
+        "link": "https://www.lance.com.br/lance-indica/camisa-do-corinthians.html",
+        "publisher_url": "https://www.lance.com.br/lance-indica/camisa-do-corinthians.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/camisa-corinthias-capa-1-aspect-ratio-512-320.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5saFpDLWpFRng5RFpvVnRiNEFCR2RMbTl5T2EzVHpPVHdXNkY2SklPd0ozNG0xVDFpSmdFdndzdWhVbjBnTmpRN0w0NnRCYnlqT1E1bjFnVWtyYnVnNEVLb3N5RldWdV9yVHpVZlNSZmVMUQ?oc=5",
+        "last_enrichment_attempt": "2026-12-23T20:46:55.020934+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
     },
     {
         "title": "Torcedores de Flamengo e Palmeiras reagem a fala de presidente do Corinthians: 'Soberba'",
@@ -255,12 +285,11 @@
         "published": "Wed, 23 Dec 2026 14:02:20 GMT",
         "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17670744/corinthians-rebeliao-motim-atraso-volta-jogadores-treinos-vira-destaque-espanha",
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17670744/corinthians-rebeliao-motim-atraso-volta-jogadores-treinos-vira-destaque-espanha",
-        "image": null,
+        "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1203%2Fr1754801_1296x729_16%2D9.jpg",
         "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPckJhTERHVzh3dnN3WGZPc05OdjM0OWFyU0MwNzZ6aTQ1YVA4MWpfMzlnWVg3c0lacjNzdUgzMmxGOW56eGRXVHZxdVF2RU8xQTJYYVNTOGFUTW5MNXJWUmxOV0xjbWZKYjhQNEQ5dUZmSmdTcnNvUW1xclhITlRKcnJCc0hUcUlXam9taUt4V3FWQURnRExhNnN0ZzFPWnZuN2hPRExNb3Z0VmVKSzUxdFBYeVNPZFBpcm45RDZfNm1UNkVHaDc0bWo3U1B3WGJPakc5T08tcEdEYkYz?oc=5",
-        "last_enrichment_attempt": "2026-12-23T14:04:09.304182+00:00",
+        "last_enrichment_attempt": "2026-12-23T20:46:54.907419+00:00",
         "enrichment_status": [
-            "modern",
-            "no_image_metadata"
+            "photo_found"
         ],
         "related_sources": []
     },
@@ -337,9 +366,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546466/corinthians-fecha-2026-com-numero-de-jogos-abaixo-da-media-do-seculo-xxi",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORWYxTEJwZEpWWVJyeUxuYkx5MEJndVdVQ21PNkt4eTFzXzE5VTRDZWh4M2c4elh3Rm9jcmJuLWx6cE45cEphdm1sUDVrcEMyTk4wX2dvaS1hZHFsTnA5TGVXMmE3ZGlSRktFNFdHd05RVGhwdUhHVXZ0SnJvcmZFbmRlOGx5Rl84ci1zNjFfbk5nN2pPS3Atb1E2eE5GamFpZ0dWTWJKWjhMZjZwT2U0ZXgySHc1T25oT1prOWI4M096akwzUW5lUndsYw?oc=5",
-        "last_enrichment_attempt": "2026-12-23T14:04:09.839541+00:00",
+        "last_enrichment_attempt": "2026-12-23T20:46:54.752529+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -409,9 +437,8 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131214/corinthians-confirma-data-de-reapresentacao-iris-sesso-contesta-versao-de-janikian",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOams4UlZTTjFtR2w3Z2NWU2Y5dW0xSndtTUVpeWlsaEJkUlJXNEluaVFtRy16YjAxLXE5LVdIS3dNMmJBeEoxYnZKQkhjN0ppeTNYQ2kwVnVSTHZZZ2FIYXF3NEVVZWdTZXN3azMxRVdTMXBzVVdKd2JXRjdzSVBJcU9jd09nWFFtTDVCT1p5dHhYeE55VElQaml3aEItMHo3OVY0bEZiRkZGSWpvLW15UFdENllzcVpHM0UtMkZVTDJyQXQwOGhZcTgyUnRjQjdoMkllVVZB?oc=5",
-        "last_enrichment_attempt": "2026-12-23T14:04:10.754911+00:00",
+        "last_enrichment_attempt": "2026-12-23T20:46:54.794944+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -569,9 +596,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546498/lateral-do-corinthians-publica-video-de-recuperacao-apos-realizar-cirurgia-durante-as-ferias",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRHlFLTNCOEQ5NjRnTXVWbWw4N245cU5kQjNxYVB0N3BVbEtQc2l5ZC1XVHNtWTZnRERrd0lPZDJhNWpBR3RiSmJ6UUVJWl80RXBHNzRzZnVSZ3loSkY2LVhXR19DbFdIRGhmckJIU2dPaHhQbkpadzhPTEF0dmd0QlJQM2trOUVvUnBRTWd1VFYza1A4azBTZVpWaVo2UzNCazlEOEFXaGxfNnpsUDhfTzlnWTJYRFYtWXVXb0xsQ1hVUTZNOTRmSk9yVDc0ckNkR0RkcXRNOWpVcFA0d3UxLW9xeVhYQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-23T14:04:11.081485+00:00",
+        "last_enrichment_attempt": "2026-12-23T20:46:54.937155+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -871,7 +897,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546486/diretora-do-corinthians-contesta-versao-de-presidente-eleito-e-nega-aviso-previo-sobre-saida",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdm1vRm9TUDdEcmZMck82bGRjN2ZUb0ZTM0gtV2FkUy10cTU1aXp0NUpPOUVIQmlyb29WOUg0VzdRMVZJNE02Yjc2WGU5TWNXVld0ZFNidlpkYXJFR3h1TjBpZU9yV20wQUJITy14RXNZQ1k5UUtzc3lCN2RMdHkxZWM1bUFrOWJYVDFvVzFEcnE1U0tZWW1VdTM1RFFBbFRMY25kbUphSnhycUU1NkhYaUJpdGR3R0FqcmxsSDRyQTNwS1pVWmVYQWllS2ZJTGJFM3ppSkxPZmg0LXZWbmwyNEh0ZUp6UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-23T14:04:11.115448+00:00",
+        "last_enrichment_attempt": "2026-12-23T20:46:54.934133+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1014,7 +1040,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546480/corinthians-oficializa-data-de-reapresentacao-do-elenco-confira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU0h5RWdSQjhqaC1XeW5YSHcybnNQQjZqUWgwUThlOWVmZTBxcGU4a2ptbm0wOWkxc3FxbUt2MkUtRFN0RTJfbG5iaG1qa1BpVGw4RmQ4aktyMHdwTkh6ODZkYUFoNWljQzQtSWVTc25oSWl6Yk9JSHBVdmtRcUJzWVJEMlBWLThRYXdKbmw2SElTdWhHLUtDUVFnTnlHS0pTQkJNN2gxc1NNLUU4bEtONE5VZ1VpSEVJOHN3UVFZZw?oc=5",
-        "last_enrichment_attempt": "2026-12-23T14:04:11.186641+00:00",
+        "last_enrichment_attempt": "2026-12-23T20:46:54.963445+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1166,6 +1192,21 @@
             "photo_found"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Samir Carvalho: Corinthians avalia retorno de Cássio para 2027",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Tue, 22 Dec 2026 16:07:19 GMT",
+        "link": "https://www.uol.com.br/esporte/colunas/samir-carvalho/2026/12/22/corinthians-avalia-retorno-de-cassio-para-2027.htm",
+        "publisher_url": "https://www.uol.com.br/esporte/colunas/samir-carvalho/2026/12/22/corinthians-avalia-retorno-de-cassio-para-2027.htm",
+        "image": "https://conteudo.imguol.com.br/c/esporte/17/2019/08/13/16122012---o-goleiro-cassio-levanta-a-taca-do-mundial-de-clubes-da-fifa-apos-o-corinthians-vencer-o-chelsea-1565740666155_v2_615x300.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0N1Q2NYckhQV3ZFalFzbUdiNng0Z3R5U0JPOUpHekxncXJGcFR2UGhETXl5Q0dSWU14X1VwSDdqdTJiYllpR2J5ekVUN3NsdnJrcUR1Rk1ZRjN4R0NtVG1ybEczTExVWEFvSjJuRzQtQXV3X0hpcnpuOTRqdmZoOXVDVkhabWYxZVRlLURkNU95bUtLTUVMYzExOWZteWs2eVotNy1STW5OSTNfbzZUYUFxODFsUQ?oc=5",
+        "last_enrichment_attempt": "2026-12-23T20:46:58.325037+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
     },
     {
         "title": "limpa faz folha salarial do corinthians despencar - R7 Esportes",
@@ -1517,52 +1558,6 @@
         "image": "https://static.gazetaesportiva.com/uploads/imagem/2023/12/01/agenciacorinthians-foto-213063.jpg",
         "discovery_url": null,
         "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Presidente eleito do Corinthians detalha conversas com a XP e revela prazo para receber valores",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 12:02:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546442/presidente-eleito-do-corinthians-detalha-conversas-com-a-xp-e-revela-prazo-para-receber-valores",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546442/presidente-eleito-do-corinthians-detalha-conversas-com-a-xp-e-revela-prazo-para-receber-valores",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYXQxZEJDQXpxN3h3UzgzbG1Lb3ZrT1ZFZHJ4enZLSHJYZnFjdnhVZTdYZXlyczNJRDRGUm16QlZsLU9XbXNfaDVoejRpNzZRYkFpYmc5MmhDUWR0OGxqT0xxdmlzb1JZLVhEMzQyVHJSRi1zSktmRTVyc2c4a2t1aU9WeXhxWmMySXdUVzlCWlVkdVU0RWJTY3FSSUhaYkNUbUFsVUNYci1iNjhDLUMzRFllUHNsanJCQ3A2enAzNHRhbGVhWHJhbjU3R1NGcDVmTUhqNHdSbnFha193eEJ4bThDa0NKcFFrZHc?oc=5",
-        "last_enrichment_attempt": "2026-12-23T14:04:11.453455+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Painel: Presidente do Corinthians defende a Lula indicação de Carvalho para Ministério da Justiça",
-        "source": "Folha de S.Paulo",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 11:52:00 GMT",
-        "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/presidente-do-corinthians-defende-a-lula-indicacao-de-carvalho-para-ministerio-da-justica.shtml",
-        "publisher_url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/presidente-do-corinthians-defende-a-lula-indicacao-de-carvalho-para-ministerio-da-justica.shtml",
-        "image": "https://f.i.uol.com.br/fotografia/2025/08/26/175624153868ae1e8272226_1756241538_3x2_lg.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQVdPSXVmZzFseEZVRWZkN3VsVEl4ZkU2MUtkLTU4WkxaSUU3MW5vakdqX0RzbThRV2FKcmJHdlZpcjVpWTk2c3ZDbUpIeTJuQ1J4T3dnOVBjS0tYcGVSdzZIMWw0UzhSekpybWw2OGRxOGp2NlhvLWZUQ01JOFdWNHlkMm9ZMUMtdVNadTRJU1h0TlBXbzZnUGxSZ0d5dVpPRUJTdFZYODVLaFRHc0RZZlZnNExNOTI0bHpIUXYzdnBzMTR3RFEwVnNhdmhSUHlvWXA2Q0pUdGhRdTJfRGxxNkR3?oc=5",
-        "last_enrichment_attempt": "2026-12-22T12:20:55.402603+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians acredita que aviso prévio evitará multa da OneFan; Ticketmaster deve entrar em agosto",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 11:37:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546446/corinthians-acredita-que-aviso-previo-evitara-multa-da-onefan-ticketmaster-deve-entrar-em-agosto",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546446/corinthians-acredita-que-aviso-previo-evitara-multa-da-onefan-ticketmaster-deve-entrar-em-agosto",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLWdIajhGbUhpZldhTFN4RHJpYnBOZ2toRHg2Q3NLUGFQSXZrblYxWURiV281TGZPNEZYNlhBZWl3Nk1HUTdiazVYZXN4VWxfUUEzQXl0aHZjOUdCbkFsMDh2cG5zQUhhNG45dTlCMkJ1eUt6Q1ZjRTV4SnZFN0k3UHRJcWxQbWxySUNubTNkQ2t2WVk4MUw3RVdBLU5hbmFyeHZOdi0zYXBYaEl4WXFaUFFCZkVkOEQ3M2wxR1JjUUVhLVlFaURscGR1V2xwaUQ4SW9NVUUyWUtIcmcwbWI1SXhablNlVzRmQnZZ?oc=5",
-        "last_enrichment_attempt": "2026-12-23T14:58:45.509424+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
         "related_sources": []
     }
 ]
