@@ -1,5 +1,20 @@
 [
     {
+        "title": "Não ao Flamengo. Obcecado, Yuri Alberto quer Europa. Para o presidente do Corinthians, que o chamou de ‘cachorro de mudança’, silêncio de página virada",
+        "source": "R7 Esportes",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 15:10:41 GMT",
+        "link": "https://esportes.r7.com/prisma/cosme-rimoli/nada-de-flamengo-ou-futebol-brasileiro-obcecado-yuri-alberto-quer-europa-para-o-presidente-do-corinthians-que-o-chamou-de-cachorro-de-mudanca-silencio-23122026/",
+        "publisher_url": "https://esportes.r7.com/prisma/cosme-rimoli/nada-de-flamengo-ou-futebol-brasileiro-obcecado-yuri-alberto-quer-europa-para-o-presidente-do-corinthians-que-o-chamou-de-cachorro-de-mudanca-silencio-23122026/",
+        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/D4LLBEIZYRB7HODVEPWEESKMZA.jpg?smart=true&auth=c1ee5e8748c7f58c2260ea61a37759fc999bc8fe9b04503aae45f683671c2c63&width=1200&height=630",
+        "discovery_url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQdzRVMUk3V3hLMHRMYjV1MEl2ZVBZVjU0N3luS0J6U2c0ZUMyWDZiRUNqd0FCZ1BfclNpRkRWc3oyRDMweE9acVdlTE1TeS12Q2Y0TXFRZ09vM2ZRZnNvbVNCT2p0OGwweGFBQ3FtdlZkaE1yRHFxWVNINlJ0V3MwNDh2bk41VEFNQmNqQUFYNlhSaGZ6REo5eU9GSG16MGZKMlgtRTg2TjdFZmdlX21UY1VlX3MtQmk1QmlocjY3Q3o5X0Y5M2RDbUt6RE9rM0dDSkFxUXNxVW9KejR5UnFvTmFFOTZSLVlfUTV4UXI5RG9QdTFKa0ZYbmFidGdBX2U1aWw5UmJZcDhpcHNrbzU3bEJ1Q29YZ1BvTXVCYUd6WHR5ZkNzOW9UUWRKTXQ?oc=5",
+        "last_enrichment_attempt": "2026-12-23T15:53:46.562270+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Jornal espanhol vê 'rebelião' no Corinthians após mudança em reapresentação",
         "source": "UOL",
         "language": "Portuguese",
@@ -12,7 +27,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Santos está no mesmo caminho financeiro do Corinthians? Colunistas debatem",
@@ -27,7 +43,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "'Rebelião' e 'motim': atraso na volta de jogadores aos treinos no Corinthians vira destaque na Espanha",
@@ -1517,18 +1534,6 @@
         "enrichment_status": [
             "image_HTTPError"
         ],
-        "related_sources": []
-    },
-    {
-        "title": "Presidente eleito do Corinthians critica postura de Yuri Alberto: \"Ingratidão absurda dele\"",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 23:51:38 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/presidente-eleito-do-corinthians-critica-postura-de-yuri-alberto-ingratidao-absurda-dele.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/presidente-eleito-do-corinthians-critica-postura-de-yuri-alberto-ingratidao-absurda-dele.ghtml",
-        "image": "https://s2-ge.glbimg.com/BBAUwKGxn_Mx1rcCBB2HfMxdBkY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/1/SAeAmeQIq8Ppkq2Plh5g/a0fd7f1b-3b18-4488-9ff0-dbdff4d1816d.jpg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
         "related_sources": []
     }
 ]
