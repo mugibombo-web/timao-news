@@ -151,9 +151,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546493/coletivo-do-corinthians-pede-revogacao-de-reajuste-nas-mensalidades-para-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb2JuWUR1ZUZyOHR2OWl6RnAySk5WRWpUUkNaVlpBeG1OYUs1Tmd3dmhMdHlmNTIwU0pGamg4R0llRmpwRzJmQnM0NGxFNXVOd25mTGJkdURqU21QalBwblI3TlNWQnFFZTgtRGJjQk1VQ0k4UWJHMDZORDlkcmQxTGpXdVlVYTctNG9DMEhXekpmZ3dKZXUweVYzWW45a19ua2ZJZkpNSFc0ZVFiN043VEdWVDlFMXRrU2xPNUY4S1VUbmZEZ0djdnJya3JMSHQzelE?oc=5",
-        "last_enrichment_attempt": "2026-12-22T20:50:03.020107+00:00",
+        "last_enrichment_attempt": "2026-12-23T03:25:35.409923+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -348,7 +347,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians alega desgaste físico e emocional e adia reapresentação do elenco para 2027",
@@ -1526,7 +1526,10 @@
         "published": "Mon, 21 Dec 2026 17:53:00 GMT",
         "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOT0dKaXBxQzU1VGJTUVJURXpLd0FYQTdVNzM5a2tqVVpseHVNM1lCQTZiRDdVUXoyaVg0Zmg0TV9iaTRZMHdIRlh4anUxaE94MDVBeVh0SmtVbTFRTTFnd1dQQ3RXUUUxYVg4b3BRQ2FMX0VJdDB2aVlXaVl5NHVORjlzVTVoTEpJVFlkajlKcWVaRjBDMzkxeXo3M0o4Qno1Z2ZDWmIyNVJXR25ZekxmUk8wR1RHNjlhYzZqdTlvVHFDdFpTZDQ0ZlJtMGFlZkhOcDZOMWJCVl9OdUxjWjV3V2dtRFRlRlY3NGljNg?oc=5",
         "publisher_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOT0dKaXBxQzU1VGJTUVJURXpLd0FYQTdVNzM5a2tqVVpseHVNM1lCQTZiRDdVUXoyaVg0Zmg0TV9iaTRZMHdIRlh4anUxaE94MDVBeVh0SmtVbTFRTTFnd1dQQ3RXUUUxYVg4b3BRQ2FMX0VJdDB2aVlXaVl5NHVORjlzVTVoTEpJVFlkajlKcWVaRjBDMzkxeXo3M0o4Qno1Z2ZDWmIyNVJXR25ZekxmUk8wR1RHNjlhYzZqdTlvVHFDdFpTZDQ0ZlJtMGFlZkhOcDZOMWJCVl9OdUxjWjV3V2dtRFRlRlY3NGljNg?oc=5",
-        "image": null
+        "image": null,
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Corinthians não paga direitos de imagem e chega a cinco meses de atraso com jogadores",
