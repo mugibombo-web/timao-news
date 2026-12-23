@@ -1,5 +1,20 @@
 [
     {
+        "title": "Quem é o lateral sem espaço com Diniz que Seedorf quer recuperar no Corinthians?",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 09:00:00 GMT",
+        "link": "https://www.lance.com.br/corinthians/quem-e-o-lateral-sem-espaco-com-diniz-que-seedorf-quer-recuperar-no-corinthians.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/quem-e-o-lateral-sem-espaco-com-diniz-que-seedorf-quer-recuperar-no-corinthians.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Leo-Mana-aspect-ratio-512-320.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1M1SHZSNFdYMnktTXZDSlBvcmV3ZE02YjIxRjFiV0NzVWw5aFJmNkRwaDkzVFhNdExFS2hFT09rd1dZaWR2ZE1hSHZGS2J3VzV2YVBjdlNBTkd0dGg4bTk2azBKOGE3eVF6QS01WUMxeC1LZGpCQ2hJcnEycXlHVzk1QVdGekl3azd6Y09ETnBjZEJHa3ltanU1YUZIQ21YdEFzN2tKemFXbFg1M3pKTE9aanJRd1JhMVU2b0ZB?oc=5",
+        "last_enrichment_attempt": "2026-12-23T09:55:36.283066+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Corinthians fez força-tarefa para impedir novos casos na Justiça após Yuri",
         "source": "UOL",
         "language": "Portuguese",
@@ -12,7 +27,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Zenit pode processar o Corinthians por acordo com Yuri Alberto? Especialistas explicam",
@@ -221,7 +237,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546493/coletivo-do-corinthians-pede-revogacao-de-reajuste-nas-mensalidades-para-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb2JuWUR1ZUZyOHR2OWl6RnAySk5WRWpUUkNaVlpBeG1OYUs1Tmd3dmhMdHlmNTIwU0pGamg4R0llRmpwRzJmQnM0NGxFNXVOd25mTGJkdURqU21QalBwblI3TlNWQnFFZTgtRGJjQk1VQ0k4UWJHMDZORDlkcmQxTGpXdVlVYTctNG9DMEhXekpmZ3dKZXUweVYzWW45a19ua2ZJZkpNSFc0ZVFiN043VEdWVDlFMXRrU2xPNUY4S1VUbmZEZ0djdnJya3JMSHQzelE?oc=5",
-        "last_enrichment_attempt": "2026-12-23T03:25:35.409923+00:00",
+        "last_enrichment_attempt": "2026-12-23T09:55:36.200111+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1540,22 +1556,6 @@
         "image": "https://thumb.mais.uol.com.br/17434259.webp,https://thumb.mais.uol.com.br/17434259.jpg",
         "discovery_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56ZENJbGRBOWpqN3JPamlsNW5LazJFWTdkVG9BdmJfOHJhXzl6dVdGVnNEdzlRVkw5WkFZbHNfR1N5QjNJcHJmN2VaOTlpSTZnQ3dhcks5ZzBuUG9tZFljRG5BTGgzeWs?oc=5",
         "last_enrichment_attempt": "2026-12-21T18:54:24.456817+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians encaminha venda de Duda Sampaio a time dos EUA por preço recorde no País",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 18:10:00 GMT",
-        "link": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/21/corinthians-encaminha-venda-de-duda-sampaio-a-time-dos-eua-por-preco-recorde-no-pais.htm",
-        "publisher_url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/21/corinthians-encaminha-venda-de-duda-sampaio-a-time-dos-eua-por-preco-recorde-no-pais.htm",
-        "image": "https://conteudo.imguol.com.br/c/_layout/v3/logo-30-anos/share-30-anos.png",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVFpRMFhMYzJLdThLYmFrY2h0dlRzcmhTa2U5eGk3aDR1VVhWRUhBMkNnRWdIcXpUeGpKUi1VQ2t3VWpNZnBtdTNDc2ZNYWdKOHZoMDUzSTRYemVZRXU4dlFjRUpyX1lwX2x1U241SzNKczZmY21VTU5PM3B4T1BTRlhtNDdHanVEdURzT3RqSlF5UFM3RVltQTVkWjBDa0hPWWp0U3IwbUF1VlRZcFY2NXJ1NHBsQWdCc3cyYmxHWEE4QUdDQjNVX0VZbTFURkVuSTNlRFhwTDFMc0hnWHpWdXdHME9ySEVZaHhJ?oc=5",
-        "last_enrichment_attempt": "2026-12-21T18:54:26.326014+00:00",
         "enrichment_status": [
             "modern",
             "photo_found"
