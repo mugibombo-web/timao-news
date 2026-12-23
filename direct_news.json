@@ -107,7 +107,7 @@
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0plSnRlRzZIWXBxa01fcFh2RnVkM0U3b3pSc25nNTZqb2QwRXVwX1lCWjV3T2NvNk5TekxIbUxhTDZmYmJwNUVyUDJHUkxhNTRNQzExeTdzOUcyajRNTVNwSU9ia3dxeTRfc0dRcWNfbGx1eVBXaWpERHRpUWlnZHZuWXpybmJmMWcwejdhX29JUzJCYjFKbFA1dmV0TXVER1pYTUxQbklDY2hIUFA1RUJ2VjhMdWtuLUtkWHI0dmcyYXF2ZFVUeS1vOA?oc=5",
         "publisher_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0plSnRlRzZIWXBxa01fcFh2RnVkM0U3b3pSc25nNTZqb2QwRXVwX1lCWjV3T2NvNk5TekxIbUxhTDZmYmJwNUVyUDJHUkxhNTRNQzExeTdzOUcyajRNTVNwSU9ia3dxeTRfc0dRcWNfbGx1eVBXaWpERHRpUWlnZHZuWXpybmJmMWcwejdhX29JUzJCYjFKbFA1dmV0TXVER1pYTUxQbklDY2hIUFA1RUJ2VjhMdWtuLUtkWHI0dmcyYXF2ZFVUeS1vOA?oc=5",
         "image": null,
-        "last_enrichment_attempt": "2026-12-22T21:42:39.894368+00:00",
+        "last_enrichment_attempt": "2026-12-23T04:30:39.915571+00:00",
         "enrichment_status": [
             "unknown_publisher"
         ],
@@ -123,9 +123,8 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131212/corinthians-abre-frentes-para-novo-acordo-do-nome-do-estadio",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3NPY1RxOVFDUDlqYUVRZHlwVDQ0c2cyaHpHTDdTVHlFMUZrU2hLMzNnLXpoS2lSM3llZlQwdWNTakVpREVLbEt0eklWeEdYR20yamVaWlVvODg1aTR0QW5iSnB6c1haOUNTQXY1ajIzM1g5QzRZWElUcUVLU2dSc1R3LThaY2p5Z2NBcklXSkJBcVo5ZG1tTXFjUDN6eVN5OEc5b1ROMklpcXN1b3BFY3hMU1N1cnBF?oc=5",
-        "last_enrichment_attempt": "2026-12-22T21:42:40.310110+00:00",
+        "last_enrichment_attempt": "2026-12-23T04:30:40.131498+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -1450,7 +1449,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546420/advogado-de-yuri-alberto-revela-bastidores-de-acordo-com-corinthians-e-destaca-postura-do-atacante",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMTlSSE0tdHVWSE1hX3A1Q1hBdlRTRjZYVTZBaTRsS3RrZ2lyODBZUFFTU3R0Z1lCd0hCZDVvWVZqX25JQ2FEQ1ZNeWRfc01GR1hWUzJ5SEdQTGFYdnNwSEs3bTVQUWtQaTVpdE05aV9CRlhPdnhldmFfR3dQWkNobzZGcXQwcEhxUllZZkFpX0Nab1lGekNBV3ZZbjJKWWtkN0x4OUt5b2oxajRhOW41S0dpUzVhVG95aGo5allqQUIzdWJYUjY0d1JTU1lZSjd4YkFQbFV6RExKOG1RWjhiRlZpbDI4M1lod1lZN3Nn?oc=5",
-        "last_enrichment_attempt": "2026-12-22T21:42:40.508056+00:00",
+        "last_enrichment_attempt": "2026-12-23T04:30:40.133952+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1513,7 +1512,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/matheus-rodrigues-alemao/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcS0tQ2xRczZGTlNwcDJsVnc1MmFYazZhMHVrVUFlVWJwNlJheFlac09TLS11UlAzbk9aMERacWlXMFA5RXFwRmtoaFRjUjJpc0JEM1UtNkxxZkJZOWhnUlRnMUVDVnZFd1puX3ZLdHoyTFNZdHhyZlBEd3J2Ri1QV3JqTTNfSXVHNFhN?oc=5",
-        "last_enrichment_attempt": "2026-12-22T21:42:40.527973+00:00",
+        "last_enrichment_attempt": "2026-12-23T04:30:40.188536+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
