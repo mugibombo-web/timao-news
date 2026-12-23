@@ -12,7 +12,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians abre o Paulistão 2027 e terá clássicos em três domingos seguidos; confira a tabela",
@@ -21,7 +22,10 @@
         "published": "Wed, 23 Dec 2026 00:28:08 GMT",
         "link": "https://www.infotimao.com.br/post/corinthians-tabela-paulistao-2027-jogos-horarios-onde-assistir",
         "publisher_url": "https://www.infotimao.com.br/post/corinthians-tabela-paulistao-2027-jogos-horarios-onde-assistir",
-        "image": "https://static.wixstatic.com/media/9d39e6_916e9d77d1864ef0a32648f7600e4a6c~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+        "image": "https://static.wixstatic.com/media/9d39e6_916e9d77d1864ef0a32648f7600e4a6c~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Resumo do Central: São Paulo quer Barletta, prioridades de Seedorf no Corinthians e Bahia busca ex-rival",
@@ -917,7 +921,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546453/presidente-eleito-do-corinthians-dialoga-com-executivo-de-gigante-chinesa-por-naming-rights-da-arena",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaG9vNHdIRHNyRHNjTTU2YlItaDRIdlNSWTRJcnRMZFR4SUlMTlVvR25scTZHcjlQbDRnMWtYUkdLRlE3dkh6WURsU2REeUF5eUlaWUJyaVlJZzBJXzlBT3NwUHpnUzhFZXBmanJXLVBnOHZ1QTRXMUFYSHhZWDUzcjdOM1F5XzZROUdyQS05cE9wNGhxY2YzdjBhVU5rb3MwOGFESlZZWFdZWkE1LVE1WGxZSmU5SndONzdBSS1pczhlM3hDNlJPYXNxVS13S1RDc2tCZmhJRkdpZjJsdGlud1M3TTBYWFJmY0VhUFNDX2Q?oc=5",
-        "last_enrichment_attempt": "2026-12-22T19:54:28.044182+00:00",
+        "last_enrichment_attempt": "2026-12-23T02:10:16.238789+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -975,7 +979,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546446/corinthians-acredita-que-aviso-previo-evitara-multa-da-onefan-ticketmaster-deve-entrar-em-agosto",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLWdIajhGbUhpZldhTFN4RHJpYnBOZ2toRHg2Q3NLUGFQSXZrblYxWURiV281TGZPNEZYNlhBZWl3Nk1HUTdiazVYZXN4VWxfUUEzQXl0aHZjOUdCbkFsMDh2cG5zQUhhNG45dTlCMkJ1eUt6Q1ZjRTV4SnZFN0k3UHRJcWxQbWxySUNubTNkQ2t2WVk4MUw3RVdBLU5hbmFyeHZOdi0zYXBYaEl4WXFaUFFCZkVkOEQ3M2wxR1JjUUVhLVlFaURscGR1V2xwaUQ4SW9NVUUyWUtIcmcwbWI1SXhablNlVzRmQnZZ?oc=5",
-        "last_enrichment_attempt": "2026-12-22T19:54:28.043830+00:00",
+        "last_enrichment_attempt": "2026-12-23T02:10:16.225140+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1117,7 +1121,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546433/corinthians-tera-o-retorno-de-lucio-blanco-como-administrador-da-neo-quimica-arena",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObElMeUdITXFFNWdWTGFRcTlfZFlzRGNRcW5Sb2E1Y2dpQ0lOSWZhSkdVQmJrQS1NaFlRZjZPMEZ4YkFNOVl4QVFDb2JsTVpWSE9xRWRYa1MyMnhtMXFfZVRwNkFVUjkyTUxPb08zcTc4dW5uRGhXNFpsWWx3dG5UaHlDQzFtOFltRDljNlZOMXFxSUZGdkdBcnVkeHRYZU5UQTQyY3FmQjdHOXhCSDF6d1J0T05RRzJFLVFNN3RzMjU1Z2JWMm83VTJZSVBrVFdLM2xFcVFzNEo?oc=5",
-        "last_enrichment_attempt": "2026-12-22T19:54:28.072479+00:00",
+        "last_enrichment_attempt": "2026-12-23T02:10:16.265180+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1132,7 +1136,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546433/lucio-blanco-retorna-ao-corinthians-como-administrador-da-neo-quimica-arena",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQkEtRnRoWWdjUGJnb0NOS09fRDJyMk5TYUhDRDVaZHI5TExNVW90V2d2ZEctMzk0Q3lKRC1IdGtqcUJWaE5Lb1pvOEhwR0hUdGlxR280SlJ0T0FxQlFpU0V5eEFiUmZNMURsRVRTdmtqZHBJNDJ0Z2NkSlA4UkJ6TmxER0NnT0VxUU5Ebk5PMWhaaUV5bG9SdDVuMlBoemxlZFBfY1Qxczg3enVMbUpBbWdIbG9QRk1KbEtLanUwdEJWNkM4UG8zSDRENnd2b28?oc=5",
-        "last_enrichment_attempt": "2026-12-22T19:54:28.069766+00:00",
+        "last_enrichment_attempt": "2026-12-23T02:10:16.268395+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1170,7 +1174,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546438/presidente-eleito-do-corinthians-confirma-reuniao-com-a-hypera-pharma-e-a-oferta-de-r-680-milhoes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPclM5Z2o3QUtwQ2FkM1ZfQ24zcnRJM3lnZGxSaGdXaUdQNldhbkFza2hDREVlMWtwYm9Bb1hMbTdDZnlwRklyc3VSQUlQNXFVOFUxVXJjRm5nMkJnOEs4NXlBeXQ3bHJEUUJ4dGhxbDh3eGhjN2MwSXA5a1BRN0d6MXc3R0cxS3NzWENhUzV2czhSbUVuOHFsR2ZZdVFyNGpyZWxFbk4zRUlIVHkyV0pJbjdaTk1EVFUyWml3UVpyVmNuaHN2UlJKMHY2MWU1OFJkdEk3WmJncmhBekpoNnZoOEtXSFgwNjkyQWFPZA?oc=5",
-        "last_enrichment_attempt": "2026-12-22T19:54:28.097389+00:00",
+        "last_enrichment_attempt": "2026-12-23T02:10:16.282935+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1516,6 +1520,15 @@
         "related_sources": []
     },
     {
+        "title": "Advogado de Yuri Alberto explica acordo 'surpreendente' com Corinthians",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 17:53:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOT0dKaXBxQzU1VGJTUVJURXpLd0FYQTdVNzM5a2tqVVpseHVNM1lCQTZiRDdVUXoyaVg0Zmg0TV9iaTRZMHdIRlh4anUxaE94MDVBeVh0SmtVbTFRTTFnd1dQQ3RXUUUxYVg4b3BRQ2FMX0VJdDB2aVlXaVl5NHVORjlzVTVoTEpJVFlkajlKcWVaRjBDMzkxeXo3M0o4Qno1Z2ZDWmIyNVJXR25ZekxmUk8wR1RHNjlhYzZqdTlvVHFDdFpTZDQ0ZlJtMGFlZkhOcDZOMWJCVl9OdUxjWjV3V2dtRFRlRlY3NGljNg?oc=5",
+        "publisher_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOT0dKaXBxQzU1VGJTUVJURXpLd0FYQTdVNzM5a2tqVVpseHVNM1lCQTZiRDdVUXoyaVg0Zmg0TV9iaTRZMHdIRlh4anUxaE94MDVBeVh0SmtVbTFRTTFnd1dQQ3RXUUUxYVg4b3BRQ2FMX0VJdDB2aVlXaVl5NHVORjlzVTVoTEpJVFlkajlKcWVaRjBDMzkxeXo3M0o4Qno1Z2ZDWmIyNVJXR25ZekxmUk8wR1RHNjlhYzZqdTlvVHFDdFpTZDQ0ZlJtMGFlZkhOcDZOMWJCVl9OdUxjWjV3V2dtRFRlRlY3NGljNg?oc=5",
+        "image": null
+    },
+    {
         "title": "Corinthians não paga direitos de imagem e chega a cinco meses de atraso com jogadores",
         "source": "GE Corinthians",
         "language": "Portuguese",
@@ -1525,22 +1538,6 @@
         "image": "https://s2-ge.glbimg.com/Tt-Vz_0sDJhmR5WLfFS_p6fgVOA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/B/y9xQ1CQvWKbsAO6PDZlg/whatsapp-image-2026-11-24-at-11.03.24.jpeg",
         "discovery_url": null,
         "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Samir: Corinthians não tem certeza se Zenit aceita acordo com Yuri Alberto",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 17:20:15 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/21/samir-corinthians-nao-tem-certeza-se-zenit-aceitara-termos-de-acordo-com-yuri.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/21/samir-corinthians-nao-tem-certeza-se-zenit-aceitara-termos-de-acordo-com-yuri.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/38/2026/10/30/yuri-alberto-se-lamenta-durante-jogo-entre-corinthians-e-mirassol-pelo-brasileirao-1793405448391_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU05ROEVjdW5CVllPSzVaMzNfX05pTzB1c3ZQeGFZaXR3X0tmTVlMNjhFR01PNVJPaGtlcVpld2NERzlGSEN0SzBKSTNMcGpOM1M2bUVyeEZQLWY2QW9CY29pWE5qM0lzTkttMmxVZm9SOFh5cFJ2NjcxSnBCWFpYSmpyZTk2aFZwMWt3T19tSDJ0U0x3UVlzaWRQdnlJTnBfTk16RGY4d2ZlRkprSmJEOW13MlVQb1lrRm81cXdIbUtYMERDZGpBTHNOTVFRdzE0QnFtd3F1R1NFdVdaZFRQeXR6SQ?oc=5",
-        "last_enrichment_attempt": "2026-12-21T17:46:39.318893+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
         "related_sources": []
     }
 ]
