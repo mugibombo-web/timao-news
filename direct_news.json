@@ -1,5 +1,35 @@
 [
     {
+        "title": "Jornal espanhol vê 'rebelião' no Corinthians após mudança em reapresentação",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 14:10:56 GMT",
+        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/jornal-espanhol-chama-recusa-de-jogadores-do-corinthians-de-rebeliao.ghtm",
+        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/jornal-espanhol-chama-recusa-de-jogadores-do-corinthians-de-rebeliao.ghtm",
+        "image": "https://conteudo.imguol.com.br/c/esporte/05/2022/01/25/bandeira-de-escanteio-da-neo-quimica-arena-casa-do-corinthians-1643155602014_v2_615x300.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNFUzRVVzUzROS21HTklzemJBdVAtZG9vdXd6eHRkdGlCeUlvVV9GVDhuSDhvMjdVZlFSUERuUEJuZVo3NHdSYXVfNktSTk1abE9UVF80YjdTV3Z2eU91MjhuR0ZCbXc0TFVwRWk1RW1IUk9mVzhqVUtubnI3bHY2R19aZDVhR00yYmRSLWZSN1FkV2NnNHJxbEV2Z0xzSE9qUjF2aEZyVFh6TllJbGhYMVNLd1lTZDI5NEdaVDNDSTdnQ2JHLXg4Sm9zSE9jRURFZ1RvR3Y2UQ?oc=5",
+        "last_enrichment_attempt": "2026-12-23T14:58:45.447308+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "Santos está no mesmo caminho financeiro do Corinthians? Colunistas debatem",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 14:06:21 GMT",
+        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/santos-esta-no-mesmo-caminho-financeiro-do-corinthians-colunistas-debatem.ghtm",
+        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/santos-esta-no-mesmo-caminho-financeiro-do-corinthians-colunistas-debatem.ghtm",
+        "image": "https://conteudo.imguol.com.br/c/esporte/8d/2026/11/29/neymar-celebra-gol-em-vitoria-x-santos-jogo-do-brasileirao-1795985315719_v2_615x300.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa2pUNWlqM0FpaENYdVplbENMSTJ6MWUzTnotTUVWaUgxeXUtYXFlMk9jQnpnVW1GUGJXVVlWX2s0R1VqSEhTRVFqbnp0LTIwWDU2QS05bldqS2YxUHppdUF3cTA2Y0tUVy1KbGU3TFl0WVB2VXJqOHJteE9WUTEtdXdqSzNQOTV0M21IQjczeHh1Q2ZmY0lzNjFwSFE2TF9FTkREbkFhcFFiUVRUblBKcjA5YmlqTUgxUkVGUldYU0p2VDhHNUxOT1BROEhXTUlEOGQ1SmYyUjVONV9NMnc?oc=5",
+        "last_enrichment_attempt": "2026-12-23T14:58:47.939500+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "'Rebelião' e 'motim': atraso na volta de jogadores aos treinos no Corinthians vira destaque na Espanha",
         "source": "ESPN Brasil",
         "language": "Portuguese",
@@ -12,7 +42,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Mauro: 'Memphis não fez nada demais no Corinthians! Idolatria sem sentido'",
@@ -27,7 +58,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Gasto do Corinthians com Memphis Depay não tem título que pague! Casagrande dispara",
@@ -42,7 +74,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "‘Rebelião no Corinthians’: jornal espanhol destaca crise no clube paulista",
@@ -57,7 +90,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians fecha 2026 com número de jogos abaixo da média do século XXI",
@@ -72,7 +106,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Barra anuncia a contratação de meia cria do Corinthians e ex-Figueirense",
@@ -81,7 +116,10 @@
         "published": "Wed, 23 Dec 2026 13:03:28 -0000",
         "link": "https://ge.globo.com/sc/futebol/times/barra-sc/noticia/2026/12/23/barra-anuncia-a-contratacao-de-meia-cria-do-corinthians-e-ex-figueirense.ghtml",
         "publisher_url": "https://ge.globo.com/sc/futebol/times/barra-sc/noticia/2026/12/23/barra-anuncia-a-contratacao-de-meia-cria-do-corinthians-e-ex-figueirense.ghtml",
-        "image": "https://s2-ge.glbimg.com/U0nz6B1fCvIKJP_HzjFFnvn3Tgg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2023/k/Y/bHEm2aTxOnGI3MKfOBAQ/52650896015-7bca91b939-k-1-.jpg"
+        "image": "https://s2-ge.glbimg.com/U0nz6B1fCvIKJP_HzjFFnvn3Tgg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2023/k/Y/bHEm2aTxOnGI3MKfOBAQ/52650896015-7bca91b939-k-1-.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Time da Turquia entra na disputa para contratar o atacante Gui Negão, do Corinthians",
@@ -108,7 +146,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "'Gasto do Corinthians com Memphis não tem título que pague', dispara Casão",
@@ -139,7 +178,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians recebe proposta de clube turco por empréstimo de Gui Negão; veja valores",
@@ -314,7 +354,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Resumo do Central: São Paulo quer Barletta, prioridades de Seedorf no Corinthians e Bahia busca ex-rival",
@@ -1219,7 +1260,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546453/presidente-eleito-do-corinthians-dialoga-com-executivo-de-gigante-chinesa-por-naming-rights-da-arena",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaG9vNHdIRHNyRHNjTTU2YlItaDRIdlNSWTRJcnRMZFR4SUlMTlVvR25scTZHcjlQbDRnMWtYUkdLRlE3dkh6WURsU2REeUF5eUlaWUJyaVlJZzBJXzlBT3NwUHpnUzhFZXBmanJXLVBnOHZ1QTRXMUFYSHhZWDUzcjdOM1F5XzZROUdyQS05cE9wNGhxY2YzdjBhVU5rb3MwOGFESlZZWFdZWkE1LVE1WGxZSmU5SndONzdBSS1pczhlM3hDNlJPYXNxVS13S1RDc2tCZmhJRkdpZjJsdGlud1M3TTBYWFJmY0VhUFNDX2Q?oc=5",
-        "last_enrichment_attempt": "2026-12-23T08:57:16.405806+00:00",
+        "last_enrichment_attempt": "2026-12-23T14:58:45.528768+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1277,7 +1318,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546446/corinthians-acredita-que-aviso-previo-evitara-multa-da-onefan-ticketmaster-deve-entrar-em-agosto",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLWdIajhGbUhpZldhTFN4RHJpYnBOZ2toRHg2Q3NLUGFQSXZrblYxWURiV281TGZPNEZYNlhBZWl3Nk1HUTdiazVYZXN4VWxfUUEzQXl0aHZjOUdCbkFsMDh2cG5zQUhhNG45dTlCMkJ1eUt6Q1ZjRTV4SnZFN0k3UHRJcWxQbWxySUNubTNkQ2t2WVk4MUw3RVdBLU5hbmFyeHZOdi0zYXBYaEl4WXFaUFFCZkVkOEQ3M2wxR1JjUUVhLVlFaURscGR1V2xwaUQ4SW9NVUUyWUtIcmcwbWI1SXhablNlVzRmQnZZ?oc=5",
-        "last_enrichment_attempt": "2026-12-23T08:57:16.395910+00:00",
+        "last_enrichment_attempt": "2026-12-23T14:58:45.509424+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1419,7 +1460,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546433/corinthians-tera-o-retorno-de-lucio-blanco-como-administrador-da-neo-quimica-arena",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObElMeUdITXFFNWdWTGFRcTlfZFlzRGNRcW5Sb2E1Y2dpQ0lOSWZhSkdVQmJrQS1NaFlRZjZPMEZ4YkFNOVl4QVFDb2JsTVpWSE9xRWRYa1MyMnhtMXFfZVRwNkFVUjkyTUxPb08zcTc4dW5uRGhXNFpsWWx3dG5UaHlDQzFtOFltRDljNlZOMXFxSUZGdkdBcnVkeHRYZU5UQTQyY3FmQjdHOXhCSDF6d1J0T05RRzJFLVFNN3RzMjU1Z2JWMm83VTJZSVBrVFdLM2xFcVFzNEo?oc=5",
-        "last_enrichment_attempt": "2026-12-23T08:57:16.454831+00:00",
+        "last_enrichment_attempt": "2026-12-23T14:58:45.556991+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1434,7 +1475,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546433/lucio-blanco-retorna-ao-corinthians-como-administrador-da-neo-quimica-arena",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQkEtRnRoWWdjUGJnb0NOS09fRDJyMk5TYUhDRDVaZHI5TExNVW90V2d2ZEctMzk0Q3lKRC1IdGtqcUJWaE5Lb1pvOEhwR0hUdGlxR280SlJ0T0FxQlFpU0V5eEFiUmZNMURsRVRTdmtqZHBJNDJ0Z2NkSlA4UkJ6TmxER0NnT0VxUU5Ebk5PMWhaaUV5bG9SdDVuMlBoemxlZFBfY1Qxczg3enVMbUpBbWdIbG9QRk1KbEtLanUwdEJWNkM4UG8zSDRENnd2b28?oc=5",
-        "last_enrichment_attempt": "2026-12-23T08:57:16.483707+00:00",
+        "last_enrichment_attempt": "2026-12-23T14:58:45.570872+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1488,36 +1529,6 @@
         "image": "https://s2-ge.glbimg.com/BBAUwKGxn_Mx1rcCBB2HfMxdBkY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/1/SAeAmeQIq8Ppkq2Plh5g/a0fd7f1b-3b18-4488-9ff0-dbdff4d1816d.jpg",
         "discovery_url": null,
         "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Janikian anuncia Fernando Alba como diretor de futebol do Corinthians",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 23:32:55 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546437/janikian-anuncia-fernando-alba-como-diretor-de-futebol-do-corinthians",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546437/janikian-anuncia-fernando-alba-como-diretor-de-futebol-do-corinthians",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaVgyLWktRDh5a2NBc1gyM056SDBJNENQSFJ6QmRQUGMyQXJPVU1MdTEwUFN4dDh5RnZNNndYOVRuNDhDVE93ZHMzbV8wVlpjWHNLVGw5cHJZMzEyYVc3QWpfUmltcF9yNkRhZW1wbVhyMHY4MnRINV9Sc2dMT25JdHRCbTlnWTFFVXJJX0x4N0kwNlY1cGdZaHhib2w4WnpRTDk2a0dmUGN4Mmxzc3Z1dHRkbHFtQjJOOVNKYnYzWFRzM21qSGUw?oc=5",
-        "last_enrichment_attempt": "2026-12-23T07:47:52.852793+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians homenageia Carlos Tévez nas redes sociais após jogo de aposentadoria",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 23:31:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546427/corinthians-homenageia-carlos-tevez-nas-redes-sociais-apos-jogo-de-aposentadoria",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546427/corinthians-homenageia-carlos-tevez-nas-redes-sociais-apos-jogo-de-aposentadoria",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUUxIS3pCYWEtaWh5NlMwT3kzd2xQcDJPcFctN21NODBEbk51ZWVmMVVZZkFUaWlobUhzTGc4dmJNSHM1enlQN2UwRFlBamFEa2p4QUlaNmg2b3Y5MmsxUTRoUVF6bmpfR2RnNEZBOWp5d1c5RHdscGttVWQyMEJib2pVeEJHbHFVa1RSM2V5VTdvZUgyUWo5cEtUUndFb3k0aWxYZ1ZQSEJMNzlDYjNNeTlDYXdCeEpQdld3c3V4OXRnOE5LeUdhU1V5UXY3NGxEblg5ck9R?oc=5",
-        "last_enrichment_attempt": "2026-12-23T07:47:52.856065+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
         "related_sources": []
     }
 ]
