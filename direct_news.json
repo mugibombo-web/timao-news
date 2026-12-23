@@ -1,5 +1,47 @@
 [
     {
+        "title": "CEO do Zenit ameaça processar Corinthians na Fifa por Yuri Alberto",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 18:18:57 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/ceo-do-zenit-ameaca-processar-corinthians-na-fifa-por-yuri-alberto.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/ceo-do-zenit-ameaca-processar-corinthians-na-fifa-por-yuri-alberto.ghtml",
+        "image": "https://s2-ge.glbimg.com/BBAUwKGxn_Mx1rcCBB2HfMxdBkY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/1/SAeAmeQIq8Ppkq2Plh5g/a0fd7f1b-3b18-4488-9ff0-dbdff4d1816d.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
+        "title": "Torcedores de Flamengo e Palmeiras reagem a fala de presidente do Corinthians: 'Soberba'",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 18:12:47 GMT",
+        "link": "https://www.lance.com.br/fora-de-campo/torcedores-de-flamengo-e-palmeiras-reagem-a-fala-de-presidente-do-corinthians-soberba.html",
+        "publisher_url": "https://www.lance.com.br/fora-de-campo/torcedores-de-flamengo-e-palmeiras-reagem-a-fala-de-presidente-do-corinthians-soberba.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/SERGGIO_CORINTHIANS-scaled-aspect-ratio-512-320.jpeg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUHNSVWZISWlzNUpKN3lpc0Y1Skp5ZjZkWVhrN2RwWVZBQmlpRGlXMU1jQVlHWmo3ZXBXa1I3VHU3VzRaelRoUkdMN0tVZE5GMkpqNU9Bak83QU5PcHRCS3lQV29OZ1NEQXRGUWRMSVNNXzNUeGJJbWE2dlJXOS1SZl95TkdOajltNGdLMmZHUV9pUkthMnNyMl9JT0xsT2I5dnAzMWdQMC1QdlBVb3NySnhwdElTTlFGLVhhUjg2M3liRFRBWE9UNg?oc=5",
+        "last_enrichment_attempt": "2026-12-23T18:56:10.198341+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "PVC: Corinthians não tem time, zero contratações e ainda perdendo jogadores",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 17:54:56 GMT",
+        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/pvc-corinthians-nao-tem-time-zero-contratacoes-e-ainda-perdendo-jogadores.ghtm",
+        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/pvc-corinthians-nao-tem-time-zero-contratacoes-e-ainda-perdendo-jogadores.ghtm",
+        "image": "https://conteudo.imguol.com.br/c/esporte/c9/2026/12/22/corinthians-encerrou-a-temporada-aliviado-ao-se-livrar-do-rebaixamento-contra-o-gremio-na-penultima-rodada-do-brasileirao-1797990928172_v2_615x300.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN1dDLUo0VnF5QXpVaTBBT0tsZDQxa2FSd1hWc3NVV05yMzZGWWRxd1FuTmQ4UnJ4d1RWcWotMHd3dzVDZFB2OVdxRVdiLUpXUEVPWGhVMW04b1kxQ0dFMmxZejViSndTdEZ6TFVBeC1ZYWhWMEhrMG1KNTNabGhmUUpiQ3pSUmZDM2gtTktWY2doaGduVlF4UFNRNmhOTnhOejBBYWQ5elJjbXd5VjlNcy1UVFJScEptdGg0ZDdfRU1Vc1FPS1RXY2d4bTluc18tZlNhaHNMZC1qNDZDUnc?oc=5",
+        "last_enrichment_attempt": "2026-12-23T18:56:13.067743+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Opinião - Marcelo Bechler: Corinthians: um ano inútil e que poderia ser trágico",
         "source": "Folha de S.Paulo",
         "language": "Portuguese",
@@ -12,7 +54,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Por que os transfer bans do Corinthians não caíram na Fifa? Lázaro explica",
@@ -27,7 +70,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Debandada? Corinthians tem R$ 100 milhões em dívidas com elenco, diz Lázaro",
@@ -42,7 +86,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Com aval de Seedorf, Corinthians negocia empréstimo de Gui Negão a clube turco por até R$ 22 milhões",
@@ -121,7 +166,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Jornal espanhol vê 'rebelião' no Corinthians após mudança em reapresentação",
@@ -186,6 +232,21 @@
             "photo_found"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Corinthians fecha 2026 com segundo pior aproveitamento desde 2016; veja a tabela",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 13:20:40 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546400/corinthians-fecha-2026-com-segundo-pior-aproveitamento-desde-2016-veja-a-tabela",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546400/corinthians-fecha-2026-com-segundo-pior-aproveitamento-desde-2016-veja-a-tabela",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUDFidjVwQTZQeDZGa3dZSEtrN0VUOHFrZ3dyd0JNRGJBcDNzWlRYeFd3V1hhLXloanVOQ0QyVVg0Q3U3aEdSSjVLRGdmZkkzdWowOHZZN21na2lhQVJHY2E2ZFdwdmY0dzJWTXAwUmQ0YW1neXhTbzl4ck9BRWQ4NHJWREFINkoxOHRpRG50SUYtckpGcDJxNm9QVTVWVERFRkhFQWFIWnpHWlU0d2p1YUNiY2Z2NlVpeE5NaVR2SEt5dV96T0otbWg3V09nb3l1bTg3Vw?oc=5",
+        "last_enrichment_attempt": "2026-12-23T18:56:10.141388+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Gasto do Corinthians com Memphis Depay não tem título que pague! Casagrande dispara",
@@ -593,6 +654,12 @@
                 "source": "UOL",
                 "title": "Saiu pelas portas do fundo? Presidente do Corinthians acredita que Yuri Alberto foi ingrato",
                 "link": "https://www.redetv.uol.com.br/videos/saiu-pelas-portas-do-fundo-presidente-do-corinthians-acredita-que-yuri-alberto-foi-ingrato/",
+                "published": "Tue, 22 Dec 2026 17:05:00 GMT"
+            },
+            {
+                "source": "UOL",
+                "title": "Saiu pelas portas do fundo? Presidente do Corinthians acredita que Yuri Alberto foi ingrato",
+                "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNHM5YWxfQ29KNU9lSk84ajQxbGgwRnZ0dkcxRVFQNHdNVUlRd0U1MFl2Zm9YNzNQWkJqZkpQSHRHb015RzZWTEd1ZHRadG1Ud0d4Z2hwOUduVmJqWDItLWdkTkdENjhWMFZicDJIMmtjRk9qd1Z4eTZxd0Zqd2IzUllZN25KS01FMlRjeU45N3F2N1RwNGx3cTRfSE90UzlVSUtBZHVVRUFFWmstWUQ5SUVkTl9NM21RWWRQS0hhU3ZMQnNnSmZZ?oc=5",
                 "published": "Tue, 22 Dec 2026 17:05:00 GMT"
             }
         ],
@@ -1492,54 +1559,5 @@
             "photo_found"
         ],
         "related_sources": []
-    },
-    {
-        "title": "Do campo aos bastidores: apostas do Corinthians que não vingaram em 2026",
-        "source": "Gazeta Esportiva",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 10:00:20 +0000",
-        "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-apostas-nao-vingaram-2026/",
-        "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-apostas-nao-vingaram-2026/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/251034.webp",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians: Armando deixa master e arena com Janikian e mira dinheiro novo",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 08:30:00 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/corinthians-armando-deixa-master-e-arena-com-janikian-e-foca-em-urgencias.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/corinthians-armando-deixa-master-e-arena-com-janikian-e-foca-em-urgencias.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/b8/2026/12/11/presidente-eleito-sergio-janikian-em-visita-ao-ct-joaquim-grava-com-o-presidente-em-exercicio-armando-mendonca-e-o-gerente-de-futebol-julio-cesar-1796975742087_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQclUwY1FoYUVWWXZHUmVUUGRVVGRhVHNLV2lYZjVOLWtZcWNFR2Zwd0lTQVZwMWdCNHB0bzdFUl9weWN6QTFhZHFKSEQwZVpqbVItWk14WG5fUVRGazZjcE84S1prYm8yZUJ5VUFHSFp5bER4bFhZRmJzLVBYT1hHSU9oV19OVFR0aENRMmhMYUxnSV9GSVViVjJFc3QtWmhfQ1NYaC1RQllEUW9mWGZQTDNfdEp3dWd3UC11VGlHd0x1TFVGU3RvenJ6NTFNSGVuNmFTWlFQN3NyTHo4bXc?oc=5",
-        "last_enrichment_attempt": "2026-12-22T09:26:51.391771+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Bastidores: entenda o que fez Yuri Alberto recuar de briga judicial e fechar acordo com o Corinthians",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 07:00:00 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/bastidores-entenda-o-que-fez-yuri-alberto-recuar-de-briga-judicial-e-fechar-acordo-com-o-corinthians.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/bastidores-entenda-o-que-fez-yuri-alberto-recuar-de-briga-judicial-e-fechar-acordo-com-o-corinthians.ghtml",
-        "image": "https://s2-ge.glbimg.com/GbIDGvrkG5tYxoQsk1KPDU3aXPY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/y/C/nnow5HTNasDbCjhzozqw/agif25092821461481.jpg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Títulos de Helô Camargo pelo Corinthians",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 03:56:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Za3o0YTRnQkxFY18ybl9vQndjRzhWTG1ldjN6cHl3QW1RU0EtUndXZDBEcXh5RGw3dGZnNFAtckd3eUhXYW9saS1fSzFsbjJpT3A4bXhmV2tVNnZGcW52Y2hpZGRLdzRYYV9vd2U1YUVpcXplY3pxeXVQN0g?oc=5",
-        "publisher_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Za3o0YTRnQkxFY18ybl9vQndjRzhWTG1ldjN6cHl3QW1RU0EtUndXZDBEcXh5RGw3dGZnNFAtckd3eUhXYW9saS1fSzFsbjJpT3A4bXhmV2tVNnZGcW52Y2hpZGRLdzRYYV9vd2U1YUVpcXplY3pxeXVQN0g?oc=5",
-        "image": null
     }
 ]
