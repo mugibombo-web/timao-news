@@ -1,12 +1,45 @@
 [
     {
+        "title": "Corinthians recebe proposta de clube turco por empréstimo de Gui Negão; veja valores",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 11:28:51 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546508/corinthians-recebe-proposta-de-clube-turco-por-emprestimo-de-gui-negao-veja-valores",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546508/corinthians-recebe-proposta-de-clube-turco-por-emprestimo-de-gui-negao-veja-valores",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTTIyMl82WjRQa0VnYmpMOHFOSmhnbFBKemFzS05mMW1DX3ZCOWxJSExuTTE4bm02aFpaTzlPMnZaNE9qU0VFcHZpUHlIX2JFVzNUTTJ4aWlIejVGSnppaUtqVVRCRl9Da1hoSTVUNzZfMXk0Nm4xMUFrRjh3aHJsUmVGWlE2RW1VV3cyd0tkakpYbHlJbVZSUU1fUU5vcEROWUxweG9HdktwUERDUm9RbHpNbk5fTHNyS2dJckN4MjJENmlPME52Y0l1UWpNYXYtMmRJbEpBa2FXdw?oc=5",
+        "last_enrichment_attempt": "2026-12-23T11:47:53.036267+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Atraso salarial: Corinthians adia reapresentação para véspera do Paulistão",
+        "source": "R7 Esportes",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 11:27:42 GMT",
+        "link": "https://esportes.r7.com/jogada-10/atraso-salarial-corinthians-adia-reapresentacao-para-vespera-do-paulistao-23122026/",
+        "publisher_url": "https://esportes.r7.com/jogada-10/atraso-salarial-corinthians-adia-reapresentacao-para-vespera-do-paulistao-23122026/",
+        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/J3XSLN3UAFFNJCBYZ4VBQFNGOI.jpeg?smart=true&auth=dd23cf1c8f17837c2a7bb03efc0b7ba6902faff9fbd37a43dfbf257bb3de4cf9&width=1200&height=630",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOGdmQWx4bmFUZmxpdWplZ0VHVmRGZGIxZnJKY19idk5veml1MTdDb0dvLTBzWWdfMjQxOVU1aDNrMzZMVVU3UTJwS0FobENGMXpfYXJXQnpRdWFuLXVqekUzMHhlanQybHIyMWF1VFR4MmlVWDBrVHlUN0pheUd3azVmWWViZUMycHJCdkJBWG1IYzNPMHppOHowZU9yNzNfeU9HYU5lRFh4Ty1TQ0h3clEydDJ4V3hl?oc=5",
+        "last_enrichment_attempt": "2026-12-23T11:47:53.676136+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "De Cacá a Donelli: veja o desempenho dos emprestados pelo Corinthians em 2026",
         "source": "Gazeta Esportiva",
         "language": "Portuguese",
         "published": "Wed, 23 Dec 2026 10:00:23 +0000",
         "link": "https://www.gazetaesportiva.com/times/corinthians/emprestados-corinthians-desempenho-2026/",
         "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/emprestados-corinthians-desempenho-2026/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/55682204458_e14a4d8fe3_3k.webp"
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/55682204458_e14a4d8fe3_3k.webp",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Quem é o lateral sem espaço com Diniz que Seedorf quer recuperar no Corinthians?",
@@ -90,9 +123,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/kaio-wisley/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wQ2lxQnVHQVRBTmNwMk10N3JhNnVNejlBbk1IWU1jLW1Xc2VGeWx1SE11V2xyV1NUVzBEcG5HMVRhVTRGWWNTd1lfbkhfTE82dFpoRkZVN0thVHdLaW10NVBZMjlHZlVFQW41aFl5WHNGR2VwaGxPeG5B?oc=5",
-        "last_enrichment_attempt": "2026-12-23T05:28:38.637573+00:00",
+        "last_enrichment_attempt": "2026-12-23T11:47:53.034858+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -174,7 +206,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17669438/corinthians-anuncia-reapresentacao-elenco-uma-semana-antes-estreia-paulistao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRVhGVkxGLUl0X1ZXYjFhcG9Rd1JxZkZpVkEzVnV0NGxoQjB4VlVkaUdWcHU2X1JBRkFRTWJnRVlNNGZvVDZubUV1bjVxak9kZnM3RkdaRmR1REdlYV96X0lwaU5VYWxFOENBaG1jaVBDMVpVbTkyZ3pCOEZ4bFU5am0yRDJHQ0JNc2Z0MzNhbzdTOVVhelpac0dyZ09qdnVYYlRnOGVZZWdiWk1CdHVNaTVucXdBQ2tEdncyOUlkNnJaWmZ3Rm4xTUVXVThpZTJYZjFURktFR0Y?oc=5",
-        "last_enrichment_attempt": "2026-12-23T05:28:38.538694+00:00",
+        "last_enrichment_attempt": "2026-12-23T11:47:52.997018+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -666,7 +698,7 @@
         "publisher_url": "https://www.espn.com.br/video/clip/_/id/17668306",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tbGtCdFhzSzhRYkhiTXhRX3JWMFMtRnFsODY2d0VvR2pocVFKWlhHckdIc1BZYVM0LWhMVXVuSWZGc3BQcFd0WE9PRVZSYTVaek9TM2hGWnpZYkxK?oc=5",
-        "last_enrichment_attempt": "2026-12-23T05:28:38.537501+00:00",
+        "last_enrichment_attempt": "2026-12-23T11:47:53.047295+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -811,7 +843,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546457/presidente-eleito-do-corinthians-critica-yuri-alberto-e-lamenta-saida-sem-retorno-financeiro",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU0JRX05rY3Q0dEZ6cWtwTzFfckFjU2twQkhSUTZ3OXU1X2s4N2xMMDdualh1RE9XeVJ1bGNUamVKUHJ4Yk9KNGQ3cThFYnNQdUJwUXNiNDh3aEpZUDRCRFFRMUl4LWxRWk1rM1BySm1lTEhablpEVk5yZnZiSld1ZjRNMi00N0NjUDdIalprb0VDYy1SNy04ZjVoSlltY3lFRjgzU081elV6SUtGVXBfVmtQQU5yTE5JYnVEVngxLUF1VXFqOWE2RGlBMG1xRXpHbU1aVWRUdmprUTdQZGM5b3hwaHNjZw?oc=5",
-        "last_enrichment_attempt": "2026-12-23T05:28:38.635760+00:00",
+        "last_enrichment_attempt": "2026-12-23T11:47:53.056191+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -826,7 +858,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131211/corinthians-negocia-com-gigante-chinesa-andre-ramalho-perto-de-renovar-janikian-promete-dinheiro",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNenQxX1dVdzNnam9NMVNmYXY0dXc0R2tXMGEyQ28tenVhanp5ajBFbW50ck1UMFcxM1YtdXp0ejZSaFVFdVpwYVVfeU1WbFVGNjlVSWZrZ2MzWE13eUt1dG1QTE04dVpCVVlLV2VzbHVSZ0d1eTdtZzhMZk5uY2ZZNkZEV2VEQ1duUnNOME5iQXBRSTJTZHJlV2steUNQZERHM1VxLXZMZUI2YXlEME1hNTVBTXEwdmRSZ0VyenNlcTRnMG92TUlxalJzdmNHYVJ0QmVHU2tUSjNRRmZhcjdCUXJTMjJJbVhB?oc=5",
-        "last_enrichment_attempt": "2026-12-23T05:28:38.627743+00:00",
+        "last_enrichment_attempt": "2026-12-23T11:47:53.077072+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -929,7 +961,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/felipe-enzo/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhRkZPUndvMHNuNEhCbDhxM09xMmFZb2VpZExJb203VS04LW5Eb0JSdjZ1U1UyVnhNdE82MXgwamlUMjBuMWd4cHRJUTZPWW5EeGRZemdDMXJzN2ZubDA4TnpzQWh4YkxhSkFBSUpqSTM5VnFBVjlHNzJ3?oc=5",
-        "last_enrichment_attempt": "2026-12-23T05:28:38.667035+00:00",
+        "last_enrichment_attempt": "2026-12-23T11:47:53.071668+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1516,44 +1548,6 @@
         "image": "https://s2-ge.glbimg.com/LIJ5nyJztH6vJtThFclN_YyBEoY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/T/q7jMTESeSoYLbAjmgANQ/90.jpg",
         "discovery_url": null,
         "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Yuri Alberto abre mão de R$ 19 milhões e Corinthians se livra de prejuízo de R$ 164 milhões",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 19:35:27 GMT",
-        "link": "https://www.redetv.uol.com.br/central-de-videos/yuri-alberto-abre-mao-de-r-19-milhoes-e-corinthians-se-livra-de-prejuizo-de-r-164-milhoes/",
-        "publisher_url": "https://www.redetv.uol.com.br/central-de-videos/yuri-alberto-abre-mao-de-r-19-milhoes-e-corinthians-se-livra-de-prejuizo-de-r-164-milhoes/",
-        "image": "https://www.redetv.uol.com.br/wp-content/uploads/2026/12/yuri-alberto-abre-mao-de-r-19-milhoes-e-corinthians-se-livra-de-prejuizo-de-r-164-milhoes-1-780x439.webp",
-        "related_sources": [
-            {
-                "source": "UOL",
-                "title": "Yuri Alberto abre mão de R$ 19 milhões e Corinthians se livra de prejuízo de R$ 164 milhões",
-                "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZEhwczR1eUhlU2hVRzh3UWxSaUVncGVTUHlCSUFOS1pFV2RVWFdCcFl4VjVZa01YVmxIUnN5MVJsSXFIYlhKSHVrTGlJUV9ZWTV1YnNjU3NLYzRhUVdCdFNFNlgwUFJ4STlCdktRWjcwUlNFRmRFLTNnTFVyREF5aEVxR1ozd0pvMmlNaGwzX0QzeWVyckRZOE1IYUdRcUdDU0t2TTZCUFdHemRSbDU2RkVyTTNWLTRWUTlrVEpVZDZOd3lJYmc?oc=5",
-                "published": "Mon, 21 Dec 2026 16:35:00 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZmJTU2JaQzQ4b1VIdUFDeWJwMEs3Vm5KQ2VPbmVmWG90MS1ONkt6c1lpZXlNLVVfVTNOeWlzUzdKeGNPNnZ5S0Q0UC1Td08weF9MVXl5X3VKOXJpeEd4TjlLU0VtN1pFakVkYV9sZnFYZUo4VUlHTXVFNnRfdE51bGVYbUl1YlBXQzFlREpHaURFMGlVTFEwX2dvbXVERlQ5cFBiM0JxUnRQS21ySXh0dVVXQzBnNGdZQ0VqY3dWLVEzeDIwVFNhVkZJYXRFMmNZbkwySA?oc=5",
-        "last_enrichment_attempt": "2026-12-23T01:06:47.424433+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Advogado de Yuri Alberto revela bastidores de acordo com Corinthians e destaca postura do atacante",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 19:27:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546420/advogado-de-yuri-alberto-revela-bastidores-de-acordo-com-corinthians-e-destaca-postura-do-atacante",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546420/advogado-de-yuri-alberto-revela-bastidores-de-acordo-com-corinthians-e-destaca-postura-do-atacante",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMTlSSE0tdHVWSE1hX3A1Q1hBdlRTRjZYVTZBaTRsS3RrZ2lyODBZUFFTU3R0Z1lCd0hCZDVvWVZqX25JQ2FEQ1ZNeWRfc01GR1hWUzJ5SEdQTGFYdnNwSEs3bTVQUWtQaTVpdE05aV9CRlhPdnhldmFfR3dQWkNobzZGcXQwcEhxUllZZkFpX0Nab1lGekNBV3ZZbjJKWWtkN0x4OUt5b2oxajRhOW41S0dpUzVhVG95aGo5allqQUIzdWJYUjY0d1JTU1lZSjd4YkFQbFV6RExKOG1RWjhiRlZpbDI4M1lod1lZN3Nn?oc=5",
-        "last_enrichment_attempt": "2026-12-23T04:30:40.133952+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
         "related_sources": []
     }
 ]
