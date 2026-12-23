@@ -1,12 +1,39 @@
 [
     {
+        "title": "Corinthians adia reapresentação do elenco para janeiro de 2027",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 00:54:20 GMT",
+        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/elenco-do-corinthians-pediu-volta-so-em-janeiro-por-atrasos-salariais.ghtm",
+        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/elenco-do-corinthians-pediu-volta-so-em-janeiro-por-atrasos-salariais.ghtm",
+        "image": "https://conteudo.imguol.com.br/c/esporte/a5/2026/12/22/jogadores-do-corinthians-durante-treino-na-neo-quimica-arena-1797986845891_v2_615x300.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWF92Uzh3LVJxZ3RlZzlSbG5UQnNjOTBYTVBjLUtWbnN6eGtreGlSX2hvOWZjMFpuMC1rQTMyaUU4OEJVdTNSZXdNeDB5Sll5X2d3YkdTaHJMUzVZdGhNdzA0LTNSUFd1UzRWbHEwMldvVEpyMzItdHhJZ05HRWV2UXRzeDB5aDZ5UTBsOUw1bEROSVd2WnFOYm44d3JzTnhPY0dFVWVCTGVBUDBXaUVQMW1ybmdBVjlTUlZ2azN1M1lSQ3k4Qm1vTE5iNEpsTU9mMlJsSVktanU?oc=5",
+        "last_enrichment_attempt": "2026-12-23T01:06:47.987250+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "Corinthians abre o Paulistão 2027 e terá clássicos em três domingos seguidos; confira a tabela",
+        "source": "InfoTimao",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 00:28:08 GMT",
+        "link": "https://www.infotimao.com.br/post/corinthians-tabela-paulistao-2027-jogos-horarios-onde-assistir",
+        "publisher_url": "https://www.infotimao.com.br/post/corinthians-tabela-paulistao-2027-jogos-horarios-onde-assistir",
+        "image": "https://static.wixstatic.com/media/9d39e6_916e9d77d1864ef0a32648f7600e4a6c~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+    },
+    {
         "title": "Resumo do Central: São Paulo quer Barletta, prioridades de Seedorf no Corinthians e Bahia busca ex-rival",
         "source": "GE Esportes",
         "language": "Portuguese",
         "published": "Tue, 22 Dec 2026 23:04:14 -0000",
         "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/22/resumo-do-central-sao-paulo-quer-barletta-prioridades-de-seedorf-no-corinthians-e-bahia-busca-ex-rival.ghtml",
         "publisher_url": "https://ge.globo.com/pe/futebol/noticia/2026/12/22/resumo-do-central-sao-paulo-quer-barletta-prioridades-de-seedorf-no-corinthians-e-bahia-busca-ex-rival.ghtml",
-        "image": "https://s2-ge.glbimg.com/JAbIZZRLGIoBQIahnGxFDzAGQhs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/f/YzGqqvQIqzINmHOJvQtQ/barletta.jpg"
+        "image": "https://s2-ge.glbimg.com/JAbIZZRLGIoBQIahnGxFDzAGQhs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/f/YzGqqvQIqzINmHOJvQtQ/barletta.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Mercado: Corinthians avalia Cássio, reunião por Lucas e saída no Palmeiras",
@@ -21,7 +48,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Jogadores do Corinthians não queriam reapresentação neste ano devido a atrasos salariais",
@@ -210,9 +238,8 @@
         "publisher_url": "https://www.espn.com.br/futebol/paulista/artigo/_/id/17668662/tabela-paulistao-datas-horarios-onde-assistir-jogos-corinthians-palmeiras-sao-paulo-santos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTlY4Z25OYmxoMjJ6WVViZWFhWUFpdWM2REdNZFNLZDhZMXZVQjJYUHZoTm03YVFqdVNFT3hlUjlzNU14VXJrUEFpMGViUDRMLTY2RnVYMURzV0VGeDB6VVk0UGdzcUIzV1pfa1UyRG92TzdMMUIya3JmWm5TRFBNNk1HQUFKMnRDM2s2Tmw0QVZCM3ZhdHg1QU1jbXVQMU1tb3JvQjZrZ3pGQklQRENmcUdVR2VFZUIySU9XNzFnUGV6VVByd3dHN1FvMzlIWnBweC1mRU1ocHg2WHN1RmpUeWFLZ0hWMmM?oc=5",
-        "last_enrichment_attempt": "2026-12-22T18:56:12.640009+00:00",
+        "last_enrichment_attempt": "2026-12-23T01:06:45.905322+00:00",
         "enrichment_status": [
-            "modern",
             "no_image_metadata"
         ],
         "related_sources": []
@@ -258,9 +285,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546486/diretora-do-corinthians-contesta-versao-de-presidente-eleito-e-nega-aviso-previo-sobre-saida",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdm1vRm9TUDdEcmZMck82bGRjN2ZUb0ZTM0gtV2FkUy10cTU1aXp0NUpPOUVIQmlyb29WOUg0VzdRMVZJNE02Yjc2WGU5TWNXVld0ZFNidlpkYXJFR3h1TjBpZU9yV20wQUJITy14RXNZQ1k5UUtzc3lCN2RMdHkxZWM1bUFrOWJYVDFvVzFEcnE1U0tZWW1VdTM1RFFBbFRMY25kbUphSnhycUU1NkhYaUJpdGR3R0FqcmxsSDRyQTNwS1pVWmVYQWllS2ZJTGJFM3ppSkxPZmg0LXZWbmwyNEh0ZUp6UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-22T18:56:12.608069+00:00",
+        "last_enrichment_attempt": "2026-12-23T01:06:45.849124+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -402,9 +428,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546480/corinthians-oficializa-data-de-reapresentacao-do-elenco-confira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU0h5RWdSQjhqaC1XeW5YSHcybnNQQjZqUWgwUThlOWVmZTBxcGU4a2ptbm0wOWkxc3FxbUt2MkUtRFN0RTJfbG5iaG1qa1BpVGw4RmQ4aktyMHdwTkh6ODZkYUFoNWljQzQtSWVTc25oSWl6Yk9JSHBVdmtRcUJzWVJEMlBWLThRYXdKbmw2SElTdWhHLUtDUVFnTnlHS0pTQkJNN2gxc1NNLUU4bEtONE5VZ1VpSEVJOHN3UVFZZw?oc=5",
-        "last_enrichment_attempt": "2026-12-22T17:49:33.390978+00:00",
+        "last_enrichment_attempt": "2026-12-23T01:06:45.919443+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -567,9 +592,8 @@
         "publisher_url": "https://www.espn.com.br/video/clip/_/id/17668251",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wQUtRUVVRLW5leVpuUlVCdVFaRUp5aTdXcklfWXZWMjVXcEZmWWZsUFNMbVdHREdVVWlqQzUwcnFhcUY1MlhwVmdDZy1nYkNqaHRJZlpiOXg2eVZx?oc=5",
-        "last_enrichment_attempt": "2026-12-22T18:56:13.207826+00:00",
+        "last_enrichment_attempt": "2026-12-23T01:06:45.921523+00:00",
         "enrichment_status": [
-            "modern",
             "no_image_metadata"
         ],
         "related_sources": []
@@ -804,7 +828,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "De saída do Corinthians, lateral Hugo tem proposta do futebol japonês",
@@ -919,7 +944,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546442/presidente-eleito-do-corinthians-detalha-conversas-com-a-xp-e-revela-prazo-para-receber-valores",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPYXQxZEJDQXpxN3h3UzgzbG1Lb3ZrT1ZFZHJ4enZLSHJYZnFjdnhVZTdYZXlyczNJRDRGUm16QlZsLU9XbXNfaDVoejRpNzZRYkFpYmc5MmhDUWR0OGxqT0xxdmlzb1JZLVhEMzQyVHJSRi1zSktmRTVyc2c4a2t1aU9WeXhxWmMySXdUVzlCWlVkdVU0RWJTY3FSSUhaYkNUbUFsVUNYci1iNjhDLUMzRFllUHNsanJCQ3A2enAzNHRhbGVhWHJhbjU3R1NGcDVmTUhqNHdSbnFha193eEJ4bThDa0NKcFFrZHc?oc=5",
-        "last_enrichment_attempt": "2026-12-22T18:56:14.186829+00:00",
+        "last_enrichment_attempt": "2026-12-23T01:06:45.992713+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -965,7 +990,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546448/corinthians-encaminha-renovacao-contratual-de-andre-ramalho-saiba-os-detalhes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZXBKdjBEemtQLURmbFgtVzFzRnY2YnpUc3NER0pZdk9PX0JaXzNxb2JwTWQzeGhHa3ZvemVYc0VaYlFLUnB3eXJZTl9wU1M5RmxfOGl6ejNOX3hEV19sbHdEUlFkaW5ya2stNDNtSUJxUUh2V0E4VTNNbkZHUjFOOUVXZXlaWmhrWGU0OW9BREJYMzkzMzBkRXU3dm1rdEhwVFdUWGtHbmVBcnRvR1cwam03UjA2UzFsbUluYV9LQWN5TUpKMVAyOV84amdTeGZuWlE?oc=5",
-        "last_enrichment_attempt": "2026-12-22T18:56:14.215360+00:00",
+        "last_enrichment_attempt": "2026-12-23T01:06:45.942812+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1172,7 +1197,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546437/janikian-anuncia-fernando-alba-como-diretor-de-futebol-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaVgyLWktRDh5a2NBc1gyM056SDBJNENQSFJ6QmRQUGMyQXJPVU1MdTEwUFN4dDh5RnZNNndYOVRuNDhDVE93ZHMzbV8wVlpjWHNLVGw5cHJZMzEyYVc3QWpfUmltcF9yNkRhZW1wbVhyMHY4MnRINV9Sc2dMT25JdHRCbTlnWTFFVXJJX0x4N0kwNlY1cGdZaHhib2w4WnpRTDk2a0dmUGN4Mmxzc3Z1dHRkbHFtQjJOOVNKYnYzWFRzM21qSGUw?oc=5",
-        "last_enrichment_attempt": "2026-12-22T18:56:14.248361+00:00",
+        "last_enrichment_attempt": "2026-12-23T01:06:46.010469+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1187,7 +1212,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546427/corinthians-homenageia-carlos-tevez-nas-redes-sociais-apos-jogo-de-aposentadoria",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUUxIS3pCYWEtaWh5NlMwT3kzd2xQcDJPcFctN21NODBEbk51ZWVmMVVZZkFUaWlobUhzTGc4dmJNSHM1enlQN2UwRFlBamFEa2p4QUlaNmg2b3Y5MmsxUTRoUVF6bmpfR2RnNEZBOWp5d1c5RHdscGttVWQyMEJib2pVeEJHbHFVa1RSM2V5VTdvZUgyUWo5cEtUUndFb3k0aWxYZ1ZQSEJMNzlDYjNNeTlDYXdCeEpQdld3c3V4OXRnOE5LeUdhU1V5UXY3NGxEblg5ck9R?oc=5",
-        "last_enrichment_attempt": "2026-12-22T18:56:14.258434+00:00",
+        "last_enrichment_attempt": "2026-12-23T01:06:46.098499+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1214,7 +1239,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546436/corinthians-reintegra-leo-mana-aos-treinos-e-lateral-sera-observado-por-seedorf",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcTlES1ctcDdGYnFOUnp0LWIycXZsd1FEd0FsSXFiaWk2aXhyYWhWeC1pS05DMk0wSkRtX3BJNGRkRHBQMFpza0hNa1c4S2pyNVd2Snc0UnVTQU9UdzlPSjhxSWVLcmlCQ25sTDNJdmx6MXFST1Rockt3a002WVQxbHN1dTVWUlVFaExxMWtJa3c3bVExU243R0tnc096R2J0am9icjFzdE54RHdSZkhqWVZWNXZTdjFGVVZVYnR3d0o2b2V0aFNKNUZacTVLWHlzVUNGbQ?oc=5",
-        "last_enrichment_attempt": "2026-12-22T18:56:14.284774+00:00",
+        "last_enrichment_attempt": "2026-12-23T01:06:46.051054+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1264,7 +1289,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546421/corinthians-nao-recebeu-r-65-milhoes-negociados-por-janikian-interino-explica-ao-meu-timao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeWpCTUxHQXdjcl9SSGdLeDZUZERPUW00SjM4MXZKcVdIQV9KMW5JUTNrSWVvaThaVkQ2bmVhUEJxWTJFeGRFdG9pVnpYRUdqUk5hVHlDSEJZVkc0c0dwSkw2UDVwMktQcnloUlBqZmNMcV9yc0R4TFNrUTdycW9BZmZETkM1YVRZUkIyZ2ZwcUxGQ3c2NkUzSF8zRWZHZWFGcTRtMWVGUlBYcmk4MWhGbmgyTmYweC01MDFXQXpjaHhVNUgzbGdSSHdrZmItbVItSG9tZEFmMk5JMFZCTEFxR255SQ?oc=5",
-        "last_enrichment_attempt": "2026-12-22T17:49:34.065013+00:00",
+        "last_enrichment_attempt": "2026-12-23T01:06:46.076627+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1390,6 +1415,29 @@
         "related_sources": []
     },
     {
+        "title": "Yuri Alberto abre mão de R$ 19 milhões e Corinthians se livra de prejuízo de R$ 164 milhões",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Mon, 21 Dec 2026 19:35:27 GMT",
+        "link": "https://www.redetv.uol.com.br/central-de-videos/yuri-alberto-abre-mao-de-r-19-milhoes-e-corinthians-se-livra-de-prejuizo-de-r-164-milhoes/",
+        "publisher_url": "https://www.redetv.uol.com.br/central-de-videos/yuri-alberto-abre-mao-de-r-19-milhoes-e-corinthians-se-livra-de-prejuizo-de-r-164-milhoes/",
+        "image": "https://www.redetv.uol.com.br/wp-content/uploads/2026/12/yuri-alberto-abre-mao-de-r-19-milhoes-e-corinthians-se-livra-de-prejuizo-de-r-164-milhoes-1-780x439.webp",
+        "related_sources": [
+            {
+                "source": "UOL",
+                "title": "Yuri Alberto abre mão de R$ 19 milhões e Corinthians se livra de prejuízo de R$ 164 milhões",
+                "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZEhwczR1eUhlU2hVRzh3UWxSaUVncGVTUHlCSUFOS1pFV2RVWFdCcFl4VjVZa01YVmxIUnN5MVJsSXFIYlhKSHVrTGlJUV9ZWTV1YnNjU3NLYzRhUVdCdFNFNlgwUFJ4STlCdktRWjcwUlNFRmRFLTNnTFVyREF5aEVxR1ozd0pvMmlNaGwzX0QzeWVyckRZOE1IYUdRcUdDU0t2TTZCUFdHemRSbDU2RkVyTTNWLTRWUTlrVEpVZDZOd3lJYmc?oc=5",
+                "published": "Mon, 21 Dec 2026 16:35:00 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZmJTU2JaQzQ4b1VIdUFDeWJwMEs3Vm5KQ2VPbmVmWG90MS1ONkt6c1lpZXlNLVVfVTNOeWlzUzdKeGNPNnZ5S0Q0UC1Td08weF9MVXl5X3VKOXJpeEd4TjlLU0VtN1pFakVkYV9sZnFYZUo4VUlHTXVFNnRfdE51bGVYbUl1YlBXQzFlREpHaURFMGlVTFEwX2dvbXVERlQ5cFBiM0JxUnRQS21ySXh0dVVXQzBnNGdZQ0VqY3dWLVEzeDIwVFNhVkZJYXRFMmNZbkwySA?oc=5",
+        "last_enrichment_attempt": "2026-12-23T01:06:47.424433+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Advogado de Yuri Alberto revela bastidores de acordo com Corinthians e destaca postura do atacante",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -1492,51 +1540,6 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians chega a cinco meses de atraso no pagamento de direitos de imagem do elenco",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 17:13:13 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546418/corinthians-chega-a-cinco-meses-de-atraso-no-pagamento-de-direitos-de-imagem-do-elenco",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546418/corinthians-chega-a-cinco-meses-de-atraso-no-pagamento-de-direitos-de-imagem-do-elenco",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaXJMYTFVMFYzQUg4SzBSYXNyYWZsWm9RQWdSZjEzV2piQlBnTjBlX3NoaW85WEtBWkVQODJ0Q0lXNjV3a1daRW9TaEhKa2twMFFCYWFjbllnU0NZZnNrQ1AwYmdlX1ZRQWlDRkdad1dsajNLNTBxTC1EQTJqRy1NVDJTMGJxY0RVdG05N0o0VXpFdGRVQ3lGT1A3M0J5endaaEdUUDBGX2tHaEtOYjBVanJoRUF0aEQ5T09ybVNGUlVpaVNFYlVQWWg4emRxSmhYaVRIeXYxckk2RU5nV1E?oc=5",
-        "last_enrichment_attempt": "2026-12-22T19:54:28.098495+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Advogado de Yuri Alberto explica acordo 'surpreendente' com Corinthians",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 17:11:20 GMT",
-        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17665590/corinthians-advogado-yuri-alberto-explica-acordo-revela-ouviu-atacante-valores-nao-sao-tudo",
-        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17665590/corinthians-advogado-yuri-alberto-explica-acordo-revela-ouviu-atacante-valores-nao-sao-tudo",
-        "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0515%2Fr1658754_1296x729_16%2D9.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOT0dKaXBxQzU1VGJTUVJURXpLd0FYQTdVNzM5a2tqVVpseHVNM1lCQTZiRDdVUXoyaVg0Zmg0TV9iaTRZMHdIRlh4anUxaE94MDVBeVh0SmtVbTFRTTFnd1dQQ3RXUUUxYVg4b3BRQ2FMX0VJdDB2aVlXaVl5NHVORjlzVTVoTEpJVFlkajlKcWVaRjBDMzkxeXo3M0o4Qno1Z2ZDWmIyNVJXR25ZekxmUk8wR1RHNjlhYzZqdTlvVHFDdFpTZDQ0ZlJtMGFlZkhOcDZOMWJCVl9OdUxjWjV3V2dtRFRlRlY3NGljNg?oc=5",
-        "last_enrichment_attempt": "2026-12-22T01:03:15.405377+00:00",
-        "enrichment_status": [
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Saiba detalhes da saída de Duda Sampaio do Corinthians",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 21 Dec 2026 17:03:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546417/saiba-detalhes-da-saida-de-duda-sampaio-do-corinthians",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546417/saiba-detalhes-da-saida-de-duda-sampaio-do-corinthians",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQWkyZDRyTW1QaUZlcnlsMW9XcGFxNE1oNVFad2V3ZGplZlQ5eGxPc29JS2VZTnJpTzJGQWZDTGZHMFQ5YkFuVXdDWHY2dzc1bHhfODZHOFhEY25mT3VKRUdYY3hoZzVSRXA4c2ZGVmtYNTBNNWZPdkxDaUt3eEZIanp4eXQzTGtWTmhVYkdSbnBLRExRYXQ3RVl3SGdpSFhQdXRyRWJZT3p5OTZxUWpOWVhocw?oc=5",
-        "last_enrichment_attempt": "2026-12-22T19:54:28.123158+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
         ],
         "related_sources": []
     }
