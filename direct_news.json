@@ -1,5 +1,47 @@
 [
     {
+        "title": "Corinthians recebe R$ 40 milhões da XP e paga parcelas de acordo com a União, salários e 13º",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 16:35:48 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/24/corinthians-recebe-r-40-milhoes-da-xp-e-paga-parcelas-de-acordo-com-a-uniao-salarios-e-13o.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/24/corinthians-recebe-r-40-milhoes-da-xp-e-paga-parcelas-de-acordo-com-a-uniao-salarios-e-13o.ghtml",
+        "image": "https://s2-ge.glbimg.com/Thw1rCpKNR6Rho1OskOLXboUxcs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/e/4d75MeRq23yANDpgp6EQ/img-5263.jpeg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
+        "title": "Corinthians recebe aporte da XP e paga parte de pendências financeiras com jogadores e funcionários",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 16:17:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546574/corinthians-recebe-aporte-da-xp-e-paga-parte-de-pendencias-financeiras-com-jogadores-e-funcionarios",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546574/corinthians-recebe-aporte-da-xp-e-paga-parte-de-pendencias-financeiras-com-jogadores-e-funcionarios",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPemx4QWxGajdER21nc05KRndEWVZub1hiQ2hjdW1SUmdkLUVUOGVsUDhlX2VPRXV2TXBMV01ueFZ4RkFPNnVESzQzMXRoREZMQjdZNjlDdWJEdFVaR2FQU1ZBdmZvZ3YtTUI3a0pvZlhJbnRpMzc0TXZlekpZY0FHMnAzZ242ZkpPdTZMVG03MkJRVVZvSW1CVHM4Vkx6VzVXSjFESlpGWktwZzROSkdMY0ZUTGRSRkdMdXF4RkRCTEZ0aFlRNEluR3dSYUd6YU1td0s0bzQ5YWFDX0hELTNpNUtWdjJBcVRweUx0bVdlVQ?oc=5",
+        "last_enrichment_attempt": "2026-12-24T16:53:11.220735+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Corinthians terá confrontos inéditos no Brasileirão de 2027; saiba quais",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 16:05:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546389/corinthians-tera-confrontos-ineditos-no-brasileirao-de-2027-saiba-quais",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546389/corinthians-tera-confrontos-ineditos-no-brasileirao-de-2027-saiba-quais",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS1Nnb0hmWE9VY1lEX01kekZkd3BET1p4UkhqOF9wMmdlc1dJdWo0U2UzME1Hemh0UkJzZTFuT1hHM1F4NDZ2ZnctbXFZNHFHSmFDZ3U5M0dMYVZoSTMxR05Kd3FtLTVzSzUwTkY1VWljSzZCcUhmdWx5cVVwaHdZMDNfbGl4SGVXRFpWNldta0NUaEVQemhnX0Y2dTk0QWltelVXUEREZkI1SXR5S21BQTQ4Q1g0YmtYYm40cE5oemQwcDdRSXdBbldn?oc=5",
+        "last_enrichment_attempt": "2026-12-24T16:53:11.224751+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Corinthians derruba seis transfer bans e afasta risco de rebaixamento no Brasileirão",
         "source": "ESPN Brasil",
         "language": "Portuguese",
@@ -12,7 +54,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Gui Amorim: de joia do Corinthians a contrato milionário em 2026",
@@ -27,7 +70,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Fifa tira seis transfer bans do Corinthians, mas dois ainda travam reforços",
@@ -970,7 +1014,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546466/corinthians-fecha-2026-com-numero-de-jogos-abaixo-da-media-do-seculo-xxi",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORWYxTEJwZEpWWVJyeUxuYkx5MEJndVdVQ21PNkt4eTFzXzE5VTRDZWh4M2c4elh3Rm9jcmJuLWx6cE45cEphdm1sUDVrcEMyTk4wX2dvaS1hZHFsTnA5TGVXMmE3ZGlSRktFNFdHd05RVGhwdUhHVXZ0SnJvcmZFbmRlOGx5Rl84ci1zNjFfbk5nN2pPS3Atb1E2eE5GamFpZ0dWTWJKWjhMZjZwT2U0ZXgySHc1T25oT1prOWI4M096akwzUW5lUndsYw?oc=5",
-        "last_enrichment_attempt": "2026-12-24T09:55:52.913877+00:00",
+        "last_enrichment_attempt": "2026-12-24T16:53:11.249472+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1041,7 +1085,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131214/corinthians-confirma-data-de-reapresentacao-iris-sesso-contesta-versao-de-janikian",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOams4UlZTTjFtR2w3Z2NWU2Y5dW0xSndtTUVpeWlsaEJkUlJXNEluaVFtRy16YjAxLXE5LVdIS3dNMmJBeEoxYnZKQkhjN0ppeTNYQ2kwVnVSTHZZZ2FIYXF3NEVVZWdTZXN3azMxRVdTMXBzVVdKd2JXRjdzSVBJcU9jd09nWFFtTDVCT1p5dHhYeE55VElQaml3aEItMHo3OVY0bEZiRkZGSWpvLW15UFdENllzcVpHM0UtMkZVTDJyQXQwOGhZcTgyUnRjQjdoMkllVVZB?oc=5",
-        "last_enrichment_attempt": "2026-12-24T09:55:52.899484+00:00",
+        "last_enrichment_attempt": "2026-12-24T16:53:11.209778+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1200,7 +1244,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546498/lateral-do-corinthians-publica-video-de-recuperacao-apos-realizar-cirurgia-durante-as-ferias",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRHlFLTNCOEQ5NjRnTXVWbWw4N245cU5kQjNxYVB0N3BVbEtQc2l5ZC1XVHNtWTZnRERrd0lPZDJhNWpBR3RiSmJ6UUVJWl80RXBHNzRzZnVSZ3loSkY2LVhXR19DbFdIRGhmckJIU2dPaHhQbkpadzhPTEF0dmd0QlJQM2trOUVvUnBRTWd1VFYza1A4azBTZVpWaVo2UzNCazlEOEFXaGxfNnpsUDhfTzlnWTJYRFYtWXVXb0xsQ1hVUTZNOTRmSk9yVDc0ckNkR0RkcXRNOWpVcFA0d3UxLW9xeVhYQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-24T09:55:52.909407+00:00",
+        "last_enrichment_attempt": "2026-12-24T16:53:11.267124+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1517,7 +1561,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546486/diretora-do-corinthians-contesta-versao-de-presidente-eleito-e-nega-aviso-previo-sobre-saida",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdm1vRm9TUDdEcmZMck82bGRjN2ZUb0ZTM0gtV2FkUy10cTU1aXp0NUpPOUVIQmlyb29WOUg0VzdRMVZJNE02Yjc2WGU5TWNXVld0ZFNidlpkYXJFR3h1TjBpZU9yV20wQUJITy14RXNZQ1k5UUtzc3lCN2RMdHkxZWM1bUFrOWJYVDFvVzFEcnE1U0tZWW1VdTM1RFFBbFRMY25kbUphSnhycUU1NkhYaUJpdGR3R0FqcmxsSDRyQTNwS1pVWmVYQWllS2ZJTGJFM3ppSkxPZmg0LXZWbmwyNEh0ZUp6UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-24T09:55:52.930847+00:00",
+        "last_enrichment_attempt": "2026-12-24T16:53:11.286466+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1557,44 +1601,5 @@
                 "published": "Tue, 22 Dec 2026 17:52:37 GMT"
             }
         ]
-    },
-    {
-        "title": "Corinthians encaminha renovação de André Ramalho e negocia permanência de outros jogadores",
-        "source": "InfoTimao",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 17:51:17 GMT",
-        "link": "https://www.infotimao.com.br/post/corinthians-andre-ramalho-renovacao-contrato-2027",
-        "publisher_url": "https://www.infotimao.com.br/post/corinthians-andre-ramalho-renovacao-contrato-2027",
-        "image": "https://static.wixstatic.com/media/9d39e6_12e65f7389394f4590450d13abfc1448~mv2.jpg/v1/fit/w_1000,h_842,al_c,q_80/file.png",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Títulos de Murilo Mantovani pelo Corinthians",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 17:50:42 GMT",
-        "link": "https://www.meutimao.com.br/jogador-do-corinthians/murilo-mantovani/titulos",
-        "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/murilo-mantovani/titulos",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQkdJMWxYMWJlOTRlME42ZDZFeGRfN2N6MDZ4TTBESkRqVlhBMXBrT3JiaE9SeEdSTDRYSl84ZkRPNGlFTnZGdUFzOElGWEpjaE1IZlZlSjNZNld2eXZJTGlOb0xkX0RXZDFMZFhXUllOZEdpU3hKbExHMHB2QlFEZA?oc=5",
-        "last_enrichment_attempt": "2026-12-24T15:53:29.620335+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians alega desgaste físico e emocional e adia reapresentação do elenco para 2027",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 17:44:49 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/corinthians-alega-desgaste-fisico-e-emocional-e-adia-reapresentacao-do-elenco-para-2027.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/corinthians-alega-desgaste-fisico-e-emocional-e-adia-reapresentacao-do-elenco-para-2027.ghtml",
-        "image": "https://s2-ge.glbimg.com/vn3wTPV913QDzWnQKJcsCrVVAHg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/h/GdEGpGRuOqXB6sKDcArw/whatsapp-image-2026-10-27-at-16.52.01-1-.jpeg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
     }
 ]
