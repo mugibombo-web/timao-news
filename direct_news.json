@@ -1,5 +1,20 @@
 [
     {
+        "title": "Títulos de Marco Antônio pelo Corinthians",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 03:57:51 GMT",
+        "link": "https://www.meutimao.com.br/jogador-do-corinthians/marcoantonio-rocha/titulos",
+        "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/marcoantonio-rocha/titulos",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORXJQOTlSdkZtNXFOZnZNenlGU1NkUVpKdEVXeVVkbm5tYmsxcGFlRVdYZ2ZSa0t0c1JJNGxDbW5xVnJfdnBPV1RKTi1BaVgxaDJFQnUwaEpxWGZsSXpsczl1cnpOUzlDMDQtZU90MXVFMEp2cWgzUWRJMkgtelRSaEVDaw?oc=5",
+        "last_enrichment_attempt": "2026-12-24T05:29:01.234397+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Fifa retira seis transfer bans do Corinthians que poderiam levar à queda no Brasileirão",
         "source": "InfoTimao",
         "language": "Portuguese",
@@ -308,9 +323,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546541/preparador-de-goleiros-deve-deixar-o-corinthians-apos-seis-anos-entenda",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMUVJck0wVDlyQUczWFo0Y3o0c0djYjc1MGctaUIwYUVPZ0dCTEJ6WVFxdDhlLWQtSmFfNUd2OVhGbGxvdW5fVjhXQ3ZBNklzNjRaZGIzcnJfN1o2VmhKQ25XclNRR1kxV1FTUExFd1UxOHZEWU93elI3bGVBTG8zZURBSWUtUnlQUXRfMThaWGFLRDEyOUx1N0dBWFBiVXBvbHUwWHhFbUtkM0pCa3Z6X284M0ZjN1VaTEk1Ti14SnM3MnA4amtab05R?oc=5",
-        "last_enrichment_attempt": "2026-12-23T22:45:07.845367+00:00",
+        "last_enrichment_attempt": "2026-12-24T05:29:01.147486+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -1577,22 +1591,6 @@
         "last_enrichment_attempt": "2026-12-24T01:04:14.612524+00:00",
         "enrichment_status": [
             "no_image_metadata"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians prega otimismo, e André Ramalho pode renovar contrato",
-        "source": "LANCE!",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 16:25:24 GMT",
-        "link": "https://www.lance.com.br/corinthians/corinthians-prega-otimismo-e-andre-ramalho-pode-renovar-contrato.html",
-        "publisher_url": "https://www.lance.com.br/corinthians/corinthians-prega-otimismo-e-andre-ramalho-pode-renovar-contrato.html",
-        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/07/Andre-Ramalho.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRVZ2M0p1d1Q2cXpydDczQmtXcWx5dmhlX3NZNWp1RE1XaGQzNnpfWU9OaE5YQmRhc1EzaG56QkNoMnR5RkhLNHdTVnNuQXJCTHNfOW9ZY2ZHTVVGNVQ0YmlWMjZBR1RSSE5KNWZXTnY0cmUtWTMtdlBDa1g3WXV5YzZYbEZjcy1aNG1QWTlnLWlRYlBYaWlBeG5KSUhLRlBmZmJ1ajVxNzVqQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-22T16:56:10.706053+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
         ],
         "related_sources": []
     }
