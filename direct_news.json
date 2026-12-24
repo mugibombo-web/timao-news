@@ -1,5 +1,37 @@
 [
     {
+        "title": "Zenit avalia acionar o Corinthians na Fifa por acordo com Yuri Alberto",
+        "source": "InfoTimao",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 17:34:47 GMT",
+        "link": "https://www.infotimao.com.br/post/zenit-corinthians-yuri-alberto-acordo-fifa-cas",
+        "publisher_url": "https://www.infotimao.com.br/post/zenit-corinthians-yuri-alberto-acordo-fifa-cas",
+        "image": "https://static.wixstatic.com/media/9d39e6_fa96e07b2cb64f9690029bbf5b07249d~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+        "related_sources": [
+            {
+                "source": "LANCE!",
+                "title": "Zenit avalia acionar Corinthians na Fifa por acordo com Yuri Alberto",
+                "link": "https://www.lance.com.br/corinthians/zenit-avalia-acionar-corinthians-na-fifa-por-acordo-com-yuri-alberto.html",
+                "published": "Thu, 24 Dec 2026 07:00:00 GMT"
+            }
+        ]
+    },
+    {
+        "title": "Corinthians recebe R$ 40 milhões e paga dívida com a União, salários e 13º",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 17:14:31 GMT",
+        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/corinthians-recebe-r-40-milhoes-e-paga-divida-com-a-uniao-e-salarios.ghtm",
+        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/corinthians-recebe-r-40-milhoes-e-paga-divida-com-a-uniao-e-salarios.ghtm",
+        "image": "https://conteudo.imguol.com.br/c/esporte/a5/2026/12/22/jogadores-do-corinthians-durante-treino-na-neo-quimica-arena-1797986845891_v2_615x300.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdG8zQ1RzUlU2Sk1iOWZLdW1ZdEVBSkhwcnB2SnpkdUxkNlJXS0FuZ3Z3QkdTcWMyNHJtUlcyaENuOW1Kcl9aX0RoNVFYZ0pMVjVOZDlQMWYzcFItZXVUbldXeElFMjQzcjFpSHBHU3U4NkVqazlJQlhtU0xWU09QU2NPMUpTRGRYSUVxaGFjRG5vazZfc01mb2JwcW8xQ0JMb1Ezb1FVTlIyZmpwbXFkOUpwUVVVdEQ0Szk2dWdzQ2xfck5mUExYUmw5M0haeGZUTkVreEtVZw?oc=5",
+        "last_enrichment_attempt": "2026-12-24T17:46:51.361522+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Corinthians recebe R$ 40 milhões da XP e paga parcelas de acordo com a União, salários e 13º",
         "source": "GE Corinthians",
         "language": "Portuguese",
@@ -24,6 +56,14 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
+        ],
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Corinthians recebe aporte da XP e paga parte de pendências financeiras",
+                "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTHR1VFFmTzR4WHJNcUF1RTlNOUJOSEVBX3ZUT0hZYV9GaGxiZjB1ZDhHMjZhQUdDanRrY3ZGT1ItMUJjUFpRYmVPN3BQcHctNzFwV2dMNmpHcHB2WjVCcU1IRHdvcUtXQURVSi1senpGancwOGFLUlRjNVYzTWkya216amY2Q3VTNjVxWkVBNmRLRk82WDMtWXVFOUxTOTVPamRuOXRiYU1FSzlxTnUtTjdJUEN1WmxOY0RYZ0NFUlVIeWdydmpZZQ?oc=5",
+                "published": "Thu, 24 Dec 2026 16:17:00 GMT"
+            }
         ]
     },
     {
@@ -39,7 +79,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians derruba seis transfer bans e afasta risco de rebaixamento no Brasileirão",
@@ -214,22 +255,6 @@
         "image": "https://s2-ge.glbimg.com/QsxPKBpXCOVLpYHrA_VzuCNW07w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/l/UGQFgkSoqFbVC2pUoPhA/saveclip.app-844148949-18638526754058535-2662920027853363908-n.jpg",
         "discovery_url": null,
         "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Zenit avalia acionar Corinthians na Fifa por acordo com Yuri Alberto",
-        "source": "LANCE!",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 07:00:00 GMT",
-        "link": "https://www.lance.com.br/corinthians/zenit-avalia-acionar-corinthians-na-fifa-por-acordo-com-yuri-alberto.html",
-        "publisher_url": "https://www.lance.com.br/corinthians/zenit-avalia-acionar-corinthians-na-fifa-por-acordo-com-yuri-alberto.html",
-        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Yuri-Alberto-3-scaled-aspect-ratio-512-320.jpeg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDNHdkRzUUhwaTA2SXZLOGNTWk9saG1YRFN3WU9CLWliTnM5SjM1Yk9ncTFDMFlmdHJEaHh0b192U3ktbmUtTmstOU85a0xGd2xPVVVNcjFYNnp6U0hHaDRZeGt0anRWV0dVSjRfUnhnd3g1VFFGSk5XcTc0TE9iN25XZUN0ZGd1Uy1xQjEzN0lZanJDWnBEUkdmOGU5cnd6cXhXX3FEZnlIZmJoMTBj?oc=5",
-        "last_enrichment_attempt": "2026-12-24T07:47:42.829261+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
         "related_sources": []
     },
     {
@@ -615,7 +640,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131216/atualizacao-do-dia-e-o-lado-da-parceira-de-ingressos-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc1ZtSUZzZF9QTU9hbkxNbDRyNFZRMHItRjZmWl9EejNvN0JWWVdPZGlEZjh0bXNyTFNYdWpTMnNNdWlBdks4UVd3STlvNjBDT2l2UnctcXJNUldvRFBOdHVpZXhLT3J6VEc4VWh1cndZUGNNcXFYQU8wZFlUZVhHTVFtaTFmYWZ4ODg5d3ctMXdPWXpVc1IyRFNZVEdWZkwzVGtJWjIwOUgzenIxSU9sRDd2cm15dzNyMEU3bkdfdnVoUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-24T10:56:30.402026+00:00",
+        "last_enrichment_attempt": "2026-12-24T17:46:48.691492+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1578,28 +1603,5 @@
         "discovery_url": null,
         "last_enrichment_attempt": "",
         "related_sources": []
-    },
-    {
-        "title": "Contratação do Memphis no Corinthians deu muito certo, diz Fabinho Soldado",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 17:52:37 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/fabinho-contratacao-do-memphis-foi-compartilhada-e-deu-muito-certo.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/fabinho-contratacao-do-memphis-foi-compartilhada-e-deu-muito-certo.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/ba/2026/08/20/memphis-depay-durante-aquecimento-antes-de-corinthians-x-rosario-central-1787271435890_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ3pobkZNUlEwRWV0bDhYaXhRc0xpOVlmV3hkZHZqSXNEOTJmM2twMGF5LUdIUlRUMWdyaWxUcWN2a0ExVDFOSThQaHljYmo1a3gzbW1aTFZMTGZCTU41c2xPaFphdnZkMVd6Y2pWUGdJMFNyY3BObWlrVTluTkJPb05QSnVZa1VZUWlvdkFYamh5TklvNng2dU50c21VeFpHc1dwMUxHMUhOZGZiZ0tubTg0c3dqMWVyRGFhOHh1TjFSMjU0elJMLVdWZWRhVVhhWElZTA?oc=5",
-        "last_enrichment_attempt": "2026-12-22T18:56:16.715538+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": [
-            {
-                "source": "BOL",
-                "title": "Contratação do Memphis no Corinthians deu muito certo, diz Fabinho Soldado",
-                "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOGFjN2F3VF92UWc0QlJpdHFSdWhqTGhZdGVvaDNmbEVReHVUZUI5dnJzNG5qUGxoZkt3b2NLdmF6T3FsbHNabkpQelY4bnJJMTdkRi1lUWFIRUlWWnhnNWRrcWc4OXpudnFKWGRGb2ZSMlFNcVU5SmVlaGVUQXVvLWl2S2Zqenl5QnJpQ0Q3ZVpOSjRibVpTSGJ6V00tMTRQOWpwUDlGM0lVczhoUFdGcGZYZ3MtWjE40gG8AUFVX3lxTE80Zlg5OUozLVp3Ymo4bjNuc0llNnZKc0N2d1gzV0Z2QkdfZXVpdVlGMWwtS0ZJNVFTang3WUNXTDkwdFJidHc1NVdxeVozTDBuVVY1dlJsaGdqc0lVS05iLXhCemtrWnQwdTk5QklfQnJNd2lUejE2SklEeEg1N1QwTy02TnhWX0o5eUwwN0kwOXN2T1RZN3NfeTNYa2hkeDlJN2UtT2xxbjVqQ2lyRUs5Ul9HUEd3aG1FR1px?oc=5",
-                "published": "Tue, 22 Dec 2026 17:52:37 GMT"
-            }
-        ]
     }
 ]
