@@ -6,7 +6,10 @@
         "published": "Thu, 24 Dec 2026 03:09:19 GMT",
         "link": "https://www.infotimao.com.br/post/corinthians-fifa-retira-seis-transfer-bans-rebaixamento-brasileirao-2026",
         "publisher_url": "https://www.infotimao.com.br/post/corinthians-fifa-retira-seis-transfer-bans-rebaixamento-brasileirao-2026",
-        "image": "https://static.wixstatic.com/media/9d39e6_4e5c2669ec284b34bce28e0dfd41642e~mv2.jpg/v1/fit/w_1000,h_900,al_c,q_80/file.png"
+        "image": "https://static.wixstatic.com/media/9d39e6_4e5c2669ec284b34bce28e0dfd41642e~mv2.jpg/v1/fit/w_1000,h_900,al_c,q_80/file.png",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Fifa retira os seis transfer bans que fariam o Corinthians perder pontos no Brasileirão",
@@ -365,9 +368,8 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131216/atualizacao-do-dia-e-o-lado-da-parceira-de-ingressos-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc1ZtSUZzZF9QTU9hbkxNbDRyNFZRMHItRjZmWl9EejNvN0JWWVdPZGlEZjh0bXNyTFNYdWpTMnNNdWlBdks4UVd3STlvNjBDT2l2UnctcXJNUldvRFBOdHVpZXhLT3J6VEc4VWh1cndZUGNNcXFYQU8wZFlUZVhHTVFtaTFmYWZ4ODg5d3ctMXdPWXpVc1IyRFNZVEdWZkwzVGtJWjIwOUgzenIxSU9sRDd2cm15dzNyMEU3bkdfdnVoUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-23T21:43:54.157792+00:00",
+        "last_enrichment_attempt": "2026-12-24T04:30:54.033694+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
