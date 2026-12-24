@@ -1,5 +1,17 @@
 [
     {
+        "title": "Menino com doença rara conhece elenco do Corinthians e emociona Garro com agradecimento",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 22:00:49 -0000",
+        "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/24/menino-com-doenca-rara-conhece-elenco-do-corinthians-e-emociona-garro-com-agradecimento.ghtml",
+        "publisher_url": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/24/menino-com-doenca-rara-conhece-elenco-do-corinthians-e-emociona-garro-com-agradecimento.ghtml",
+        "image": "https://s2-ge.glbimg.com/VD_lcWniJFD3oCUf4h43PAw0i6c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/z/OieqaGTLyYQDiezrBNPg/miguelzinho.3.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
         "title": "Corinthians registra aumento de lesões pelo segundo ano consecutivo; confira",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -12,7 +24,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Contratações do Corinthians: quem chega, quem sai e atualizações sobre o mercado para 2027",
@@ -163,7 +176,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians terá confrontos inéditos no Brasileirão de 2027; saiba quais",
@@ -190,9 +204,8 @@
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17673831/corinthians-derruba-transfer-bans-afasta-risco-rebaixamento-brasileirao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbDN4TmZSalFwTVFpN2lNVWpYUXFLWHNQLUR6QmhqSV9SU3p4YUxzOUFPSXJCWEVURHVTZzA0dDBOb2JiZmgyOHN6X0JaU0xjTEJaWnViYVQzU1FCN2pBdVQ5c0wyejZ4eThSRTRkY1hiMmFUWUUtYUN5UUtrVFdXQnRkWG13a056X0dFVkR0SWUwNlQ0azNjb25pUmdxQ1c3UDRCUExhWTBuRWtKclZVQjhGc1ZiRFZTQUZPV1A0YWswWmcxX1Q2Z2xLejE5MkhrYkE?oc=5",
-        "last_enrichment_attempt": "2026-12-24T15:53:30.151593+00:00",
+        "last_enrichment_attempt": "2026-12-24T22:48:28.548650+00:00",
         "enrichment_status": [
-            "modern",
             "no_image_metadata"
         ],
         "related_sources": []
@@ -428,7 +441,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546202/corinthians-fica-livre-de-transfer-bans-que-poderiam-causar-rebaixamento-no-brasileirao-de-2026",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQWxOaWNwUTZJQ05EOGZLdWlNVW90UzR6WFRKd1BQdVFJc2htaHJuRzBVMlNaOEFyQkc4azdKUTRWRU1sajU2WHpyVS1PaEZsV1BIWUdoaGtFeEdPOWlfeGRXal9JaGVKZVkwTFhfUkNtUjdZZ2pLYVF1ZkZ3V093cEd4LWIzQWhkX1ktQUEzczRyZWRGazFkMXp4MklrXzlfUVcwY0xISlowSV9wa2FnSEtmWjNYSTN5NmRtdzlpbzVRLVJVMVFfODhUMWZma2tjbk9BVmlFbHFTUjF0UHhsLW4tTzNJLXFqS2c?oc=5",
-        "last_enrichment_attempt": "2026-12-24T15:53:29.513758+00:00",
+        "last_enrichment_attempt": "2026-12-24T22:48:28.402123+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -443,7 +456,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546519/torcida-do-corinthians-aprova-renovacao-de-kaio-cesar-para-2027-em-meio-a-indefinicao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTU92RDEzcUxNRVIwZ05YU3Y3Nk96cjYtWWVPSnJJZ2lDaThiVkktaHE2dkpWNGI3LU45Y1EtaHBzS3hLbGI0bTFZSHhJTTNNcFpaRG9vMlZVSE5SZ3BiVVNOdDloWnhjdGFJbTNHZTU1V2ZnTXZqeVVIcjJ6dVBVc0dadktXRFJaeHkzbDREUVdBQzlwQ1pqX2NCSDAtdGJMMDN6NEZoTUhPWUxxM3VlMC1BNFRCMlBtSVVCLVJoam4tY0RrNDFpLXFYV01wTHhRQ3VQb0ppVzZGaVFK?oc=5",
-        "last_enrichment_attempt": "2026-12-24T15:53:29.543143+00:00",
+        "last_enrichment_attempt": "2026-12-24T22:48:28.377042+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -845,7 +858,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546534/ceo-do-zenit-ameaca-levar-corinthians-a-fifa-por-situacao-de-yuri-alberto",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS0tKUWM3U2tjOUJRQmdPX1M1aVQ4RWFmeUhDYUowYUFLT1daY0RTZlB1eHVtdmw1MW1hd1V0V1pReEVVSDUtR2JrNGo2WllhQ3RROFE5NmxuSlRWNkc2UzBvWXBya3ZwbWk4NHVkc2NjWnl6eFpJM2R5QkNuTHQ3Z0ozYmpBb2hGRkp1UFNJNWY3bVpaNnVIN1U2czkyWHo0ekp5OUt4Ylp1a2JZU3pGOGZPWUI1NjZyQlhXSmhscUJkN180WWd2TEZ1SS0?oc=5",
-        "last_enrichment_attempt": "2026-12-24T15:53:29.566536+00:00",
+        "last_enrichment_attempt": "2026-12-24T22:48:28.381083+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1601,22 +1614,6 @@
         "image": "https://static.gazetaesportiva.com/uploads/2026/11/Foto-Evander-Portilho-Agencia-Corinthians.webp",
         "discovery_url": null,
         "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Seedorf pede, e Corinthians vai reintegrar lateral sem espaço com Diniz",
-        "source": "LANCE!",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 19:36:39 GMT",
-        "link": "https://www.lance.com.br/corinthians/seedorf-pede-e-corinthians-vai-reintegrar-lateral-sem-espaco-com-diniz.html",
-        "publisher_url": "https://www.lance.com.br/corinthians/seedorf-pede-e-corinthians-vai-reintegrar-lateral-sem-espaco-com-diniz.html",
-        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Leo-Mana-Treino-aspect-ratio-512-320.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcWhBenNIYjJTYnY1V2VTUl9pTDFTX2FZQWdxQW1qX3FpYktBVzNoTWVQTFlUOU9paHA5MmNSZHhiM1AyQ1FkZWllSUVxNEc3RkZFdEhJbGM1V0hHZ2I1LTJXQ25ydGI5OVZCTnoxX3NXSEJwVlpxSmpaXzVTSzdTMmpIWTQ5Vm5nN0pjTmRwdDM0WlVYaFhSVnltT3d4SWtVajkwbjdaVW9RMUF6OGRsdWVR?oc=5",
-        "last_enrichment_attempt": "2026-12-22T19:54:28.940537+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
         "related_sources": []
     }
 ]
