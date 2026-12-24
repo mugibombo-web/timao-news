@@ -1,5 +1,43 @@
 [
     {
+        "title": "Fifa tira seis transfer bans do Corinthians, mas dois ainda travam reforços",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 13:46:36 GMT",
+        "link": "https://www.uol.com.br/flash/?c=6b2d21d5b1decbd276f94ce4",
+        "publisher_url": "https://www.uol.com.br/flash/?c=6b2d21d5b1decbd276f94ce4",
+        "image": "https://conteudo.imguol.com.br/c/flash/geral/57/2026/12/24/fifa-tira-seis-transfer-bans-do-corinthians-mas-dois-ainda-travam-reforcos-tela-1-1798119876687_v2_1080x1350.png",
+        "related_sources": [
+            {
+                "source": "UOL",
+                "title": "Fifa tira seis transfer bans do Corinthians, mas dois ainda travam reforços",
+                "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcjZmV25QY2lPVElZWUZiYWdjNG9uR0lvS2MyUm1PazI4QmJHUjN0MzlnVUJWSWNuR0FVN1FXVDJ0NkRMa2pNeWNselZnZUREOTdCbEp4S0dERGstQi12ck4xZWk0V3RqaWNBSUFpTXRJYVl4enQwb3F2SHlBUDhxaWxSZ0NTS2tqVUJlRVJxRHlaZnNaeDA2czRKNWVtOEJFbzN3bWFHOXlISDN6dnVhdTBXdW1LQzBZMWtLTjdiLXJUS3BlTlMzWVdWeHV3X011SEVDOGNFMk5ISjIteFN3?oc=5",
+                "published": "Thu, 24 Dec 2026 13:17:26 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FdmIwUWFjRnB6MC1jSHc5WWJFTFZJb1BMN2dhbl9zU3lXS2FmLTh2NHkzdFdwd3VseVNCS2VVX25ZYnlJU1UzMHpzZy1WeXlmQU91MEYtQXFiNF82aEJfdHl4ZGdITVk?oc=5",
+        "last_enrichment_attempt": "2026-12-24T14:04:11.816782+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "Corinthians promove mudanças no departamento de futebol e em outras áreas",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 13:00:00 GMT",
+        "link": "https://www.meutimao.com.br/videos-do-corinthians/131217/corinthians-promove-mudancas-no-departamento-de-futebol-e-em-outras-areas",
+        "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131217/corinthians-promove-mudancas-no-departamento-de-futebol-e-em-outras-areas",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZUhfOWNXRVl1bzRpNHJhSGtjRXN5d3ZsUEpFeEFoTUFWVmJrMlIyUTdEZ2ZrTTFOSXBIeWJxUFZySVpVRmE4SVNnWjFYVkFQQXRPeTQtd01oS21IRTh0NGxlQUhDTmg3dUF0S245ZGR3ZUNrMzZOT0hjcjBxc25FeEk0bFMwWGxYYnhnWVNXdlRvdkxUU2JNX1NVWVJLNHhma1RRQlRZdFdMcTZEOVh2alBaTW8yZnFhX1hRUkg5LXlYWnkwRWpXYmxn?oc=5",
+        "last_enrichment_attempt": "2026-12-24T14:04:10.741974+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Acima de Flamengo ou Corinthians? Como 'pior clube do mundo' quer ter maior programa de sócios do Brasil",
         "source": "ESPN Brasil",
         "language": "Portuguese",
@@ -12,6 +50,22 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
+        ],
+        "related_sources": []
+    },
+    {
+        "title": "OneFan contesta saída do Corinthians com Ticketmaster e aponta prejuízo financeiro ao clube",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 11:54:10 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546545/onefan-contesta-saida-do-corinthians-com-ticketmaster-e-aponta-prejuizo-financeiro-ao-clube",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546545/onefan-contesta-saida-do-corinthians-com-ticketmaster-e-aponta-prejuizo-financeiro-ao-clube",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNalVibGFLb3hhWnJOdEVmbFl0bTdKVFhOZDh3QVdBWTlwcTFDRjl3dEdLU2xDRGdlZUMtWTVZc1N4VS1wdEpTZFpmckRkbnE1c0pWOVVqZE4zVWFhTHVZOGZlT0d5dW5tcEZfVWR4eEtuQVkxa1V0SFVQNHRFSU1HT1l0T0VyWHFqNzRESFNZNk5XdlkxWWpZaWNMbnBKejNlWU9YbjZMOHEzeXJ5Q3FCVnliYl9IVW1pQzRKSVZjMFFyLXpBLUpMMzNvYUM4T1F5Z0s3bDhMaVdReDFFdVc3ajNjZGc?oc=5",
+        "last_enrichment_attempt": "2026-12-24T14:04:10.814630+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
         ]
     },
     {
@@ -27,7 +81,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Supervisor de futebol deixa o Corinthians em meio à reformulação do departamento",
@@ -239,7 +294,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546530/jornal-espanhol-cita-rebeliao-no-corinthians-apos-reapresentacao-apenas-em-2027-entenda",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT2NNMlppcHdZaTRqV1NpWFBWZWFMbkJFam5VV19OREhqZDJnRjBETndXTjdqbWl1NjJTNlRjRDBHM3JIUVRfZVZ5RUVmWUJGRGd4VmhQRHAzbXVwQnZyTjZXT2tTS3N1dU1qaFFJYUdETm5Yam9nOEVHRVRnX0ZaWnozVjBKVjZ3UW1vLWljYWExeXJxRlNkbGVpWGpzN204dEJvMWhBUzIxeTA4YXZXSVMzYkwwNWdRd0xSQnpBNi02NFJzUV9kck9CWmNobEp5bVVXRWxOejVDV3ZTUmdv?oc=5",
-        "last_enrichment_attempt": "2026-12-24T07:47:42.317365+00:00",
+        "last_enrichment_attempt": "2026-12-24T14:04:10.333073+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -254,7 +309,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/italo-isaac/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GdW9mSUJ4RE9xSzM3dXdGT0xscjd5VkI3bmp3aGs3RUVpdUVYbkpzRmxhR1J2TmFlTFFoZHFNa0FXWDhxTDV0UzhkdFlSQXVQdzI3SXF6UE9DSkE2YXpOOWlqSUZ6b2NvbHgwUnJlUkx1bmhVQ0xjVFBB?oc=5",
-        "last_enrichment_attempt": "2026-12-24T07:47:42.314888+00:00",
+        "last_enrichment_attempt": "2026-12-24T14:04:10.360729+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -373,7 +428,7 @@
         "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNlFwdV9UUlU5aGJMREhvV2xSVjNNS2JiR0l5aWVEQk90Y3lZS3RCNFp4UHBOdjR0RUJPWHV0MklEU2U3RnppQ253MXMtR2M0azBvUkZZdFJOYlNtbkoxR1dIbTVLa0pFS3BUSVBEaDFyenNOcGNiYVEySUR5M0o3UGZDb1pKU05WcXB1b2ZzU3hxUVM4YlgteTJlb0dqbUVuVTduM3l5bE12OTUtc3VkSEx4ZWRPQUxadHVWY3lSS2IxUjVpcHNZZUVuRDBkRVpxWnVTWmk0anVndzB6UDdFZQ?oc=5",
         "publisher_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNlFwdV9UUlU5aGJMREhvV2xSVjNNS2JiR0l5aWVEQk90Y3lZS3RCNFp4UHBOdjR0RUJPWHV0MklEU2U3RnppQ253MXMtR2M0azBvUkZZdFJOYlNtbkoxR1dIbTVLa0pFS3BUSVBEaDFyenNOcGNiYVEySUR5M0o3UGZDb1pKU05WcXB1b2ZzU3hxUVM4YlgteTJlb0dqbUVuVTduM3l5bE12OTUtc3VkSEx4ZWRPQUxadHVWY3lSS2IxUjVpcHNZZUVuRDBkRVpxWnVTWmk0anVndzB6UDdFZQ?oc=5",
         "image": null,
-        "last_enrichment_attempt": "2026-12-24T07:47:42.101043+00:00",
+        "last_enrichment_attempt": "2026-12-24T14:04:10.360778+00:00",
         "enrichment_status": [
             "unknown_publisher"
         ],
@@ -745,7 +800,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131215/corinthians-recebe-proposta-por-gui-negao-timao-tenta-evitar-novas-rescisoes-planejamento-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPT2RBZGdfcGJCR1dXOW1ZTks4YmdGSE9OZm92eVZISndQenJ2UU5RQzVMR25CSzF6VjZyQzU2M2xBeVFqb3dIdjBFNDR5dGp1d1ZaYVk0b2NaaGdNWmp5OWFSWlR0a2FFMUFqSy01bUpfZkc1QVhoanBvMGlmS2U4cUp3X0N0ZGluSDlrX0lrUmdSMUZBNkRsVUV3VHI2aXA0aVRiZ09QeERnTEJXR1hYQ2ZtTmZ4SnVoYm5pTHBuSXRxVlJNa1dDQVgtS21YX3JyUkktQmxUM3haQlNSZGhrc1ExS3ozUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-24T07:47:42.341099+00:00",
+        "last_enrichment_attempt": "2026-12-24T14:04:10.384334+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -823,7 +878,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546400/corinthians-fecha-2026-com-segundo-pior-aproveitamento-desde-2016-veja-a-tabela",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUDFidjVwQTZQeDZGa3dZSEtrN0VUOHFrZ3dyd0JNRGJBcDNzWlRYeFd3V1hhLXloanVOQ0QyVVg0Q3U3aEdSSjVLRGdmZkkzdWowOHZZN21na2lhQVJHY2E2ZFdwdmY0dzJWTXAwUmQ0YW1neXhTbzl4ck9BRWQ4NHJWREFINkoxOHRpRG50SUYtckpGcDJxNm9QVTVWVERFRkhFQWFIWnpHWlU0d2p1YUNiY2Z2NlVpeE5NaVR2SEt5dV96T0otbWg3V09nb3l1bTg3Vw?oc=5",
-        "last_enrichment_attempt": "2026-12-24T07:47:42.356142+00:00",
+        "last_enrichment_attempt": "2026-12-24T14:04:10.406575+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1057,7 +1112,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/kaio-wisley/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wQ2lxQnVHQVRBTmNwMk10N3JhNnVNejlBbk1IWU1jLW1Xc2VGeWx1SE11V2xyV1NUVzBEcG5HMVRhVTRGWWNTd1lfbkhfTE82dFpoRkZVN0thVHdLaW10NVBZMjlHZlVFQW41aFl5WHNGR2VwaGxPeG5B?oc=5",
-        "last_enrichment_attempt": "2026-12-24T07:47:42.377193+00:00",
+        "last_enrichment_attempt": "2026-12-24T14:04:10.769649+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1153,11 +1208,11 @@
         "published": "Tue, 22 Dec 2026 22:21:20 GMT",
         "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17669438/corinthians-anuncia-reapresentacao-elenco-uma-semana-antes-estreia-paulistao",
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17669438/corinthians-anuncia-reapresentacao-elenco-uma-semana-antes-estreia-paulistao",
-        "image": null,
+        "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1119%2Fr1747944_1296x729_16%2D9.jpg",
         "discovery_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRVhGVkxGLUl0X1ZXYjFhcG9Rd1JxZkZpVkEzVnV0NGxoQjB4VlVkaUdWcHU2X1JBRkFRTWJnRVlNNGZvVDZubUV1bjVxak9kZnM3RkdaRmR1REdlYV96X0lwaU5VYWxFOENBaG1jaVBDMVpVbTkyZ3pCOEZ4bFU5am0yRDJHQ0JNc2Z0MzNhbzdTOVVhelpac0dyZ09qdnVYYlRnOGVZZWdiWk1CdHVNaTVucXdBQ2tEdncyOUlkNnJaWmZ3Rm4xTUVXVThpZTJYZjFURktFR0Y?oc=5",
-        "last_enrichment_attempt": "2026-12-24T07:47:42.548321+00:00",
+        "last_enrichment_attempt": "2026-12-24T14:04:10.864083+00:00",
         "enrichment_status": [
-            "no_image_metadata"
+            "photo_found"
         ],
         "related_sources": []
     },
@@ -1541,55 +1596,5 @@
             "modern",
             "photo_found"
         ]
-    },
-    {
-        "title": "Joanna: 'Renovação de Memphis foi erro, futuro no Corinthians depende dele'",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 17:32:28 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/joanna-renovacao-de-memphis-foi-um-erro-e-futuro-no-corinthians-depende-so-dele.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/joanna-renovacao-de-memphis-foi-um-erro-e-futuro-no-corinthians-depende-so-dele.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/17/2026/11/19/memphis-nao-fez-gol-contra-o-botafogo-mas-teve-participacao-decisiva-1795067416209_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVEQxbXQ1MDJVcG5zd1NTSWN4TGw4MXRaN3BDeVowOWs4aGNaRTE0Wjc5NkJOVXhXRGowV0x5NnV5MWIwZzA4VGpoa3g5ZEk1eE13djJZMGh1R1hXWV96UGJtLWpMRW5sMmJRd3Z2YXJXU3hRTzc0S3I1eUNLRFBxTVdobFo0SUpiNXBwbDI2WnNXQ1RwLUcyN1Nmd18wbXlhMTZWLXlqRVJCYV85V3BFOE10OTBDUlZTVFExUlF4eUtmTUxiczg4QjhLQXZxaEVuMm8xSzRxUm0zME9BVkZaZzl0MUhFUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-22T17:49:35.168104+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": [
-            {
-                "source": "BOL",
-                "title": "Joanna: 'Renovação de Memphis foi erro, futuro no Corinthians depende dele'",
-                "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSC1ieHZPWWJtczViUFFZQy1XUmQ4NFVlVkFzYmpsVG9RSFJjMFdQQnVsOWJ4eEZqNDQxbmpmVmIxaG9zdXkySGZuaFdjUnA1eER6VlJ2aDZKN0pyZ09vNnFNWmdzejRnZ1U4UU1wclFhc0dPZk1sMXNyMFBNMWVDekNjTVNZMWpKSUNvck9JYWc0a0tYWlNZNkZINTBFWm1wS3pxVXM2d1RQWkl2Yjh5SGRpbTdYZnFQUVk0aUtINE5Ra1FDSlc2M3hhWk1RQdIBzgFBVV95cUxNSC1ieHZPWWJtczViUFFZQy1XUmQ4NFVlVkFzYmpsVG9RSFJjMFdQQnVsOWJ4eEZqNDQxbmpmVmIxaG9zdXkySGZuaFdjUnA1eER6VlJ2aDZKN0pyZ09vNnFNWmdzejRnZ1U4UU1wclFhc0dPZk1sMXNyMFBNMWVDekNjTVNZMWpKSUNvck9JYWc0a0tYWlNZNkZINTBFWm1wS3pxVXM2d1RQWkl2Yjh5SGRpbTdYZnFQUVk0aUtINE5Ra1FDSlc2M3hhWk1RQQ?oc=5",
-                "published": "Tue, 22 Dec 2026 17:32:28 GMT"
-            }
-        ]
-    },
-    {
-        "title": "Corinthians oficializa data de reapresentação do elenco; confira",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 17:31:31 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546480/corinthians-oficializa-data-de-reapresentacao-do-elenco-confira",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546480/corinthians-oficializa-data-de-reapresentacao-do-elenco-confira",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU0h5RWdSQjhqaC1XeW5YSHcybnNQQjZqUWgwUThlOWVmZTBxcGU4a2ptbm0wOWkxc3FxbUt2MkUtRFN0RTJfbG5iaG1qa1BpVGw4RmQ4aktyMHdwTkh6ODZkYUFoNWljQzQtSWVTc25oSWl6Yk9JSHBVdmtRcUJzWVJEMlBWLThRYXdKbmw2SElTdWhHLUtDUVFnTnlHS0pTQkJNN2gxc1NNLUU4bEtONE5VZ1VpSEVJOHN3UVFZZw?oc=5",
-        "last_enrichment_attempt": "2026-12-24T09:55:52.952768+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Iris Sesso rebate Janikian e nega ter sido avisada sobre demissão do Corinthians: \"Fui surpreendida\"",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 17:19:17 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/iris-sesso-rebate-janikian-e-nega-ter-sido-avisada-sobre-demissao-do-corinthians-fui-surpreendida.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/iris-sesso-rebate-janikian-e-nega-ter-sido-avisada-sobre-demissao-do-corinthians-fui-surpreendida.ghtml",
-        "image": "https://s2-ge.glbimg.com/8wHV_sU0fl-TaygW4XnIdlKA4yo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/D/U/DB4rOUQY2PLMJuZAelvQ/corinthians16.jpg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
     }
 ]
