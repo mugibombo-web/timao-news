@@ -1,12 +1,30 @@
 [
     {
+        "title": "Supervisor de futebol deixa o Corinthians em meio à reformulação do departamento",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 10:00:00 GMT",
+        "link": "https://www.lance.com.br/corinthians/supervisor-de-futebol-deixa-o-corinthians-em-meio-a-reformulacao-do-departamento.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/supervisor-de-futebol-deixa-o-corinthians-em-meio-a-reformulacao-do-departamento.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Julio-Manso-aspect-ratio-512-320.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWUthNXRuaVlxUVQwSGFsb3V2bGx0ZWhPejBUeG1obEJ6NFZ1X0hRSk5sak1XNHVzdng0VTlVWUlTbm9lakpkMU0zaWZjWUxtT1FMQlBCS2duaHNVbXNCempqRXpWcld3Y1YyQURsNVRuY3AyblFPb0VDMGhZUnUzUnNjbF9CbzBsWDJGNjRTMGxPNUxRWXZueXhoREJNT0JxU3FBNm5fS3FnWVBIZ2xoOEM2NTV6dzRNSXdwdVdGaw?oc=5",
+        "last_enrichment_attempt": "2026-12-24T10:56:30.836339+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Quarteto se salva em ano decepcionante do Corinthians",
         "source": "Gazeta Esportiva",
         "language": "Portuguese",
         "published": "Thu, 24 Dec 2026 09:00:58 +0000",
         "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-quatro-jogadores-destaques-temporada-2026/",
         "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-quatro-jogadores-destaques-temporada-2026/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/251229.webp"
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/251229.webp",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Corinthians inicia blindagem interna e caça às bruxas contra vazamentos",
@@ -429,7 +447,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131216/atualizacao-do-dia-e-o-lado-da-parceira-de-ingressos-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc1ZtSUZzZF9QTU9hbkxNbDRyNFZRMHItRjZmWl9EejNvN0JWWVdPZGlEZjh0bXNyTFNYdWpTMnNNdWlBdks4UVd3STlvNjBDT2l2UnctcXJNUldvRFBOdHVpZXhLT3J6VEc4VWh1cndZUGNNcXFYQU8wZFlUZVhHTVFtaTFmYWZ4ODg5d3ctMXdPWXpVc1IyRFNZVEdWZkwzVGtJWjIwOUgzenIxSU9sRDd2cm15dzNyMEU3bkdfdnVoUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-24T04:30:54.033694+00:00",
+        "last_enrichment_attempt": "2026-12-24T10:56:30.402026+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1563,22 +1581,6 @@
         "image": "https://s2-ge.glbimg.com/fDMf0hWaX7c5IeTZLHKhCx4pJfw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/K/tMATohTUGELPHVLdaDsg/251221.jpg",
         "discovery_url": null,
         "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Lázaro: Corinthians cogita romper com Memphis e prioriza pagar grupo todo",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 17:04:02 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/lazaro-corinthians-cogita-romper-com-memphis-e-prioriza-pagar-elenco-inteiro.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/lazaro-corinthians-cogita-romper-com-memphis-e-prioriza-pagar-elenco-inteiro.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/77/2026/12/22/contato-de-memphis-e-visto-por-nova-diretoria-do-corinthians-como-de-custo-elevado-ao-clube-1797912280859_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc3p0QUNwbU5DUUcyM09yN1BmUG9qQ1dCcEdaTGgtekxySXFhakZIaVl2X2tOem1HZlNVc2VnNmcyN3d2ZEJoNUExQ2RaT3dSN2dSSkZWRmlpX2pXWWVDdXVTZnlmSG90Q1dYUGdUTEhMUjUwSXlCVlpQSV9aRTN0Y2dmXzRfLXh2d0ZLX1pSUE8yTWM0SzZiZ3drWmhURzZFLVBmZ3duNDF6NlZ4NWVCRkx2N1hjaGZFd3Vvd1ZuLTlhMmc2Slo0eFh0RWtQQmxQZ1B2bUVEdm11OEFtaklzal93?oc=5",
-        "last_enrichment_attempt": "2026-12-22T17:49:36.057935+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
         "related_sources": []
     }
 ]
