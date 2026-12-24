@@ -1,5 +1,20 @@
 [
     {
+        "title": "Corinthians aparece entre os dez clubes de maior faturamento das Américas em estudo; confira",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 11:30:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546516/corinthians-aparece-entre-os-dez-clubes-de-maior-faturamento-das-americas-em-estudo-confira",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546516/corinthians-aparece-entre-os-dez-clubes-de-maior-faturamento-das-americas-em-estudo-confira",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTkxMREZ4Wjc1ZDVkbnZBTXNoRnRPdUlUc2FJdU9iVWgwYVcxU3BiV296ZDJkNXd5VFc5RS1ZeFB0aDMtamF5Z0pkbkNNbmxoNFpMelRTdDRwRS1zbzM2aGllUXh6b1N0WXFRVnJPSGdub3U5VUNsYmZLeWw3bnpwdmxOaTlub1hkM3lkblpMbkhzMlBIMTFEZUtRT25OTFhvVWVBaFFJWHlhOHRZSHdWa2ZlbjVERHE0ZDUzdVFlTWFZai1paE9DNkZFUTd1ajdOcjVpR2JUVEllMUljcXQ2TFdrRzI?oc=5",
+        "last_enrichment_attempt": "2026-12-24T11:50:21.837216+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Supervisor de futebol deixa o Corinthians em meio à reformulação do departamento",
         "source": "LANCE!",
         "language": "Portuguese",
@@ -12,7 +27,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Quarteto se salva em ano decepcionante do Corinthians",
@@ -79,9 +95,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/marcoantonio-rocha/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORXJQOTlSdkZtNXFOZnZNenlGU1NkUVpKdEVXeVVkbm5tYmsxcGFlRVdYZ2ZSa0t0c1JJNGxDbW5xVnJfdnBPV1RKTi1BaVgxaDJFQnUwaEpxWGZsSXpsczl1cnpOUzlDMDQtZU90MXVFMEp2cWgzUWRJMkgtelRSaEVDaw?oc=5",
-        "last_enrichment_attempt": "2026-12-24T05:29:01.234397+00:00",
+        "last_enrichment_attempt": "2026-12-24T11:50:21.670713+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -388,7 +403,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546541/preparador-de-goleiros-deve-deixar-o-corinthians-apos-seis-anos-entenda",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMUVJck0wVDlyQUczWFo0Y3o0c0djYjc1MGctaUIwYUVPZ0dCTEJ6WVFxdDhlLWQtSmFfNUd2OVhGbGxvdW5fVjhXQ3ZBNklzNjRaZGIzcnJfN1o2VmhKQ25XclNRR1kxV1FTUExFd1UxOHZEWU93elI3bGVBTG8zZURBSWUtUnlQUXRfMThaWGFLRDEyOUx1N0dBWFBiVXBvbHUwWHhFbUtkM0pCa3Z6X284M0ZjN1VaTEk1Ti14SnM3MnA4amtab05R?oc=5",
-        "last_enrichment_attempt": "2026-12-24T05:29:01.147486+00:00",
+        "last_enrichment_attempt": "2026-12-24T11:50:21.674197+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1569,18 +1584,6 @@
             "modern",
             "photo_found"
         ],
-        "related_sources": []
-    },
-    {
-        "title": "Seedorf pede ao Corinthians prioridade na renovação de quarteto; veja os nomes",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 17:07:52 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/seedorf-pede-ao-corinthians-prioridade-na-renovacao-de-quarteto-veja-os-nomes.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/seedorf-pede-ao-corinthians-prioridade-na-renovacao-de-quarteto-veja-os-nomes.ghtml",
-        "image": "https://s2-ge.glbimg.com/fDMf0hWaX7c5IeTZLHKhCx4pJfw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/K/tMATohTUGELPHVLdaDsg/251221.jpg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
         "related_sources": []
     }
 ]
