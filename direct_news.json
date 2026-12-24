@@ -1,5 +1,26 @@
 [
     {
+        "title": "Fifa retira seis transfer bans do Corinthians que poderiam levar à queda no Brasileirão",
+        "source": "InfoTimao",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 03:09:19 GMT",
+        "link": "https://www.infotimao.com.br/post/corinthians-fifa-retira-seis-transfer-bans-rebaixamento-brasileirao-2026",
+        "publisher_url": "https://www.infotimao.com.br/post/corinthians-fifa-retira-seis-transfer-bans-rebaixamento-brasileirao-2026",
+        "image": "https://static.wixstatic.com/media/9d39e6_4e5c2669ec284b34bce28e0dfd41642e~mv2.jpg/v1/fit/w_1000,h_900,al_c,q_80/file.png"
+    },
+    {
+        "title": "Fifa retira os seis transfer bans que fariam o Corinthians perder pontos no Brasileirão",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 02:43:25 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/fifa-retira-os-seis-transfer-bans-que-fariam-o-corinthians-perder-pontos-no-brasileirao.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/fifa-retira-os-seis-transfer-bans-que-fariam-o-corinthians-perder-pontos-no-brasileirao.ghtml",
+        "image": "https://s2-ge.glbimg.com/jtJzCw8aKqVeofeSfOJmrkrieA8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/k/sGBdVzRNKRR6HBEG851A/img-4777.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
         "title": "Fifa retira transfer bans do Corinthians e afasta risco de rebaixamento",
         "source": "LANCE!",
         "language": "Portuguese",
@@ -12,7 +33,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians desliga três profissionais em reformulação no futebol para 2027",
@@ -21,7 +43,10 @@
         "published": "Thu, 24 Dec 2026 01:49:58 GMT",
         "link": "https://www.infotimao.com.br/post/corinthians-desliga-profissionais-reformulacao-futebol-2027",
         "publisher_url": "https://www.infotimao.com.br/post/corinthians-desliga-profissionais-reformulacao-futebol-2027",
-        "image": "https://static.wixstatic.com/media/9d39e6_dc3d1b8b5eba4488acdbbe96ef628fd6~mv2.jpg/v1/fit/w_1000,h_675,al_c,q_80/file.png"
+        "image": "https://static.wixstatic.com/media/9d39e6_dc3d1b8b5eba4488acdbbe96ef628fd6~mv2.jpg/v1/fit/w_1000,h_675,al_c,q_80/file.png",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Corinthians fica livre de transfer bans que poderiam causar rebaixamento no Brasileirão de 2026",
@@ -36,7 +61,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Torcida do Corinthians aprova renovação de Kaio César para 2027 em meio à indefinição",
@@ -51,7 +77,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Jornal espanhol chama reação de jogadores do Corinthians de 'rebelião'",
@@ -114,7 +141,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Morre diretor que participou da contratação de Ronaldo pelo Corinthians",
@@ -724,7 +752,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546466/corinthians-fecha-2026-com-numero-de-jogos-abaixo-da-media-do-seculo-xxi",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORWYxTEJwZEpWWVJyeUxuYkx5MEJndVdVQ21PNkt4eTFzXzE5VTRDZWh4M2c4elh3Rm9jcmJuLWx6cE45cEphdm1sUDVrcEMyTk4wX2dvaS1hZHFsTnA5TGVXMmE3ZGlSRktFNFdHd05RVGhwdUhHVXZ0SnJvcmZFbmRlOGx5Rl84ci1zNjFfbk5nN2pPS3Atb1E2eE5GamFpZ0dWTWJKWjhMZjZwT2U0ZXgySHc1T25oT1prOWI4M096akwzUW5lUndsYw?oc=5",
-        "last_enrichment_attempt": "2026-12-23T20:46:54.752529+00:00",
+        "last_enrichment_attempt": "2026-12-24T03:28:37.507223+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -795,7 +823,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131214/corinthians-confirma-data-de-reapresentacao-iris-sesso-contesta-versao-de-janikian",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOams4UlZTTjFtR2w3Z2NWU2Y5dW0xSndtTUVpeWlsaEJkUlJXNEluaVFtRy16YjAxLXE5LVdIS3dNMmJBeEoxYnZKQkhjN0ppeTNYQ2kwVnVSTHZZZ2FIYXF3NEVVZWdTZXN3azMxRVdTMXBzVVdKd2JXRjdzSVBJcU9jd09nWFFtTDVCT1p5dHhYeE55VElQaml3aEItMHo3OVY0bEZiRkZGSWpvLW15UFdENllzcVpHM0UtMkZVTDJyQXQwOGhZcTgyUnRjQjdoMkllVVZB?oc=5",
-        "last_enrichment_attempt": "2026-12-23T20:46:54.794944+00:00",
+        "last_enrichment_attempt": "2026-12-24T03:28:37.490948+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -954,7 +982,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546498/lateral-do-corinthians-publica-video-de-recuperacao-apos-realizar-cirurgia-durante-as-ferias",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRHlFLTNCOEQ5NjRnTXVWbWw4N245cU5kQjNxYVB0N3BVbEtQc2l5ZC1XVHNtWTZnRERrd0lPZDJhNWpBR3RiSmJ6UUVJWl80RXBHNzRzZnVSZ3loSkY2LVhXR19DbFdIRGhmckJIU2dPaHhQbkpadzhPTEF0dmd0QlJQM2trOUVvUnBRTWd1VFYza1A4azBTZVpWaVo2UzNCazlEOEFXaGxfNnpsUDhfTzlnWTJYRFYtWXVXb0xsQ1hVUTZNOTRmSk9yVDc0ckNkR0RkcXRNOWpVcFA0d3UxLW9xeVhYQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-23T20:46:54.937155+00:00",
+        "last_enrichment_attempt": "2026-12-24T03:28:37.491491+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1271,7 +1299,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546486/diretora-do-corinthians-contesta-versao-de-presidente-eleito-e-nega-aviso-previo-sobre-saida",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdm1vRm9TUDdEcmZMck82bGRjN2ZUb0ZTM0gtV2FkUy10cTU1aXp0NUpPOUVIQmlyb29WOUg0VzdRMVZJNE02Yjc2WGU5TWNXVld0ZFNidlpkYXJFR3h1TjBpZU9yV20wQUJITy14RXNZQ1k5UUtzc3lCN2RMdHkxZWM1bUFrOWJYVDFvVzFEcnE1U0tZWW1VdTM1RFFBbFRMY25kbUphSnhycUU1NkhYaUJpdGR3R0FqcmxsSDRyQTNwS1pVWmVYQWllS2ZJTGJFM3ppSkxPZmg0LXZWbmwyNEh0ZUp6UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-23T20:46:54.934133+00:00",
+        "last_enrichment_attempt": "2026-12-24T03:28:37.531371+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1428,7 +1456,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546480/corinthians-oficializa-data-de-reapresentacao-do-elenco-confira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU0h5RWdSQjhqaC1XeW5YSHcybnNQQjZqUWgwUThlOWVmZTBxcGU4a2ptbm0wOWkxc3FxbUt2MkUtRFN0RTJfbG5iaG1qa1BpVGw4RmQ4aktyMHdwTkh6ODZkYUFoNWljQzQtSWVTc25oSWl6Yk9JSHBVdmtRcUJzWVJEMlBWLThRYXdKbmw2SElTdWhHLUtDUVFnTnlHS0pTQkJNN2gxc1NNLUU4bEtONE5VZ1VpSEVJOHN3UVFZZw?oc=5",
-        "last_enrichment_attempt": "2026-12-23T20:46:54.963445+00:00",
+        "last_enrichment_attempt": "2026-12-24T03:28:37.530629+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1560,37 +1588,6 @@
         "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/07/Andre-Ramalho.jpg",
         "discovery_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRVZ2M0p1d1Q2cXpydDczQmtXcWx5dmhlX3NZNWp1RE1XaGQzNnpfWU9OaE5YQmRhc1EzaG56QkNoMnR5RkhLNHdTVnNuQXJCTHNfOW9ZY2ZHTVVGNVQ0YmlWMjZBR1RSSE5KNWZXTnY0cmUtWTMtdlBDa1g3WXV5YzZYbEZjcy1aNG1QWTlnLWlRYlBYaWlBeG5KSUhLRlBmZmJ1ajVxNzVqQQ?oc=5",
         "last_enrichment_attempt": "2026-12-22T16:56:10.706053+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "A pedido de Seedorf, Corinthians renova com zagueiro após redução de salário, mas ataque preocupa; VEJA mais do mercado do Timão",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 16:13:11 GMT",
-        "link": "https://www.espn.com.br/video/clip/_/id/17668251",
-        "publisher_url": "https://www.espn.com.br/video/clip/_/id/17668251",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/evc__20261222_no_event_name_097b984b_4907_4854_88c702/evc__20261222_no_event_name_097b984b_4907_4854_88c702.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wQUtRUVVRLW5leVpuUlVCdVFaRUp5aTdXcklfWXZWMjVXcEZmWWZsUFNMbVdHREdVVWlqQzUwcnFhcUY1MlhwVmdDZy1nYkNqaHRJZlpiOXg2eVZx?oc=5",
-        "last_enrichment_attempt": "2026-12-23T07:47:52.816303+00:00",
-        "enrichment_status": [
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Samir Carvalho: Corinthians avalia retorno de Cássio para 2027",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 16:07:19 GMT",
-        "link": "https://www.uol.com.br/esporte/colunas/samir-carvalho/2026/12/22/corinthians-avalia-retorno-de-cassio-para-2027.htm",
-        "publisher_url": "https://www.uol.com.br/esporte/colunas/samir-carvalho/2026/12/22/corinthians-avalia-retorno-de-cassio-para-2027.htm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/17/2019/08/13/16122012---o-goleiro-cassio-levanta-a-taca-do-mundial-de-clubes-da-fifa-apos-o-corinthians-vencer-o-chelsea-1565740666155_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0N1Q2NYckhQV3ZFalFzbUdiNng0Z3R5U0JPOUpHekxncXJGcFR2UGhETXl5Q0dSWU14X1VwSDdqdTJiYllpR2J5ekVUN3NsdnJrcUR1Rk1ZRjN4R0NtVG1ybEczTExVWEFvSjJuRzQtQXV3X0hpcnpuOTRqdmZoOXVDVkhabWYxZVRlLURkNU95bUtLTUVMYzExOWZteWs2eVotNy1STW5OSTNfbzZUYUFxODFsUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-23T20:46:58.325037+00:00",
         "enrichment_status": [
             "modern",
             "photo_found"
