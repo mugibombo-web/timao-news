@@ -35,7 +35,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Acima de Flamengo ou Corinthians? Como 'pior clube do mundo' quer ter maior programa de sócios do Brasil",
@@ -66,7 +67,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians aparece entre os dez clubes de maior faturamento das Américas em estudo; confira",
