@@ -1,5 +1,44 @@
 [
     {
+        "title": "Corinthians recebe R$ 40 milhões da XP e paga salários e 13º. Veja o que ainda está em aberto",
+        "source": "InfoTimao",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 19:34:30 GMT",
+        "link": "https://www.infotimao.com.br/post/corinthians-recebe-40-milhoes-xp-salarios-13-dividas",
+        "publisher_url": "https://www.infotimao.com.br/post/corinthians-recebe-40-milhoes-xp-salarios-13-dividas",
+        "image": "https://static.wixstatic.com/media/9d39e6_9ce6234e1d09474abdf95f586a6c494a~mv2.jpg/v1/fit/w_1000,h_720,al_c,q_80/file.png"
+    },
+    {
+        "title": "Corinthians recebe nota máxima em transparência contábil em estudo sobre clubes das Américas",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 18:49:26 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546517/corinthians-recebe-nota-maxima-em-transparencia-contabil-em-estudo-sobre-clubes-das-americas",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546517/corinthians-recebe-nota-maxima-em-transparencia-contabil-em-estudo-sobre-clubes-das-americas",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX0NjMjlvS2FUNldWWERxZnpmczZLb1hQSml5QXd6TmN3OGVzUTNQLTRja2NjMjJRblM3cUpJRzNOQjNtQmRiZEhQUHRfaWpCMFlSd0VFU3YtcnBuTG1TenJXY3ZKaE53Z09SNC1oNE5TTGYwM25NTExVOFlGWXJtbTN1bDRtRjZLUGxVS3ZZbF82NVpoSnpNQm9NRFdxNllsTEpJMjdYNTMzTmczbFNuRFZDWXZyUndza0d5RmFxMnIzSHViZWhnVVdPWE9nbWloZnRkelVnQmI3ckRZeUZuV3ZtS3Vqdw?oc=5",
+        "last_enrichment_attempt": "2026-12-24T19:48:38.086917+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Sylvinho confirma que teve conversas com o Corinthians para assumir o time em 2026; VEJA bastidores",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 18:06:20 GMT",
+        "link": "https://www.espn.com.br/video/clipe/_/id/17674351",
+        "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17674351",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pZkZNeWN0ZHhldXVqckYxMXdMZnFkc3MwcVhYdmtmN2NpOXBFNXU0dHVXZlNtR3VVWlNPbnJkYjd3RGphVHBuWHVKaVNYR25PSXQydDUyMjlTdGp4WGc?oc=5",
+        "last_enrichment_attempt": "2026-12-24T19:48:38.080275+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
+    },
+    {
         "title": "Zenit avalia acionar o Corinthians na Fifa por acordo com Yuri Alberto",
         "source": "InfoTimao",
         "language": "Portuguese",
@@ -171,9 +210,8 @@
         "publisher_url": "https://www.espn.com.br/futebol/artigo/_/id/17669450/acima-flamengo-corinthians-como-pior-clube-mundo-quer-ter-maior-programa-socios-brasil",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTk1Nd3BDemhWaGs5cUxwNVhvdmIyODNrMnVkVWxaYXZSVUZVaWJTQXB3X3dCbGE2aHRjczNVR0Jpd0VtSncwRmpFM1AwT0ptbjdjUC1CT1AxMklCYXhucld1R2xnNXlRWl9veTZBUGR4ZEZQRHM0Q1V5SDRrVjB5dkVNTzN5UWEwU1NDWk8wdURDdnhGYmZ5SkNWcVdBb3ExMWlFZUNWUS1QNmx4SUJVd0JfN1dNMWZ3RnJnVlNCMXlxalZHSTJKMEljQm5mdkZha1Y2T3JB?oc=5",
-        "last_enrichment_attempt": "2026-12-24T12:59:33.196701+00:00",
+        "last_enrichment_attempt": "2026-12-24T19:48:38.058946+00:00",
         "enrichment_status": [
-            "modern",
             "no_image_metadata"
         ],
         "related_sources": []
@@ -486,7 +524,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546545/onefan-contesta-saida-do-corinthians-com-ticketmaster-aponta-prejuizo-financeiro-ao-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeXNROV9OS0dOTXFrZlU3MEpOaXFPSUdqZkN0V2dJU0VDTUFmNm1tZk5aQ3VfZGZ5TTZTRVR4OFFlRTBFN1hCeHZZWko5b3U5eFNfNlo1SnhfaDM3YjAtZUl2Qi1haTJ0akFrdEM1a01tMmFCUllOX3BRUE9jSDczR2FkWE1rcW15a2lMQ2Vib20xTzZUbDJrX1FFZjFTUFp2ZXNKcXRsaHF0UGJ3anJYMHNkSWpQM0Raa2lYRE0xZDA5LVd6T0pmVXZfUF9qR21qa0kxRGo0U3kyXzJDZ2xuNk1n?oc=5",
-        "last_enrichment_attempt": "2026-12-24T12:59:33.068485+00:00",
+        "last_enrichment_attempt": "2026-12-24T19:48:38.116460+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -500,6 +538,21 @@
         ]
     },
     {
+        "title": "Thiago Ayres acompanha aquecimento do Corinthians",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Wed, 23 Dec 2026 23:24:24 GMT",
+        "link": "https://www.meutimao.com.br/imagem-do-corinthians/202582/thiago-ayres-acompanha-aquecimento-do-corinthians",
+        "publisher_url": "https://www.meutimao.com.br/imagem-do-corinthians/202582/thiago-ayres-acompanha-aquecimento-do-corinthians",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUg0MWdnenhPd1Rfa1M0ZGlTMlhhZmZvMmw0TGlrUmZfaE1vV0NHSlRNVUdFWDFoUm1la2s3TkpHenFuZGlYWHU2TnVoNjllY2lNN0ZELTRZSlg0NmhWeFJvTzJaTm9wZWk2TnFUbi11OW92TUdXckdJemRQaHZwSzV6OHgzSk5jNXYyWHlTajlTSWpuZk5sWkxSWk84cnI5OTl2NWVUV1BwZw?oc=5",
+        "last_enrichment_attempt": "2026-12-24T19:48:38.239115+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Corinthians registra rescisão de contrato com atacante cedido à Portuguesa",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -508,7 +561,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546539/corinthians-registra-rescisao-de-contrato-com-atacante-cedido-a-portuguesa",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZUVNVktFY3ZmaGhJOTYwYU1raFVrTW5ibnF4OFhycVJkSUtOR2NTUi1uQmNmMTB4Y1dkbjBRX3ZzZzRJbVZNVXJ0Um01YjZTcnF1bVpEaGpuUWJfSzlOZThISkJsOTBESnA2YW5fME9ZWnFuQmJlOG83M0MyS1YyVEtrNlpSRjFDd3REUWNTbkIxai01bjl4M2kzalVhWW1RbldaLUdUZXdPSmZzS3ZzM3pPTWUzNVg4clMwT0FnLTcyaElObXRTTDBJY1c3UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-24T12:59:33.024219+00:00",
+        "last_enrichment_attempt": "2026-12-24T19:48:38.107022+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -523,7 +576,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546543/supervisor-de-futebol-do-corinthians-se-despede-do-clube-nas-redes-sociais",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdlRQU2o1RkYxWHBXWjBidENWaVhISTlsSU95LWFkSWlaNTZNbGZFb2tlWlhycUF3QVU1bFFibkp4LVRVNTlZemh0RS1zZk9mVmxZX2hHNWtETTJzN3A2LVFXNlpGR2k2QnRJQlJiQWcwenR2eE4zU0pJbGlYczE1R21ZM0tiS3VuZ3ZSQ0F3SlpaVFNWcEROOWJ1aUM0cUJMVWd6V2RIc0NuaU5YWUFhQ0ZoU3BlS0tIS2RfWGZwalNJSUJ6czVfc092OXB3dw?oc=5",
-        "last_enrichment_attempt": "2026-12-24T12:59:33.016106+00:00",
+        "last_enrichment_attempt": "2026-12-24T19:48:38.128685+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -865,7 +918,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUERqNGRTbmNfZDJKRjh1Nk43eDRCMlMzYzNyUmlLenFBWWVMRjNMdEtXbk9FSG9BNGY3ZU04R3lwNnY5OXE5TDFQbWxRb1JVTnhiaTQ1RldubG1ONTZTX0R0Z1ZSRldmUHJublV1ZTl6M3A5Q056bWwwUi1yMG9SenNFak1GSnBlQnY2YzFVZjFOcWlmbVc4d21JdkdJYVJzZXlDU1FEMjJvZ3hnX3JDZVppTU0tQXhCVTBPSjZ5LXJXczNVQk5IRlpWdUpBaHVWU2V6cDBwZHhTZkRqcmZXdmFCSS1yeGpL?oc=5",
-        "last_enrichment_attempt": "2026-12-24T12:59:33.197407+00:00",
+        "last_enrichment_attempt": "2026-12-24T19:48:38.133813+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1368,7 +1421,7 @@
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0plSnRlRzZIWXBxa01fcFh2RnVkM0U3b3pSc25nNTZqb2QwRXVwX1lCWjV3T2NvNk5TekxIbUxhTDZmYmJwNUVyUDJHUkxhNTRNQzExeTdzOUcyajRNTVNwSU9ia3dxeTRfc0dRcWNfbGx1eVBXaWpERHRpUWlnZHZuWXpybmJmMWcwejdhX29JUzJCYjFKbFA1dmV0TXVER1pYTUxQbklDY2hIUFA1RUJ2VjhMdWtuLUtkWHI0dmcyYXF2ZFVUeS1vOA?oc=5",
         "publisher_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0plSnRlRzZIWXBxa01fcFh2RnVkM0U3b3pSc25nNTZqb2QwRXVwX1lCWjV3T2NvNk5TekxIbUxhTDZmYmJwNUVyUDJHUkxhNTRNQzExeTdzOUcyajRNTVNwSU9ia3dxeTRfc0dRcWNfbGx1eVBXaWpERHRpUWlnZHZuWXpybmJmMWcwejdhX29JUzJCYjFKbFA1dmV0TXVER1pYTUxQbklDY2hIUFA1RUJ2VjhMdWtuLUtkWHI0dmcyYXF2ZFVUeS1vOA?oc=5",
         "image": null,
-        "last_enrichment_attempt": "2026-12-24T12:59:33.196789+00:00",
+        "last_enrichment_attempt": "2026-12-24T19:48:38.128763+00:00",
         "enrichment_status": [
             "unknown_publisher"
         ],
@@ -1384,7 +1437,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131212/corinthians-abre-frentes-para-novo-acordo-do-nome-do-estadio",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3NPY1RxOVFDUDlqYUVRZHlwVDQ0c2cyaHpHTDdTVHlFMUZrU2hLMzNnLXpoS2lSM3llZlQwdWNTakVpREVLbEt0eklWeEdYR20yamVaWlVvODg1aTR0QW5iSnB6c1haOUNTQXY1ajIzM1g5QzRZWElUcUVLU2dSc1R3LThaY2p5Z2NBcklXSkJBcVo5ZG1tTXFjUDN6eVN5OEc5b1ROMklpcXN1b3BFY3hMU1N1cnBF?oc=5",
-        "last_enrichment_attempt": "2026-12-24T12:59:33.229773+00:00",
+        "last_enrichment_attempt": "2026-12-24T19:48:38.163690+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1440,7 +1493,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546493/coletivo-do-corinthians-pede-revogacao-de-reajuste-nas-mensalidades-para-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb2JuWUR1ZUZyOHR2OWl6RnAySk5WRWpUUkNaVlpBeG1OYUs1Tmd3dmhMdHlmNTIwU0pGamg4R0llRmpwRzJmQnM0NGxFNXVOd25mTGJkdURqU21QalBwblI3TlNWQnFFZTgtRGJjQk1VQ0k4UWJHMDZORDlkcmQxTGpXdVlVYTctNG9DMEhXekpmZ3dKZXUweVYzWW45a19ua2ZJZkpNSFc0ZVFiN043VEdWVDlFMXRrU2xPNUY4S1VUbmZEZ0djdnJya3JMSHQzelE?oc=5",
-        "last_enrichment_attempt": "2026-12-24T12:59:33.231816+00:00",
+        "last_enrichment_attempt": "2026-12-24T19:48:38.166727+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1557,65 +1610,6 @@
             "modern",
             "photo_found"
         ],
-        "related_sources": []
-    },
-    {
-        "title": "Nova gestão do Corinthians não vê como pagar Memphis e prepara renegociação",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 18:31:13 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/nova-gestao-do-corinthians-nao-ve-como-pagar-memphis-e-prepara-renegociacao.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/nova-gestao-do-corinthians-nao-ve-como-pagar-memphis-e-prepara-renegociacao.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/77/2026/12/22/contato-de-memphis-e-visto-por-nova-diretoria-do-corinthians-como-de-custo-elevado-ao-clube-1797912280859_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTVAtMUlPR3NjZE81c2ROd1psMHQwYTl6c0tQdlU3cm45eWV3c0l0Z01KcjhJd1NfT0lnOWloUFV6X1YwSkdkSG1CU2V1cllZTVBWN1VndUdiSHppRERNUXRib2FfbU1KX0RoZU9sSFVJbVVhUzRKbDJGN0NTSnoxejZQV1UzQnJScGg2cEFhV2t0c0YtbDYtVEZKZjJBTXdPV2RjcXdNNlBqeEdpWFphU2FEMGd2OHBPMjdBYnJSdzZCRzJhRUxHbWFRdVdNMzEwSVRVM1VlbzF1bkxRbjVWQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-23T22:45:10.496434+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "'Nova diretoria do Corinthians pode romper contrato com Memphis pensando no lado financeiro', diz Lázaro",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 18:11:55 GMT",
-        "link": "https://www.uol.com.br/flash/?c=6b2abd6b556c6dd4e971b5f4",
-        "publisher_url": "https://www.uol.com.br/flash/?c=6b2abd6b556c6dd4e971b5f4",
-        "image": "https://thumb.mais.uol.com.br/17434687.webp,https://thumb.mais.uol.com.br/17434687.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxODR2Q3RkNlpnRW9lY295VXpnYTR4NU5fREVPX2M0SVpCTk9vRk95cHo0ODh3cE9FX01DaTlZckxGWEZrNEZFNmJpbGhzb0FMSnlaNzJTOGx1SDBjcmlaSmNKTW5aNGM?oc=5",
-        "last_enrichment_attempt": "2026-12-22T18:56:14.231761+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Diretora do Corinthians contesta versão de presidente eleito e nega aviso prévio sobre saída",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 18:02:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546486/diretora-do-corinthians-contesta-versao-de-presidente-eleito-e-nega-aviso-previo-sobre-saida",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546486/diretora-do-corinthians-contesta-versao-de-presidente-eleito-e-nega-aviso-previo-sobre-saida",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdm1vRm9TUDdEcmZMck82bGRjN2ZUb0ZTM0gtV2FkUy10cTU1aXp0NUpPOUVIQmlyb29WOUg0VzdRMVZJNE02Yjc2WGU5TWNXVld0ZFNidlpkYXJFR3h1TjBpZU9yV20wQUJITy14RXNZQ1k5UUtzc3lCN2RMdHkxZWM1bUFrOWJYVDFvVzFEcnE1U0tZWW1VdTM1RFFBbFRMY25kbUphSnhycUU1NkhYaUJpdGR3R0FqcmxsSDRyQTNwS1pVWmVYQWllS2ZJTGJFM3ppSkxPZmg0LXZWbmwyNEh0ZUp6UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-24T16:53:11.286466+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Cristiano Dresch rebate presidente do Corinthians: \"Daqui uns dias ele vai desaparecer\"",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 17:54:11 -0000",
-        "link": "https://ge.globo.com/mt/futebol/noticia/2026/12/22/cristiano-dresch-rebate-presidente-do-corinthians-daqui-uns-dias-ele-vai-desaparecer.ghtml",
-        "publisher_url": "https://ge.globo.com/mt/futebol/noticia/2026/12/22/cristiano-dresch-rebate-presidente-do-corinthians-daqui-uns-dias-ele-vai-desaparecer.ghtml",
-        "image": "https://s2-ge.glbimg.com/P3hKV5xl5kFXusgWBUiXlG8qwVQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/S/yIIZJBTmOygWLENH1tIA/cristiano-presidente-cuiaba.jpeg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
         "related_sources": []
     }
 ]
