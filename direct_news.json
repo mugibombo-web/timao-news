@@ -13,8 +13,16 @@
                 "title": "Zenit avalia acionar Corinthians na Fifa por acordo com Yuri Alberto",
                 "link": "https://www.lance.com.br/corinthians/zenit-avalia-acionar-corinthians-na-fifa-por-acordo-com-yuri-alberto.html",
                 "published": "Thu, 24 Dec 2026 07:00:00 GMT"
+            },
+            {
+                "source": "LANCE!",
+                "title": "Zenit avalia acionar Corinthians na Fifa por acordo com Yuri Alberto",
+                "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDNHdkRzUUhwaTA2SXZLOGNTWk9saG1YRFN3WU9CLWliTnM5SjM1Yk9ncTFDMFlmdHJEaHh0b192U3ktbmUtTmstOU85a0xGd2xPVVVNcjFYNnp6U0hHaDRZeGt0anRWV0dVSjRfUnhnd3g1VFFGSk5XcTc0TE9iN25XZUN0ZGd1Uy1xQjEzN0lZanJDWnBEUkdmOGU5cnd6cXhXX3FEZnlIZmJoMTBj?oc=5",
+                "published": "Thu, 24 Dec 2026 07:00:00 GMT"
             }
-        ]
+        ],
+        "discovery_url": null,
+        "last_enrichment_attempt": ""
     },
     {
         "title": "Corinthians recebe R$ 40 milhões e paga dívida com a União, salários e 13º",
@@ -29,7 +37,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians recebe R$ 40 milhões da XP e paga parcelas de acordo com a União, salários e 13º",
@@ -194,9 +203,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546516/corinthians-aparece-entre-os-dez-clubes-de-maior-faturamento-das-americas-em-estudo-confira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTkxMREZ4Wjc1ZDVkbnZBTXNoRnRPdUlUc2FJdU9iVWgwYVcxU3BiV296ZDJkNXd5VFc5RS1ZeFB0aDMtamF5Z0pkbkNNbmxoNFpMelRTdDRwRS1zbzM2aGllUXh6b1N0WXFRVnJPSGdub3U5VUNsYmZLeWw3bnpwdmxOaTlub1hkM3lkblpMbkhzMlBIMTFEZUtRT25OTFhvVWVBaFFJWHlhOHRZSHdWa2ZlbjVERHE0ZDUzdVFlTWFZai1paE9DNkZFUTd1ajdOcjVpR2JUVEllMUljcXQ2TFdrRzI?oc=5",
-        "last_enrichment_attempt": "2026-12-24T11:50:21.837216+00:00",
+        "last_enrichment_attempt": "2026-12-24T18:53:00.924048+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -266,7 +274,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/marcoantonio-rocha/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORXJQOTlSdkZtNXFOZnZNenlGU1NkUVpKdEVXeVVkbm5tYmsxcGFlRVdYZ2ZSa0t0c1JJNGxDbW5xVnJfdnBPV1RKTi1BaVgxaDJFQnUwaEpxWGZsSXpsczl1cnpOUzlDMDQtZU90MXVFMEp2cWgzUWRJMkgtelRSaEVDaw?oc=5",
-        "last_enrichment_attempt": "2026-12-24T11:50:21.670713+00:00",
+        "last_enrichment_attempt": "2026-12-24T18:53:00.948752+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -574,7 +582,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546541/preparador-de-goleiros-deve-deixar-o-corinthians-apos-seis-anos-entenda",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMUVJck0wVDlyQUczWFo0Y3o0c0djYjc1MGctaUIwYUVPZ0dCTEJ6WVFxdDhlLWQtSmFfNUd2OVhGbGxvdW5fVjhXQ3ZBNklzNjRaZGIzcnJfN1o2VmhKQ25XclNRR1kxV1FTUExFd1UxOHZEWU93elI3bGVBTG8zZURBSWUtUnlQUXRfMThaWGFLRDEyOUx1N0dBWFBiVXBvbHUwWHhFbUtkM0pCa3Z6X284M0ZjN1VaTEk1Ti14SnM3MnA4amtab05R?oc=5",
-        "last_enrichment_attempt": "2026-12-24T11:50:21.674197+00:00",
+        "last_enrichment_attempt": "2026-12-24T18:53:00.934484+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -694,6 +702,12 @@
                 "title": "Zenit pode acionar o Corinthians na Justiça em caso de Yuri Alberto",
                 "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYkhFbXlSdVV3Z1dlUlZoWVRROG9Nb2llUzJJNFV5bktwSFRWRGYwMFBkZlkzeU92ZTIxVkNETVM4TTBFQXE0VGZYQWk2cUtfR1h2ZnRORXlxYUFaRm1PRDdXR2tzYUpvSTk2SlBFajNBc25zODRjUTJveW0wVnktNFJXcWwxTVYyYW5UemdFbExONXU4TjVEX1JBUi1yT0VDd1lWLWtyeDM?oc=5",
                 "published": "Wed, 23 Dec 2026 16:47:00 GMT"
+            },
+            {
+                "source": "UOL",
+                "title": "Zenit pode acionar o Corinthians na Justiça em caso de Yuri Alberto",
+                "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN1g0MEsxUTQ5YXJqX2NOb2tzOC1iQ2Y2WmNvQ1NUX2xoLXk4cG4yS01iU1M1YXZSMkJuMWQyeGtCTmZpUUtpNFlYZXhDMTBvOFNLUENaS01sWUEtal80c1hhY25aN090dmF1aXFOa2VrdjZldmtuaDFBZER3Tkh2UG43NHM1Uy1WdEZuTFJiUENXRjBKS1J5WXRpdDRublZLcFJsQ2EzVnhidW5wLW9WbWxab1ZGdXM?oc=5",
+                "published": "Wed, 23 Dec 2026 19:47:29 GMT"
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZURqazhSenRRbDlFTnhGT1pmc2RKekRCNDZDYUttenVzeXVSSmxqUGtXMjM4TzZOdENEMVZGOVBCUVlZUklSZ3VrSUZBVTVEb052SlAtSGdCUkNDUTE4X3JTZEpxSXlLUk9aSzEzVjlYUUNJT3hUcDJhS2tod1U2aE1TN1BrRmVaZGh0M2RMbTY1NTBxYkNSVWJiSWExdDJ5MjJ1dVVkQzNldndoZk1ONkpBcFBmV21IcHMwQQ?oc=5",
