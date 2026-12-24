@@ -1,5 +1,20 @@
 [
     {
+        "title": "Corinthians registra aumento de lesões pelo segundo ano consecutivo; confira",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 21:07:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546469/corinthians-registra-aumento-de-lesoes-pelo-segundo-ano-consecutivo-confira",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546469/corinthians-registra-aumento-de-lesoes-pelo-segundo-ano-consecutivo-confira",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUEdBaDBpUVdEMHR4WjFBcmEtRUJTLW5xOU5velM4UzFxX2I3NTdEbDZrOUlsSzFZRF9zaXR5M3NkdU1SSzQ4bGtvQTUzalNqc1dHSmFlamJyR00zWUV2d01XOUJnWTJmdXVQalRTcTdGY0F6eGk3Rjh0WmxDMVJnYVFLUFpxRndVakxrOG8zUTJ4LUtlYkExZFJaSFE5NmYxNVNNbE5xOGYzVEZ4LXBLbUNkeE00X2VXWS1rYnVlS1AyMXhHYXlJMFlaTmRSX2M?oc=5",
+        "last_enrichment_attempt": "2026-12-24T21:42:48.825200+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Contratações do Corinthians: quem chega, quem sai e atualizações sobre o mercado para 2027",
         "source": "ESPN Brasil",
         "language": "Portuguese",
@@ -12,7 +27,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians recebe R$ 40 milhões da XP e paga salários e 13º. Veja o que ainda está em aberto",
@@ -132,6 +148,21 @@
                 "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTHR1VFFmTzR4WHJNcUF1RTlNOUJOSEVBX3ZUT0hZYV9GaGxiZjB1ZDhHMjZhQUdDanRrY3ZGT1ItMUJjUFpRYmVPN3BQcHctNzFwV2dMNmpHcHB2WjVCcU1IRHdvcUtXQURVSi1senpGancwOGFLUlRjNVYzTWkya216amY2Q3VTNjVxWkVBNmRLRk82WDMtWXVFOUxTOTVPamRuOXRiYU1FSzlxTnUtTjdJUEN1WmxOY0RYZ0NFUlVIeWdydmpZZQ?oc=5",
                 "published": "Thu, 24 Dec 2026 16:17:00 GMT"
             }
+        ]
+    },
+    {
+        "title": "Qual a expectativa para 2027 com a nova diretoria do Corinthians?",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 16:10:00 GMT",
+        "link": "https://www.redetv.uol.com.br/videos/qual-a-expectativa-para-2027-com-a-nova-diretoria-do-corinthians/",
+        "publisher_url": "https://www.redetv.uol.com.br/videos/qual-a-expectativa-para-2027-com-a-nova-diretoria-do-corinthians/",
+        "image": "https://www.redetv.uol.com.br/wp-content/uploads/2026/12/qual-a-expectativa-para-2027-com-a-nova-diretoria-do-corinthians-1-780x439.webp",
+        "discovery_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNG9VY0VlOTZweGlUb3NrWFUtdXk2RHZTMGVXMXViTTR3b1ZyVEJTc1pWWUlWVGxBOVY4V3BFZUYweWp5T05xZFRLbG9ucThGS3RIRVg0U0pqakh1ZXppZEZBMDNaSndrLTZkZzBndjBqZ3hwUzdydWdvYnpacDRacHgxVWtWcHdDWW8xYmlWYmEyZHdMMmxCSy1nOEhNTnlpZ0taYw?oc=5",
+        "last_enrichment_attempt": "2026-12-24T21:42:49.747859+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
         ]
     },
     {
@@ -1387,7 +1418,14 @@
             "modern",
             "photo_found"
         ],
-        "related_sources": []
+        "related_sources": [
+            {
+                "source": "BOL",
+                "title": "Mercado: Corinthians avalia Cássio, reunião por Lucas e saída no Palmeiras",
+                "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZllhcGVZbnY3WDZ0c2NKUnJUUjQ5bUIyUE4wVEN3cDZCS3JDVk4taGdXMjNuSUNmSU4yZFNXNFlDam5zNFRFbEhmUnZBdW5wYVhFWnkwcy1ha0VOZl9RSTVCODdLWDlHZHlhNmYtTmVmR0NZd09qQncyWkk4Y0hES3NSRmFNVzNXZmFSUC00ZEIxTVRiR1NjOHE2TDRYM3ZiQjdtb0Z6djlYd3pJRWfSAbIBQVVfeXFMTVMtVXRZREVkMmNDcC1uV3lPdmkyMjFGOV9Nb3ZCLTFodFhRYXR5dkVtcDlEeFBSajVRZGVhbjBkMVdFVHFqbWN5c1ljdmRxSWFybHlDdXpnS0VqZXJjaXJ2b2hfRk5xajJiTlgyQzZSUWQzcFBBdjhrZE1wUjRpRWw5ZnJpWHBlS2d2VmJZQ3dfb1pkUmtGZVZldk1EbzNoOE4ybHNqQ3ZVMFpqWUVUVWwyUQ?oc=5",
+                "published": "Tue, 22 Dec 2026 23:04:08 GMT"
+            }
+        ]
     },
     {
         "title": "Jogadores do Corinthians não queriam reapresentação neste ano devido a atrasos salariais",
@@ -1577,40 +1615,6 @@
         "last_enrichment_attempt": "2026-12-22T19:54:28.940537+00:00",
         "enrichment_status": [
             "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Presidente do Cuiabá rebate Armando Mendonça e cobra dívida do Corinthians",
-        "source": "Gazeta Esportiva",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 19:09:20 +0000",
-        "link": "https://www.gazetaesportiva.com/times/corinthians/cuiaba-cobra-corinthians-divida-raniele/",
-        "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/cuiaba-cobra-corinthians-divida-raniele/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/06/SnapInsta.to_497346107_18503231578050138_3522214413675223482_n.webp",
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "Presidente do Cuiabá rebate falas de Armando Mendonça sobre dívida com o Corinthians",
-                "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSWFrYUd5T3NvOUtKRTVROG1GaTZxWE9XUm51RWFMenF5VXZldHRNQUNEZlBCSVJwLVFQb0hCNFU5bUc1SFQxTEpWQzJQSFNnVFNOTTNybFR0aEVSenkteTIyY2dmZERGTHZkaUlNdFdvYWk1NFR6Ynd6ZmczOVN5V041amdBNEszSVVyZmppTWFzNV9JZnVpXy1xc0RFa1d1T0Z4NHZfOXVGaGxKMVBfR05zR2NiYnFpZV95ckxVYm8xVWEzaS1EX19NR3NjRTFMVGNXR29Db1F1SEk?oc=5",
-                "published": "Tue, 22 Dec 2026 19:06:00 GMT"
-            }
-        ],
-        "discovery_url": null,
-        "last_enrichment_attempt": ""
-    },
-    {
-        "title": "Tabela do Paulistão: datas, horários e onde assistir aos jogos de Corinthians, Palmeiras, São Paulo e Santos",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 18:45:00 GMT",
-        "link": "https://www.espn.com.br/futebol/paulista/artigo/_/id/17668662/tabela-paulistao-datas-horarios-onde-assistir-jogos-corinthians-palmeiras-sao-paulo-santos",
-        "publisher_url": "https://www.espn.com.br/futebol/paulista/artigo/_/id/17668662/tabela-paulistao-datas-horarios-onde-assistir-jogos-corinthians-palmeiras-sao-paulo-santos",
-        "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1125%2Fr1751356_1296x729_16%2D9.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTlY4Z25OYmxoMjJ6WVViZWFhWUFpdWM2REdNZFNLZDhZMXZVQjJYUHZoTm03YVFqdVNFT3hlUjlzNU14VXJrUEFpMGViUDRMLTY2RnVYMURzV0VGeDB6VVk0UGdzcUIzV1pfa1UyRG92TzdMMUIya3JmWm5TRFBNNk1HQUFKMnRDM2s2Tmw0QVZCM3ZhdHg1QU1jbXVQMU1tb3JvQjZrZ3pGQklQRENmcUdVR2VFZUIySU9XNzFnUGV6VVByd3dHN1FvMzlIWnBweC1mRU1ocHg2WHN1RmpUeWFLZ0hWMmM?oc=5",
-        "last_enrichment_attempt": "2026-12-23T07:47:52.827746+00:00",
-        "enrichment_status": [
             "photo_found"
         ],
         "related_sources": []
