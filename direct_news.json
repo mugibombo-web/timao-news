@@ -12,7 +12,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Relembre as vezes em que o Corinthians entrou em campo no Natal",
@@ -116,9 +117,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546560/relembre-o-desempenho-dos-sete-jogadores-contratados-pelo-corinthians-em-2026",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZ3lpS3FVb2FFWXRuWnphTHViY0dMRUVFMmk0cFUycWJORERKT01SelI2Sk9tZ1k1cHFIVXRmSUhYY3daYnFhVGV5a0cxNUJsZ2ZxeHRMM1VrZWUxY1lEbFUzY3lMckQ0czBXTkdTV1pmVXpSTkVJbFVkd20taU9NQ0JmZHdTVFZXdU1ZUzg1U09lZm9hUmhwQWtOVUdzbm1zZ2pPNTZTTjJyWWMzSGxtRW94MHo3Qml5b3JZZHlGbFFYclE3eFY5SXZaYnZ4cTNFbkE?oc=5",
-        "last_enrichment_attempt": "2026-12-25T11:44:08.074644+00:00",
+        "last_enrichment_attempt": "2026-12-25T18:51:16.031265+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -453,7 +453,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17673831/corinthians-derruba-transfer-bans-afasta-risco-rebaixamento-brasileirao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbDN4TmZSalFwTVFpN2lNVWpYUXFLWHNQLUR6QmhqSV9SU3p4YUxzOUFPSXJCWEVURHVTZzA0dDBOb2JiZmgyOHN6X0JaU0xjTEJaWnViYVQzU1FCN2pBdVQ5c0wyejZ4eThSRTRkY1hiMmFUWUUtYUN5UUtrVFdXQnRkWG13a056X0dFVkR0SWUwNlQ0azNjb25pUmdxQ1c3UDRCUExhWTBuRWtKclZVQjhGc1ZiRFZTQUZPV1A0YWswWmcxX1Q2Z2xLejE5MkhrYkE?oc=5",
-        "last_enrichment_attempt": "2026-12-25T11:44:08.001339+00:00",
+        "last_enrichment_attempt": "2026-12-25T18:51:16.077980+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -690,7 +690,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546202/corinthians-fica-livre-de-transfer-bans-que-poderiam-causar-rebaixamento-no-brasileirao-de-2026",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQWxOaWNwUTZJQ05EOGZLdWlNVW90UzR6WFRKd1BQdVFJc2htaHJuRzBVMlNaOEFyQkc4azdKUTRWRU1sajU2WHpyVS1PaEZsV1BIWUdoaGtFeEdPOWlfeGRXal9JaGVKZVkwTFhfUkNtUjdZZ2pLYVF1ZkZ3V093cEd4LWIzQWhkX1ktQUEzczRyZWRGazFkMXp4MklrXzlfUVcwY0xISlowSV9wa2FnSEtmWjNYSTN5NmRtdzlpbzVRLVJVMVFfODhUMWZma2tjbk9BVmlFbHFTUjF0UHhsLW4tTzNJLXFqS2c?oc=5",
-        "last_enrichment_attempt": "2026-12-25T11:44:07.870483+00:00",
+        "last_enrichment_attempt": "2026-12-25T18:51:16.030719+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -705,7 +705,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546519/torcida-do-corinthians-aprova-renovacao-de-kaio-cesar-para-2027-em-meio-a-indefinicao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTU92RDEzcUxNRVIwZ05YU3Y3Nk96cjYtWWVPSnJJZ2lDaThiVkktaHE2dkpWNGI3LU45Y1EtaHBzS3hLbGI0bTFZSHhJTTNNcFpaRG9vMlZVSE5SZ3BiVVNOdDloWnhjdGFJbTNHZTU1V2ZnTXZqeVVIcjJ6dVBVc0dadktXRFJaeHkzbDREUVdBQzlwQ1pqX2NCSDAtdGJMMDN6NEZoTUhPWUxxM3VlMC1BNFRCMlBtSVVCLVJoam4tY0RrNDFpLXFYV01wTHhRQ3VQb0ppVzZGaVFK?oc=5",
-        "last_enrichment_attempt": "2026-12-25T11:44:07.925877+00:00",
+        "last_enrichment_attempt": "2026-12-25T18:51:16.039307+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1106,7 +1106,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546534/ceo-do-zenit-ameaca-levar-corinthians-a-fifa-por-situacao-de-yuri-alberto",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS0tKUWM3U2tjOUJRQmdPX1M1aVQ4RWFmeUhDYUowYUFLT1daY0RTZlB1eHVtdmw1MW1hd1V0V1pReEVVSDUtR2JrNGo2WllhQ3RROFE5NmxuSlRWNkc2UzBvWXBya3ZwbWk4NHVkc2NjWnl6eFpJM2R5QkNuTHQ3Z0ozYmpBb2hGRkp1UFNJNWY3bVpaNnVIN1U2czkyWHo0ekp5OUt4Ylp1a2JZU3pGOGZPWUI1NjZyQlhXSmhscUJkN180WWd2TEZ1SS0?oc=5",
-        "last_enrichment_attempt": "2026-12-25T11:44:07.986929+00:00",
+        "last_enrichment_attempt": "2026-12-25T18:51:16.085864+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
