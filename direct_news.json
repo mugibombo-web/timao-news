@@ -1,5 +1,14 @@
 [
     {
+        "title": "Veja os principais presentes que o Corinthians gostaria de ganhar de Natal",
+        "source": "Gazeta Esportiva",
+        "language": "Portuguese",
+        "published": "Fri, 25 Dec 2026 10:00:17 +0000",
+        "link": "https://www.gazetaesportiva.com/times/corinthians/veja-os-principais-presentes-que-o-corinthians-gostaria-de-ganhar-de-natal/",
+        "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/veja-os-principais-presentes-que-o-corinthians-gostaria-de-ganhar-de-natal/",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/251212.webp"
+    },
+    {
         "title": "Corinthians vai de título e sonho da Libertadores à crise profunda em 2026",
         "source": "UOL",
         "language": "Portuguese",
@@ -110,7 +119,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546469/corinthians-registra-aumento-de-lesoes-pelo-segundo-ano-consecutivo-confira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUEdBaDBpUVdEMHR4WjFBcmEtRUJTLW5xOU5velM4UzFxX2I3NTdEbDZrOUlsSzFZRF9zaXR5M3NkdU1SSzQ4bGtvQTUzalNqc1dHSmFlamJyR00zWUV2d01XOUJnWTJmdXVQalRTcTdGY0F6eGk3Rjh0WmxDMVJnYVFLUFpxRndVakxrOG8zUTJ4LUtlYkExZFJaSFE5NmYxNVNNbE5xOGYzVEZ4LXBLbUNkeE00X2VXWS1rYnVlS1AyMXhHYXlJMFlaTmRSX2M?oc=5",
-        "last_enrichment_attempt": "2026-12-25T04:33:24.459943+00:00",
+        "last_enrichment_attempt": "2026-12-25T10:48:57.441411+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1579,21 +1588,6 @@
             "unknown_publisher"
         ],
         "discovery_url": null,
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians abre frentes para novo acordo do nome do estádio",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 21:00:00 GMT",
-        "link": "https://www.meutimao.com.br/videos-do-corinthians/131212/corinthians-abre-frentes-para-novo-acordo-do-nome-do-estadio",
-        "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131212/corinthians-abre-frentes-para-novo-acordo-do-nome-do-estadio",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3NPY1RxOVFDUDlqYUVRZHlwVDQ0c2cyaHpHTDdTVHlFMUZrU2hLMzNnLXpoS2lSM3llZlQwdWNTakVpREVLbEt0eklWeEdYR20yamVaWlVvODg1aTR0QW5iSnB6c1haOUNTQXY1ajIzM1g5QzRZWElUcUVLU2dSc1R3LThaY2p5Z2NBcklXSkJBcVo5ZG1tTXFjUDN6eVN5OEc5b1ROMklpcXN1b3BFY3hMU1N1cnBF?oc=5",
-        "last_enrichment_attempt": "2026-12-25T02:08:58.433766+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
         "related_sources": []
     }
 ]
