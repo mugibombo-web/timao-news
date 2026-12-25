@@ -1,5 +1,20 @@
 [
     {
+        "title": "Corinthians vai de título e sonho da Libertadores à crise profunda em 2026",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Fri, 25 Dec 2026 08:30:00 GMT",
+        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/25/corinthians-vai-de-titulo-e-sonho-da-libertadores-a-crise-profunda-em-2026.ghtm",
+        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/25/corinthians-vai-de-titulo-e-sonho-da-libertadores-a-crise-profunda-em-2026.ghtm",
+        "image": "https://conteudo.imguol.com.br/c/esporte/c9/2026/12/22/corinthians-encerrou-a-temporada-aliviado-ao-se-livrar-do-rebaixamento-contra-o-gremio-na-penultima-rodada-do-brasileirao-1797990928172_v2_615x300.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNW1HVm8tUzg4QmtMOXBEbFU1Zy1PVmJFYTZEQTJmT2FKUjZ6ME9kdjRsU0NHQ3N3WEhNYXE4eGxlT2Y0SGI5THRwRERFc2J3M3p6SGZJZmtZZDViS1pEN2x1NHJ5Qmt1dlN6djRLNDQ2MXQwS24tWnVDWDhsYXFkZlh2ZURnN0VhbEdQN1NHdWJmdEpWODlrYklsVUY0QW1BLU5zd1F4ZHdTbEktRC1aUHpnSmxUZ2ZzZHk2YXo2U1I5YjhSaldWZ2NydC1XbTFwcTJneG5LV2pNdUdxQTZJ?oc=5",
+        "last_enrichment_attempt": "2026-12-25T08:56:36.667278+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Veja o ranking de quem mais jogou pelo Corinthians em 2026",
         "source": "GE Corinthians",
         "language": "Portuguese",
@@ -27,7 +42,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Ala do Corinthians aponta queda ofensiva diante do Minas e projeta reação por vaga no Super 8",
@@ -38,9 +54,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546572/ala-do-corinthians-aponta-queda-ofensiva-diante-do-minas-e-projeta-reacao-por-vaga-no-super-8",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbFJsNWttQlVIT094RGI2dWhUTll3TkRlb2trTGZVeVlveW95TjVmdmNndGdvQmpEeDNCYVFXODJtbHZyTHJXeUw1WDl6T1g2XzNxejRydi11VEliSkR5YXI3cEtzYWpWeVV0OVBaYzN3c3I3ZmJLdlFCblN3SUd5b1pNcTZYOVVUS21uZEpzUzNTQjZtYTBodUdlVkstLXYxR3RKNnhMbnJOT3UyaUFrbmtUanZoQ0htUWR6bjltQ3NDSlVkbXd3NFIxZEszYkVSZFFSb1pwelBLUURUb01UeFVMSnJWMHM?oc=5",
-        "last_enrichment_attempt": "2026-12-25T02:08:58.419182+00:00",
+        "last_enrichment_attempt": "2026-12-25T08:56:34.982709+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -136,7 +151,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546517/corinthians-recebe-nota-maxima-em-transparencia-contabil-em-estudo-sobre-clubes-das-americas",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX0NjMjlvS2FUNldWWERxZnpmczZLb1hQSml5QXd6TmN3OGVzUTNQLTRja2NjMjJRblM3cUpJRzNOQjNtQmRiZEhQUHRfaWpCMFlSd0VFU3YtcnBuTG1TenJXY3ZKaE53Z09SNC1oNE5TTGYwM25NTExVOFlGWXJtbTN1bDRtRjZLUGxVS3ZZbF82NVpoSnpNQm9NRFdxNllsTEpJMjdYNTMzTmczbFNuRFZDWXZyUndza0d5RmFxMnIzSHViZWhnVVdPWE9nbWloZnRkelVnQmI3ckRZeUZuV3ZtS3Vqdw?oc=5",
-        "last_enrichment_attempt": "2026-12-25T02:08:58.256523+00:00",
+        "last_enrichment_attempt": "2026-12-25T08:56:34.996781+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -151,7 +166,7 @@
         "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17674351",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pZkZNeWN0ZHhldXVqckYxMXdMZnFkc3MwcVhYdmtmN2NpOXBFNXU0dHVXZlNtR3VVWlNPbnJkYjd3RGphVHBuWHVKaVNYR25PSXQydDUyMjlTdGp4WGc?oc=5",
-        "last_enrichment_attempt": "2026-12-25T02:08:58.300467+00:00",
+        "last_enrichment_attempt": "2026-12-25T08:56:35.107840+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -341,7 +356,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/artigo/_/id/17669450/acima-flamengo-corinthians-como-pior-clube-mundo-quer-ter-maior-programa-socios-brasil",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTk1Nd3BDemhWaGs5cUxwNVhvdmIyODNrMnVkVWxaYXZSVUZVaWJTQXB3X3dCbGE2aHRjczNVR0Jpd0VtSncwRmpFM1AwT0ptbjdjUC1CT1AxMklCYXhucld1R2xnNXlRWl9veTZBUGR4ZEZQRHM0Q1V5SDRrVjB5dkVNTzN5UWEwU1NDWk8wdURDdnhGYmZ5SkNWcVdBb3ExMWlFZUNWUS1QNmx4SUJVd0JfN1dNMWZ3RnJnVlNCMXlxalZHSTJKMEljQm5mdkZha1Y2T3JB?oc=5",
-        "last_enrichment_attempt": "2026-12-25T02:08:58.292367+00:00",
+        "last_enrichment_attempt": "2026-12-25T08:56:35.108641+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -654,7 +669,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546545/onefan-contesta-saida-do-corinthians-com-ticketmaster-aponta-prejuizo-financeiro-ao-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeXNROV9OS0dOTXFrZlU3MEpOaXFPSUdqZkN0V2dJU0VDTUFmNm1tZk5aQ3VfZGZ5TTZTRVR4OFFlRTBFN1hCeHZZWko5b3U5eFNfNlo1SnhfaDM3YjAtZUl2Qi1haTJ0akFrdEM1a01tMmFCUllOX3BRUE9jSDczR2FkWE1rcW15a2lMQ2Vib20xTzZUbDJrX1FFZjFTUFp2ZXNKcXRsaHF0UGJ3anJYMHNkSWpQM0Raa2lYRE0xZDA5LVd6T0pmVXZfUF9qR21qa0kxRGo0U3kyXzJDZ2xuNk1n?oc=5",
-        "last_enrichment_attempt": "2026-12-25T02:08:58.294054+00:00",
+        "last_enrichment_attempt": "2026-12-25T08:56:35.035924+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -676,7 +691,7 @@
         "publisher_url": "https://www.meutimao.com.br/imagem-do-corinthians/202582/thiago-ayres-acompanha-aquecimento-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUg0MWdnenhPd1Rfa1M0ZGlTMlhhZmZvMmw0TGlrUmZfaE1vV0NHSlRNVUdFWDFoUm1la2s3TkpHenFuZGlYWHU2TnVoNjllY2lNN0ZELTRZSlg0NmhWeFJvTzJaTm9wZWk2TnFUbi11OW92TUdXckdJemRQaHZwSzV6OHgzSk5jNXYyWHlTajlTSWpuZk5sWkxSWk84cnI5OTl2NWVUV1BwZw?oc=5",
-        "last_enrichment_attempt": "2026-12-25T02:08:58.329540+00:00",
+        "last_enrichment_attempt": "2026-12-25T08:56:35.078382+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -691,7 +706,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546539/corinthians-registra-rescisao-de-contrato-com-atacante-cedido-a-portuguesa",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZUVNVktFY3ZmaGhJOTYwYU1raFVrTW5ibnF4OFhycVJkSUtOR2NTUi1uQmNmMTB4Y1dkbjBRX3ZzZzRJbVZNVXJ0Um01YjZTcnF1bVpEaGpuUWJfSzlOZThISkJsOTBESnA2YW5fME9ZWnFuQmJlOG83M0MyS1YyVEtrNlpSRjFDd3REUWNTbkIxai01bjl4M2kzalVhWW1RbldaLUdUZXdPSmZzS3ZzM3pPTWUzNVg4clMwT0FnLTcyaElObXRTTDBJY1c3UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-25T02:08:58.332586+00:00",
+        "last_enrichment_attempt": "2026-12-25T08:56:35.113775+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -706,7 +721,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546543/supervisor-de-futebol-do-corinthians-se-despede-do-clube-nas-redes-sociais",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdlRQU2o1RkYxWHBXWjBidENWaVhISTlsSU95LWFkSWlaNTZNbGZFb2tlWlhycUF3QVU1bFFibkp4LVRVNTlZemh0RS1zZk9mVmxZX2hHNWtETTJzN3A2LVFXNlpGR2k2QnRJQlJiQWcwenR2eE4zU0pJbGlYczE1R21ZM0tiS3VuZ3ZSQ0F3SlpaVFNWcEROOWJ1aUM0cUJMVWd6V2RIc0NuaU5YWUFhQ0ZoU3BlS0tIS2RfWGZwalNJSUJ6czVfc092OXB3dw?oc=5",
-        "last_enrichment_attempt": "2026-12-25T02:08:58.340733+00:00",
+        "last_enrichment_attempt": "2026-12-25T08:56:35.133863+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1048,7 +1063,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUERqNGRTbmNfZDJKRjh1Nk43eDRCMlMzYzNyUmlLenFBWWVMRjNMdEtXbk9FSG9BNGY3ZU04R3lwNnY5OXE5TDFQbWxRb1JVTnhiaTQ1RldubG1ONTZTX0R0Z1ZSRldmUHJublV1ZTl6M3A5Q056bWwwUi1yMG9SenNFak1GSnBlQnY2YzFVZjFOcWlmbVc4d21JdkdJYVJzZXlDU1FEMjJvZ3hnX3JDZVppTU0tQXhCVTBPSjZ5LXJXczNVQk5IRlpWdUpBaHVWU2V6cDBwZHhTZkRqcmZXdmFCSS1yeGpL?oc=5",
-        "last_enrichment_attempt": "2026-12-25T02:08:58.395339+00:00",
+        "last_enrichment_attempt": "2026-12-25T08:56:35.171861+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1578,18 +1593,6 @@
         "enrichment_status": [
             "image_HTTPError"
         ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians define planos para Memphis Depay em 2027 e não trabalha com rescisão",
-        "source": "InfoTimao",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 20:40:00 GMT",
-        "link": "https://www.infotimao.com.br/post/corinthians-memphis-depay-planos-2027-seedorf-neymar",
-        "publisher_url": "https://www.infotimao.com.br/post/corinthians-memphis-depay-planos-2027-seedorf-neymar",
-        "image": "https://static.wixstatic.com/media/9d39e6_4256d6ea4d854293aeef745008c52c54~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
         "related_sources": []
     }
 ]
