@@ -1,5 +1,20 @@
 [
     {
+        "title": "Ala do Corinthians aponta queda ofensiva diante do Minas e projeta reação por vaga no Super 8",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Fri, 25 Dec 2026 01:00:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546572/ala-do-corinthians-aponta-queda-ofensiva-diante-do-minas-e-projeta-reacao-por-vaga-no-super-8",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546572/ala-do-corinthians-aponta-queda-ofensiva-diante-do-minas-e-projeta-reacao-por-vaga-no-super-8",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbFJsNWttQlVIT094RGI2dWhUTll3TkRlb2trTGZVeVlveW95TjVmdmNndGdvQmpEeDNCYVFXODJtbHZyTHJXeUw1WDl6T1g2XzNxejRydi11VEliSkR5YXI3cEtzYWpWeVV0OVBaYzN3c3I3ZmJLdlFCblN3SUd5b1pNcTZYOVVUS21uZEpzUzNTQjZtYTBodUdlVkstLXYxR3RKNnhMbnJOT3UyaUFrbmtUanZoQ0htUWR6bjltQ3NDSlVkbXd3NFIxZEszYkVSZFFSb1pwelBLUURUb01UeFVMSnJWMHM?oc=5",
+        "last_enrichment_attempt": "2026-12-25T02:08:58.419182+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Corinthians recebe aporte de R$ 40 milhões da XP e quita parte de dívidas, mas débitos seguem",
         "source": "UOL",
         "language": "Portuguese",
@@ -12,7 +27,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians convida Guilherme Nascimento para integrar comissão técnica de Seedorf",
@@ -91,9 +107,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546517/corinthians-recebe-nota-maxima-em-transparencia-contabil-em-estudo-sobre-clubes-das-americas",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX0NjMjlvS2FUNldWWERxZnpmczZLb1hQSml5QXd6TmN3OGVzUTNQLTRja2NjMjJRblM3cUpJRzNOQjNtQmRiZEhQUHRfaWpCMFlSd0VFU3YtcnBuTG1TenJXY3ZKaE53Z09SNC1oNE5TTGYwM25NTExVOFlGWXJtbTN1bDRtRjZLUGxVS3ZZbF82NVpoSnpNQm9NRFdxNllsTEpJMjdYNTMzTmczbFNuRFZDWXZyUndza0d5RmFxMnIzSHViZWhnVVdPWE9nbWloZnRkelVnQmI3ckRZeUZuV3ZtS3Vqdw?oc=5",
-        "last_enrichment_attempt": "2026-12-24T19:48:38.086917+00:00",
+        "last_enrichment_attempt": "2026-12-25T02:08:58.256523+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -107,9 +122,8 @@
         "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17674351",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pZkZNeWN0ZHhldXVqckYxMXdMZnFkc3MwcVhYdmtmN2NpOXBFNXU0dHVXZlNtR3VVWlNPbnJkYjd3RGphVHBuWHVKaVNYR25PSXQydDUyMjlTdGp4WGc?oc=5",
-        "last_enrichment_attempt": "2026-12-24T19:48:38.080275+00:00",
+        "last_enrichment_attempt": "2026-12-25T02:08:58.300467+00:00",
         "enrichment_status": [
-            "modern",
             "no_image_metadata"
         ],
         "related_sources": []
@@ -298,7 +312,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/artigo/_/id/17669450/acima-flamengo-corinthians-como-pior-clube-mundo-quer-ter-maior-programa-socios-brasil",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTk1Nd3BDemhWaGs5cUxwNVhvdmIyODNrMnVkVWxaYXZSVUZVaWJTQXB3X3dCbGE2aHRjczNVR0Jpd0VtSncwRmpFM1AwT0ptbjdjUC1CT1AxMklCYXhucld1R2xnNXlRWl9veTZBUGR4ZEZQRHM0Q1V5SDRrVjB5dkVNTzN5UWEwU1NDWk8wdURDdnhGYmZ5SkNWcVdBb3ExMWlFZUNWUS1QNmx4SUJVd0JfN1dNMWZ3RnJnVlNCMXlxalZHSTJKMEljQm5mdkZha1Y2T3JB?oc=5",
-        "last_enrichment_attempt": "2026-12-24T19:48:38.058946+00:00",
+        "last_enrichment_attempt": "2026-12-25T02:08:58.292367+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -611,7 +625,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546545/onefan-contesta-saida-do-corinthians-com-ticketmaster-aponta-prejuizo-financeiro-ao-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeXNROV9OS0dOTXFrZlU3MEpOaXFPSUdqZkN0V2dJU0VDTUFmNm1tZk5aQ3VfZGZ5TTZTRVR4OFFlRTBFN1hCeHZZWko5b3U5eFNfNlo1SnhfaDM3YjAtZUl2Qi1haTJ0akFrdEM1a01tMmFCUllOX3BRUE9jSDczR2FkWE1rcW15a2lMQ2Vib20xTzZUbDJrX1FFZjFTUFp2ZXNKcXRsaHF0UGJ3anJYMHNkSWpQM0Raa2lYRE0xZDA5LVd6T0pmVXZfUF9qR21qa0kxRGo0U3kyXzJDZ2xuNk1n?oc=5",
-        "last_enrichment_attempt": "2026-12-24T19:48:38.116460+00:00",
+        "last_enrichment_attempt": "2026-12-25T02:08:58.294054+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -633,9 +647,8 @@
         "publisher_url": "https://www.meutimao.com.br/imagem-do-corinthians/202582/thiago-ayres-acompanha-aquecimento-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUg0MWdnenhPd1Rfa1M0ZGlTMlhhZmZvMmw0TGlrUmZfaE1vV0NHSlRNVUdFWDFoUm1la2s3TkpHenFuZGlYWHU2TnVoNjllY2lNN0ZELTRZSlg0NmhWeFJvTzJaTm9wZWk2TnFUbi11OW92TUdXckdJemRQaHZwSzV6OHgzSk5jNXYyWHlTajlTSWpuZk5sWkxSWk84cnI5OTl2NWVUV1BwZw?oc=5",
-        "last_enrichment_attempt": "2026-12-24T19:48:38.239115+00:00",
+        "last_enrichment_attempt": "2026-12-25T02:08:58.329540+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -649,7 +662,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546539/corinthians-registra-rescisao-de-contrato-com-atacante-cedido-a-portuguesa",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZUVNVktFY3ZmaGhJOTYwYU1raFVrTW5ibnF4OFhycVJkSUtOR2NTUi1uQmNmMTB4Y1dkbjBRX3ZzZzRJbVZNVXJ0Um01YjZTcnF1bVpEaGpuUWJfSzlOZThISkJsOTBESnA2YW5fME9ZWnFuQmJlOG83M0MyS1YyVEtrNlpSRjFDd3REUWNTbkIxai01bjl4M2kzalVhWW1RbldaLUdUZXdPSmZzS3ZzM3pPTWUzNVg4clMwT0FnLTcyaElObXRTTDBJY1c3UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-24T19:48:38.107022+00:00",
+        "last_enrichment_attempt": "2026-12-25T02:08:58.332586+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -664,7 +677,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546543/supervisor-de-futebol-do-corinthians-se-despede-do-clube-nas-redes-sociais",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdlRQU2o1RkYxWHBXWjBidENWaVhISTlsSU95LWFkSWlaNTZNbGZFb2tlWlhycUF3QVU1bFFibkp4LVRVNTlZemh0RS1zZk9mVmxZX2hHNWtETTJzN3A2LVFXNlpGR2k2QnRJQlJiQWcwenR2eE4zU0pJbGlYczE1R21ZM0tiS3VuZ3ZSQ0F3SlpaVFNWcEROOWJ1aUM0cUJMVWd6V2RIc0NuaU5YWUFhQ0ZoU3BlS0tIS2RfWGZwalNJSUJ6czVfc092OXB3dw?oc=5",
-        "last_enrichment_attempt": "2026-12-24T19:48:38.128685+00:00",
+        "last_enrichment_attempt": "2026-12-25T02:08:58.340733+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1006,7 +1019,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUERqNGRTbmNfZDJKRjh1Nk43eDRCMlMzYzNyUmlLenFBWWVMRjNMdEtXbk9FSG9BNGY3ZU04R3lwNnY5OXE5TDFQbWxRb1JVTnhiaTQ1RldubG1ONTZTX0R0Z1ZSRldmUHJublV1ZTl6M3A5Q056bWwwUi1yMG9SenNFak1GSnBlQnY2YzFVZjFOcWlmbVc4d21JdkdJYVJzZXlDU1FEMjJvZ3hnX3JDZVppTU0tQXhCVTBPSjZ5LXJXczNVQk5IRlpWdUpBaHVWU2V6cDBwZHhTZkRqcmZXdmFCSS1yeGpL?oc=5",
-        "last_enrichment_attempt": "2026-12-24T19:48:38.133813+00:00",
+        "last_enrichment_attempt": "2026-12-25T02:08:58.395339+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1516,7 +1529,7 @@
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0plSnRlRzZIWXBxa01fcFh2RnVkM0U3b3pSc25nNTZqb2QwRXVwX1lCWjV3T2NvNk5TekxIbUxhTDZmYmJwNUVyUDJHUkxhNTRNQzExeTdzOUcyajRNTVNwSU9ia3dxeTRfc0dRcWNfbGx1eVBXaWpERHRpUWlnZHZuWXpybmJmMWcwejdhX29JUzJCYjFKbFA1dmV0TXVER1pYTUxQbklDY2hIUFA1RUJ2VjhMdWtuLUtkWHI0dmcyYXF2ZFVUeS1vOA?oc=5",
         "publisher_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0plSnRlRzZIWXBxa01fcFh2RnVkM0U3b3pSc25nNTZqb2QwRXVwX1lCWjV3T2NvNk5TekxIbUxhTDZmYmJwNUVyUDJHUkxhNTRNQzExeTdzOUcyajRNTVNwSU9ia3dxeTRfc0dRcWNfbGx1eVBXaWpERHRpUWlnZHZuWXpybmJmMWcwejdhX29JUzJCYjFKbFA1dmV0TXVER1pYTUxQbklDY2hIUFA1RUJ2VjhMdWtuLUtkWHI0dmcyYXF2ZFVUeS1vOA?oc=5",
         "image": null,
-        "last_enrichment_attempt": "2026-12-24T19:48:38.128763+00:00",
+        "last_enrichment_attempt": "2026-12-25T02:08:58.395405+00:00",
         "enrichment_status": [
             "unknown_publisher"
         ],
@@ -1532,7 +1545,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131212/corinthians-abre-frentes-para-novo-acordo-do-nome-do-estadio",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3NPY1RxOVFDUDlqYUVRZHlwVDQ0c2cyaHpHTDdTVHlFMUZrU2hLMzNnLXpoS2lSM3llZlQwdWNTakVpREVLbEt0eklWeEdYR20yamVaWlVvODg1aTR0QW5iSnB6c1haOUNTQXY1ajIzM1g5QzRZWElUcUVLU2dSc1R3LThaY2p5Z2NBcklXSkJBcVo5ZG1tTXFjUDN6eVN5OEc5b1ROMklpcXN1b3BFY3hMU1N1cnBF?oc=5",
-        "last_enrichment_attempt": "2026-12-24T19:48:38.163690+00:00",
+        "last_enrichment_attempt": "2026-12-25T02:08:58.433766+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1593,34 +1606,5 @@
             "image_HTTPError"
         ],
         "related_sources": []
-    },
-    {
-        "title": "Presidente do Cuiabá rebate Armando por dívida do Corinthians: 'Covardia'",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Tue, 22 Dec 2026 19:53:19 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/cuiaba-rebate-dirigente-e-cobra-corinthians-por-divida-de-raniele.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/cuiaba-rebate-dirigente-e-cobra-corinthians-por-divida-de-raniele.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/de/2025/02/26/cristiano-dresch-presidente-do-cuiaba-1740574574592_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbDBxU0pOb1FXazVOOXR3UWNhZVRpTXJvXzdJT2pYdVVDUmMyRnNCOXZ4MnF5QUVpSlcwaV9jVGpsTzlyWWJ5dFJ2RWNwWmpQdlZiWThYY1A0VUwtdEsyTUI0bV95dnVucUJRbHl4SGdtNkZpRE1zLVFkWXk0RUlOcDNORU1QYlhNbXg4TWZuZ0dOeFY3WldoSkxCbGhRaWJCS1JyVlYtcFUzY2ZDRldlazU1bXBxc1FIU0VYUGFvTmhudXJkZG9nTHY0V3F5ZTRKNm1r?oc=5",
-        "last_enrichment_attempt": "2026-12-22T20:50:04.617699+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": [
-            {
-                "source": "BOL",
-                "title": "Presidente do Cuiabá rebate Armando por dívida do Corinthians: 'Covardia'",
-                "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTnBWX1FMQm52VWJoX0NMVms0SFctVlB4aEFhUEdlbldhSHlnalFndDdJZl81elU0N2syWkUyQUFCd3EyX2Fsc1dBbDA5dGxSaXpfT0UzRkdycklsMUNHcE9sWnF2S3ozM2NsMWkzcDExcUlCbUtOeklXelBaN19wRG9Jb1pSTVI5X0VJYllvbUljbTNtdWhyTGlkQWJ4d1BjM0FXWElCdktLOG9YeGVhcFNjQUt5Q290cHBN0gG7AUFVX3lxTE5OcFZfUUxCbnZVYmhfQ0xWazRIVy1WUHhoQWFQR2VuV2FIeWdqUWd0N0lmXzV6VTQ3azJaRTJBQUJ3cTJfYWxzV0FsMDl0bFJpel9PRTNGR3JySWwxQ0dwT2xacXZLejMzY2wxaTNwMTFxSUJtS056SVd6UFo3X3BEb0lvWlJNUjlfRUliWW9tSWNtM211aHJMaWRBYnh3UGMzQVdYSUJ2S0s4b1h4ZWFwU2NBS3lDb3RwcE0?oc=5",
-                "published": "Tue, 22 Dec 2026 19:53:19 GMT"
-            },
-            {
-                "source": "UOL",
-                "title": "Presidente do Cuiabá rebate Armando por dívida do Corinthians: 'Covardia'",
-                "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMUlURGk1ZVhaNFoxYnVYeWtqaGJkSFUwa2lwLW9zVm92ZDg1d09scWNKejdjRDFMVlI5MXNFdUIyNEVjWVR1bUg5NWNRM2x6dGEwd3dCRVc0TE9xWm9MbWtpbmxkeXRUZWRsalJnZzhnT1c4VzBrczJFNlM5Y1VkSzJmVEc3aGJYZ3F0Q1dPS281T0pUVEhIclhZb1V3SzVXbGNONTNEWnBqOW9UWm1qMm9lYnRjYmpPUUZwY0huRTVTbTR2aTNvWk1KcXY1M25OeUd4LUFOZw?oc=5",
-                "published": "Tue, 22 Dec 2026 19:53:19 GMT"
-            }
-        ]
     }
 ]
