@@ -64,9 +64,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546469/corinthians-registra-aumento-de-lesoes-pelo-segundo-ano-consecutivo-confira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUEdBaDBpUVdEMHR4WjFBcmEtRUJTLW5xOU5velM4UzFxX2I3NTdEbDZrOUlsSzFZRF9zaXR5M3NkdU1SSzQ4bGtvQTUzalNqc1dHSmFlamJyR00zWUV2d01XOUJnWTJmdXVQalRTcTdGY0F6eGk3Rjh0WmxDMVJnYVFLUFpxRndVakxrOG8zUTJ4LUtlYkExZFJaSFE5NmYxNVNNbE5xOGYzVEZ4LXBLbUNkeE00X2VXWS1rYnVlS1AyMXhHYXlJMFlaTmRSX2M?oc=5",
-        "last_enrichment_attempt": "2026-12-24T21:42:48.825200+00:00",
+        "last_enrichment_attempt": "2026-12-25T04:33:24.459943+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
