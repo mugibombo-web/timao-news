@@ -1,5 +1,20 @@
 [
     {
+        "title": "Ricardinho ganha aval e começa a reformular o futebol do Corinthians para 2027",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Fri, 25 Dec 2026 22:33:26 GMT",
+        "link": "https://www.uol.com.br/flash/?c=6b2eed50556c6d4d5071c0d3",
+        "publisher_url": "https://www.uol.com.br/flash/?c=6b2eed50556c6d4d5071c0d3",
+        "image": "https://conteudo.imguol.com.br/c/flash/geral/df/2026/12/25/ricardinho-inicia-mudancas-no-futebol-do-corinthians-1798237782843_v2_1080x1350.png",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02SDJNaDREWHZhQmhFUTdkbTlkTHI0dDNMeUlEVTdoRDFhRU1jRGZDUnNBdTBXUWZJQlNWM1dMY1V1MVN4ZW10OUpaRDV1RUQ2eHcwU0w4OXc0SDdubWk1amY1OE0zNnc?oc=5",
+        "last_enrichment_attempt": "2026-12-25T22:43:28.879952+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Treinador do Corinthians publica vídeo celebrando o Natal e pedindo por um mundo mais pacífico",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -12,7 +27,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Ricardinho ganha aval e inicia reformulação no futebol do Corinthians",
@@ -27,7 +43,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Relembre os últimos dez artilheiros do Corinthians em cada temporada; veja o raning",
@@ -86,9 +103,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546577/relembre-as-vezes-em-que-o-corinthians-entrou-em-campo-no-natal",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYV8yX1Q0UlNhSk5lb0QwcHk2b09nckpmZERwWkQ1cHFLcU9xTmpoSldrR1pucjBrYi1XXzBBbXA0TGh4WnlBdmFtMF82a29iY09FUmFTT19Gby13dWh6aVM5bUVpRjNNcVYtUndTSm5sM2JXTUZYekFXdXlqOXNMcjFISlpvYk16ZWhuc3lveTg2Y3hiWGM0UTA0N2pzVzJBT0l3aHkwZG5vTlF2VkEwQnotaERoYk51ekNaX3dlSQ?oc=5",
-        "last_enrichment_attempt": "2026-12-25T15:47:22.881906+00:00",
+        "last_enrichment_attempt": "2026-12-25T22:43:26.481235+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -266,7 +282,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546572/ala-do-corinthians-aponta-queda-ofensiva-diante-do-minas-e-projeta-reacao-por-vaga-no-super-8",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbFJsNWttQlVIT094RGI2dWhUTll3TkRlb2trTGZVeVlveW95TjVmdmNndGdvQmpEeDNCYVFXODJtbHZyTHJXeUw1WDl6T1g2XzNxejRydi11VEliSkR5YXI3cEtzYWpWeVV0OVBaYzN3c3I3ZmJLdlFCblN3SUd5b1pNcTZYOVVUS21uZEpzUzNTQjZtYTBodUdlVkstLXYxR3RKNnhMbnJOT3UyaUFrbmtUanZoQ0htUWR6bjltQ3NDSlVkbXd3NFIxZEszYkVSZFFSb1pwelBLUURUb01UeFVMSnJWMHM?oc=5",
-        "last_enrichment_attempt": "2026-12-25T15:47:22.870485+00:00",
+        "last_enrichment_attempt": "2026-12-25T22:43:26.481961+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -392,7 +408,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546517/corinthians-recebe-nota-maxima-em-transparencia-contabil-em-estudo-sobre-clubes-das-americas",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX0NjMjlvS2FUNldWWERxZnpmczZLb1hQSml5QXd6TmN3OGVzUTNQLTRja2NjMjJRblM3cUpJRzNOQjNtQmRiZEhQUHRfaWpCMFlSd0VFU3YtcnBuTG1TenJXY3ZKaE53Z09SNC1oNE5TTGYwM25NTExVOFlGWXJtbTN1bDRtRjZLUGxVS3ZZbF82NVpoSnpNQm9NRFdxNllsTEpJMjdYNTMzTmczbFNuRFZDWXZyUndza0d5RmFxMnIzSHViZWhnVVdPWE9nbWloZnRkelVnQmI3ckRZeUZuV3ZtS3Vqdw?oc=5",
-        "last_enrichment_attempt": "2026-12-25T15:47:22.869491+00:00",
+        "last_enrichment_attempt": "2026-12-25T22:43:26.484111+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -407,7 +423,7 @@
         "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17674351",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pZkZNeWN0ZHhldXVqckYxMXdMZnFkc3MwcVhYdmtmN2NpOXBFNXU0dHVXZlNtR3VVWlNPbnJkYjd3RGphVHBuWHVKaVNYR25PSXQydDUyMjlTdGp4WGc?oc=5",
-        "last_enrichment_attempt": "2026-12-25T15:47:23.010375+00:00",
+        "last_enrichment_attempt": "2026-12-25T22:43:26.714200+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -581,7 +597,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/artigo/_/id/17669450/acima-flamengo-corinthians-como-pior-clube-mundo-quer-ter-maior-programa-socios-brasil",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTk1Nd3BDemhWaGs5cUxwNVhvdmIyODNrMnVkVWxaYXZSVUZVaWJTQXB3X3dCbGE2aHRjczNVR0Jpd0VtSncwRmpFM1AwT0ptbjdjUC1CT1AxMklCYXhucld1R2xnNXlRWl9veTZBUGR4ZEZQRHM0Q1V5SDRrVjB5dkVNTzN5UWEwU1NDWk8wdURDdnhGYmZ5SkNWcVdBb3ExMWlFZUNWUS1QNmx4SUJVd0JfN1dNMWZ3RnJnVlNCMXlxalZHSTJKMEljQm5mdkZha1Y2T3JB?oc=5",
-        "last_enrichment_attempt": "2026-12-25T15:47:23.010930+00:00",
+        "last_enrichment_attempt": "2026-12-25T22:43:26.715023+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -894,7 +910,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546545/onefan-contesta-saida-do-corinthians-com-ticketmaster-aponta-prejuizo-financeiro-ao-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeXNROV9OS0dOTXFrZlU3MEpOaXFPSUdqZkN0V2dJU0VDTUFmNm1tZk5aQ3VfZGZ5TTZTRVR4OFFlRTBFN1hCeHZZWko5b3U5eFNfNlo1SnhfaDM3YjAtZUl2Qi1haTJ0akFrdEM1a01tMmFCUllOX3BRUE9jSDczR2FkWE1rcW15a2lMQ2Vib20xTzZUbDJrX1FFZjFTUFp2ZXNKcXRsaHF0UGJ3anJYMHNkSWpQM0Raa2lYRE0xZDA5LVd6T0pmVXZfUF9qR21qa0kxRGo0U3kyXzJDZ2xuNk1n?oc=5",
-        "last_enrichment_attempt": "2026-12-25T15:47:22.893297+00:00",
+        "last_enrichment_attempt": "2026-12-25T22:43:26.531960+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -916,7 +932,7 @@
         "publisher_url": "https://www.meutimao.com.br/imagem-do-corinthians/202582/thiago-ayres-acompanha-aquecimento-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUg0MWdnenhPd1Rfa1M0ZGlTMlhhZmZvMmw0TGlrUmZfaE1vV0NHSlRNVUdFWDFoUm1la2s3TkpHenFuZGlYWHU2TnVoNjllY2lNN0ZELTRZSlg0NmhWeFJvTzJaTm9wZWk2TnFUbi11OW92TUdXckdJemRQaHZwSzV6OHgzSk5jNXYyWHlTajlTSWpuZk5sWkxSWk84cnI5OTl2NWVUV1BwZw?oc=5",
-        "last_enrichment_attempt": "2026-12-25T15:47:22.902498+00:00",
+        "last_enrichment_attempt": "2026-12-25T22:43:26.580436+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -931,7 +947,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546539/corinthians-registra-rescisao-de-contrato-com-atacante-cedido-a-portuguesa",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZUVNVktFY3ZmaGhJOTYwYU1raFVrTW5ibnF4OFhycVJkSUtOR2NTUi1uQmNmMTB4Y1dkbjBRX3ZzZzRJbVZNVXJ0Um01YjZTcnF1bVpEaGpuUWJfSzlOZThISkJsOTBESnA2YW5fME9ZWnFuQmJlOG83M0MyS1YyVEtrNlpSRjFDd3REUWNTbkIxai01bjl4M2kzalVhWW1RbldaLUdUZXdPSmZzS3ZzM3pPTWUzNVg4clMwT0FnLTcyaElObXRTTDBJY1c3UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-25T15:47:22.911005+00:00",
+        "last_enrichment_attempt": "2026-12-25T22:43:26.631801+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -946,7 +962,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546543/supervisor-de-futebol-do-corinthians-se-despede-do-clube-nas-redes-sociais",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdlRQU2o1RkYxWHBXWjBidENWaVhISTlsSU95LWFkSWlaNTZNbGZFb2tlWlhycUF3QVU1bFFibkp4LVRVNTlZemh0RS1zZk9mVmxZX2hHNWtETTJzN3A2LVFXNlpGR2k2QnRJQlJiQWcwenR2eE4zU0pJbGlYczE1R21ZM0tiS3VuZ3ZSQ0F3SlpaVFNWcEROOWJ1aUM0cUJMVWd6V2RIc0NuaU5YWUFhQ0ZoU3BlS0tIS2RfWGZwalNJSUJ6czVfc092OXB3dw?oc=5",
-        "last_enrichment_attempt": "2026-12-25T15:47:22.923666+00:00",
+        "last_enrichment_attempt": "2026-12-25T22:43:26.677453+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1288,7 +1304,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUERqNGRTbmNfZDJKRjh1Nk43eDRCMlMzYzNyUmlLenFBWWVMRjNMdEtXbk9FSG9BNGY3ZU04R3lwNnY5OXE5TDFQbWxRb1JVTnhiaTQ1RldubG1ONTZTX0R0Z1ZSRldmUHJublV1ZTl6M3A5Q056bWwwUi1yMG9SenNFak1GSnBlQnY2YzFVZjFOcWlmbVc4d21JdkdJYVJzZXlDU1FEMjJvZ3hnX3JDZVppTU0tQXhCVTBPSjZ5LXJXczNVQk5IRlpWdUpBaHVWU2V6cDBwZHhTZkRqcmZXdmFCSS1yeGpL?oc=5",
-        "last_enrichment_attempt": "2026-12-25T15:47:23.011368+00:00",
+        "last_enrichment_attempt": "2026-12-25T22:43:26.755402+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1591,22 +1607,6 @@
         "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Leo-Mana-aspect-ratio-512-320.jpg",
         "discovery_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1M1SHZSNFdYMnktTXZDSlBvcmV3ZE02YjIxRjFiV0NzVWw5aFJmNkRwaDkzVFhNdExFS2hFT09rd1dZaWR2ZE1hSHZGS2J3VzV2YVBjdlNBTkd0dGg4bTk2azBKOGE3eVF6QS01WUMxeC1LZGpCQ2hJcnEycXlHVzk1QVdGekl3azd6Y09ETnBjZEJHa3ltanU1YUZIQ21YdEFzN2tKemFXbFg1M3pKTE9aanJRd1JhMVU2b0ZB?oc=5",
         "last_enrichment_attempt": "2026-12-23T09:55:36.283066+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians fez força-tarefa para impedir novos casos na Justiça após Yuri",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 08:30:00 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/corinthians-fez-forca-tarefa-para-impedir-novos-casos-na-justica-apos-yuri.htm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/corinthians-fez-forca-tarefa-para-impedir-novos-casos-na-justica-apos-yuri.htm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/2c/2026/12/22/diretoria-do-corinthians-temia-efeito-manda-apos-pedidos-de-rescisao-de-andre-e-yuri-alberto-1797976808609_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSDlvN0xjcHdvM2VOT3Bxb0xoTlI2UHF1TmNYaG5JM2hvcDE1V1JWMXZOaDJJcktPMnIyamI0MW5jVTV5TGZFOGI1SHA4eE1aSFROM3ZyNURJTDF1ckRadUthelFVUlJpMXpVaXNoWmFHVmcxSmxyZ1RrUGpWZUltU1k3RVIwUlhpM2U4aExzUDlOTEZVYkw1Ympyb1V2a1FkcVVCUjJ5MXZQTHEwd3RPcEp1ek5yUDFEVmRsRnFVT25iTnA1RnpyS2tBbXRnWG5feWNvTG5SNmxHdjZYanc?oc=5",
-        "last_enrichment_attempt": "2026-12-23T08:57:18.045198+00:00",
         "enrichment_status": [
             "modern",
             "photo_found"
