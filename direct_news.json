@@ -1,5 +1,20 @@
 [
     {
+        "title": "Corinthians iguala recorde de técnicos utilizados em uma temporada no século XXI",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Fri, 25 Dec 2026 23:08:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546612/corinthians-iguala-recorde-de-tecnicos-utilizados-em-uma-temporada-no-seculo-xxi",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546612/corinthians-iguala-recorde-de-tecnicos-utilizados-em-uma-temporada-no-seculo-xxi",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZGJDaVF5cDZuUEloX1Q2OFNKblpBQW5nTXJXcmlfVUpfM0Q0NTZWV2VJMlRrZHc3bzBNbVpoVjRudkhvTktkcVNjSzVSdDQ5VmttY0lEMXZVNDdBYXFvZmNvcExTN19wUXlpTmFTbE9MLTc4cHM5V1ZQY183MHk2YnVHamlsUjJSa01PQUw4cmZCRUVjenBOdEh6UzZIVjUyYl9oT2NuOHNoOHliV0xQeFE1ZC1YeGJhNmhDSWw3RFRBTDQ3aklYYVY5eF9NSlhhY25qdmhR?oc=5",
+        "last_enrichment_attempt": "2026-12-25T23:39:14.677332+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Ricardinho ganha aval e começa a reformular o futebol do Corinthians para 2027",
         "source": "UOL",
         "language": "Portuguese",
@@ -12,7 +27,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Treinador do Corinthians publica vídeo celebrando o Natal e pedindo por um mundo mais pacífico",
@@ -45,6 +61,21 @@
             "photo_found"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Corinthians renovar com Memphis foi pecado do ano! \"Parecia que era o Sócrates\"",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Fri, 25 Dec 2026 19:31:51 GMT",
+        "link": "https://www.uol.com.br/flash/?c=6b2ec4a73d1a97113dae8f20",
+        "publisher_url": "https://www.uol.com.br/flash/?c=6b2ec4a73d1a97113dae8f20",
+        "image": "https://thumb.mais.uol.com.br/17435334.webp,https://thumb.mais.uol.com.br/17435334.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tMHNmdjZ0b0Y3Y19SRTU0XzF3eDFVaG5YRjJidHBoZTBFOENtSF80a1V0cWhGMzF4RDE2WFhDZjQweEJNOEhvbVByRUJVcy1SQ1F2UmhfRHRxQm0yMi0yZXZPbnJ6bVE?oc=5",
+        "last_enrichment_attempt": "2026-12-25T23:39:15.889276+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
     },
     {
         "title": "Relembre os últimos dez artilheiros do Corinthians em cada temporada; veja o raning",
@@ -582,7 +613,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131217/corinthians-promove-mudancas-no-departamento-de-futebol-e-em-outras-areas",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZUhfOWNXRVl1bzRpNHJhSGtjRXN5d3ZsUEpFeEFoTUFWVmJrMlIyUTdEZ2ZrTTFOSXBIeWJxUFZySVpVRmE4SVNnWjFYVkFQQXRPeTQtd01oS21IRTh0NGxlQUhDTmg3dUF0S245ZGR3ZUNrMzZOT0hjcjBxc25FeEk0bFMwWGxYYnhnWVNXdlRvdkxUU2JNX1NVWVJLNHhma1RRQlRZdFdMcTZEOVh2alBaTW8yZnFhX1hRUkg5LXlYWnkwRWpXYmxn?oc=5",
-        "last_enrichment_attempt": "2026-12-25T16:47:54.699226+00:00",
+        "last_enrichment_attempt": "2026-12-25T23:39:14.451584+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -612,7 +643,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546545/onefan-contesta-saida-do-corinthians-com-ticketmaster-e-aponta-prejuizo-financeiro-ao-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNalVibGFLb3hhWnJOdEVmbFl0bTdKVFhOZDh3QVdBWTlwcTFDRjl3dEdLU2xDRGdlZUMtWTVZc1N4VS1wdEpTZFpmckRkbnE1c0pWOVVqZE4zVWFhTHVZOGZlT0d5dW5tcEZfVWR4eEtuQVkxa1V0SFVQNHRFSU1HT1l0T0VyWHFqNzRESFNZNk5XdlkxWWpZaWNMbnBKejNlWU9YbjZMOHEzeXJ5Q3FCVnliYl9IVW1pQzRKSVZjMFFyLXpBLUpMMzNvYUM4T1F5Z0s3bDhMaVdReDFFdVc3ajNjZGc?oc=5",
-        "last_enrichment_attempt": "2026-12-25T16:47:54.709585+00:00",
+        "last_enrichment_attempt": "2026-12-25T23:39:14.452978+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -827,7 +858,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546530/jornal-espanhol-cita-rebeliao-no-corinthians-apos-reapresentacao-apenas-em-2027-entenda",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT2NNMlppcHdZaTRqV1NpWFBWZWFMbkJFam5VV19OREhqZDJnRjBETndXTjdqbWl1NjJTNlRjRDBHM3JIUVRfZVZ5RUVmWUJGRGd4VmhQRHAzbXVwQnZyTjZXT2tTS3N1dU1qaFFJYUdETm5Yam9nOEVHRVRnX0ZaWnozVjBKVjZ3UW1vLWljYWExeXJxRlNkbGVpWGpzN204dEJvMWhBUzIxeTA4YXZXSVMzYkwwNWdRd0xSQnpBNi02NFJzUV9kck9CWmNobEp5bVVXRWxOejVDV3ZTUmdv?oc=5",
-        "last_enrichment_attempt": "2026-12-25T16:47:54.717420+00:00",
+        "last_enrichment_attempt": "2026-12-25T23:39:14.498403+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -842,7 +873,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/italo-isaac/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GdW9mSUJ4RE9xSzM3dXdGT0xscjd5VkI3bmp3aGs3RUVpdUVYbkpzRmxhR1J2TmFlTFFoZHFNa0FXWDhxTDV0UzhkdFlSQXVQdzI3SXF6UE9DSkE2YXpOOWlqSUZ6b2NvbHgwUnJlUkx1bmhVQ0xjVFBB?oc=5",
-        "last_enrichment_attempt": "2026-12-25T16:47:54.703268+00:00",
+        "last_enrichment_attempt": "2026-12-25T23:39:14.484387+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -976,7 +1007,7 @@
         "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNlFwdV9UUlU5aGJMREhvV2xSVjNNS2JiR0l5aWVEQk90Y3lZS3RCNFp4UHBOdjR0RUJPWHV0MklEU2U3RnppQ253MXMtR2M0azBvUkZZdFJOYlNtbkoxR1dIbTVLa0pFS3BUSVBEaDFyenNOcGNiYVEySUR5M0o3UGZDb1pKU05WcXB1b2ZzU3hxUVM4YlgteTJlb0dqbUVuVTduM3l5bE12OTUtc3VkSEx4ZWRPQUxadHVWY3lSS2IxUjVpcHNZZUVuRDBkRVpxWnVTWmk0anVndzB6UDdFZQ?oc=5",
         "publisher_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNlFwdV9UUlU5aGJMREhvV2xSVjNNS2JiR0l5aWVEQk90Y3lZS3RCNFp4UHBOdjR0RUJPWHV0MklEU2U3RnppQ253MXMtR2M0azBvUkZZdFJOYlNtbkoxR1dIbTVLa0pFS3BUSVBEaDFyenNOcGNiYVEySUR5M0o3UGZDb1pKU05WcXB1b2ZzU3hxUVM4YlgteTJlb0dqbUVuVTduM3l5bE12OTUtc3VkSEx4ZWRPQUxadHVWY3lSS2IxUjVpcHNZZUVuRDBkRVpxWnVTWmk0anVndzB6UDdFZQ?oc=5",
         "image": null,
-        "last_enrichment_attempt": "2026-12-25T16:47:54.699301+00:00",
+        "last_enrichment_attempt": "2026-12-25T23:39:14.484481+00:00",
         "enrichment_status": [
             "unknown_publisher"
         ],
@@ -1367,7 +1398,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131215/corinthians-recebe-proposta-por-gui-negao-timao-tenta-evitar-novas-rescisoes-planejamento-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPT2RBZGdfcGJCR1dXOW1ZTks4YmdGSE9OZm92eVZISndQenJ2UU5RQzVMR25CSzF6VjZyQzU2M2xBeVFqb3dIdjBFNDR5dGp1d1ZaYVk0b2NaaGdNWmp5OWFSWlR0a2FFMUFqSy01bUpfZkc1QVhoanBvMGlmS2U4cUp3X0N0ZGluSDlrX0lrUmdSMUZBNkRsVUV3VHI2aXA0aVRiZ09QeERnTEJXR1hYQ2ZtTmZ4SnVoYm5pTHBuSXRxVlJNa1dDQVgtS21YX3JyUkktQmxUM3haQlNSZGhrc1ExS3ozUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-25T16:47:54.741376+00:00",
+        "last_enrichment_attempt": "2026-12-25T23:39:14.546938+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1445,7 +1476,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546400/corinthians-fecha-2026-com-segundo-pior-aproveitamento-desde-2016-veja-a-tabela",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUDFidjVwQTZQeDZGa3dZSEtrN0VUOHFrZ3dyd0JNRGJBcDNzWlRYeFd3V1hhLXloanVOQ0QyVVg0Q3U3aEdSSjVLRGdmZkkzdWowOHZZN21na2lhQVJHY2E2ZFdwdmY0dzJWTXAwUmQ0YW1neXhTbzl4ck9BRWQ4NHJWREFINkoxOHRpRG50SUYtckpGcDJxNm9QVTVWVERFRkhFQWFIWnpHWlU0d2p1YUNiY2Z2NlVpeE5NaVR2SEt5dV96T0otbWg3V09nb3l1bTg3Vw?oc=5",
-        "last_enrichment_attempt": "2026-12-25T16:47:54.739272+00:00",
+        "last_enrichment_attempt": "2026-12-25T23:39:14.588052+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1570,47 +1601,12 @@
         "related_sources": []
     },
     {
-        "title": "Atraso salarial: Corinthians adia reapresentação para véspera do Paulistão",
-        "source": "R7 Esportes",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 11:27:42 GMT",
-        "link": "https://esportes.r7.com/jogada-10/atraso-salarial-corinthians-adia-reapresentacao-para-vespera-do-paulistao-23122026/",
-        "publisher_url": "https://esportes.r7.com/jogada-10/atraso-salarial-corinthians-adia-reapresentacao-para-vespera-do-paulistao-23122026/",
-        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/J3XSLN3UAFFNJCBYZ4VBQFNGOI.jpeg?smart=true&auth=dd23cf1c8f17837c2a7bb03efc0b7ba6902faff9fbd37a43dfbf257bb3de4cf9&width=1200&height=630",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOGdmQWx4bmFUZmxpdWplZ0VHVmRGZGIxZnJKY19idk5veml1MTdDb0dvLTBzWWdfMjQxOVU1aDNrMzZMVVU3UTJwS0FobENGMXpfYXJXQnpRdWFuLXVqekUzMHhlanQybHIyMWF1VFR4MmlVWDBrVHlUN0pheUd3azVmWWViZUMycHJCdkJBWG1IYzNPMHppOHowZU9yNzNfeU9HYU5lRFh4Ty1TQ0h3clEydDJ4V3hl?oc=5",
-        "last_enrichment_attempt": "2026-12-23T11:47:53.676136+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "De Cacá a Donelli: veja o desempenho dos emprestados pelo Corinthians em 2026",
-        "source": "Gazeta Esportiva",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 10:00:23 +0000",
-        "link": "https://www.gazetaesportiva.com/times/corinthians/emprestados-corinthians-desempenho-2026/",
-        "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/emprestados-corinthians-desempenho-2026/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/55682204458_e14a4d8fe3_3k.webp",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Quem é o lateral sem espaço com Diniz que Seedorf quer recuperar no Corinthians?",
+        "title": "Joia do Corinthians se despede do clube e faz apelo: 'Que as coisas melhorem'",
         "source": "LANCE!",
         "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 09:00:00 GMT",
-        "link": "https://www.lance.com.br/corinthians/quem-e-o-lateral-sem-espaco-com-diniz-que-seedorf-quer-recuperar-no-corinthians.html",
-        "publisher_url": "https://www.lance.com.br/corinthians/quem-e-o-lateral-sem-espaco-com-diniz-que-seedorf-quer-recuperar-no-corinthians.html",
-        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Leo-Mana-aspect-ratio-512-320.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1M1SHZSNFdYMnktTXZDSlBvcmV3ZE02YjIxRjFiV0NzVWw5aFJmNkRwaDkzVFhNdExFS2hFT09rd1dZaWR2ZE1hSHZGS2J3VzV2YVBjdlNBTkd0dGg4bTk2azBKOGE3eVF6QS01WUMxeC1LZGpCQ2hJcnEycXlHVzk1QVdGekl3azd6Y09ETnBjZEJHa3ltanU1YUZIQ21YdEFzN2tKemFXbFg1M3pKTE9aanJRd1JhMVU2b0ZB?oc=5",
-        "last_enrichment_attempt": "2026-12-23T09:55:36.283066+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
+        "published": "Wed, 23 Dec 2026 12:00:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNejVsMnJCc3VDa2xoQWp5VWNBU2J0aF9fc1FGX3N2cUw0QzBmWWtvMTFyeFc0QmhRM0VJX0dSa3ctNy1qWVYwZjdvMHVqdmdWS2hkZm9nb0NZS2RJLXNydXBMQm9yaTlXU2hLamZDV0s2SkVyZlRidG5sRVFVcEc4Q01wQm9JTUJ6YUFsMjhnSm54dEgtM21wb09Wc0pmQU1pTGY5NVhVQ01TV2JWQjlQcHNhMXR0MUZIeXlneWZn?oc=5",
+        "publisher_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNejVsMnJCc3VDa2xoQWp5VWNBU2J0aF9fc1FGX3N2cUw0QzBmWWtvMTFyeFc0QmhRM0VJX0dSa3ctNy1qWVYwZjdvMHVqdmdWS2hkZm9nb0NZS2RJLXNydXBMQm9yaTlXU2hLamZDV0s2SkVyZlRidG5sRVFVcEc4Q01wQm9JTUJ6YUFsMjhnSm54dEgtM21wb09Wc0pmQU1pTGY5NVhVQ01TV2JWQjlQcHNhMXR0MUZIeXlneWZn?oc=5",
+        "image": null
     }
 ]
