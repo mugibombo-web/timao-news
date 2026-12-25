@@ -12,7 +12,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Veja o ranking de quem mais jogou pelo Corinthians em 2026",
@@ -341,7 +342,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131217/corinthians-promove-mudancas-no-departamento-de-futebol-e-em-outras-areas",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZUhfOWNXRVl1bzRpNHJhSGtjRXN5d3ZsUEpFeEFoTUFWVmJrMlIyUTdEZ2ZrTTFOSXBIeWJxUFZySVpVRmE4SVNnWjFYVkFQQXRPeTQtd01oS21IRTh0NGxlQUhDTmg3dUF0S245ZGR3ZUNrMzZOT0hjcjBxc25FeEk0bFMwWGxYYnhnWVNXdlRvdkxUU2JNX1NVWVJLNHhma1RRQlRZdFdMcTZEOVh2alBaTW8yZnFhX1hRUkg5LXlYWnkwRWpXYmxn?oc=5",
-        "last_enrichment_attempt": "2026-12-25T03:27:52.976731+00:00",
+        "last_enrichment_attempt": "2026-12-25T09:51:40.777220+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -371,7 +372,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546545/onefan-contesta-saida-do-corinthians-com-ticketmaster-e-aponta-prejuizo-financeiro-ao-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNalVibGFLb3hhWnJOdEVmbFl0bTdKVFhOZDh3QVdBWTlwcTFDRjl3dEdLU2xDRGdlZUMtWTVZc1N4VS1wdEpTZFpmckRkbnE1c0pWOVVqZE4zVWFhTHVZOGZlT0d5dW5tcEZfVWR4eEtuQVkxa1V0SFVQNHRFSU1HT1l0T0VyWHFqNzRESFNZNk5XdlkxWWpZaWNMbnBKejNlWU9YbjZMOHEzeXJ5Q3FCVnliYl9IVW1pQzRKSVZjMFFyLXpBLUpMMzNvYUM4T1F5Z0s3bDhMaVdReDFFdVc3ajNjZGc?oc=5",
-        "last_enrichment_attempt": "2026-12-25T03:27:52.976165+00:00",
+        "last_enrichment_attempt": "2026-12-25T09:51:40.765811+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -586,7 +587,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546530/jornal-espanhol-cita-rebeliao-no-corinthians-apos-reapresentacao-apenas-em-2027-entenda",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT2NNMlppcHdZaTRqV1NpWFBWZWFMbkJFam5VV19OREhqZDJnRjBETndXTjdqbWl1NjJTNlRjRDBHM3JIUVRfZVZ5RUVmWUJGRGd4VmhQRHAzbXVwQnZyTjZXT2tTS3N1dU1qaFFJYUdETm5Yam9nOEVHRVRnX0ZaWnozVjBKVjZ3UW1vLWljYWExeXJxRlNkbGVpWGpzN204dEJvMWhBUzIxeTA4YXZXSVMzYkwwNWdRd0xSQnpBNi02NFJzUV9kck9CWmNobEp5bVVXRWxOejVDV3ZTUmdv?oc=5",
-        "last_enrichment_attempt": "2026-12-25T03:27:52.977612+00:00",
+        "last_enrichment_attempt": "2026-12-25T09:51:40.781497+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -601,7 +602,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/italo-isaac/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GdW9mSUJ4RE9xSzM3dXdGT0xscjd5VkI3bmp3aGs3RUVpdUVYbkpzRmxhR1J2TmFlTFFoZHFNa0FXWDhxTDV0UzhkdFlSQXVQdzI3SXF6UE9DSkE2YXpOOWlqSUZ6b2NvbHgwUnJlUkx1bmhVQ0xjVFBB?oc=5",
-        "last_enrichment_attempt": "2026-12-25T03:27:53.001994+00:00",
+        "last_enrichment_attempt": "2026-12-25T09:51:40.784685+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -735,7 +736,7 @@
         "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNlFwdV9UUlU5aGJMREhvV2xSVjNNS2JiR0l5aWVEQk90Y3lZS3RCNFp4UHBOdjR0RUJPWHV0MklEU2U3RnppQ253MXMtR2M0azBvUkZZdFJOYlNtbkoxR1dIbTVLa0pFS3BUSVBEaDFyenNOcGNiYVEySUR5M0o3UGZDb1pKU05WcXB1b2ZzU3hxUVM4YlgteTJlb0dqbUVuVTduM3l5bE12OTUtc3VkSEx4ZWRPQUxadHVWY3lSS2IxUjVpcHNZZUVuRDBkRVpxWnVTWmk0anVndzB6UDdFZQ?oc=5",
         "publisher_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNlFwdV9UUlU5aGJMREhvV2xSVjNNS2JiR0l5aWVEQk90Y3lZS3RCNFp4UHBOdjR0RUJPWHV0MklEU2U3RnppQ253MXMtR2M0azBvUkZZdFJOYlNtbkoxR1dIbTVLa0pFS3BUSVBEaDFyenNOcGNiYVEySUR5M0o3UGZDb1pKU05WcXB1b2ZzU3hxUVM4YlgteTJlb0dqbUVuVTduM3l5bE12OTUtc3VkSEx4ZWRPQUxadHVWY3lSS2IxUjVpcHNZZUVuRDBkRVpxWnVTWmk0anVndzB6UDdFZQ?oc=5",
         "image": null,
-        "last_enrichment_attempt": "2026-12-25T03:27:52.976790+00:00",
+        "last_enrichment_attempt": "2026-12-25T09:51:40.765891+00:00",
         "enrichment_status": [
             "unknown_publisher"
         ],
@@ -1126,7 +1127,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131215/corinthians-recebe-proposta-por-gui-negao-timao-tenta-evitar-novas-rescisoes-planejamento-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPT2RBZGdfcGJCR1dXOW1ZTks4YmdGSE9OZm92eVZISndQenJ2UU5RQzVMR25CSzF6VjZyQzU2M2xBeVFqb3dIdjBFNDR5dGp1d1ZaYVk0b2NaaGdNWmp5OWFSWlR0a2FFMUFqSy01bUpfZkc1QVhoanBvMGlmS2U4cUp3X0N0ZGluSDlrX0lrUmdSMUZBNkRsVUV3VHI2aXA0aVRiZ09QeERnTEJXR1hYQ2ZtTmZ4SnVoYm5pTHBuSXRxVlJNa1dDQVgtS21YX3JyUkktQmxUM3haQlNSZGhrc1ExS3ozUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-25T03:27:53.005386+00:00",
+        "last_enrichment_attempt": "2026-12-25T09:51:40.812521+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1204,7 +1205,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546400/corinthians-fecha-2026-com-segundo-pior-aproveitamento-desde-2016-veja-a-tabela",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUDFidjVwQTZQeDZGa3dZSEtrN0VUOHFrZ3dyd0JNRGJBcDNzWlRYeFd3V1hhLXloanVOQ0QyVVg0Q3U3aEdSSjVLRGdmZkkzdWowOHZZN21na2lhQVJHY2E2ZFdwdmY0dzJWTXAwUmQ0YW1neXhTbzl4ck9BRWQ4NHJWREFINkoxOHRpRG50SUYtckpGcDJxNm9QVTVWVERFRkhFQWFIWnpHWlU0d2p1YUNiY2Z2NlVpeE5NaVR2SEt5dV96T0otbWg3V09nb3l1bTg3Vw?oc=5",
-        "last_enrichment_attempt": "2026-12-25T03:27:53.026558+00:00",
+        "last_enrichment_attempt": "2026-12-25T09:51:40.817040+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1438,7 +1439,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/kaio-wisley/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wQ2lxQnVHQVRBTmNwMk10N3JhNnVNejlBbk1IWU1jLW1Xc2VGeWx1SE11V2xyV1NUVzBEcG5HMVRhVTRGWWNTd1lfbkhfTE82dFpoRkZVN0thVHdLaW10NVBZMjlHZlVFQW41aFl5WHNGR2VwaGxPeG5B?oc=5",
-        "last_enrichment_attempt": "2026-12-25T03:27:53.053058+00:00",
+        "last_enrichment_attempt": "2026-12-25T09:51:40.839747+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
