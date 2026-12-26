@@ -6,7 +6,10 @@
         "published": "Sat, 26 Dec 2026 22:37:20 GMT",
         "link": "https://www.infotimao.com.br/post/corinthians-torcedor-premiado-5-milhoes-assinantes-2027",
         "publisher_url": "https://www.infotimao.com.br/post/corinthians-torcedor-premiado-5-milhoes-assinantes-2027",
-        "image": "https://static.wixstatic.com/media/9d39e6_ef1615ea2eca4013ba1058a5c91d49a9~mv2.jpg/v1/fit/w_1000,h_576,al_c,q_80/file.png"
+        "image": "https://static.wixstatic.com/media/9d39e6_ef1615ea2eca4013ba1058a5c91d49a9~mv2.jpg/v1/fit/w_1000,h_576,al_c,q_80/file.png",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Sylvinho revela negociação com o Corinthians em 2026 e explica por que não voltou",
@@ -165,9 +168,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546633/conselho-do-corinthians-confirma-data-da-posse-de-janikian-e-detalha-cerimonia-no-parque-sao-jorge",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdzNkM25nMnh6cWZhd0thUnVpTFF1SnRDRmJvaVN6b0NSVExaaXNGTHhYTzJ1N1B5bnYwUGw3RUx3dTI4UWdnZjU5VEQyUDVDZWRyRG1lcDlpOTBkbHV2YzNJMmZVOE1fTGo3bmVVN2xJNWJNMVRld2s2Q0p2dE9VYW1Wc3lsV0ZrVFFCeERfSGhvcWlGYTF1U3BrbWlaLVdGSTBYQ0YzaEhRUXU1TDN2V09FdWtBS2lHdVBFbmJGQXRqTFNrYWh2a2RKSnoxN3FuVTVodGFTYS1fd0p0NnBfTTVxNWNaUkthVzlYalhR?oc=5",
-        "last_enrichment_attempt": "2026-12-26T16:41:32.863032+00:00",
+        "last_enrichment_attempt": "2026-12-26T23:37:43.289594+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -431,7 +433,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546607/treinador-do-corinthians-publica-video-celebrando-o-natal-e-pedindo-por-um-mundo-mais-pacifico",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbm5sYTUwQU9qbF9xVUFCRGthbjlFX3h1dWRVdkJNR1BYb014MGYxWjJVVUt1aE5GN1BVNGVpQWtjTnFuUjZKTEtMRjJaSHlWSXNMV0JuTng2aE1QakRQT0JaUUN0SkZvZHBjZ25ObHQ4ZDg1d2xJWThRQzF4WXdwWHctcm1zSmJtYVF6TlkxMmR4VmtydVNzQThORWRKTzBxckdxdXJERUNJS0l4OFF5MUVRZmVmZFVjMS1oZWhhNTlpQnhBTmdxNG1yQllFS2xlajVlNlhCLWNsMDFac0JTcHZTWTdES3ZZ?oc=5",
-        "last_enrichment_attempt": "2026-12-26T16:41:32.857188+00:00",
+        "last_enrichment_attempt": "2026-12-26T23:37:43.286129+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -568,7 +570,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546561/corinthians-encerra-sequencia-inedita-como-mandante-fora-do-parque-sao-jorge",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcUxQNG1GVmZpeWZ6SGdmZmhVUEg0eExaNlM3MWo5WS04ZkNBMDVGdjBTYmZXOGlyNDBuc1JrNDM4RlpnSF9kTHZORG54TGxHVHpXQ2hQamFhV0Rad0k2alp0M1N2RTd1VEREVGVsWEtkRG9PUFZSRDlBTjFkV2ktVEs5TFZnNlNiR3lKblVCUTFvUXhZVXdxLTVQSGhtbmp1TGFzZE9JSDRvNVpOQ04xRExjNDl3VWNpVnRUbWFkS2dDY0RWNld2cnlSRWdsUzZ3?oc=5",
-        "last_enrichment_attempt": "2026-12-26T16:41:32.845239+00:00",
+        "last_enrichment_attempt": "2026-12-26T23:37:43.291704+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -583,7 +585,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546588/jogadores-do-corinthians-compartilham-comemoracoes-de-natal-nas-redes-sociais-veja-fotos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVkttSl90TzRYYS1ta0xVYmdpTk9BczZsc2xQakRSMEVXOTM1b2tjLXpzVUVOdElnRGpSWHVCYjNjNUlFRDJuR19TSF9MRFBaQmJqOHdocEtlclRsdXExeG1mYU1La1FzSXhWQVJjbmJEQVgxLTEtcGlWVkxWWTFEc1kwb3FYSWo4cWc3bXlVWkduMkFfM0hRZnh2dmVnaXI1S0dpb2NLOXZCSmQ2c2pWWksteko3ZFRTWXZLd2lBem1vcnB6UEd4MkYtR0JlWVFRS0Y4cXF0VlI5eWZ4aEtORw?oc=5",
-        "last_enrichment_attempt": "2026-12-26T16:41:32.875496+00:00",
+        "last_enrichment_attempt": "2026-12-26T23:37:43.290700+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -693,6 +695,21 @@
             "photo_found"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Jogos do Corinthians com presença de Lucas Fukuda",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Fri, 25 Dec 2026 05:13:29 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/lucas.fukuda",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/lucas.fukuda",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtam9pY1BZQnJjV0pISF9SendPZGlqUG9RSVJfbEhwMG5jYzlEXzFISExBMEdBVlhHZlp5TVhqek9TaWdKaWlkY1VfOGg2dW9hb1FUTzV1bmhPQWVoVUg5YTN4a05PNV9aZlpqNlFBRDBrRk5QU3psd3UteDE?oc=5",
+        "last_enrichment_attempt": "2026-12-26T23:37:43.502827+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Ala do Corinthians aponta queda ofensiva diante do Minas e projeta reação por vaga no Super 8",
@@ -1063,11 +1080,26 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546516/corinthians-aparece-entre-os-dez-clubes-de-maior-faturamento-das-americas-em-estudo-confira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTkxMREZ4Wjc1ZDVkbnZBTXNoRnRPdUlUc2FJdU9iVWgwYVcxU3BiV296ZDJkNXd5VFc5RS1ZeFB0aDMtamF5Z0pkbkNNbmxoNFpMelRTdDRwRS1zbzM2aGllUXh6b1N0WXFRVnJPSGdub3U5VUNsYmZLeWw3bnpwdmxOaTlub1hkM3lkblpMbkhzMlBIMTFEZUtRT25OTFhvVWVBaFFJWHlhOHRZSHdWa2ZlbjVERHE0ZDUzdVFlTWFZai1paE9DNkZFUTd1ajdOcjVpR2JUVEllMUljcXQ2TFdrRzI?oc=5",
-        "last_enrichment_attempt": "2026-12-26T16:41:32.885081+00:00",
+        "last_enrichment_attempt": "2026-12-26T23:37:43.315616+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Jogos do Corinthians com presença de Bruno Campos",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 10:23:50 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/bruno-campos3",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/bruno-campos3",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uTWl3dC0zSmJybDlWTEVicjJnaVlkckF2b295aXVlQnN2cXlmRlh3LUVSR3BfNEV2dkVxRk80TmhSclhKaFlxTlA3TGpldnpCaVhzSnlPUmdjNllJUHU4RVRKLVk4R0V1ek43VXhoWGxYWG82TzAtYTRoeDB6Zw?oc=5",
+        "last_enrichment_attempt": "2026-12-26T23:37:43.478494+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Supervisor de futebol deixa o Corinthians em meio à reformulação do departamento",
@@ -1149,7 +1181,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/marcoantonio-rocha/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORXJQOTlSdkZtNXFOZnZNenlGU1NkUVpKdEVXeVVkbm5tYmsxcGFlRVdYZ2ZSa0t0c1JJNGxDbW5xVnJfdnBPV1RKTi1BaVgxaDJFQnUwaEpxWGZsSXpsczl1cnpOUzlDMDQtZU90MXVFMEp2cWgzUWRJMkgtelRSaEVDaw?oc=5",
-        "last_enrichment_attempt": "2026-12-26T16:41:32.884623+00:00",
+        "last_enrichment_attempt": "2026-12-26T23:37:43.342226+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1478,7 +1510,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546541/preparador-de-goleiros-deve-deixar-o-corinthians-apos-seis-anos-entenda",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMUVJck0wVDlyQUczWFo0Y3o0c0djYjc1MGctaUIwYUVPZ0dCTEJ6WVFxdDhlLWQtSmFfNUd2OVhGbGxvdW5fVjhXQ3ZBNklzNjRaZGIzcnJfN1o2VmhKQ25XclNRR1kxV1FTUExFd1UxOHZEWU93elI3bGVBTG8zZURBSWUtUnlQUXRfMThaWGFLRDEyOUx1N0dBWFBiVXBvbHUwWHhFbUtkM0pCa3Z6X284M0ZjN1VaTEk1Ti14SnM3MnA4amtab05R?oc=5",
-        "last_enrichment_attempt": "2026-12-26T16:41:32.907285+00:00",
+        "last_enrichment_attempt": "2026-12-26T23:37:43.343203+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1534,36 +1566,5 @@
                 "published": "Wed, 23 Dec 2026 21:10:00 GMT"
             }
         ]
-    },
-    {
-        "title": "Atualização do dia e o lado da parceira de ingressos do Corinthians",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 21:00:00 GMT",
-        "link": "https://www.meutimao.com.br/videos-do-corinthians/131216/atualizacao-do-dia-e-o-lado-da-parceira-de-ingressos-do-corinthians",
-        "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131216/atualizacao-do-dia-e-o-lado-da-parceira-de-ingressos-do-corinthians",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc1ZtSUZzZF9QTU9hbkxNbDRyNFZRMHItRjZmWl9EejNvN0JWWVdPZGlEZjh0bXNyTFNYdWpTMnNNdWlBdks4UVd3STlvNjBDT2l2UnctcXJNUldvRFBOdHVpZXhLT3J6VEc4VWh1cndZUGNNcXFYQU8wZFlUZVhHTVFtaTFmYWZ4ODg5d3ctMXdPWXpVc1IyRFNZVEdWZkwzVGtJWjIwOUgzenIxSU9sRDd2cm15dzNyMEU3bkdfdnVoUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-26T16:41:32.919621+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Gaviões nega ter recebido dinheiro da vaquinha e ameaça processar conselheira do Corinthians",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 20:34:41 GMT",
-        "link": "https://www.uol.com.br/flash/?c=6b2c2d83b1decb72bdf94ac6",
-        "publisher_url": "https://www.uol.com.br/flash/?c=6b2c2d83b1decb72bdf94ac6",
-        "image": "https://conteudo.imguol.com.br/c/flash/geral/87/2026/12/23/gavioes-ameaca-processar-conselheira-do-corinthians-1798057862703_v2_1080x1350.png",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iT0tqWGx5VVlzQTZMeGhUcngtdXFBVmM0NmlQRGhXYTJXZ05vVWY0NzJXMDVOa0ZhMUo0UU9JNVJaeXZuMDJjT3NoRUtVVmRWWTZseXhiMWx1R3ZWTzJiSk5Bdm9SdDQ?oc=5",
-        "last_enrichment_attempt": "2026-12-23T21:43:55.493414+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
     }
 ]
