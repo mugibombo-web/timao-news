@@ -12,7 +12,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Joia 2027: Caramico jogou tênis com Nadal e passou por rival antes de virar promessa do Corinthians",
@@ -288,7 +289,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546588/jogadores-do-corinthians-compartilham-comemoracoes-de-natal-nas-redes-sociais-veja-fotos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVkttSl90TzRYYS1ta0xVYmdpTk9BczZsc2xQakRSMEVXOTM1b2tjLXpzVUVOdElnRGpSWHVCYjNjNUlFRDJuR19TSF9MRFBaQmJqOHdocEtlclRsdXExeG1mYU1La1FzSXhWQVJjbmJEQVgxLTEtcGlWVkxWWTFEc1kwb3FYSWo4cWc3bXlVWkduMkFfM0hRZnh2dmVnaXI1S0dpb2NLOXZCSmQ2c2pWWksteko3ZFRTWXZLd2lBem1vcnB6UEd4MkYtR0JlWVFRS0Y4cXF0VlI5eWZ4aEtORw?oc=5",
-        "last_enrichment_attempt": "2026-12-26T02:51:43.037761+00:00",
+        "last_enrichment_attempt": "2026-12-26T09:41:57.714720+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -753,7 +754,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546516/corinthians-aparece-entre-os-dez-clubes-de-maior-faturamento-das-americas-em-estudo-confira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTkxMREZ4Wjc1ZDVkbnZBTXNoRnRPdUlUc2FJdU9iVWgwYVcxU3BiV296ZDJkNXd5VFc5RS1ZeFB0aDMtamF5Z0pkbkNNbmxoNFpMelRTdDRwRS1zbzM2aGllUXh6b1N0WXFRVnJPSGdub3U5VUNsYmZLeWw3bnpwdmxOaTlub1hkM3lkblpMbkhzMlBIMTFEZUtRT25OTFhvVWVBaFFJWHlhOHRZSHdWa2ZlbjVERHE0ZDUzdVFlTWFZai1paE9DNkZFUTd1ajdOcjVpR2JUVEllMUljcXQ2TFdrRzI?oc=5",
-        "last_enrichment_attempt": "2026-12-26T02:51:43.033750+00:00",
+        "last_enrichment_attempt": "2026-12-26T09:41:57.721951+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -839,7 +840,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/marcoantonio-rocha/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORXJQOTlSdkZtNXFOZnZNenlGU1NkUVpKdEVXeVVkbm5tYmsxcGFlRVdYZ2ZSa0t0c1JJNGxDbW5xVnJfdnBPV1RKTi1BaVgxaDJFQnUwaEpxWGZsSXpsczl1cnpOUzlDMDQtZU90MXVFMEp2cWgzUWRJMkgtelRSaEVDaw?oc=5",
-        "last_enrichment_attempt": "2026-12-26T02:51:43.032395+00:00",
+        "last_enrichment_attempt": "2026-12-26T09:41:57.724174+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1162,7 +1163,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546541/preparador-de-goleiros-deve-deixar-o-corinthians-apos-seis-anos-entenda",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMUVJck0wVDlyQUczWFo0Y3o0c0djYjc1MGctaUIwYUVPZ0dCTEJ6WVFxdDhlLWQtSmFfNUd2OVhGbGxvdW5fVjhXQ3ZBNklzNjRaZGIzcnJfN1o2VmhKQ25XclNRR1kxV1FTUExFd1UxOHZEWU93elI3bGVBTG8zZURBSWUtUnlQUXRfMThaWGFLRDEyOUx1N0dBWFBiVXBvbHUwWHhFbUtkM0pCa3Z6X284M0ZjN1VaTEk1Ti14SnM3MnA4amtab05R?oc=5",
-        "last_enrichment_attempt": "2026-12-26T02:51:43.040559+00:00",
+        "last_enrichment_attempt": "2026-12-26T09:41:57.733553+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1228,7 +1229,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131216/atualizacao-do-dia-e-o-lado-da-parceira-de-ingressos-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc1ZtSUZzZF9QTU9hbkxNbDRyNFZRMHItRjZmWl9EejNvN0JWWVdPZGlEZjh0bXNyTFNYdWpTMnNNdWlBdks4UVd3STlvNjBDT2l2UnctcXJNUldvRFBOdHVpZXhLT3J6VEc4VWh1cndZUGNNcXFYQU8wZFlUZVhHTVFtaTFmYWZ4ODg5d3ctMXdPWXpVc1IyRFNZVEdWZkwzVGtJWjIwOUgzenIxSU9sRDd2cm15dzNyMEU3bkdfdnVoUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-26T02:51:43.082794+00:00",
+        "last_enrichment_attempt": "2026-12-26T09:41:57.751356+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
