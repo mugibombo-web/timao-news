@@ -1,12 +1,45 @@
 [
     {
+        "title": "Sylvinho revela conversa para voltar ao Corinthians em 2026 e explica por que não houve acordo",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Sat, 26 Dec 2026 20:29:08 GMT",
+        "link": "https://www.uol.com.br/flash/?c=6b30225b556c6d27f571c280",
+        "publisher_url": "https://www.uol.com.br/flash/?c=6b30225b556c6d27f571c280",
+        "image": "https://conteudo.imguol.com.br/c/flash/geral/50/2026/12/26/sylvinho-revela-que-conversou-com-corinthians-para-voltar-ao-clube-em-2026-1798316776407_v2_1080x1350.png",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYR2hXSnZ0Mi13RVAtU3Z2MlR1ZU9kemZGdTU3bTZwQU5rODFFQTQyaDEzU0V0ZFlneXQ1X1VoSk1aX2tGUFNoeEswcjM4UDhOLVR2TjRhU1g5UW5EXzluOUZJam5IbWM?oc=5",
+        "last_enrichment_attempt": "2026-12-26T20:40:35.945617+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "Pai de Lucca Caramico vê filho realizar sonho com chance no profissional do Corinthians",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 26 Dec 2026 20:06:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546631/pai-de-lucca-caramico-ve-filho-realizar-sonho-com-chance-no-profissional-do-corinthians",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546631/pai-de-lucca-caramico-ve-filho-realizar-sonho-com-chance-no-profissional-do-corinthians",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZXFJMHU5R0VQb3RDeFEtYnliZTJRc294OGdxaXdHUEZUdkxtSS1KT0NPSWw3ZXhoTm52UFM3Q0lOdTRIWnFEejhnZldYOExLbkpuY043eEdfelI4SkFwN1h6WjV1QmZuQy0xbHIxSEFlSnFMR20yMnU4dDFMV3Vra3RfclE0c3NCdEUwR3FNMlJqMHFnbnlBWlBzd19VMkRPQlFpYVJrLThHY2F6M0Nid200elc0OXVPem9PVW9QTkw5UGlNb0FKcEROUUFTNTM2QUQ5UF9FMWhhQW56cUpj?oc=5",
+        "last_enrichment_attempt": "2026-12-26T20:40:34.490063+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Sylvinho confirma procura do Corinthians e explica por que não voltou em 2026",
         "source": "InfoTimao",
         "language": "Portuguese",
         "published": "Sat, 26 Dec 2026 19:33:01 GMT",
         "link": "https://www.infotimao.com.br/post/sylvinho-corinthians-procura-retorno-2026",
         "publisher_url": "https://www.infotimao.com.br/post/sylvinho-corinthians-procura-retorno-2026",
-        "image": "https://static.wixstatic.com/media/9d39e6_7336901e37ae49719bd455e0084535a5~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+        "image": "https://static.wixstatic.com/media/9d39e6_7336901e37ae49719bd455e0084535a5~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Sylvinho diz que teve conversa para voltar ao Corinthians: 'Não funcionou'",
@@ -21,7 +54,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Sylvinho relembra passagem pelo Corinthians e revela conversa para retornar ao clube em 2026",
@@ -36,7 +70,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Patrocinador do Corinthians projeta chegar a 5 milhões de assinantes em 2027",
@@ -51,7 +86,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Lula desabafa sobre Corinthians e cita Janja flamenguista: ?Tô cansado de dormir com raiva?",
@@ -66,7 +102,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Conselho do Corinthians confirma data da posse de Janikian e detalha cerimônia no Parque São Jorge",
@@ -141,9 +178,8 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131223/corinthians-estreia-dia-9-no-paulistao-e-segue-com-pendencias-no-futebol",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbi1sZGxhYllWMFJTYUpsUVdrRE5tcUVEWDZPNVlmX2RoWkd2UVlfMEJvUDc0NXVXUHZWbldUZk1lNDdqeG4xLXZnZVRVaHk3cWZLSDZPdVlYSFVzY1ByVlNYVm1XZnVKQ3ZnOHJOSFVraTd5ZUlyNWZSQmMzb3laQW5jWWVvdGJmOU54VHJXS1o1cjRQa3QzQzZ6a3JSUXllNVd0cVAwczlnWEFRMVNoRXQ2NFhPZUVhcThkbDdDY1hEdDRuUUFWaw?oc=5",
-        "last_enrichment_attempt": "2026-12-26T13:48:06.914870+00:00",
+        "last_enrichment_attempt": "2026-12-26T20:40:34.312670+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -283,7 +319,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546586/torcedor-mirim-do-corinthians-supera-mais-de-80-fraturas-e-realiza-sonho-no-ct-e-na-arena",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcF9tZ3ZsUnNFeVIxejdHeFVkUWMyN1FtYXUyTDAwSGRkYXM2bVhUdk5POXA3bEU3bUI0RDRHS0Z0QjNYZG1LbkhaR3Q3N1BYa3RPejJmU3dOUENBcmNPWlhDd3MxWHBfZTBJUXQzeEVsQVdPQy1nbU1XSnVhY3JlSTlBNElHR3VRbHVjcE50bTU3eGpKbGZmdWFhTkpnWjRPU3VlSnNKai1aX3NXUktSQXRDelotcFZfVUR3b3NsOUpaajFrQnQzUHZmS19nUWV6MlBfMC1UeVcwUHYzaDlPa1BB?oc=5",
-        "last_enrichment_attempt": "2026-12-26T14:39:30.796505+00:00",
+        "last_enrichment_attempt": "2026-12-26T20:40:34.298922+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -423,7 +459,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546599/corinthians-tem-menor-arrecadacao-na-neo-quimica-arena-desde-a-pandemia-veja-os-numeros",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSWg1MThKY19kTFBQSDhCRDF6X0MtejNCUFN5Tk16bFJxcU5PY3ZXdTktZXlVT2ZqRWgzZi0zS0FqM1UzSFV6VkJfXzg1Zm9uU05TbjlLS3dUaVVHcDlnQjVxWU9rUHJJd203M0JQY1BuWkRuN3NSaEM0TTZMbW0tUFZ1S04yOEdhN2RsLWl2OXVRNThDbld0WDg3WDRNQVM2VFhpOHEyTmpyai1hNGtyc2pKYmJUdUZZZFRYRWxlOHptd2ROTmRZS3FVejBtbDhlaHRydE5PeTdoalVyVnNB?oc=5",
-        "last_enrichment_attempt": "2026-12-26T14:39:30.804401+00:00",
+        "last_enrichment_attempt": "2026-12-26T20:40:34.332018+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -527,7 +563,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546560/relembre-o-desempenho-dos-sete-jogadores-contratados-pelo-corinthians-em-2026",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZ3lpS3FVb2FFWXRuWnphTHViY0dMRUVFMmk0cFUycWJORERKT01SelI2Sk9tZ1k1cHFIVXRmSUhYY3daYnFhVGV5a0cxNUJsZ2ZxeHRMM1VrZWUxY1lEbFUzY3lMckQ0czBXTkdTV1pmVXpSTkVJbFVkd20taU9NQ0JmZHdTVFZXdU1ZUzg1U09lZm9hUmhwQWtOVUdzbm1zZ2pPNTZTTjJyWWMzSGxtRW94MHo3Qml5b3JZZHlGbFFYclE3eFY5SXZaYnZ4cTNFbkE?oc=5",
-        "last_enrichment_attempt": "2026-12-26T14:39:30.818439+00:00",
+        "last_enrichment_attempt": "2026-12-26T20:40:34.345490+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -672,7 +708,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546469/corinthians-registra-aumento-de-lesoes-pelo-segundo-ano-consecutivo-confira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUEdBaDBpUVdEMHR4WjFBcmEtRUJTLW5xOU5velM4UzFxX2I3NTdEbDZrOUlsSzFZRF9zaXR5M3NkdU1SSzQ4bGtvQTUzalNqc1dHSmFlamJyR00zWUV2d01XOUJnWTJmdXVQalRTcTdGY0F6eGk3Rjh0WmxDMVJnYVFLUFpxRndVakxrOG8zUTJ4LUtlYkExZFJaSFE5NmYxNVNNbE5xOGYzVEZ4LXBLbUNkeE00X2VXWS1rYnVlS1AyMXhHYXlJMFlaTmRSX2M?oc=5",
-        "last_enrichment_attempt": "2026-12-26T14:39:30.802162+00:00",
+        "last_enrichment_attempt": "2026-12-26T20:40:34.370926+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -863,7 +899,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17673831/corinthians-derruba-transfer-bans-afasta-risco-rebaixamento-brasileirao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbDN4TmZSalFwTVFpN2lNVWpYUXFLWHNQLUR6QmhqSV9SU3p4YUxzOUFPSXJCWEVURHVTZzA0dDBOb2JiZmgyOHN6X0JaU0xjTEJaWnViYVQzU1FCN2pBdVQ5c0wyejZ4eThSRTRkY1hiMmFUWUUtYUN5UUtrVFdXQnRkWG13a056X0dFVkR0SWUwNlQ0azNjb25pUmdxQ1c3UDRCUExhWTBuRWtKclZVQjhGc1ZiRFZTQUZPV1A0YWswWmcxX1Q2Z2xLejE5MkhrYkE?oc=5",
-        "last_enrichment_attempt": "2026-12-26T14:39:30.992237+00:00",
+        "last_enrichment_attempt": "2026-12-26T20:40:34.660181+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1048,7 +1084,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/diego-morais",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GYUtkQzRYX2lFbEJvYy1saG5jTHg2bW9UNEhQOHZjdjd4R0h6VHVEb3lZcTdUWlNtNGFQQUY3SzBqY0w2TXh3OHJQVGZDdUR1Mmw5UGNBRnBrV2JWNzZ5d0VOYVhmRzZBSS1OVHdsM0ZBdExOM0QyWDR1YVQ?oc=5",
-        "last_enrichment_attempt": "2026-12-26T14:39:30.819888+00:00",
+        "last_enrichment_attempt": "2026-12-26T20:40:34.403858+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1130,7 +1166,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546202/corinthians-fica-livre-de-transfer-bans-que-poderiam-causar-rebaixamento-no-brasileirao-de-2026",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQWxOaWNwUTZJQ05EOGZLdWlNVW90UzR6WFRKd1BQdVFJc2htaHJuRzBVMlNaOEFyQkc4azdKUTRWRU1sajU2WHpyVS1PaEZsV1BIWUdoaGtFeEdPOWlfeGRXal9JaGVKZVkwTFhfUkNtUjdZZ2pLYVF1ZkZ3V093cEd4LWIzQWhkX1ktQUEzczRyZWRGazFkMXp4MklrXzlfUVcwY0xISlowSV9wa2FnSEtmWjNYSTN5NmRtdzlpbzVRLVJVMVFfODhUMWZma2tjbk9BVmlFbHFTUjF0UHhsLW4tTzNJLXFqS2c?oc=5",
-        "last_enrichment_attempt": "2026-12-26T14:39:30.819484+00:00",
+        "last_enrichment_attempt": "2026-12-26T20:40:34.437406+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1145,7 +1181,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546519/torcida-do-corinthians-aprova-renovacao-de-kaio-cesar-para-2027-em-meio-a-indefinicao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTU92RDEzcUxNRVIwZ05YU3Y3Nk96cjYtWWVPSnJJZ2lDaThiVkktaHE2dkpWNGI3LU45Y1EtaHBzS3hLbGI0bTFZSHhJTTNNcFpaRG9vMlZVSE5SZ3BiVVNOdDloWnhjdGFJbTNHZTU1V2ZnTXZqeVVIcjJ6dVBVc0dadktXRFJaeHkzbDREUVdBQzlwQ1pqX2NCSDAtdGJMMDN6NEZoTUhPWUxxM3VlMC1BNFRCMlBtSVVCLVJoam4tY0RrNDFpLXFYV01wTHhRQ3VQb0ppVzZGaVFK?oc=5",
-        "last_enrichment_attempt": "2026-12-26T14:39:30.838675+00:00",
+        "last_enrichment_attempt": "2026-12-26T20:40:34.482805+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1546,37 +1582,9 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546534/ceo-do-zenit-ameaca-levar-corinthians-a-fifa-por-situacao-de-yuri-alberto",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS0tKUWM3U2tjOUJRQmdPX1M1aVQ4RWFmeUhDYUowYUFLT1daY0RTZlB1eHVtdmw1MW1hd1V0V1pReEVVSDUtR2JrNGo2WllhQ3RROFE5NmxuSlRWNkc2UzBvWXBya3ZwbWk4NHVkc2NjWnl6eFpJM2R5QkNuTHQ3Z0ozYmpBb2hGRkp1UFNJNWY3bVpaNnVIN1U2czkyWHo0ekp5OUt4Ylp1a2JZU3pGOGZPWUI1NjZyQlhXSmhscUJkN180WWd2TEZ1SS0?oc=5",
-        "last_enrichment_attempt": "2026-12-26T14:39:30.847738+00:00",
+        "last_enrichment_attempt": "2026-12-26T20:40:34.514535+00:00",
         "enrichment_status": [
             "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "CEO do Zenit ameaça processar Corinthians na Fifa por Yuri Alberto",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 18:18:57 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/ceo-do-zenit-ameaca-processar-corinthians-na-fifa-por-yuri-alberto.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/ceo-do-zenit-ameaca-processar-corinthians-na-fifa-por-yuri-alberto.ghtml",
-        "image": "https://s2-ge.glbimg.com/BBAUwKGxn_Mx1rcCBB2HfMxdBkY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/1/SAeAmeQIq8Ppkq2Plh5g/a0fd7f1b-3b18-4488-9ff0-dbdff4d1816d.jpg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Camisa do Corinthians 26/27: modelos, preços e onde comprar",
-        "source": "LANCE!",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 18:17:24 GMT",
-        "link": "https://www.lance.com.br/lance-indica/camisa-do-corinthians.html",
-        "publisher_url": "https://www.lance.com.br/lance-indica/camisa-do-corinthians.html",
-        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/camisa-corinthias-capa-1-aspect-ratio-512-320.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5saFpDLWpFRng5RFpvVnRiNEFCR2RMbTl5T2EzVHpPVHdXNkY2SklPd0ozNG0xVDFpSmdFdndzdWhVbjBnTmpRN0w0NnRCYnlqT1E1bjFnVWtyYnVnNEVLb3N5RldWdV9yVHpVZlNSZmVMUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-23T20:46:55.020934+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
         ],
         "related_sources": []
     }
