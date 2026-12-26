@@ -1,5 +1,20 @@
 [
     {
+        "title": "Atacante do Corinthians desperta interesse de clubes da Série A",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Sat, 26 Dec 2026 12:24:45 GMT",
+        "link": "https://www.lance.com.br/corinthians/corinthians-dieguinho-desperta-interesse-de-clubes-da-serie-a.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/corinthians-dieguinho-desperta-interesse-de-clubes-da-serie-a.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Dieguinho-Corinthians-aspect-ratio-512-320.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOalgtVU94cjlPa1lrWmFLYzktWHROdTZHSC1Fd3gtTEs0U1dHbHZjRlRRVElURkFhU3ZGRUhIZmFQU1Zmczk1UmNUMkQyS2xiOVQ2T1I1WnFVai1LRHg2RTR3N1E1YnhESDA2V2xRWGl5ZS1ESnRLRXp2TnFNTFBRZXRWaVE3TnFPZ0dyUG1nOWVpdnJVYjN0U1Zyd0pyODczcXA4MUd3?oc=5",
+        "last_enrichment_attempt": "2026-12-26T12:52:03.040241+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
         "source": "ESPN Brasil",
         "language": "Portuguese",
@@ -12,7 +27,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Em ano difícil, veja quais reforços se salvaram no Corinthians em 2026",
@@ -149,7 +165,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546612/corinthians-iguala-recorde-de-tecnicos-utilizados-em-uma-temporada-no-seculo-xxi",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZGJDaVF5cDZuUEloX1Q2OFNKblpBQW5nTXJXcmlfVUpfM0Q0NTZWV2VJMlRrZHc3bzBNbVpoVjRudkhvTktkcVNjSzVSdDQ5VmttY0lEMXZVNDdBYXFvZmNvcExTN19wUXlpTmFTbE9MLTc4cHM5V1ZQY183MHk2YnVHamlsUjJSa01PQUw4cmZCRUVjenBOdEh6UzZIVjUyYl9oT2NuOHNoOHliV0xQeFE1ZC1YeGJhNmhDSWw3RFRBTDQ3aklYYVY5eF9NSlhhY25qdmhR?oc=5",
-        "last_enrichment_attempt": "2026-12-26T05:45:31.165965+00:00",
+        "last_enrichment_attempt": "2026-12-26T12:52:02.828234+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -752,7 +768,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131217/corinthians-promove-mudancas-no-departamento-de-futebol-e-em-outras-areas",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZUhfOWNXRVl1bzRpNHJhSGtjRXN5d3ZsUEpFeEFoTUFWVmJrMlIyUTdEZ2ZrTTFOSXBIeWJxUFZySVpVRmE4SVNnWjFYVkFQQXRPeTQtd01oS21IRTh0NGxlQUhDTmg3dUF0S245ZGR3ZUNrMzZOT0hjcjBxc25FeEk0bFMwWGxYYnhnWVNXdlRvdkxUU2JNX1NVWVJLNHhma1RRQlRZdFdMcTZEOVh2alBaTW8yZnFhX1hRUkg5LXlYWnkwRWpXYmxn?oc=5",
-        "last_enrichment_attempt": "2026-12-26T05:45:31.166620+00:00",
+        "last_enrichment_attempt": "2026-12-26T12:52:02.829106+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -786,7 +802,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "OneFan contesta saída do Corinthians com Ticketmaster e aponta prejuízo financeiro ao clube",
@@ -797,7 +814,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546545/onefan-contesta-saida-do-corinthians-com-ticketmaster-e-aponta-prejuizo-financeiro-ao-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNalVibGFLb3hhWnJOdEVmbFl0bTdKVFhOZDh3QVdBWTlwcTFDRjl3dEdLU2xDRGdlZUMtWTVZc1N4VS1wdEpTZFpmckRkbnE1c0pWOVVqZE4zVWFhTHVZOGZlT0d5dW5tcEZfVWR4eEtuQVkxa1V0SFVQNHRFSU1HT1l0T0VyWHFqNzRESFNZNk5XdlkxWWpZaWNMbnBKejNlWU9YbjZMOHEzeXJ5Q3FCVnliYl9IVW1pQzRKSVZjMFFyLXpBLUpMMzNvYUM4T1F5Z0s3bDhMaVdReDFFdVc3ajNjZGc?oc=5",
-        "last_enrichment_attempt": "2026-12-26T05:45:31.157675+00:00",
+        "last_enrichment_attempt": "2026-12-26T12:52:02.831239+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1027,7 +1044,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546530/jornal-espanhol-cita-rebeliao-no-corinthians-apos-reapresentacao-apenas-em-2027-entenda",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT2NNMlppcHdZaTRqV1NpWFBWZWFMbkJFam5VV19OREhqZDJnRjBETndXTjdqbWl1NjJTNlRjRDBHM3JIUVRfZVZ5RUVmWUJGRGd4VmhQRHAzbXVwQnZyTjZXT2tTS3N1dU1qaFFJYUdETm5Yam9nOEVHRVRnX0ZaWnozVjBKVjZ3UW1vLWljYWExeXJxRlNkbGVpWGpzN204dEJvMWhBUzIxeTA4YXZXSVMzYkwwNWdRd0xSQnpBNi02NFJzUV9kck9CWmNobEp5bVVXRWxOejVDV3ZTUmdv?oc=5",
-        "last_enrichment_attempt": "2026-12-26T05:45:31.165526+00:00",
+        "last_enrichment_attempt": "2026-12-26T12:52:02.866677+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1042,7 +1059,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/italo-isaac/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GdW9mSUJ4RE9xSzM3dXdGT0xscjd5VkI3bmp3aGs3RUVpdUVYbkpzRmxhR1J2TmFlTFFoZHFNa0FXWDhxTDV0UzhkdFlSQXVQdzI3SXF6UE9DSkE2YXpOOWlqSUZ6b2NvbHgwUnJlUkx1bmhVQ0xjVFBB?oc=5",
-        "last_enrichment_attempt": "2026-12-26T05:45:31.185568+00:00",
+        "last_enrichment_attempt": "2026-12-26T12:52:02.855745+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1176,7 +1193,7 @@
         "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNlFwdV9UUlU5aGJMREhvV2xSVjNNS2JiR0l5aWVEQk90Y3lZS3RCNFp4UHBOdjR0RUJPWHV0MklEU2U3RnppQ253MXMtR2M0azBvUkZZdFJOYlNtbkoxR1dIbTVLa0pFS3BUSVBEaDFyenNOcGNiYVEySUR5M0o3UGZDb1pKU05WcXB1b2ZzU3hxUVM4YlgteTJlb0dqbUVuVTduM3l5bE12OTUtc3VkSEx4ZWRPQUxadHVWY3lSS2IxUjVpcHNZZUVuRDBkRVpxWnVTWmk0anVndzB6UDdFZQ?oc=5",
         "publisher_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNlFwdV9UUlU5aGJMREhvV2xSVjNNS2JiR0l5aWVEQk90Y3lZS3RCNFp4UHBOdjR0RUJPWHV0MklEU2U3RnppQ253MXMtR2M0azBvUkZZdFJOYlNtbkoxR1dIbTVLa0pFS3BUSVBEaDFyenNOcGNiYVEySUR5M0o3UGZDb1pKU05WcXB1b2ZzU3hxUVM4YlgteTJlb0dqbUVuVTduM3l5bE12OTUtc3VkSEx4ZWRPQUxadHVWY3lSS2IxUjVpcHNZZUVuRDBkRVpxWnVTWmk0anVndzB6UDdFZQ?oc=5",
         "image": null,
-        "last_enrichment_attempt": "2026-12-26T05:45:31.165598+00:00",
+        "last_enrichment_attempt": "2026-12-26T12:52:02.831286+00:00",
         "enrichment_status": [
             "unknown_publisher"
         ],
@@ -1567,42 +1584,19 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131215/corinthians-recebe-proposta-por-gui-negao-timao-tenta-evitar-novas-rescisoes-planejamento-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPT2RBZGdfcGJCR1dXOW1ZTks4YmdGSE9OZm92eVZISndQenJ2UU5RQzVMR25CSzF6VjZyQzU2M2xBeVFqb3dIdjBFNDR5dGp1d1ZaYVk0b2NaaGdNWmp5OWFSWlR0a2FFMUFqSy01bUpfZkc1QVhoanBvMGlmS2U4cUp3X0N0ZGluSDlrX0lrUmdSMUZBNkRsVUV3VHI2aXA0aVRiZ09QeERnTEJXR1hYQ2ZtTmZ4SnVoYm5pTHBuSXRxVlJNa1dDQVgtS21YX3JyUkktQmxUM3haQlNSZGhrc1ExS3ozUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-26T05:45:31.189679+00:00",
+        "last_enrichment_attempt": "2026-12-26T12:52:02.890586+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
         "related_sources": []
     },
     {
-        "title": "Jornal espanhol vê 'rebelião' no Corinthians após mudança em reapresentação",
-        "source": "UOL",
+        "title": "'Rebelião' e 'motim': atraso na volta de jogadores aos treinos no Corinthians vira destaque na Espanha",
+        "source": "ESPN Brasil",
         "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 14:10:56 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/jornal-espanhol-chama-recusa-de-jogadores-do-corinthians-de-rebeliao.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/jornal-espanhol-chama-recusa-de-jogadores-do-corinthians-de-rebeliao.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/05/2022/01/25/bandeira-de-escanteio-da-neo-quimica-arena-casa-do-corinthians-1643155602014_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNFUzRVVzUzROS21HTklzemJBdVAtZG9vdXd6eHRkdGlCeUlvVV9GVDhuSDhvMjdVZlFSUERuUEJuZVo3NHdSYXVfNktSTk1abE9UVF80YjdTV3Z2eU91MjhuR0ZCbXc0TFVwRWk1RW1IUk9mVzhqVUtubnI3bHY2R19aZDVhR00yYmRSLWZSN1FkV2NnNHJxbEV2Z0xzSE9qUjF2aEZyVFh6TllJbGhYMVNLd1lTZDI5NEdaVDNDSTdnQ2JHLXg4Sm9zSE9jRURFZ1RvR3Y2UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-23T14:58:45.447308+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Santos está no mesmo caminho financeiro do Corinthians? Colunistas debatem",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 14:06:21 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/santos-esta-no-mesmo-caminho-financeiro-do-corinthians-colunistas-debatem.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/santos-esta-no-mesmo-caminho-financeiro-do-corinthians-colunistas-debatem.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/8d/2026/11/29/neymar-celebra-gol-em-vitoria-x-santos-jogo-do-brasileirao-1795985315719_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa2pUNWlqM0FpaENYdVplbENMSTJ6MWUzTnotTUVWaUgxeXUtYXFlMk9jQnpnVW1GUGJXVVlWX2s0R1VqSEhTRVFqbnp0LTIwWDU2QS05bldqS2YxUHppdUF3cTA2Y0tUVy1KbGU3TFl0WVB2VXJqOHJteE9WUTEtdXdqSzNQOTV0M21IQjczeHh1Q2ZmY0lzNjFwSFE2TF9FTkREbkFhcFFiUVRUblBKcjA5YmlqTUgxUkVGUldYU0p2VDhHNUxOT1BROEhXTUlEOGQ1SmYyUjVONV9NMnc?oc=5",
-        "last_enrichment_attempt": "2026-12-23T14:58:47.939500+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
+        "published": "Wed, 23 Dec 2026 14:51:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPckJhTERHVzh3dnN3WGZPc05OdjM0OWFyU0MwNzZ6aTQ1YVA4MWpfMzlnWVg3c0lacjNzdUgzMmxGOW56eGRXVHZxdVF2RU8xQTJYYVNTOGFUTW5MNXJWUmxOV0xjbWZKYjhQNEQ5dUZmSmdTcnNvUW1xclhITlRKcnJCc0hUcUlXam9taUt4V3FWQURnRExhNnN0ZzFPWnZuN2hPRExNb3Z0VmVKSzUxdFBYeVNPZFBpcm45RDZfNm1UNkVHaDc0bWo3U1B3WGJPakc5T08tcEdEYkYz?oc=5",
+        "publisher_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPckJhTERHVzh3dnN3WGZPc05OdjM0OWFyU0MwNzZ6aTQ1YVA4MWpfMzlnWVg3c0lacjNzdUgzMmxGOW56eGRXVHZxdVF2RU8xQTJYYVNTOGFUTW5MNXJWUmxOV0xjbWZKYjhQNEQ5dUZmSmdTcnNvUW1xclhITlRKcnJCc0hUcUlXam9taUt4V3FWQURnRExhNnN0ZzFPWnZuN2hPRExNb3Z0VmVKSzUxdFBYeVNPZFBpcm45RDZfNm1UNkVHaDc0bWo3U1B3WGJPakc5T08tcEdEYkYz?oc=5",
+        "image": null
     }
 ]
