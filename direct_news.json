@@ -1,5 +1,35 @@
 [
     {
+        "title": "Conselho do Corinthians confirma data da posse de Janikian e detalha cerimônia no Parque São Jorge",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 26 Dec 2026 15:43:32 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546633/conselho-do-corinthians-confirma-data-da-posse-de-janikian-e-detalha-cerimonia-no-parque-sao-jorge",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546633/conselho-do-corinthians-confirma-data-da-posse-de-janikian-e-detalha-cerimonia-no-parque-sao-jorge",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdzNkM25nMnh6cWZhd0thUnVpTFF1SnRDRmJvaVN6b0NSVExaaXNGTHhYTzJ1N1B5bnYwUGw3RUx3dTI4UWdnZjU5VEQyUDVDZWRyRG1lcDlpOTBkbHV2YzNJMmZVOE1fTGo3bmVVN2xJNWJNMVRld2s2Q0p2dE9VYW1Wc3lsV0ZrVFFCeERfSGhvcWlGYTF1U3BrbWlaLVdGSTBYQ0YzaEhRUXU1TDN2V09FdWtBS2lHdVBFbmJGQXRqTFNrYWh2a2RKSnoxN3FuVTVodGFTYS1fd0p0NnBfTTVxNWNaUkthVzlYalhR?oc=5",
+        "last_enrichment_attempt": "2026-12-26T16:41:32.863032+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Pai de joia do Corinthians revela inspiração em Ronaldo Fenômeno para nome do filho",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Sat, 26 Dec 2026 15:37:46 GMT",
+        "link": "https://www.lance.com.br/corinthians/pai-de-joia-do-corinthians-revela-inspiracao-em-ronaldo-fenomeno-para-nome-do-filho.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/pai-de-joia-do-corinthians-revela-inspiracao-em-ronaldo-fenomeno-para-nome-do-filho.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Ronaldo-Henrique-scaled-aspect-ratio-512-320.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNjE2M2p5Z0NIQjV1eXczamVkT0t6RVg1NXBzM2MwSTd2MFlYMWhHYVZZZktINmJWZlVubTIxWjZzMENrLWQ3LWJhWEF0SGxMWHJ1RS1sUE95a2JWNjFIUnJYZmdxZDB4SjJBSW5wLVV6c3Bxd0RYbktfRzh6VS1sMXFVdU1nMlBXUFpvMDJrU3FYZDMyWDFITWttUUQ0MzUtYlZKaVh0SzlMU0dNbDlmS09mLUY1MDdlNmVQWktiQXM4LUk?oc=5",
+        "last_enrichment_attempt": "2026-12-26T16:41:33.065989+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Pai de zagueiro do Corinthians revela inspiração em ídolo para escolher nome do filho",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -12,7 +42,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians e São Paulo de olho em volante do Grêmio",
@@ -244,7 +275,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546607/treinador-do-corinthians-publica-video-celebrando-o-natal-e-pedindo-por-um-mundo-mais-pacifico",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbm5sYTUwQU9qbF9xVUFCRGthbjlFX3h1dWRVdkJNR1BYb014MGYxWjJVVUt1aE5GN1BVNGVpQWtjTnFuUjZKTEtMRjJaSHlWSXNMV0JuTng2aE1QakRQT0JaUUN0SkZvZHBjZ25ObHQ4ZDg1d2xJWThRQzF4WXdwWHctcm1zSmJtYVF6TlkxMmR4VmtydVNzQThORWRKTzBxckdxdXJERUNJS0l4OFF5MUVRZmVmZFVjMS1oZWhhNTlpQnhBTmdxNG1yQllFS2xlajVlNlhCLWNsMDFac0JTcHZTWTdES3ZZ?oc=5",
-        "last_enrichment_attempt": "2026-12-26T10:39:49.208332+00:00",
+        "last_enrichment_attempt": "2026-12-26T16:41:32.857188+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -381,7 +412,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546561/corinthians-encerra-sequencia-inedita-como-mandante-fora-do-parque-sao-jorge",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcUxQNG1GVmZpeWZ6SGdmZmhVUEg0eExaNlM3MWo5WS04ZkNBMDVGdjBTYmZXOGlyNDBuc1JrNDM4RlpnSF9kTHZORG54TGxHVHpXQ2hQamFhV0Rad0k2alp0M1N2RTd1VEREVGVsWEtkRG9PUFZSRDlBTjFkV2ktVEs5TFZnNlNiR3lKblVCUTFvUXhZVXdxLTVQSGhtbmp1TGFzZE9JSDRvNVpOQ04xRExjNDl3VWNpVnRUbWFkS2dDY0RWNld2cnlSRWdsUzZ3?oc=5",
-        "last_enrichment_attempt": "2026-12-26T10:39:49.204899+00:00",
+        "last_enrichment_attempt": "2026-12-26T16:41:32.845239+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -396,7 +427,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546588/jogadores-do-corinthians-compartilham-comemoracoes-de-natal-nas-redes-sociais-veja-fotos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVkttSl90TzRYYS1ta0xVYmdpTk9BczZsc2xQakRSMEVXOTM1b2tjLXpzVUVOdElnRGpSWHVCYjNjNUlFRDJuR19TSF9MRFBaQmJqOHdocEtlclRsdXExeG1mYU1La1FzSXhWQVJjbmJEQVgxLTEtcGlWVkxWWTFEc1kwb3FYSWo4cWc3bXlVWkduMkFfM0hRZnh2dmVnaXI1S0dpb2NLOXZCSmQ2c2pWWksteko3ZFRTWXZLd2lBem1vcnB6UEd4MkYtR0JlWVFRS0Y4cXF0VlI5eWZ4aEtORw?oc=5",
-        "last_enrichment_attempt": "2026-12-26T09:41:57.714720+00:00",
+        "last_enrichment_attempt": "2026-12-26T16:41:32.875496+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -877,7 +908,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546516/corinthians-aparece-entre-os-dez-clubes-de-maior-faturamento-das-americas-em-estudo-confira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTkxMREZ4Wjc1ZDVkbnZBTXNoRnRPdUlUc2FJdU9iVWgwYVcxU3BiV296ZDJkNXd5VFc5RS1ZeFB0aDMtamF5Z0pkbkNNbmxoNFpMelRTdDRwRS1zbzM2aGllUXh6b1N0WXFRVnJPSGdub3U5VUNsYmZLeWw3bnpwdmxOaTlub1hkM3lkblpMbkhzMlBIMTFEZUtRT25OTFhvVWVBaFFJWHlhOHRZSHdWa2ZlbjVERHE0ZDUzdVFlTWFZai1paE9DNkZFUTd1ajdOcjVpR2JUVEllMUljcXQ2TFdrRzI?oc=5",
-        "last_enrichment_attempt": "2026-12-26T09:41:57.721951+00:00",
+        "last_enrichment_attempt": "2026-12-26T16:41:32.885081+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -963,7 +994,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/marcoantonio-rocha/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORXJQOTlSdkZtNXFOZnZNenlGU1NkUVpKdEVXeVVkbm5tYmsxcGFlRVdYZ2ZSa0t0c1JJNGxDbW5xVnJfdnBPV1RKTi1BaVgxaDJFQnUwaEpxWGZsSXpsczl1cnpOUzlDMDQtZU90MXVFMEp2cWgzUWRJMkgtelRSaEVDaw?oc=5",
-        "last_enrichment_attempt": "2026-12-26T09:41:57.724174+00:00",
+        "last_enrichment_attempt": "2026-12-26T16:41:32.884623+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1286,7 +1317,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546541/preparador-de-goleiros-deve-deixar-o-corinthians-apos-seis-anos-entenda",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMUVJck0wVDlyQUczWFo0Y3o0c0djYjc1MGctaUIwYUVPZ0dCTEJ6WVFxdDhlLWQtSmFfNUd2OVhGbGxvdW5fVjhXQ3ZBNklzNjRaZGIzcnJfN1o2VmhKQ25XclNRR1kxV1FTUExFd1UxOHZEWU93elI3bGVBTG8zZURBSWUtUnlQUXRfMThaWGFLRDEyOUx1N0dBWFBiVXBvbHUwWHhFbUtkM0pCa3Z6X284M0ZjN1VaTEk1Ti14SnM3MnA4amtab05R?oc=5",
-        "last_enrichment_attempt": "2026-12-26T09:41:57.733553+00:00",
+        "last_enrichment_attempt": "2026-12-26T16:41:32.907285+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1352,7 +1383,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131216/atualizacao-do-dia-e-o-lado-da-parceira-de-ingressos-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc1ZtSUZzZF9QTU9hbkxNbDRyNFZRMHItRjZmWl9EejNvN0JWWVdPZGlEZjh0bXNyTFNYdWpTMnNNdWlBdks4UVd3STlvNjBDT2l2UnctcXJNUldvRFBOdHVpZXhLT3J6VEc4VWh1cndZUGNNcXFYQU8wZFlUZVhHTVFtaTFmYWZ4ODg5d3ctMXdPWXpVc1IyRFNZVEdWZkwzVGtJWjIwOUgzenIxSU9sRDd2cm15dzNyMEU3bkdfdnVoUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-26T09:41:57.751356+00:00",
+        "last_enrichment_attempt": "2026-12-26T16:41:32.919621+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1559,45 +1590,5 @@
             "photo_found"
         ],
         "related_sources": []
-    },
-    {
-        "title": "Com aval de Seedorf, Corinthians negocia empréstimo de Gui Negão a clube turco por até R$ 22 milhões",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 16:29:13 GMT",
-        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
-        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUERqNGRTbmNfZDJKRjh1Nk43eDRCMlMzYzNyUmlLenFBWWVMRjNMdEtXbk9FSG9BNGY3ZU04R3lwNnY5OXE5TDFQbWxRb1JVTnhiaTQ1RldubG1ONTZTX0R0Z1ZSRldmUHJublV1ZTl6M3A5Q056bWwwUi1yMG9SenNFak1GSnBlQnY2YzFVZjFOcWlmbVc4d21JdkdJYVJzZXlDU1FEMjJvZ3hnX3JDZVppTU0tQXhCVTBPSjZ5LXJXczNVQk5IRlpWdUpBaHVWU2V6cDBwZHhTZkRqcmZXdmFCSS1yeGpL?oc=5",
-        "last_enrichment_attempt": "2026-12-26T11:38:51.338643+00:00",
-        "enrichment_status": [
-            "no_image_metadata"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians recebe proposta de clube turco por Gui Negão",
-        "source": "Gazeta Esportiva",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 16:28:21 +0000",
-        "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-proposta-clube-turco-gui-negao/",
-        "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-proposta-clube-turco-gui-negao/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/250413.webp",
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "Corinthians recebe proposta de clube turco por empréstimo de Gui Negão; veja valores",
-                "link": "https://www.meutimao.com.br/noticias-do-corinthians/546508/corinthians-recebe-proposta-de-clube-turco-por-emprestimo-de-gui-negao-veja-valores",
-                "published": "Wed, 23 Dec 2026 11:28:51 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Corinthians recebe proposta de clube turco por empréstimo de Gui Negão; veja valores",
-                "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTTIyMl82WjRQa0VnYmpMOHFOSmhnbFBKemFzS05mMW1DX3ZCOWxJSExuTTE4bm02aFpaTzlPMnZaNE9qU0VFcHZpUHlIX2JFVzNUTTJ4aWlIejVGSnppaUtqVVRCRl9Da1hoSTVUNzZfMXk0Nm4xMUFrRjh3aHJsUmVGWlE2RW1VV3cyd0tkakpYbHlJbVZSUU1fUU5vcEROWUxweG9HdktwUERDUm9RbHpNbk5fTHNyS2dJckN4MjJENmlPME52Y0l1UWpNYXYtMmRJbEpBa2FXdw?oc=5",
-                "published": "Wed, 23 Dec 2026 11:28:00 GMT"
-            }
-        ],
-        "discovery_url": null,
-        "last_enrichment_attempt": ""
     }
 ]
