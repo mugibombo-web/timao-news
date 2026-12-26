@@ -1,12 +1,24 @@
 [
     {
+        "title": "Patrocinador do Corinthians, Torcedor Premiado mira 5 milhões de assinantes em 2027",
+        "source": "InfoTimao",
+        "language": "Portuguese",
+        "published": "Sat, 26 Dec 2026 22:37:20 GMT",
+        "link": "https://www.infotimao.com.br/post/corinthians-torcedor-premiado-5-milhoes-assinantes-2027",
+        "publisher_url": "https://www.infotimao.com.br/post/corinthians-torcedor-premiado-5-milhoes-assinantes-2027",
+        "image": "https://static.wixstatic.com/media/9d39e6_ef1615ea2eca4013ba1058a5c91d49a9~mv2.jpg/v1/fit/w_1000,h_576,al_c,q_80/file.png"
+    },
+    {
         "title": "Sylvinho revela negociação com o Corinthians em 2026 e explica por que não voltou",
         "source": "Gazeta Esportiva",
         "language": "Portuguese",
         "published": "Sat, 26 Dec 2026 21:33:57 +0000",
         "link": "https://www.gazetaesportiva.com/times/corinthians/sylvinho-revela-conversas-corinthians-retorno-2026/",
         "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/sylvinho-revela-conversas-corinthians-retorno-2026/",
-        "image": "https://static.gazetaesportiva.com/uploads/000_34WZ74B.jpg"
+        "image": "https://static.gazetaesportiva.com/uploads/000_34WZ74B.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Meia do Corinthians iguala recorde de jogos por clubes na carreira aos 41 anos",
@@ -21,7 +33,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Augusto Melo tenta reverter expulsão do Corinthians e tem julgamento marcado pela Justiça",
@@ -30,7 +43,10 @@
         "published": "Sat, 26 Dec 2026 20:42:27 GMT",
         "link": "https://www.infotimao.com.br/post/augusto-melo-corinthians-julgamento-justica-expulsao-tjsp",
         "publisher_url": "https://www.infotimao.com.br/post/augusto-melo-corinthians-julgamento-justica-expulsao-tjsp",
-        "image": "https://static.wixstatic.com/media/9d39e6_d1e85f7a72f745f1902c42edcedd77a1~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+        "image": "https://static.wixstatic.com/media/9d39e6_d1e85f7a72f745f1902c42edcedd77a1~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Sylvinho revela conversa para voltar ao Corinthians em 2026 e explica por que não houve acordo",
@@ -181,9 +197,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546618/pai-de-zagueiro-do-corinthians-revela-inspiracao-em-idolo-para-escolher-nome-do-filho",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMXE0Q1NrekNqLTVIRnV5NEVDZzA0T29YLVd5aEtxblI5R0NvWEF0WVpIOGNWSVVIcVNYb0JRUTFYWmhXYk9Ibkw2bTV1NEZ1Zlo4dFhRTy14Nm9leGpXWks1YmgzY1loRVBEeGhwQmFOd3o5am9JRnpNTGlLM0h4TjJNZktBZGhPb19VUHFtQmV6RjJINlBKQ1VaSU1xUm9tYWR6bTJYQzFBbzdlSEJlWUpudGJ0RTVwYkMwT0tvbTJaQldVNEtPTWQtX29SYWRnLXpjbTYzd09GRk9Y?oc=5",
-        "last_enrichment_attempt": "2026-12-26T15:39:02.983411+00:00",
+        "last_enrichment_attempt": "2026-12-26T22:39:33.147933+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -327,7 +342,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546602/corinthians-fecha-2026-com-terceira-melhor-sequencia-final-como-mandante-na-historia-da-arena",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPY0VHUmJ5UUpmOC1jajF4elh0U2NYRlEwTTZzazNhZHV4eDYzbWJHNXE1MlFTYzFFYjdjUzE5cVh6LWxNZDB0Y0xuWnhDdWhLSFlrU3NGR1dLR3pnbXdEM3BrelhUSE1uVUlyYldLdEFjd21SY2p3LVRRR0czMXY0MGJQeGZJY3d1SnpZVnZKak1DRDVBdzk2N1ZXdzVRVUNaekRYbW82UTllUldYcTVhQ1BoVFBTdTdsSGdIX3BKZzNFN0xBbjlicms1bDl1aEJ2YVlHcjVWX0xQQTZyeFZrdXdvcU9oWGc?oc=5",
-        "last_enrichment_attempt": "2026-12-26T15:39:02.967537+00:00",
+        "last_enrichment_attempt": "2026-12-26T22:39:33.158980+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -463,7 +478,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546582/relembre-os-ultimos-dez-artilheiros-do-corinthians-em-cada-temporada-veja-o-raning",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQTItbVhKRF9NWmhpazAtaHc4T0JIcWhzUnNmMjVvWTRHeWVmUm1fUFpoUy1uSEpvc2pBVmR3aVlCclJkM01SYzZGU2VXS3ZJZVNOR3cxU1czd05zdm5ReFNpcU0xUFQya1hueUtWSWktaWdSQTRtV05BTEZlUEVOUjdwX2Y3WnJKakUzaXR6bWp5bHlucUxDcHdVMTBRYV90WjJyUklnclBjQXNBRnlDaVl4R250bjBJMW13VmZ2dndZSHMtbnptQVlhTjFmUlgwdzdMWGVfV3k?oc=5",
-        "last_enrichment_attempt": "2026-12-26T15:39:02.962269+00:00",
+        "last_enrichment_attempt": "2026-12-26T22:39:33.179064+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -583,7 +598,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131213/vai-ter-presente-para-o-corinthians-especial-de-natal-do-meu-timao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVEJBSkRHRk1QckV5Y3RONkpGdUhYN1JUUmJvU1hwOGpaWGJsRlVXdlVPbDVVdnhsUTFmR2JhNnB2REwxQnZuREYzZ2h6bUtuX2YyeTN3bjREUTlIRHBMYmxmVmtLLUlfYTJIa3JJLTNLMDFKX29PamZ0bC1mbXJBWGE4VjlWUS04RjYwTGlEdEQxNjRRWTdEcjNycWl1bDFLc2pWSlJpekoyYTNPTUI1ZVR2Nk5qMm5qNDlmM2kwcy0?oc=5",
-        "last_enrichment_attempt": "2026-12-26T15:39:02.954285+00:00",
+        "last_enrichment_attempt": "2026-12-26T22:39:33.156085+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -897,7 +912,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546574/corinthians-recebe-aporte-da-xp-e-paga-parte-de-pendencias-financeiras-com-jogadores-e-funcionarios",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPemx4QWxGajdER21nc05KRndEWVZub1hiQ2hjdW1SUmdkLUVUOGVsUDhlX2VPRXV2TXBMV01ueFZ4RkFPNnVESzQzMXRoREZMQjdZNjlDdWJEdFVaR2FQU1ZBdmZvZ3YtTUI3a0pvZlhJbnRpMzc0TXZlekpZY0FHMnAzZ242ZkpPdTZMVG03MkJRVVZvSW1CVHM4Vkx6VzVXSjFESlpGWktwZzROSkdMY0ZUTGRSRkdMdXF4RkRCTEZ0aFlRNEluR3dSYUd6YU1td0s0bzQ5YWFDX0hELTNpNUtWdjJBcVRweUx0bVdlVQ?oc=5",
-        "last_enrichment_attempt": "2026-12-26T15:39:02.978563+00:00",
+        "last_enrichment_attempt": "2026-12-26T22:39:33.188235+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -919,7 +934,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546389/corinthians-tera-confrontos-ineditos-no-brasileirao-de-2027-saiba-quais",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS1Nnb0hmWE9VY1lEX01kekZkd3BET1p4UkhqOF9wMmdlc1dJdWo0U2UzME1Hemh0UkJzZTFuT1hHM1F4NDZ2ZnctbXFZNHFHSmFDZ3U5M0dMYVZoSTMxR05Kd3FtLTVzSzUwTkY1VWljSzZCcUhmdWx5cVVwaHdZMDNfbGl4SGVXRFpWNldta0NUaEVQemhnX0Y2dTk0QWltelVXUEREZkI1SXR5S21BQTQ4Q1g0YmtYYm40cE5oemQwcDdRSXdBbldn?oc=5",
-        "last_enrichment_attempt": "2026-12-26T15:39:02.978301+00:00",
+        "last_enrichment_attempt": "2026-12-26T22:39:33.200979+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1549,18 +1564,6 @@
             "modern",
             "photo_found"
         ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians paga vale-alimentação de Natal aos funcionários com cinco dias de atraso",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 20:24:02 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/corinthians-paga-vale-alimentacao-de-natal-aos-funcionarios-com-cinco-dias-de-atraso.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/corinthians-paga-vale-alimentacao-de-natal-aos-funcionarios-com-cinco-dias-de-atraso.ghtml",
-        "image": "https://s2-ge.glbimg.com/jtJzCw8aKqVeofeSfOJmrkrieA8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/k/sGBdVzRNKRR6HBEG851A/img-4777.jpg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
         "related_sources": []
     }
 ]
