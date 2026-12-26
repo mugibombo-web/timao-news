@@ -1,12 +1,30 @@
 [
     {
+        "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Sat, 26 Dec 2026 11:26:12 GMT",
+        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
+        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRGpEdTRCdlFpQmhITVBUSFk5MDNQMTMzNmZEVm80bWY1MHhuV0I0T2hGT1NpNF9BNXdZUDNJeVNGLWJrOHRnd1ljbVU3LU0yZWc5Y21TWUFVV2JJc0VCY2FRQ3E0eHJ0cFY2WE9ZeF9LS2VOYkhZMnh0SkhoLWp2Sk52N244dTNsYzFxNjM2UXhWQ3RQTnU1Si1EZ1dLTlhqUFByZFNZMGh4djNXTlJLSUdFTEY2eDUwb2ItX2QyUzA?oc=5",
+        "last_enrichment_attempt": "2026-12-26T11:38:51.264130+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
+    },
+    {
         "title": "Em ano difícil, veja quais reforços se salvaram no Corinthians em 2026",
         "source": "Gazeta Esportiva",
         "language": "Portuguese",
         "published": "Sat, 26 Dec 2026 10:00:48 +0000",
         "link": "https://www.gazetaesportiva.com/times/corinthians/em-ano-dificil-veja-quais-reforcos-se-salvaram-no-corinthians-em-2026/",
         "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/em-ano-dificil-veja-quais-reforcos-se-salvaram-no-corinthians-em-2026/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/kaio_cesar_corinthians_241226.webp"
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/kaio_cesar_corinthians_241226.webp",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Reforços que não vieram: como foi o ano dos alvos do Corinthians?",
@@ -21,7 +39,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Da idolatria à revolta, Memphis é simbolo de ano conturbado no Corinthians",
@@ -254,7 +273,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546577/relembre-as-vezes-em-que-o-corinthians-entrou-em-campo-no-natal",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYV8yX1Q0UlNhSk5lb0QwcHk2b09nckpmZERwWkQ1cHFLcU9xTmpoSldrR1pucjBrYi1XXzBBbXA0TGh4WnlBdmFtMF82a29iY09FUmFTT19Gby13dWh6aVM5bUVpRjNNcVYtUndTSm5sM2JXTUZYekFXdXlqOXNMcjFISlpvYk16ZWhuc3lveTg2Y3hiWGM0UTA0N2pzVzJBT0l3aHkwZG5vTlF2VkEwQnotaERoYk51ekNaX3dlSQ?oc=5",
-        "last_enrichment_attempt": "2026-12-26T04:51:03.888608+00:00",
+        "last_enrichment_attempt": "2026-12-26T11:38:50.985981+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -433,7 +452,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546572/ala-do-corinthians-aponta-queda-ofensiva-diante-do-minas-e-projeta-reacao-por-vaga-no-super-8",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbFJsNWttQlVIT094RGI2dWhUTll3TkRlb2trTGZVeVlveW95TjVmdmNndGdvQmpEeDNCYVFXODJtbHZyTHJXeUw1WDl6T1g2XzNxejRydi11VEliSkR5YXI3cEtzYWpWeVV0OVBaYzN3c3I3ZmJLdlFCblN3SUd5b1pNcTZYOVVUS21uZEpzUzNTQjZtYTBodUdlVkstLXYxR3RKNnhMbnJOT3UyaUFrbmtUanZoQ0htUWR6bjltQ3NDSlVkbXd3NFIxZEszYkVSZFFSb1pwelBLUURUb01UeFVMSnJWMHM?oc=5",
-        "last_enrichment_attempt": "2026-12-26T04:51:03.890551+00:00",
+        "last_enrichment_attempt": "2026-12-26T11:38:50.978949+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -559,7 +578,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546517/corinthians-recebe-nota-maxima-em-transparencia-contabil-em-estudo-sobre-clubes-das-americas",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX0NjMjlvS2FUNldWWERxZnpmczZLb1hQSml5QXd6TmN3OGVzUTNQLTRja2NjMjJRblM3cUpJRzNOQjNtQmRiZEhQUHRfaWpCMFlSd0VFU3YtcnBuTG1TenJXY3ZKaE53Z09SNC1oNE5TTGYwM25NTExVOFlGWXJtbTN1bDRtRjZLUGxVS3ZZbF82NVpoSnpNQm9NRFdxNllsTEpJMjdYNTMzTmczbFNuRFZDWXZyUndza0d5RmFxMnIzSHViZWhnVVdPWE9nbWloZnRkelVnQmI3ckRZeUZuV3ZtS3Vqdw?oc=5",
-        "last_enrichment_attempt": "2026-12-26T04:51:03.888089+00:00",
+        "last_enrichment_attempt": "2026-12-26T11:38:50.991470+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -574,7 +593,7 @@
         "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17674351",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pZkZNeWN0ZHhldXVqckYxMXdMZnFkc3MwcVhYdmtmN2NpOXBFNXU0dHVXZlNtR3VVWlNPbnJkYjd3RGphVHBuWHVKaVNYR25PSXQydDUyMjlTdGp4WGc?oc=5",
-        "last_enrichment_attempt": "2026-12-26T04:51:03.964260+00:00",
+        "last_enrichment_attempt": "2026-12-26T11:38:51.263822+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -748,11 +767,26 @@
         "publisher_url": "https://www.espn.com.br/futebol/artigo/_/id/17669450/acima-flamengo-corinthians-como-pior-clube-mundo-quer-ter-maior-programa-socios-brasil",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTk1Nd3BDemhWaGs5cUxwNVhvdmIyODNrMnVkVWxaYXZSVUZVaWJTQXB3X3dCbGE2aHRjczNVR0Jpd0VtSncwRmpFM1AwT0ptbjdjUC1CT1AxMklCYXhucld1R2xnNXlRWl9veTZBUGR4ZEZQRHM0Q1V5SDRrVjB5dkVNTzN5UWEwU1NDWk8wdURDdnhGYmZ5SkNWcVdBb3ExMWlFZUNWUS1QNmx4SUJVd0JfN1dNMWZ3RnJnVlNCMXlxalZHSTJKMEljQm5mdkZha1Y2T3JB?oc=5",
-        "last_enrichment_attempt": "2026-12-26T04:51:03.962331+00:00",
+        "last_enrichment_attempt": "2026-12-26T11:38:51.262620+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Corinthians fecha 2026 com segundo pior aproveitamento desde 2016; compare",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 12:04:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546400/corinthians-fecha-2026-com-segundo-pior-aproveitamento-desde-2016-veja-a-tabela",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546400/corinthians-fecha-2026-com-segundo-pior-aproveitamento-desde-2016-veja-a-tabela",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUDFidjVwQTZQeDZGa3dZSEtrN0VUOHFrZ3dyd0JNRGJBcDNzWlRYeFd3V1hhLXloanVOQ0QyVVg0Q3U3aEdSSjVLRGdmZkkzdWowOHZZN21na2lhQVJHY2E2ZFdwdmY0dzJWTXAwUmQ0YW1neXhTbzl4ck9BRWQ4NHJWREFINkoxOHRpRG50SUYtckpGcDJxNm9QVTVWVERFRkhFQWFIWnpHWlU0d2p1YUNiY2Z2NlVpeE5NaVR2SEt5dV96T0otbWg3V09nb3l1bTg3Vw?oc=5",
+        "last_enrichment_attempt": "2026-12-26T11:38:51.280370+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "OneFan contesta saída do Corinthians com Ticketmaster e aponta prejuízo financeiro ao clube",
@@ -1076,7 +1110,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546545/onefan-contesta-saida-do-corinthians-com-ticketmaster-aponta-prejuizo-financeiro-ao-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeXNROV9OS0dOTXFrZlU3MEpOaXFPSUdqZkN0V2dJU0VDTUFmNm1tZk5aQ3VfZGZ5TTZTRVR4OFFlRTBFN1hCeHZZWko5b3U5eFNfNlo1SnhfaDM3YjAtZUl2Qi1haTJ0akFrdEM1a01tMmFCUllOX3BRUE9jSDczR2FkWE1rcW15a2lMQ2Vib20xTzZUbDJrX1FFZjFTUFp2ZXNKcXRsaHF0UGJ3anJYMHNkSWpQM0Raa2lYRE0xZDA5LVd6T0pmVXZfUF9qR21qa0kxRGo0U3kyXzJDZ2xuNk1n?oc=5",
-        "last_enrichment_attempt": "2026-12-26T04:51:03.927967+00:00",
+        "last_enrichment_attempt": "2026-12-26T11:38:51.306882+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1098,7 +1132,7 @@
         "publisher_url": "https://www.meutimao.com.br/imagem-do-corinthians/202582/thiago-ayres-acompanha-aquecimento-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUg0MWdnenhPd1Rfa1M0ZGlTMlhhZmZvMmw0TGlrUmZfaE1vV0NHSlRNVUdFWDFoUm1la2s3TkpHenFuZGlYWHU2TnVoNjllY2lNN0ZELTRZSlg0NmhWeFJvTzJaTm9wZWk2TnFUbi11OW92TUdXckdJemRQaHZwSzV6OHgzSk5jNXYyWHlTajlTSWpuZk5sWkxSWk84cnI5OTl2NWVUV1BwZw?oc=5",
-        "last_enrichment_attempt": "2026-12-26T04:51:03.927166+00:00",
+        "last_enrichment_attempt": "2026-12-26T11:38:51.307296+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1113,7 +1147,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546539/corinthians-registra-rescisao-de-contrato-com-atacante-cedido-a-portuguesa",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZUVNVktFY3ZmaGhJOTYwYU1raFVrTW5ibnF4OFhycVJkSUtOR2NTUi1uQmNmMTB4Y1dkbjBRX3ZzZzRJbVZNVXJ0Um01YjZTcnF1bVpEaGpuUWJfSzlOZThISkJsOTBESnA2YW5fME9ZWnFuQmJlOG83M0MyS1YyVEtrNlpSRjFDd3REUWNTbkIxai01bjl4M2kzalVhWW1RbldaLUdUZXdPSmZzS3ZzM3pPTWUzNVg4clMwT0FnLTcyaElObXRTTDBJY1c3UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-26T04:51:03.957726+00:00",
+        "last_enrichment_attempt": "2026-12-26T11:38:51.301025+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1128,7 +1162,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546543/supervisor-de-futebol-do-corinthians-se-despede-do-clube-nas-redes-sociais",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdlRQU2o1RkYxWHBXWjBidENWaVhISTlsSU95LWFkSWlaNTZNbGZFb2tlWlhycUF3QVU1bFFibkp4LVRVNTlZemh0RS1zZk9mVmxZX2hHNWtETTJzN3A2LVFXNlpGR2k2QnRJQlJiQWcwenR2eE4zU0pJbGlYczE1R21ZM0tiS3VuZ3ZSQ0F3SlpaVFNWcEROOWJ1aUM0cUJMVWd6V2RIc0NuaU5YWUFhQ0ZoU3BlS0tIS2RfWGZwalNJSUJ6czVfc092OXB3dw?oc=5",
-        "last_enrichment_attempt": "2026-12-26T04:51:03.955401+00:00",
+        "last_enrichment_attempt": "2026-12-26T11:38:51.314612+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1470,7 +1504,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUERqNGRTbmNfZDJKRjh1Nk43eDRCMlMzYzNyUmlLenFBWWVMRjNMdEtXbk9FSG9BNGY3ZU04R3lwNnY5OXE5TDFQbWxRb1JVTnhiaTQ1RldubG1ONTZTX0R0Z1ZSRldmUHJublV1ZTl6M3A5Q056bWwwUi1yMG9SenNFak1GSnBlQnY2YzFVZjFOcWlmbVc4d21JdkdJYVJzZXlDU1FEMjJvZ3hnX3JDZVppTU0tQXhCVTBPSjZ5LXJXczNVQk5IRlpWdUpBaHVWU2V6cDBwZHhTZkRqcmZXdmFCSS1yeGpL?oc=5",
-        "last_enrichment_attempt": "2026-12-26T04:51:03.996247+00:00",
+        "last_enrichment_attempt": "2026-12-26T11:38:51.338643+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1565,37 +1599,6 @@
         "image": "https://conteudo.imguol.com.br/c/esporte/8d/2026/11/29/neymar-celebra-gol-em-vitoria-x-santos-jogo-do-brasileirao-1795985315719_v2_615x300.jpg",
         "discovery_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa2pUNWlqM0FpaENYdVplbENMSTJ6MWUzTnotTUVWaUgxeXUtYXFlMk9jQnpnVW1GUGJXVVlWX2s0R1VqSEhTRVFqbnp0LTIwWDU2QS05bldqS2YxUHppdUF3cTA2Y0tUVy1KbGU3TFl0WVB2VXJqOHJteE9WUTEtdXdqSzNQOTV0M21IQjczeHh1Q2ZmY0lzNjFwSFE2TF9FTkREbkFhcFFiUVRUblBKcjA5YmlqTUgxUkVGUldYU0p2VDhHNUxOT1BROEhXTUlEOGQ1SmYyUjVONV9NMnc?oc=5",
         "last_enrichment_attempt": "2026-12-23T14:58:47.939500+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "'Rebelião' e 'motim': atraso na volta de jogadores aos treinos no Corinthians vira destaque na Espanha",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 14:02:20 GMT",
-        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17670744/corinthians-rebeliao-motim-atraso-volta-jogadores-treinos-vira-destaque-espanha",
-        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17670744/corinthians-rebeliao-motim-atraso-volta-jogadores-treinos-vira-destaque-espanha",
-        "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1203%2Fr1754801_1296x729_16%2D9.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPckJhTERHVzh3dnN3WGZPc05OdjM0OWFyU0MwNzZ6aTQ1YVA4MWpfMzlnWVg3c0lacjNzdUgzMmxGOW56eGRXVHZxdVF2RU8xQTJYYVNTOGFUTW5MNXJWUmxOV0xjbWZKYjhQNEQ5dUZmSmdTcnNvUW1xclhITlRKcnJCc0hUcUlXam9taUt4V3FWQURnRExhNnN0ZzFPWnZuN2hPRExNb3Z0VmVKSzUxdFBYeVNPZFBpcm45RDZfNm1UNkVHaDc0bWo3U1B3WGJPakc5T08tcEdEYkYz?oc=5",
-        "last_enrichment_attempt": "2026-12-23T20:46:54.907419+00:00",
-        "enrichment_status": [
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Mauro: 'Memphis não fez nada demais no Corinthians! Idolatria sem sentido'",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 13:20:42 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/mauro-cezar-memphis-nao-fez-nada-demais-no-corinthians.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/mauro-cezar-memphis-nao-fez-nada-demais-no-corinthians.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/4e/2026/03/15/memphis-depay-do-corinthians-comemora-gol-contra-o-santos-pelo-campeonato-brasileiro-1773629400756_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWRIRk5lRWR4dlpXcWI5c1BpT3RmTGhvRHZYU2ppVDJkWFctbm1JSktkYVRFb2RkaTR4VUtvNXZXWGpadExRWHNDSFNuT1VrTnpBdnhiM3JXMEtsXzEzXzFnZ3VNZTIzLVZCbkUtSmhTNHVxVUNkb0RPdkJSSWJnTVF6VlN6cmlIN09DQzJGUWE0djAtSEdpZVl0bzkxTWJ0Z1Q0T1BuQUFwd3M1YzFNeUpQb205a3ZuR19QMVVNcVBXajR2?oc=5",
-        "last_enrichment_attempt": "2026-12-23T14:04:11.160637+00:00",
         "enrichment_status": [
             "modern",
             "photo_found"
