@@ -1,5 +1,29 @@
 [
     {
+        "title": "Memphis e mais: veja jogadores do Corinthians que decepcionaram em 2026",
+        "source": "Gazeta Esportiva",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 10:00:14 +0000",
+        "link": "https://www.gazetaesportiva.com/times/corinthians/memphis-e-mais-veja-jogadores-do-corinthians-que-decepcionaram-em-2026/",
+        "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/memphis-e-mais-veja-jogadores-do-corinthians-que-decepcionaram-em-2026/",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/251100.webp"
+    },
+    {
+        "title": "Os protagonistas de um ano conturbado no Corinthians",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 10:00:00 GMT",
+        "link": "https://www.lance.com.br/corinthians/os-protagonistas-de-um-ano-conturbado-no-corinthians.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/os-protagonistas-de-um-ano-conturbado-no-corinthians.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Corinthians-2-scaled-aspect-ratio-512-320.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT3M0UEVVd1dQX0hnUlZVSnRwRUlZci12bkRpemFpbGp0RTc2MkVzTG11aUFHd2VNS2dBaExTbkxyQVRLMElXNnExbmlNdTRBdndWRzU2eHVtWVU5TGNUSTM3VFFtcUd6cmxtSEdkZm1lRllBRE05WGR1QlI5WnBrRHNhYTM1X1p2T1Fna3NYQlpfb2ozZjV4emNB?oc=5",
+        "last_enrichment_attempt": "2026-12-27T10:40:56.791725+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Corinthians tem raio-x interno com financeiro à frente da transição",
         "source": "UOL",
         "language": "Portuguese",
@@ -87,7 +111,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546579/meia-do-corinthians-iguala-recorde-de-jogos-por-clubes-na-carreira-aos-41-anos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQkZzU1hqRXlZNXhqZ0hCT2dGX25iUW8wd2M3dC12RXhhbFQ0azNJb2xPc1Bia01KdVZtQWMwYjJqNGlISE5YVVBqTHNveFJIZkFDcEQ3SkpQRzJYWXdQSE9uNWJYMnNKV2s5TWxWVk1SRlhyMTVBQURvR3lUQWk2M2doazRkcmZmaUJlX3prZzlXX3oxaTF6Y2ZEU2VEQlg2ZXpJcWI2Vl9xbjJDVllwSEpoNUhXNy1sZkZCWHZkc1Aybi0yUWd0dWZ0Q01BcE1NZjhF?oc=5",
-        "last_enrichment_attempt": "2026-12-27T03:53:50.517658+00:00",
+        "last_enrichment_attempt": "2026-12-27T10:40:56.562316+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -192,7 +216,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Patrocinador do Corinthians projeta chegar a 5 milhões de assinantes em 2027",
@@ -390,7 +415,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Joia 2027: Caramico jogou tênis com Nadal e passou por rival antes de virar promessa do Corinthians",
@@ -1507,43 +1533,6 @@
         "image": "https://static.wixstatic.com/media/9d39e6_622cc0efb7d84565a8dcf39a7fa2df99~mv2.jpg/v1/fit/w_950,h_534,al_c,q_80/file.png",
         "discovery_url": null,
         "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "OneFan contesta saída do Corinthians com Ticketmaster aponta prejuízo financeiro ao clube",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 23:29:43 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546545/onefan-contesta-saida-do-corinthians-com-ticketmaster-aponta-prejuizo-financeiro-ao-clube",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546545/onefan-contesta-saida-do-corinthians-com-ticketmaster-aponta-prejuizo-financeiro-ao-clube",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeXNROV9OS0dOTXFrZlU3MEpOaXFPSUdqZkN0V2dJU0VDTUFmNm1tZk5aQ3VfZGZ5TTZTRVR4OFFlRTBFN1hCeHZZWko5b3U5eFNfNlo1SnhfaDM3YjAtZUl2Qi1haTJ0akFrdEM1a01tMmFCUllOX3BRUE9jSDczR2FkWE1rcW15a2lMQ2Vib20xTzZUbDJrX1FFZjFTUFp2ZXNKcXRsaHF0UGJ3anJYMHNkSWpQM0Raa2lYRE0xZDA5LVd6T0pmVXZfUF9qR21qa0kxRGo0U3kyXzJDZ2xuNk1n?oc=5",
-        "last_enrichment_attempt": "2026-12-27T07:56:55.054230+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "OneFan contesta saída do Corinthians com Ticketmaster e aponta prejuízo financeiro ao clube",
-                "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNalVibGFLb3hhWnJOdEVmbFl0bTdKVFhOZDh3QVdBWTlwcTFDRjl3dEdLU2xDRGdlZUMtWTVZc1N4VS1wdEpTZFpmckRkbnE1c0pWOVVqZE4zVWFhTHVZOGZlT0d5dW5tcEZfVWR4eEtuQVkxa1V0SFVQNHRFSU1HT1l0T0VyWHFqNzRESFNZNk5XdlkxWWpZaWNMbnBKejNlWU9YbjZMOHEzeXJ5Q3FCVnliYl9IVW1pQzRKSVZjMFFyLXpBLUpMMzNvYUM4T1F5Z0s3bDhMaVdReDFFdVc3ajNjZGc?oc=5",
-                "published": "Wed, 23 Dec 2026 23:29:00 GMT"
-            }
-        ]
-    },
-    {
-        "title": "Thiago Ayres acompanha aquecimento do Corinthians",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 23:24:24 GMT",
-        "link": "https://www.meutimao.com.br/imagem-do-corinthians/202582/thiago-ayres-acompanha-aquecimento-do-corinthians",
-        "publisher_url": "https://www.meutimao.com.br/imagem-do-corinthians/202582/thiago-ayres-acompanha-aquecimento-do-corinthians",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUg0MWdnenhPd1Rfa1M0ZGlTMlhhZmZvMmw0TGlrUmZfaE1vV0NHSlRNVUdFWDFoUm1la2s3TkpHenFuZGlYWHU2TnVoNjllY2lNN0ZELTRZSlg0NmhWeFJvTzJaTm9wZWk2TnFUbi11OW92TUdXckdJemRQaHZwSzV6OHgzSk5jNXYyWHlTajlTSWpuZk5sWkxSWk84cnI5OTl2NWVUV1BwZw?oc=5",
-        "last_enrichment_attempt": "2026-12-27T07:56:55.071872+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
         "related_sources": []
     }
 ]
