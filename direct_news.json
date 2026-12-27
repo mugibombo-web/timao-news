@@ -709,7 +709,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Ala do Corinthians aponta queda ofensiva diante do Minas e projeta reação por vaga no Super 8",
@@ -909,6 +910,21 @@
         "related_sources": []
     },
     {
+        "title": "Jogos do Corinthians com presença de Lucas Santiago",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 16:52:40 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/lucas-santiago",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/lucas-santiago",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uZnR2aGlpc05tSmhRbnllWVdGNE9kWGJyS1FfMUpjbS1oRjk1VUg2bzlIVmZQRWxKTnJfeUl0QXZ3WGNDZlZFWmhBMXdTajhDUnF3dTFDQ1J1aVozNlFTQ3UyOHNxUmktNVlGUkgtcF9zOWRoWi05WW9VYlhmMUU?oc=5",
+        "last_enrichment_attempt": "2026-12-27T00:10:09.937957+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Corinthians recebe R$ 40 milhões da XP e paga parcelas de acordo com a União, salários e 13º",
         "source": "GE Corinthians",
         "language": "Portuguese",
@@ -1042,6 +1058,21 @@
         "related_sources": []
     },
     {
+        "title": "Jogos do Corinthians com presença de Nhigt",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Thu, 24 Dec 2026 12:08:07 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/nhigt",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/nhigt",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hNDNRT3RiZ1VuaVlLanZiSmN1VWtyQzdUQ0x1S3VLYXA3UW00WkJzVmFCdktFZDFrUlptdzFnMVZvVmZzR1IzX25ZdFVVUFlIcF9UdHVFdUxZYWJoanNjZlpSamIxdnpfOTZHTGgxVU5HcGM?oc=5",
+        "last_enrichment_attempt": "2026-12-27T00:10:09.941008+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Corinthians fecha 2026 com segundo pior aproveitamento desde 2016; compare",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -1099,7 +1130,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Supervisor de futebol deixa o Corinthians em meio à reformulação do departamento",
@@ -1531,40 +1563,5 @@
             "photo_found"
         ],
         "related_sources": []
-    },
-    {
-        "title": "Gaviões da Fiel rebate conselheira do Corinthians sobre vaquinha da Arena: “Não ficou com um centavo”",
-        "source": "InfoTimao",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 21:15:20 GMT",
-        "link": "https://www.infotimao.com.br/post/gavioes-da-fiel-vaquinha-corinthians-miriam-athie-doe-arena",
-        "publisher_url": "https://www.infotimao.com.br/post/gavioes-da-fiel-vaquinha-corinthians-miriam-athie-doe-arena",
-        "image": "https://static.wixstatic.com/media/9d39e6_fbc337bb709443ddbe6a449e2eb2078b~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Conselho Deliberativo do Corinthians marca data para posse de Janikian e nova diretoria",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 21:10:00 GMT",
-        "link": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/23/conselho-deliberativo-do-corinthians-marca-data-para-posse-de-janikian-e-nova-diretoria.htm",
-        "publisher_url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/23/conselho-deliberativo-do-corinthians-marca-data-para-posse-de-janikian-e-nova-diretoria.htm",
-        "image": "https://conteudo.imguol.com.br/c/_layout/v3/logo-30-anos/share-30-anos.png",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQei14VENUblRaeU82WTZ0R3JIdHJ5VEFhMXNINm1HS1J0MWE2UUd6TTdXeTZKblhnV3pWNlBkSDlheVd4T0dtckphenFnM2EtVjRGc2hoRWZ3U2g5RmJCSWVWVm9tVlhzeXNNVm9vNEVPZWhRd3VSUGpIU0N5dk1ldlhqcjlRYjR4NlVIVHdLV0cxWjdCVkM3bk1tRU5hZG9YZXhZQWhHVV9LQzlDWmE3eU5RWHhFMHFtWmhJaFU3VjZRU2hlOU4yMm5lbWd5b0dtQjFwSkZJRFQwdE1VQ016RG9XeW5uYnQzYzgyZXdsTQ?oc=5",
-        "last_enrichment_attempt": "2026-12-23T21:43:55.962221+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": [
-            {
-                "source": "BOL",
-                "title": "Conselho Deliberativo do Corinthians marca data para posse de Janikian e nova diretoria",
-                "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUV8tU0syMlFYSFdDNG84QW5Cb3ozR3l4ckhlOGxsLXpGX0dNbkRtVk5aWURkbVozWG5MTlZMSjN5U3k3S0RsOHRkNEZxOVp3cG9BVS03WG1RZzVFTWpHZVE3eWZGTlVJQ2M4NVVpWEdDTGJEN1JyTlNHXzAzNVN0MGRMeGF2RnpxTWtLRVRmOW5FZ1NxeXRSekhfWUFaSnFiSHhmWER4U0RfcWE3ZHloV3FseExxLVJ4WU85LXVRTGZ2ZGYycXQ5S0ZocEM1NUFxT3NvNTZPTHrSAdgBQVVfeXFMTVFfLVNLMjJRWEhXQzRvOEFuQm96M0d5eHJIZThsbC16Rl9HTW5EbVZOWllEZG1aM1huTE5WTEozeVN5N0tEbDh0ZDRGcTlad3BvQVUtN1htUWc1RU1qR2VRN3lmRk5VSUNjODVVaVhHQ0xiRDdSck5TR18wMzVTdDBkTHhhdkZ6cU1rS0VUZjluRWdTcXl0UnpIX1lBWkpxYkh4ZlhEeFNEX3FhN2R5aFdxbHhMcS1SeFlPOS11UUxmdmRmMnF0OUtGaHBDNTVBcU9zbzU2T0x6?oc=5",
-                "published": "Wed, 23 Dec 2026 21:10:00 GMT"
-            }
-        ]
     }
 ]
