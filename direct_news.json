@@ -1,5 +1,17 @@
 [
     {
+        "title": "GYM: saída de Yuri Alberto encerra ciclo do trio que fez sucesso no Corinthians; veja números",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 07:00:01 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/gym-saida-de-yuri-alberto-encerra-ciclo-do-trio-que-fez-sucesso-no-corinthians-veja-numeros.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/gym-saida-de-yuri-alberto-encerra-ciclo-do-trio-que-fez-sucesso-no-corinthians-veja-numeros.ghtml",
+        "image": "https://s2-ge.glbimg.com/ReCf2MpqMmcsrPJXHQ-DzJ4tn_I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/A/JzQxAtSN6y0co4QpAUdg/249869.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
         "title": "Corinthians confirma data e horário da posse de Sérgio Janikian no Parque São Jorge",
         "source": "InfoTimao",
         "language": "Portuguese",
@@ -20,9 +32,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546613/corinthians-aparece-entre-os-tres-clubes-mais-valiosos-do-brasil-em-2026-veja-avaliacao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHRmZGRmSTQ4M1VfZmlFcVdsS0t1VGJhaC1YOHcwNG5SeDlBWjNVenNpSTVXb25RenJYS2J3alZRMWJ5QTVrS0pEV2ROVG1QX1pIZEFvMzFtb0hmRmh5SDZNWnJzeUhsckNkT25jWlFMUzU1TU82R3g4dFN4U2RVd0I3S1F4NkhNZjlZcUhvcUxGNmZQTHp2a25oejR4M09qN2xmQ0Y4MmFDMjFFRXlhaTloQ3QtQnp5VWlhWU5hWlNCdDNXdWlrTVNwVUhjV1RINlBueG1xc19la182Q0NJ?oc=5",
-        "last_enrichment_attempt": "2026-12-27T01:40:21.314100+00:00",
+        "last_enrichment_attempt": "2026-12-27T07:56:55.014029+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -351,6 +362,21 @@
         "related_sources": []
     },
     {
+        "title": "Jogos do Corinthians com presença de José Lacerda",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 26 Dec 2026 07:25:02 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jose-ramon-silva-lac",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jose-ramon-silva-lac",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORW41Zk1YdU9hbGpCSm1YWFROR0xaejdkcG5lSS1ic2liMUs3eTA2RWp0dXBvRWRCWUtwczFYRTMyYWdlQ3NCdmhzMVhtMWVORldla00yVVJWLTJrc1BUc1ZPelRIcklyVVZjbGxhc1FyTVUyczNpdjFmQVRMVFk1WHlVNDRmOUU?oc=5",
+        "last_enrichment_attempt": "2026-12-27T07:56:55.096292+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Joia 2027: Caramico jogou tênis com Nadal e passou por rival antes de virar promessa do Corinthians",
         "source": "GE Corinthians",
         "language": "Portuguese",
@@ -565,7 +591,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546577/relembre-as-vezes-em-que-o-corinthians-entrou-em-campo-no-natal",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYV8yX1Q0UlNhSk5lb0QwcHk2b09nckpmZERwWkQ1cHFLcU9xTmpoSldrR1pucjBrYi1XXzBBbXA0TGh4WnlBdmFtMF82a29iY09FUmFTT19Gby13dWh6aVM5bUVpRjNNcVYtUndTSm5sM2JXTUZYekFXdXlqOXNMcjFISlpvYk16ZWhuc3lveTg2Y3hiWGM0UTA0N2pzVzJBT0l3aHkwZG5vTlF2VkEwQnotaERoYk51ekNaX3dlSQ?oc=5",
-        "last_enrichment_attempt": "2026-12-27T01:40:21.314633+00:00",
+        "last_enrichment_attempt": "2026-12-27T07:56:55.018983+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -759,7 +785,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546572/ala-do-corinthians-aponta-queda-ofensiva-diante-do-minas-e-projeta-reacao-por-vaga-no-super-8",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbFJsNWttQlVIT094RGI2dWhUTll3TkRlb2trTGZVeVlveW95TjVmdmNndGdvQmpEeDNCYVFXODJtbHZyTHJXeUw1WDl6T1g2XzNxejRydi11VEliSkR5YXI3cEtzYWpWeVV0OVBaYzN3c3I3ZmJLdlFCblN3SUd5b1pNcTZYOVVUS21uZEpzUzNTQjZtYTBodUdlVkstLXYxR3RKNnhMbnJOT3UyaUFrbmtUanZoQ0htUWR6bjltQ3NDSlVkbXd3NFIxZEszYkVSZFFSb1pwelBLUURUb01UeFVMSnJWMHM?oc=5",
-        "last_enrichment_attempt": "2026-12-27T01:40:21.297461+00:00",
+        "last_enrichment_attempt": "2026-12-27T07:56:55.014597+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -885,7 +911,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546517/corinthians-recebe-nota-maxima-em-transparencia-contabil-em-estudo-sobre-clubes-das-americas",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX0NjMjlvS2FUNldWWERxZnpmczZLb1hQSml5QXd6TmN3OGVzUTNQLTRja2NjMjJRblM3cUpJRzNOQjNtQmRiZEhQUHRfaWpCMFlSd0VFU3YtcnBuTG1TenJXY3ZKaE53Z09SNC1oNE5TTGYwM25NTExVOFlGWXJtbTN1bDRtRjZLUGxVS3ZZbF82NVpoSnpNQm9NRFdxNllsTEpJMjdYNTMzTmczbFNuRFZDWXZyUndza0d5RmFxMnIzSHViZWhnVVdPWE9nbWloZnRkelVnQmI3ckRZeUZuV3ZtS3Vqdw?oc=5",
-        "last_enrichment_attempt": "2026-12-27T01:40:21.289628+00:00",
+        "last_enrichment_attempt": "2026-12-27T07:56:55.044946+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1133,7 +1159,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546400/corinthians-fecha-2026-com-segundo-pior-aproveitamento-desde-2016-veja-a-tabela",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUDFidjVwQTZQeDZGa3dZSEtrN0VUOHFrZ3dyd0JNRGJBcDNzWlRYeFd3V1hhLXloanVOQ0QyVVg0Q3U3aEdSSjVLRGdmZkkzdWowOHZZN21na2lhQVJHY2E2ZFdwdmY0dzJWTXAwUmQ0YW1neXhTbzl4ck9BRWQ4NHJWREFINkoxOHRpRG50SUYtckpGcDJxNm9QVTVWVERFRkhFQWFIWnpHWlU0d2p1YUNiY2Z2NlVpeE5NaVR2SEt5dV96T0otbWg3V09nb3l1bTg3Vw?oc=5",
-        "last_enrichment_attempt": "2026-12-27T01:40:21.338129+00:00",
+        "last_enrichment_attempt": "2026-12-27T07:56:55.045426+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1476,7 +1502,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546545/onefan-contesta-saida-do-corinthians-com-ticketmaster-aponta-prejuizo-financeiro-ao-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeXNROV9OS0dOTXFrZlU3MEpOaXFPSUdqZkN0V2dJU0VDTUFmNm1tZk5aQ3VfZGZ5TTZTRVR4OFFlRTBFN1hCeHZZWko5b3U5eFNfNlo1SnhfaDM3YjAtZUl2Qi1haTJ0akFrdEM1a01tMmFCUllOX3BRUE9jSDczR2FkWE1rcW15a2lMQ2Vib20xTzZUbDJrX1FFZjFTUFp2ZXNKcXRsaHF0UGJ3anJYMHNkSWpQM0Raa2lYRE0xZDA5LVd6T0pmVXZfUF9qR21qa0kxRGo0U3kyXzJDZ2xuNk1n?oc=5",
-        "last_enrichment_attempt": "2026-12-27T01:40:21.337232+00:00",
+        "last_enrichment_attempt": "2026-12-27T07:56:55.054230+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1498,7 +1524,7 @@
         "publisher_url": "https://www.meutimao.com.br/imagem-do-corinthians/202582/thiago-ayres-acompanha-aquecimento-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUg0MWdnenhPd1Rfa1M0ZGlTMlhhZmZvMmw0TGlrUmZfaE1vV0NHSlRNVUdFWDFoUm1la2s3TkpHenFuZGlYWHU2TnVoNjllY2lNN0ZELTRZSlg0NmhWeFJvTzJaTm9wZWk2TnFUbi11OW92TUdXckdJemRQaHZwSzV6OHgzSk5jNXYyWHlTajlTSWpuZk5sWkxSWk84cnI5OTl2NWVUV1BwZw?oc=5",
-        "last_enrichment_attempt": "2026-12-27T01:40:21.348330+00:00",
+        "last_enrichment_attempt": "2026-12-27T07:56:55.071872+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1513,40 +1539,10 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546539/corinthians-registra-rescisao-de-contrato-com-atacante-cedido-a-portuguesa",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZUVNVktFY3ZmaGhJOTYwYU1raFVrTW5ibnF4OFhycVJkSUtOR2NTUi1uQmNmMTB4Y1dkbjBRX3ZzZzRJbVZNVXJ0Um01YjZTcnF1bVpEaGpuUWJfSzlOZThISkJsOTBESnA2YW5fME9ZWnFuQmJlOG83M0MyS1YyVEtrNlpSRjFDd3REUWNTbkIxai01bjl4M2kzalVhWW1RbldaLUdUZXdPSmZzS3ZzM3pPTWUzNVg4clMwT0FnLTcyaElObXRTTDBJY1c3UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-27T01:40:21.345692+00:00",
+        "last_enrichment_attempt": "2026-12-27T07:56:55.080937+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
-        "related_sources": []
-    },
-    {
-        "title": "Supervisor de futebol do Corinthians se despede do clube nas redes sociais",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 22:40:13 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546543/supervisor-de-futebol-do-corinthians-se-despede-do-clube-nas-redes-sociais",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546543/supervisor-de-futebol-do-corinthians-se-despede-do-clube-nas-redes-sociais",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdlRQU2o1RkYxWHBXWjBidENWaVhISTlsSU95LWFkSWlaNTZNbGZFb2tlWlhycUF3QVU1bFFibkp4LVRVNTlZemh0RS1zZk9mVmxZX2hHNWtETTJzN3A2LVFXNlpGR2k2QnRJQlJiQWcwenR2eE4zU0pJbGlYczE1R21ZM0tiS3VuZ3ZSQ0F3SlpaVFNWcEROOWJ1aUM0cUJMVWd6V2RIc0NuaU5YWUFhQ0ZoU3BlS0tIS2RfWGZwalNJSUJ6czVfc092OXB3dw?oc=5",
-        "last_enrichment_attempt": "2026-12-27T01:40:21.379101+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Morre Luis Paulo Rosenberg, diretor de marketing do Corinthians em gestões de Andrés Sanchez e Mário Gobbi",
-        "source": "Terceiro Tempo",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 22:40:00 GMT",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNlFwdV9UUlU5aGJMREhvV2xSVjNNS2JiR0l5aWVEQk90Y3lZS3RCNFp4UHBOdjR0RUJPWHV0MklEU2U3RnppQ253MXMtR2M0azBvUkZZdFJOYlNtbkoxR1dIbTVLa0pFS3BUSVBEaDFyenNOcGNiYVEySUR5M0o3UGZDb1pKU05WcXB1b2ZzU3hxUVM4YlgteTJlb0dqbUVuVTduM3l5bE12OTUtc3VkSEx4ZWRPQUxadHVWY3lSS2IxUjVpcHNZZUVuRDBkRVpxWnVTWmk0anVndzB6UDdFZQ?oc=5",
-        "publisher_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNlFwdV9UUlU5aGJMREhvV2xSVjNNS2JiR0l5aWVEQk90Y3lZS3RCNFp4UHBOdjR0RUJPWHV0MklEU2U3RnppQ253MXMtR2M0azBvUkZZdFJOYlNtbkoxR1dIbTVLa0pFS3BUSVBEaDFyenNOcGNiYVEySUR5M0o3UGZDb1pKU05WcXB1b2ZzU3hxUVM4YlgteTJlb0dqbUVuVTduM3l5bE12OTUtc3VkSEx4ZWRPQUxadHVWY3lSS2IxUjVpcHNZZUVuRDBkRVpxWnVTWmk0anVndzB6UDdFZQ?oc=5",
-        "image": null,
-        "last_enrichment_attempt": "2026-12-27T02:53:29.579422+00:00",
-        "enrichment_status": [
-            "unknown_publisher"
-        ],
-        "discovery_url": null,
         "related_sources": []
     }
 ]
