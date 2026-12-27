@@ -1,5 +1,35 @@
 [
     {
+        "title": "Sylvinho revela motivo para não retornar ao Corinthians em 2026",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 12:21:37 GMT",
+        "link": "https://www.lance.com.br/corinthians/sylvinho-revela-motivo-para-nao-retornar-ao-corinthians-em-2026.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/sylvinho-revela-motivo-para-nao-retornar-ao-corinthians-em-2026.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Sylvinho-Corinthians-aspect-ratio-512-320.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM3Z6WUxuRFRqOGFpN2hrUURZV2J5WmxUblFUZWdjZllpMzBMVEFEYjM0bmtUcWxqVGZ4WUFhY2UtTFFSUk9UVkFaUENVM3Ezc3Y1VjdmSEZZZkRMWk90QnU0ajZYRmpCRFdINmpBOEtPTHZtdWlzQ2JYcEhhVHZGMWhKa1Fzd2U5OTNKNUx1aGd1T2IxeDEtcUl5aW1wZjBhbW45aDMtSzU?oc=5",
+        "last_enrichment_attempt": "2026-12-27T12:54:35.587270+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "Corinthians termina 2026 com quinto maior percentual de derrotas do século XXI",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 12:05:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546629/corinthians-termina-2026-com-quinto-maior-percentual-de-derrotas-do-seculo-xxi",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546629/corinthians-termina-2026-com-quinto-maior-percentual-de-derrotas-do-seculo-xxi",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONzBiVUl1dEIyLXA1UzNBeXJsYkFKMkYwU1k5d29fT2ZCaWxHNG1OQmxJOW5BNE9aR3JSWHFhU3gtTkMxSWZpbDRkLUo2X0kxWEItdlVlTUgzNDhqcnFEdWNYV2FwYnQ2Tk1SVEVwQkdCdS1CYkkwZGY3MXVtbTZmb2lISkVGVElEa2ZvNFZ2Y3RoQlNMcDRwcWZzd212TnpYclZ6aHhwZ2tHd0xFZks4c1Nici1OTEFMc052cUxwYlVsSnE3bG5GNFNoSVRfYks0dzA0?oc=5",
+        "last_enrichment_attempt": "2026-12-27T12:54:35.392166+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Memphis e mais: veja jogadores do Corinthians que decepcionaram em 2026",
         "source": "Gazeta Esportiva",
         "language": "Portuguese",
@@ -68,7 +98,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians confirma data e horário da posse de Sérgio Janikian no Parque São Jorge",
@@ -278,7 +309,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546633/conselho-do-corinthians-confirma-data-da-posse-de-janikian-e-detalha-cerimonia-no-parque-sao-jorge",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdzNkM25nMnh6cWZhd0thUnVpTFF1SnRDRmJvaVN6b0NSVExaaXNGTHhYTzJ1N1B5bnYwUGw3RUx3dTI4UWdnZjU5VEQyUDVDZWRyRG1lcDlpOTBkbHV2YzNJMmZVOE1fTGo3bmVVN2xJNWJNMVRld2s2Q0p2dE9VYW1Wc3lsV0ZrVFFCeERfSGhvcWlGYTF1U3BrbWlaLVdGSTBYQ0YzaEhRUXU1TDN2V09FdWtBS2lHdVBFbmJGQXRqTFNrYWh2a2RKSnoxN3FuVTVodGFTYS1fd0p0NnBfTTVxNWNaUkthVzlYalhR?oc=5",
-        "last_enrichment_attempt": "2026-12-27T05:48:26.175402+00:00",
+        "last_enrichment_attempt": "2026-12-27T12:54:35.267150+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -559,7 +590,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546607/treinador-do-corinthians-publica-video-celebrando-o-natal-e-pedindo-por-um-mundo-mais-pacifico",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbm5sYTUwQU9qbF9xVUFCRGthbjlFX3h1dWRVdkJNR1BYb014MGYxWjJVVUt1aE5GN1BVNGVpQWtjTnFuUjZKTEtMRjJaSHlWSXNMV0JuTng2aE1QakRQT0JaUUN0SkZvZHBjZ25ObHQ4ZDg1d2xJWThRQzF4WXdwWHctcm1zSmJtYVF6TlkxMmR4VmtydVNzQThORWRKTzBxckdxdXJERUNJS0l4OFF5MUVRZmVmZFVjMS1oZWhhNTlpQnhBTmdxNG1yQllFS2xlajVlNlhCLWNsMDFac0JTcHZTWTdES3ZZ?oc=5",
-        "last_enrichment_attempt": "2026-12-27T05:48:26.178995+00:00",
+        "last_enrichment_attempt": "2026-12-27T12:54:35.268936+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -696,7 +727,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546561/corinthians-encerra-sequencia-inedita-como-mandante-fora-do-parque-sao-jorge",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcUxQNG1GVmZpeWZ6SGdmZmhVUEg0eExaNlM3MWo5WS04ZkNBMDVGdjBTYmZXOGlyNDBuc1JrNDM4RlpnSF9kTHZORG54TGxHVHpXQ2hQamFhV0Rad0k2alp0M1N2RTd1VEREVGVsWEtkRG9PUFZSRDlBTjFkV2ktVEs5TFZnNlNiR3lKblVCUTFvUXhZVXdxLTVQSGhtbmp1TGFzZE9JSDRvNVpOQ04xRExjNDl3VWNpVnRUbWFkS2dDY0RWNld2cnlSRWdsUzZ3?oc=5",
-        "last_enrichment_attempt": "2026-12-27T05:48:26.192549+00:00",
+        "last_enrichment_attempt": "2026-12-27T12:54:35.293668+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -711,7 +742,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546588/jogadores-do-corinthians-compartilham-comemoracoes-de-natal-nas-redes-sociais-veja-fotos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVkttSl90TzRYYS1ta0xVYmdpTk9BczZsc2xQakRSMEVXOTM1b2tjLXpzVUVOdElnRGpSWHVCYjNjNUlFRDJuR19TSF9MRFBaQmJqOHdocEtlclRsdXExeG1mYU1La1FzSXhWQVJjbmJEQVgxLTEtcGlWVkxWWTFEc1kwb3FYSWo4cWc3bXlVWkduMkFfM0hRZnh2dmVnaXI1S0dpb2NLOXZCSmQ2c2pWWksteko3ZFRTWXZLd2lBem1vcnB6UEd4MkYtR0JlWVFRS0Y4cXF0VlI5eWZ4aEtORw?oc=5",
-        "last_enrichment_attempt": "2026-12-27T05:48:26.193620+00:00",
+        "last_enrichment_attempt": "2026-12-27T12:54:35.295390+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -831,7 +862,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/lucas.fukuda",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtam9pY1BZQnJjV0pISF9SendPZGlqUG9RSVJfbEhwMG5jYzlEXzFISExBMEdBVlhHZlp5TVhqek9TaWdKaWlkY1VfOGg2dW9hb1FUTzV1bmhPQWVoVUg5YTN4a05PNV9aZlpqNlFBRDBrRk5QU3psd3UteDE?oc=5",
-        "last_enrichment_attempt": "2026-12-27T05:48:26.195802+00:00",
+        "last_enrichment_attempt": "2026-12-27T12:54:35.321699+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1250,7 +1281,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546516/corinthians-aparece-entre-os-dez-clubes-de-maior-faturamento-das-americas-em-estudo-confira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTkxMREZ4Wjc1ZDVkbnZBTXNoRnRPdUlUc2FJdU9iVWgwYVcxU3BiV296ZDJkNXd5VFc5RS1ZeFB0aDMtamF5Z0pkbkNNbmxoNFpMelRTdDRwRS1zbzM2aGllUXh6b1N0WXFRVnJPSGdub3U5VUNsYmZLeWw3bnpwdmxOaTlub1hkM3lkblpMbkhzMlBIMTFEZUtRT25OTFhvVWVBaFFJWHlhOHRZSHdWa2ZlbjVERHE0ZDUzdVFlTWFZai1paE9DNkZFUTd1ajdOcjVpR2JUVEllMUljcXQ2TFdrRzI?oc=5",
-        "last_enrichment_attempt": "2026-12-27T05:48:26.199179+00:00",
+        "last_enrichment_attempt": "2026-12-27T12:54:35.322917+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1265,7 +1296,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/bruno-campos3",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uTWl3dC0zSmJybDlWTEVicjJnaVlkckF2b295aXVlQnN2cXlmRlh3LUVSR3BfNEV2dkVxRk80TmhSclhKaFlxTlA3TGpldnpCaVhzSnlPUmdjNllJUHU4RVRKLVk4R0V1ek43VXhoWGxYWG82TzAtYTRoeDB6Zw?oc=5",
-        "last_enrichment_attempt": "2026-12-27T05:48:26.219319+00:00",
+        "last_enrichment_attempt": "2026-12-27T12:54:35.348865+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1351,7 +1382,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/marcoantonio-rocha/titulos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORXJQOTlSdkZtNXFOZnZNenlGU1NkUVpKdEVXeVVkbm5tYmsxcGFlRVdYZ2ZSa0t0c1JJNGxDbW5xVnJfdnBPV1RKTi1BaVgxaDJFQnUwaEpxWGZsSXpsczl1cnpOUzlDMDQtZU90MXVFMEp2cWgzUWRJMkgtelRSaEVDaw?oc=5",
-        "last_enrichment_attempt": "2026-12-27T05:48:26.208721+00:00",
+        "last_enrichment_attempt": "2026-12-27T12:54:35.349575+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1499,47 +1530,6 @@
         "enrichment_status": [
             "image_HTTPError"
         ],
-        "related_sources": []
-    },
-    {
-        "title": "Morre diretor que participou da contratação de Ronaldo pelo Corinthians",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 23:36:40 GMT",
-        "link": "https://www.uol.com.br/flash/?c=6b2c5902b1decb11a5f94bb6",
-        "publisher_url": "https://www.uol.com.br/flash/?c=6b2c5902b1decb11a5f94bb6",
-        "image": "https://conteudo.imguol.com.br/c/flash/geral/5f/2026/12/23/luis-paulo-rosenberg-ex-diretor-do-corinthians-morre-aos-82-anos-1798068557152_v2_1080x1350.png",
-        "related_sources": [
-            {
-                "source": "UOL",
-                "title": "Morre diretor que participou da contratação de Ronaldo pelo Corinthians",
-                "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/morre-diretor-que-participou-da-contratacao-de-ronaldo-pelo-corinthians.ghtm",
-                "published": "Wed, 23 Dec 2026 21:58:23 GMT"
-            },
-            {
-                "source": "UOL",
-                "title": "Morre diretor que participou da contratação de Ronaldo pelo Corinthians",
-                "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeHVrRmd0aEYxaHZTemIxaENMUDBYR2pJdFY1QXZwMnB5TUtwOHhjdGZZSXV4Wk9iXzB6MHUxamRzeDlZTVZ4YVlKZ1VWaXNwd1NiTVlEb3JhZ0xpdVdieUhDZ2FtbnJ3dzIxX0ROV0FCTE4wNl83bWxRVlVfZ1RrQXdkX3l1QXoyajFOdDhMa3JjNTUwR0Rld1EtS2RaRlI4WHllTnA0d05TZHNrclRvQmRXQk9RMDY5c1gwODZwa2NMMGIwYVVucjZRRnpEa3NKSEw1c1kwZ1FHWVU?oc=5",
-                "published": "Wed, 23 Dec 2026 21:58:23 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RaHhybjN1bE5DX3dlNko2cjZmTFZMLWNDM1BMejdZWHNoaTdUSGd3WXhHcHdnSzRSdlg1anJTUEFYbkxqbVRBR3lxR1RCbk1waDdvcU9LMGd2ODRIaDBHWWktdERIYkE?oc=5",
-        "last_enrichment_attempt": "2026-12-23T23:43:50.443043+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians desliga supervisor, preparador de goleiros e observador técnico",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 23:35:08 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/supervisor-preparador-de-goleiros-e-observador-tecnico-sao-desligados-do-corinthians.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/supervisor-preparador-de-goleiros-e-observador-tecnico-sao-desligados-do-corinthians.ghtml",
-        "image": "https://s2-ge.glbimg.com/sArciGKLxnrweVjIex-eGjgIr2E=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/W/a7TmFYTmm788jdddBVZQ/245719.jpg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
         "related_sources": []
     }
 ]
