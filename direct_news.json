@@ -1,5 +1,32 @@
 [
     {
+        "title": "Breno Bidon revela conversa e reage à saída de Yuri Alberto do Corinthians: \"Respeito a decisão\"",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 20:37:29 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/breno-bidon-revela-conversa-e-reage-a-saida-de-yuri-alberto-do-corinthians-respeito-a-decisao.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/breno-bidon-revela-conversa-e-reage-a-saida-de-yuri-alberto-do-corinthians-respeito-a-decisao.ghtml",
+        "image": "https://s2-ge.glbimg.com/0yGHw3qsQXp999GZjbLWrKBbxlc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/Q/5TglCrQN21L25lDo1WaA/244316.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
+        "title": "Torcida do Corinthians reage à chegada de Adson no São Paulo: 'Humilhante'",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 20:15:30 GMT",
+        "link": "https://www.lance.com.br/fora-de-campo/torcida-do-corinthians-reage-a-chegada-de-adson-no-sao-paulo-humilhante.html",
+        "publisher_url": "https://www.lance.com.br/fora-de-campo/torcida-do-corinthians-reage-a-chegada-de-adson-no-sao-paulo-humilhante.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Adson-Corinthians-aspect-ratio-512-320-1.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNTk1am9mbkp4X2pfMjFtLUFYY2lYNlU2V1lGR1JIdFlGM01OQXl3R1hhR2ItcEdYdk1vWTlNaWZTOGhGTGs1cHBnUHZjbG9fUXBrWTNqM1ZGTmF6a1J0V1BuOV9IbGRjWWU1NDJoVUthcDFaOXdheTQ3clBrSlREeVlZTG51LWM0T1ZZUjRSeHlfQUdEUXBhNFFrR29TS0xvRG4tTWZpLXZGeTd1MVkzakZhQXBwUQ?oc=5",
+        "last_enrichment_attempt": "2026-12-27T21:11:50.577333+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Jogos do Corinthians com presença de Levi Gomes",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -66,6 +93,12 @@
                 "title": "Jogos do Corinthians com presença de Miluju Silva",
                 "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkbG5EM01vQi1XazE3T3lKZzktOEhZa2NaZFBDNG9UTWREWHl0T1pxX0NJME1CbzBuOFlEYTBsX1pNZkhRYzhMTDNxZGl4MGRIbVpaVGVZWl9hWU1BZms3WjNSQlI3cVFPcWE2cUE0cU9QNmhCUjFTamVkQjM?oc=5",
                 "published": "Sun, 27 Dec 2026 07:28:34 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Bebeto Silva",
+                "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yNGlZTmh5WjBiOEl2ZWVacEkxendmS1Z4LUJ6OEJwVmx6Ynp4WFB2SExtT1VYdHQ1TUR6QUU2QWNBbTFrMm9wa2VtdFpDVUZuZ3BHMUN3N2hxd0JYU0V5MUtlQl9KWm8wTGU3VFU1UHYwVlREQ1V0RnhreW4?oc=5",
+                "published": "Sun, 27 Dec 2026 03:53:28 GMT"
             }
         ]
     },
@@ -98,7 +131,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Paulo Sérgio exalta personalidade do Corinthians de 1990 e evita eleger maior título da carreira",
@@ -294,6 +328,47 @@
         ]
     },
     {
+        "title": "Jogos do Corinthians com presença de Gustavo Rosa",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 04:24:30 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/gustavo-cunha-rosa",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/gustavo-cunha-rosa",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa2Q3MlU0UlhjOVMwVzVTMkc0dVllOFFxUGZXd3lsbFQ2X3ljeDJqV2YyTlFUS1djOTRyaDFUaUViTzZ6RkN0QVNUNzhWWFE3czVIOXFVTlhfUGl6c3VGdWRNQlJoQzVLWmU2eW15YmY4TlJ3aGxwaFZEeGVTd1JNcjdycTU?oc=5",
+        "last_enrichment_attempt": "2026-12-27T21:11:50.406775+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ],
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Cesar Mattos",
+                "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/cesar-mattos",
+                "published": "Sat, 26 Dec 2026 19:23:15 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Cesar Mattos",
+                "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ubEdmZFVIY2NXSDdkYjl0ZGptd09QY1h4ME9Bd0IyakJFR0VUQzZDVUlvS3NEOF91YnRiWkFJRXNWYV9pUDFSbnNHYjZqWHFCOEVqa1dlakNZYkNFNml6aUdLWUpHamU1M2FUWGwtcGUzRjd4aHpQVHRMY18?oc=5",
+                "published": "Sat, 26 Dec 2026 19:23:15 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Léia Landim",
+                "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRk9KVjNyM25PNkNvMTJEb0NRcHNTZ1I1UVdIcGxSbmQtc1lLa1ZwUWZXYjlES2hYNEZTUXFKdzhnWFVFX1YxNmw5RXFXeUtWU1ZwTV9wemh3ZGgxUVZIcHlheDAxRmJKbWpuaGIwcWpPOTZadGhweFNvT2lvTERWMWdhVms0M1k?oc=5",
+                "published": "Sat, 26 Dec 2026 16:08:37 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Egua Man",
+                "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/egua-man",
+                "published": "Sun, 27 Dec 2026 01:01:49 GMT"
+            }
+        ]
+    },
+    {
         "title": "Jogos do Corinthians com presença de André Matsushita",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -344,7 +419,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546613/corinthians-aparece-entre-os-tres-clubes-mais-valiosos-do-brasil-em-2026-veja-avaliacao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHRmZGRmSTQ4M1VfZmlFcVdsS0t1VGJhaC1YOHcwNG5SeDlBWjNVenNpSTVXb25RenJYS2J3alZRMWJ5QTVrS0pEV2ROVG1QX1pIZEFvMzFtb0hmRmh5SDZNWnJzeUhsckNkT25jWlFMUzU1TU82R3g4dFN4U2RVd0I3S1F4NkhNZjlZcUhvcUxGNmZQTHp2a25oejR4M09qN2xmQ0Y4MmFDMjFFRXlhaTloQ3QtQnp5VWlhWU5hWlNCdDNXdWlrTVNwVUhjV1RINlBueG1xc19la182Q0NJ?oc=5",
-        "last_enrichment_attempt": "2026-12-27T14:40:59.736448+00:00",
+        "last_enrichment_attempt": "2026-12-27T21:11:50.184483+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -474,22 +549,6 @@
         "image": "https://static.wixstatic.com/media/9d39e6_7336901e37ae49719bd455e0084535a5~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
         "discovery_url": null,
         "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Cesar Mattos",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sat, 26 Dec 2026 19:23:15 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/cesar-mattos",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/cesar-mattos",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ubEdmZFVIY2NXSDdkYjl0ZGptd09QY1h4ME9Bd0IyakJFR0VUQzZDVUlvS3NEOF91YnRiWkFJRXNWYV9pUDFSbnNHYjZqWHFCOEVqa1dlakNZYkNFNml6aUdLWUpHamU1M2FUWGwtcGUzRjd4aHpQVHRMY18?oc=5",
-        "last_enrichment_attempt": "2026-12-27T18:12:57.201299+00:00",
-        "enrichment_status": [
-            "modern",
-            "image_HTTPError"
-        ],
         "related_sources": []
     },
     {
@@ -849,7 +908,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jose-ramon-silva-lac",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORW41Zk1YdU9hbGpCSm1YWFROR0xaejdkcG5lSS1ic2liMUs3eTA2RWp0dXBvRWRCWUtwczFYRTMyYWdlQ3NCdmhzMVhtMWVORldla00yVVJWLTJrc1BUc1ZPelRIcklyVVZjbGxhc1FyTVUyczNpdjFmQVRMVFk1WHlVNDRmOUU?oc=5",
-        "last_enrichment_attempt": "2026-12-27T14:40:59.747053+00:00",
+        "last_enrichment_attempt": "2026-12-27T21:11:50.219517+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1141,7 +1200,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546577/relembre-as-vezes-em-que-o-corinthians-entrou-em-campo-no-natal",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYV8yX1Q0UlNhSk5lb0QwcHk2b09nckpmZERwWkQ1cHFLcU9xTmpoSldrR1pucjBrYi1XXzBBbXA0TGh4WnlBdmFtMF82a29iY09FUmFTT19Gby13dWh6aVM5bUVpRjNNcVYtUndTSm5sM2JXTUZYekFXdXlqOXNMcjFISlpvYk16ZWhuc3lveTg2Y3hiWGM0UTA0N2pzVzJBT0l3aHkwZG5vTlF2VkEwQnotaERoYk51ekNaX3dlSQ?oc=5",
-        "last_enrichment_attempt": "2026-12-27T14:40:59.749227+00:00",
+        "last_enrichment_attempt": "2026-12-27T21:11:50.250560+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1367,7 +1426,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546572/ala-do-corinthians-aponta-queda-ofensiva-diante-do-minas-e-projeta-reacao-por-vaga-no-super-8",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbFJsNWttQlVIT094RGI2dWhUTll3TkRlb2trTGZVeVlveW95TjVmdmNndGdvQmpEeDNCYVFXODJtbHZyTHJXeUw1WDl6T1g2XzNxejRydi11VEliSkR5YXI3cEtzYWpWeVV0OVBaYzN3c3I3ZmJLdlFCblN3SUd5b1pNcTZYOVVUS21uZEpzUzNTQjZtYTBodUdlVkstLXYxR3RKNnhMbnJOT3UyaUFrbmtUanZoQ0htUWR6bjltQ3NDSlVkbXd3NFIxZEszYkVSZFFSb1pwelBLUURUb01UeFVMSnJWMHM?oc=5",
-        "last_enrichment_attempt": "2026-12-27T14:40:59.761245+00:00",
+        "last_enrichment_attempt": "2026-12-27T21:11:50.298590+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1493,7 +1552,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546517/corinthians-recebe-nota-maxima-em-transparencia-contabil-em-estudo-sobre-clubes-das-americas",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX0NjMjlvS2FUNldWWERxZnpmczZLb1hQSml5QXd6TmN3OGVzUTNQLTRja2NjMjJRblM3cUpJRzNOQjNtQmRiZEhQUHRfaWpCMFlSd0VFU3YtcnBuTG1TenJXY3ZKaE53Z09SNC1oNE5TTGYwM25NTExVOFlGWXJtbTN1bDRtRjZLUGxVS3ZZbF82NVpoSnpNQm9NRFdxNllsTEpJMjdYNTMzTmczbFNuRFZDWXZyUndza0d5RmFxMnIzSHViZWhnVVdPWE9nbWloZnRkelVnQmI3ckRZeUZuV3ZtS3Vqdw?oc=5",
-        "last_enrichment_attempt": "2026-12-27T14:40:59.771795+00:00",
+        "last_enrichment_attempt": "2026-12-27T21:11:50.331108+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1538,43 +1597,5 @@
         ],
         "discovery_url": null,
         "last_enrichment_attempt": ""
-    },
-    {
-        "title": "Corinthians recebe R$ 40 milhões e paga dívida com a União, salários e 13º",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 17:14:31 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/corinthians-recebe-r-40-milhoes-e-paga-divida-com-a-uniao-e-salarios.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/corinthians-recebe-r-40-milhoes-e-paga-divida-com-a-uniao-e-salarios.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/a5/2026/12/22/jogadores-do-corinthians-durante-treino-na-neo-quimica-arena-1797986845891_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdG8zQ1RzUlU2Sk1iOWZLdW1ZdEVBSkhwcnB2SnpkdUxkNlJXS0FuZ3Z3QkdTcWMyNHJtUlcyaENuOW1Kcl9aX0RoNVFYZ0pMVjVOZDlQMWYzcFItZXVUbldXeElFMjQzcjFpSHBHU3U4NkVqazlJQlhtU0xWU09QU2NPMUpTRGRYSUVxaGFjRG5vazZfc01mb2JwcW8xQ0JMb1Ezb1FVTlIyZmpwbXFkOUpwUVVVdEQ0Szk2dWdzQ2xfck5mUExYUmw5M0haeGZUTkVreEtVZw?oc=5",
-        "last_enrichment_attempt": "2026-12-24T17:46:51.361522+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Lucas Santiago",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 16:52:40 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/lucas-santiago",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/lucas-santiago",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uZnR2aGlpc05tSmhRbnllWVdGNE9kWGJyS1FfMUpjbS1oRjk1VUg2bzlIVmZQRWxKTnJfeUl0QXZ3WGNDZlZFWmhBMXdTajhDUnF3dTFDQ1J1aVozNlFTQ3UyOHNxUmktNVlGUkgtcF9zOWRoWi05WW9VYlhmMUU?oc=5",
-        "last_enrichment_attempt": "2026-12-27T20:08:40.857417+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "Jogos do Corinthians com presença de Fabio Santos",
-                "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XMy1FZEtacE5rZXFMMGs0NVdjU05LZkIxYlVtWDRuUHRYWnNIelBEQmwwdzhEWEcwNWtMVlZmQmdBUDdkWmh3LWRLQzVfSk4xMlY3WFVLVDN0WElVbWo1U245Qkt3QUdNLURYY2tTaG1rQU9TSU9zQ3pLRmtIdw?oc=5",
-                "published": "Thu, 24 Dec 2026 14:54:19 GMT"
-            }
-        ]
     }
 ]
