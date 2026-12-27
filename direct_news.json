@@ -59,6 +59,14 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
+        ],
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Miluju Silva",
+                "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkbG5EM01vQi1XazE3T3lKZzktOEhZa2NaZFBDNG9UTWREWHl0T1pxX0NJME1CbzBuOFlEYTBsX1pNZkhRYzhMTDNxZGl4MGRIbVpaVGVZWl9hWU1BZms3WjNSQlI3cVFPcWE2cUE0cU9QNmhCUjFTamVkQjM?oc=5",
+                "published": "Sun, 27 Dec 2026 07:28:34 GMT"
+            }
         ]
     },
     {
@@ -101,9 +109,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546644/paulo-sergio-exalta-personalidade-do-corinthians-de-1990-e-evita-eleger-maior-titulo-da-carreira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONmJsdVluT0o5djVFY0JFUHhwR0VkbnpGYzhTZ19CSUNVd3JHWWl5elk4TkF5bHAyM29ibE9ucFFXUFhlN1dzRmRDNklVWmlRRkVZRGJ6RWxVUlFoQlNySmZscUpORHNrTFNBdnN5SUZWTEV1YlE1cG95VjJhR0x2VVhQQ0RfMk9GZWZ0Q2h4dHVWMk1tRmtnSS16RDN2LVZVUHpiRl9HNENsTl9lUDVSeDBSa0pHbWY5aXVTd3dqQ0FQNHlIdXVudmJnWGxrMmp2Q0o0ajBRYjBWS1BLSDFLVUJObDRpVmhVUGRz?oc=5",
-        "last_enrichment_attempt": "2026-12-27T13:50:37.365307+00:00",
+        "last_enrichment_attempt": "2026-12-27T20:08:40.846606+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -196,7 +203,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Jogos do Corinthians com presença de Paulo Leite",
@@ -211,7 +219,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Jogos do Corinthians com presença de Esse Eu",
@@ -264,6 +273,21 @@
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU0pIaU9oSWFqT1dXSzJKamRFYTA3LS12aU1ZVzRCYWlZOTBQNFNHSlpiYTRVMm1VaDNEWkp0U25YQjRBb240NTl2WGpWdmtIRnVUbWk4UWRGd3E1MHBqZjlmZGs2VmRieEktY1ZxMHY3N1JnRkFlM2l2OUUxZXc2OFFxTGdkNGs?oc=5",
         "last_enrichment_attempt": "2026-12-27T19:19:13.758613+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Jogos do Corinthians com presença de Jonathan Alves",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 05:01:09 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jonathan-alves2",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jonathan-alves2",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcktEUV9VN0Y3OU5OYjBYRlhQcktnbVUwam1SaDUwMWlaWXVaM1djampQT25jY2JldVIyeU9mRGd2M3BBZ3BLdFhOcERwM05heHFJRU5aZWVZam85MTQyTDMtSC02bHFxWElnVDlVZW5vcmhIMGtMY2NWZWU5S0F4ag?oc=5",
+        "last_enrichment_attempt": "2026-12-27T20:08:40.928367+00:00",
         "enrichment_status": [
             "modern",
             "image_HTTPError"
@@ -508,7 +532,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/davi.riganti",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91V281N1NlRzJWRzFzcDR6b215clVsSDRyY0VEYXhXcWJ3MmcybkdIVE8ydjlkenZGakl1dlNUTkpzTmFmeW9PbGtpNWwyYkhwVjBjRDJnUWdFLXlJM1dPYWxFdkxCdkVEdGJOclkyeF9GSTBqMzFxZkpGSmo?oc=5",
-        "last_enrichment_attempt": "2026-12-27T13:50:37.106258+00:00",
+        "last_enrichment_attempt": "2026-12-27T20:08:40.844833+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1195,7 +1219,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Vai ter presente para o Corinthians? | Especial de Natal do Meu Timão",
@@ -1539,7 +1564,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/lucas-santiago",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uZnR2aGlpc05tSmhRbnllWVdGNE9kWGJyS1FfMUpjbS1oRjk1VUg2bzlIVmZQRWxKTnJfeUl0QXZ3WGNDZlZFWmhBMXdTajhDUnF3dTFDQ1J1aVozNlFTQ3UyOHNxUmktNVlGUkgtcF9zOWRoWi05WW9VYlhmMUU?oc=5",
-        "last_enrichment_attempt": "2026-12-27T13:50:37.120124+00:00",
+        "last_enrichment_attempt": "2026-12-27T20:08:40.857417+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1551,17 +1576,5 @@
                 "published": "Thu, 24 Dec 2026 14:54:19 GMT"
             }
         ]
-    },
-    {
-        "title": "Corinthians recebe R$ 40 milhões da XP e paga parcelas de acordo com a União, salários e 13º",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 16:35:48 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/24/corinthians-recebe-r-40-milhoes-da-xp-e-paga-parcelas-de-acordo-com-a-uniao-salarios-e-13o.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/24/corinthians-recebe-r-40-milhoes-da-xp-e-paga-parcelas-de-acordo-com-a-uniao-salarios-e-13o.ghtml",
-        "image": "https://s2-ge.glbimg.com/Thw1rCpKNR6Rho1OskOLXboUxcs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/e/4d75MeRq23yANDpgp6EQ/img-5263.jpeg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
     }
 ]
