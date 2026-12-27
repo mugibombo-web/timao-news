@@ -1,5 +1,17 @@
 [
     {
+        "title": "Hugo Souza diz que nova gestão se reuniu com líderes do Corinthians: \"Estão se empenhando\"",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 21:33:44 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/hugo-souza-diz-que-nova-gestao-se-reuniu-com-lideres-do-corinthians-estao-se-empenhando.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/hugo-souza-diz-que-nova-gestao-se-reuniu-com-lideres-do-corinthians-estao-se-empenhando.ghtml",
+        "image": "https://s2-ge.glbimg.com/JdEgcXb4VZpFdm2cr8rsJwjHWQA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/j/82aeFSRti6WMOSXEGfqA/hn8yao0xsaaj2zt.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
         "title": "Breno Bidon revela conversa e reage à saída de Yuri Alberto do Corinthians: \"Respeito a decisão\"",
         "source": "GE Corinthians",
         "language": "Portuguese",
@@ -50,9 +62,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546624/corinthians-e-o-segundo-clube-brasileiro-com-maior-media-de-publico-mundo",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHFONEhIcjRrcm9ZTTRjRVNfQVR6ak40RkV2bEZTbnlZOWlraUdiYVJGWF9aT0puMGtBX25QSE9JdDNfbGJxSXRFdGtrUnhaRmxiNmpsSGowd0x4bWxkTTUzek03Z25FRkJkcE96UXI2VGdjemUzeGU5ZlVpQTlWN3BtS0pQU1NHOVRmRTV1Z2NYcmpsNU9IZlA2aTZhNjVCajZMWW1LdjBJc1pSTWhVQi1Fd2pqdThhcEtQRl9KU00xUV9OMUV2MS1mWUY?oc=5",
-        "last_enrichment_attempt": "2026-12-27T15:39:13.314933+00:00",
+        "last_enrichment_attempt": "2026-12-27T22:12:01.339982+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -1572,30 +1583,5 @@
             "photo_found"
         ],
         "related_sources": []
-    },
-    {
-        "title": "Zenit avalia acionar o Corinthians na Fifa por acordo com Yuri Alberto",
-        "source": "InfoTimao",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 17:34:47 GMT",
-        "link": "https://www.infotimao.com.br/post/zenit-corinthians-yuri-alberto-acordo-fifa-cas",
-        "publisher_url": "https://www.infotimao.com.br/post/zenit-corinthians-yuri-alberto-acordo-fifa-cas",
-        "image": "https://static.wixstatic.com/media/9d39e6_fa96e07b2cb64f9690029bbf5b07249d~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
-        "related_sources": [
-            {
-                "source": "LANCE!",
-                "title": "Zenit avalia acionar Corinthians na Fifa por acordo com Yuri Alberto",
-                "link": "https://www.lance.com.br/corinthians/zenit-avalia-acionar-corinthians-na-fifa-por-acordo-com-yuri-alberto.html",
-                "published": "Thu, 24 Dec 2026 07:00:00 GMT"
-            },
-            {
-                "source": "LANCE!",
-                "title": "Zenit avalia acionar Corinthians na Fifa por acordo com Yuri Alberto",
-                "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDNHdkRzUUhwaTA2SXZLOGNTWk9saG1YRFN3WU9CLWliTnM5SjM1Yk9ncTFDMFlmdHJEaHh0b192U3ktbmUtTmstOU85a0xGd2xPVVVNcjFYNnp6U0hHaDRZeGt0anRWV0dVSjRfUnhnd3g1VFFGSk5XcTc0TE9iN25XZUN0ZGd1Uy1xQjEzN0lZanJDWnBEUkdmOGU5cnd6cXhXX3FEZnlIZmJoMTBj?oc=5",
-                "published": "Thu, 24 Dec 2026 07:00:00 GMT"
-            }
-        ],
-        "discovery_url": null,
-        "last_enrichment_attempt": ""
     }
 ]
