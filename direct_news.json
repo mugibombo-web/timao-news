@@ -1,5 +1,20 @@
 [
     {
+        "title": "Paulo Sérgio exalta personalidade do Corinthians de 1990 e evita eleger maior título da carreira",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 13:03:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546644/paulo-sergio-exalta-personalidade-do-corinthians-de-1990-e-evita-eleger-maior-titulo-da-carreira",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546644/paulo-sergio-exalta-personalidade-do-corinthians-de-1990-e-evita-eleger-maior-titulo-da-carreira",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONmJsdVluT0o5djVFY0JFUHhwR0VkbnpGYzhTZ19CSUNVd3JHWWl5elk4TkF5bHAyM29ibE9ucFFXUFhlN1dzRmRDNklVWmlRRkVZRGJ6RWxVUlFoQlNySmZscUpORHNrTFNBdnN5SUZWTEV1YlE1cG95VjJhR0x2VVhQQ0RfMk9GZWZ0Q2h4dHVWMk1tRmtnSS16RDN2LVZVUHpiRl9HNENsTl9lUDVSeDBSa0pHbWY5aXVTd3dqQ0FQNHlIdXVudmJnWGxrMmp2Q0o0ajBRYjBWS1BLSDFLVUJObDRpVmhVUGRz?oc=5",
+        "last_enrichment_attempt": "2026-12-27T13:50:37.365307+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Sylvinho revela motivo para não retornar ao Corinthians em 2026",
         "source": "LANCE!",
         "language": "Portuguese",
@@ -12,7 +27,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians termina 2026 com quinto maior percentual de derrotas do século XXI",
@@ -27,7 +43,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Memphis e mais: veja jogadores do Corinthians que decepcionaram em 2026",
@@ -84,6 +101,21 @@
         "discovery_url": null,
         "last_enrichment_attempt": "",
         "related_sources": []
+    },
+    {
+        "title": "Jogos do Corinthians com presença de Pedro Temudo",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 06:57:22 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/pedro-temudo",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/pedro-temudo",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84ZFBtMnZVaDhkY1pBSVV5V1VZdXBZN1FMZk5JNzhrQ2pkTWFGcjM2dVJlTzU3VlhtREx6SEhENU51ZHdnS05rV0NkTXFHXzZMVTVMMVQzOG9TclVIb2dBUEdDSGs1QzJycW8yeHd5T0NmRkFnb2E1Yk9RSGg?oc=5",
+        "last_enrichment_attempt": "2026-12-27T13:50:37.330974+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Jogos do Corinthians com presença de Andrei Rodrigues",
@@ -262,9 +294,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/davi.riganti",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91V281N1NlRzJWRzFzcDR6b215clVsSDRyY0VEYXhXcWJ3MmcybkdIVE8ydjlkenZGakl1dlNUTkpzTmFmeW9PbGtpNWwyYkhwVjBjRDJnUWdFLXlJM1dPYWxFdkxCdkVEdGJOclkyeF9GSTBqMzFxZkpGSmo?oc=5",
-        "last_enrichment_attempt": "2026-12-27T06:57:24.899763+00:00",
+        "last_enrichment_attempt": "2026-12-27T13:50:37.106258+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -1074,7 +1105,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/lucas-santiago",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uZnR2aGlpc05tSmhRbnllWVdGNE9kWGJyS1FfMUpjbS1oRjk1VUg2bzlIVmZQRWxKTnJfeUl0QXZ3WGNDZlZFWmhBMXdTajhDUnF3dTFDQ1J1aVozNlFTQ3UyOHNxUmktNVlGUkgtcF9zOWRoWi05WW9VYlhmMUU?oc=5",
-        "last_enrichment_attempt": "2026-12-27T06:57:24.868799+00:00",
+        "last_enrichment_attempt": "2026-12-27T13:50:37.120124+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1229,7 +1260,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/nhigt",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hNDNRT3RiZ1VuaVlLanZiSmN1VWtyQzdUQ0x1S3VLYXA3UW00WkJzVmFCdktFZDFrUlptdzFnMVZvVmZzR1IzX25ZdFVVUFlIcF9UdHVFdUxZYWJoanNjZlpSamIxdnpfOTZHTGgxVU5HcGM?oc=5",
-        "last_enrichment_attempt": "2026-12-27T06:57:24.856627+00:00",
+        "last_enrichment_attempt": "2026-12-27T13:50:37.158926+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1499,36 +1530,6 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Jornal espanhol cita 'rebelião no Corinthians' após reapresentação apenas em 2027; entenda",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 00:03:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546530/jornal-espanhol-cita-rebeliao-no-corinthians-apos-reapresentacao-apenas-em-2027-entenda",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546530/jornal-espanhol-cita-rebeliao-no-corinthians-apos-reapresentacao-apenas-em-2027-entenda",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT2NNMlppcHdZaTRqV1NpWFBWZWFMbkJFam5VV19OREhqZDJnRjBETndXTjdqbWl1NjJTNlRjRDBHM3JIUVRfZVZ5RUVmWUJGRGd4VmhQRHAzbXVwQnZyTjZXT2tTS3N1dU1qaFFJYUdETm5Yam9nOEVHRVRnX0ZaWnozVjBKVjZ3UW1vLWljYWExeXJxRlNkbGVpWGpzN204dEJvMWhBUzIxeTA4YXZXSVMzYkwwNWdRd0xSQnpBNi02NFJzUV9kck9CWmNobEp5bVVXRWxOejVDV3ZTUmdv?oc=5",
-        "last_enrichment_attempt": "2026-12-27T09:43:44.026584+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Títulos de Italo Isaac pelo Corinthians",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 23:50:18 GMT",
-        "link": "https://www.meutimao.com.br/jogador-do-corinthians/italo-isaac/titulos",
-        "publisher_url": "https://www.meutimao.com.br/jogador-do-corinthians/italo-isaac/titulos",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GdW9mSUJ4RE9xSzM3dXdGT0xscjd5VkI3bmp3aGs3RUVpdUVYbkpzRmxhR1J2TmFlTFFoZHFNa0FXWDhxTDV0UzhkdFlSQXVQdzI3SXF6UE9DSkE2YXpOOWlqSUZ6b2NvbHgwUnJlUkx1bmhVQ0xjVFBB?oc=5",
-        "last_enrichment_attempt": "2026-12-27T09:43:44.028724+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
         ],
         "related_sources": []
     }
