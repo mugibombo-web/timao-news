@@ -12,7 +12,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Sylvinho revela negociação para retornar ao Corinthians em 2026: ‘Tive uma conversa’",
@@ -27,7 +28,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Exclusivo: como ficou a divisão do salário de Pedro Raul entre Corinthians e Inter",
@@ -380,6 +382,21 @@
         "related_sources": []
     },
     {
+        "title": "Jogos do Corinthians com presença de Isabella Bergamini",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 26 Dec 2026 16:08:49 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/isabella-bergamini",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/isabella-bergamini",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUXdFNXpaVkZqbVN6aUFCdS1TY0k3RUpWQk1JZDlPejZja242QVNoZWxxQ3Nnd2ZUeDFyTkVveUR6bzl2aTI5dk1DSUNtMmM1ZGxMWlc5UVplcE03bnNCRDlmMkU0R2JDV1M3dTZoc0haVUQ0UWtPUDZqa0VvdDNVb2FOR3E?oc=5",
+        "last_enrichment_attempt": "2026-12-27T17:37:33.807818+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Conselho do Corinthians confirma data da posse de Janikian e detalha cerimônia no Parque São Jorge",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -613,6 +630,21 @@
         "related_sources": []
     },
     {
+        "title": "Jogos do Corinthians com presença de Angelica Nascimento",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 26 Dec 2026 00:00:02 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/angelica-nascimento",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/angelica-nascimento",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa2lMaU45WUI0UTR5Y1hOTzJrb0trUFhVOTNzMUd0UG82VzhfUG1YMFBrX3EtTUlyNU94RlVOS2lPeGZmektDSkhyLUtkOVBIRHhmVm5fS2E5ZjBEVHhSaWtjcmpFT3BUMkIzRGZVN2FiTkZodlBNdjFadzgzQmgtbTRiQlpDUQ?oc=5",
+        "last_enrichment_attempt": "2026-12-27T17:37:33.816496+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Jogadores do Corinthians celebram Natal em meio às férias; veja fotos",
         "source": "LANCE!",
         "language": "Portuguese",
@@ -736,6 +768,21 @@
             "photo_found"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Jogos do Corinthians com presença de Maise Santos",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Fri, 25 Dec 2026 18:27:53 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/maise-santos",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/maise-santos",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FWTZYRDNCbU8zNzZScXdZZjU4TUI1QjNvYzNyMGxqODJjOVFCSnNCNWtmbnh1dWxwMFhjYkExTkFMSVJHZUdOOTFBVmlscUhKOGl0T1Y3OGs3OFIzdFZuTndSbmhkb1RtU3RtRHlXeF9wWmxpZFEzMUhiM3U?oc=5",
+        "last_enrichment_attempt": "2026-12-27T17:37:33.834947+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Corinthians tem menor arrecadação na Neo Química Arena desde a pandemia; veja os números",
@@ -883,6 +930,21 @@
         "discovery_url": null,
         "last_enrichment_attempt": "",
         "related_sources": []
+    },
+    {
+        "title": "Jogos do Corinthians com presença de Maura Izabel",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Fri, 25 Dec 2026 08:37:03 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/maura-izabel",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/maura-izabel",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXSkFpUDhrdXlCR3JaS0oxaHBCMzI4WHZISHpkQWdjb0FWYXZqY1FMWGVVcnZtYU1DbHlLT3VteFRWaGc4YmRDQURMTF9mZklqYXMyTGtYczBSUVdYVnJJY3lVVTJhUTBHNUdCSUxHWS1waXN1YmdwbGRSNHg?oc=5",
+        "last_enrichment_attempt": "2026-12-27T17:37:33.810422+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Corinthians vai de título e sonho da Libertadores à crise profunda em 2026",
@@ -1476,61 +1538,6 @@
         "image": "https://static.wixstatic.com/media/9d39e6_4e5c2669ec284b34bce28e0dfd41642e~mv2.jpg/v1/fit/w_1000,h_900,al_c,q_80/file.png",
         "discovery_url": null,
         "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Fifa retira os seis transfer bans que fariam o Corinthians perder pontos no Brasileirão",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 02:43:25 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/fifa-retira-os-seis-transfer-bans-que-fariam-o-corinthians-perder-pontos-no-brasileirao.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/fifa-retira-os-seis-transfer-bans-que-fariam-o-corinthians-perder-pontos-no-brasileirao.ghtml",
-        "image": "https://s2-ge.glbimg.com/jtJzCw8aKqVeofeSfOJmrkrieA8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/k/sGBdVzRNKRR6HBEG851A/img-4777.jpg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Fifa retira transfer bans do Corinthians e afasta risco de rebaixamento",
-        "source": "LANCE!",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 02:00:36 GMT",
-        "link": "https://www.lance.com.br/corinthians/fifa-retira-transfer-bans-do-corinthians-e-afasta-risco-de-rebaixamento.html",
-        "publisher_url": "https://www.lance.com.br/corinthians/fifa-retira-transfer-bans-do-corinthians-e-afasta-risco-de-rebaixamento.html",
-        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Parque-Sao-Jorge-Corinthians-aspect-ratio-512-320.jpeg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGt3dDZUVlF1S0FfNFlxNjVIM1E1QVZ5M1hFN05tQnEtZWthUllVUHFNNXdIS2pUVTVTVE5adEN0ejBQc1doNGJXZ3FnSzNhcVJiVUZZTThmNzlINnN6NTF6d0xFUlUxRWpjS21Kd29XRzlEZV95cXE4OGkxcTF2MVhZSTlVZ0JZZ203RzFuSm9aUHZQdmpBU3k4c3IzMVNxTjhqR092V0hYbU5xbjFVR2pmbw?oc=5",
-        "last_enrichment_attempt": "2026-12-24T02:08:17.103475+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians desliga três profissionais em reformulação no futebol para 2027",
-        "source": "InfoTimao",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 01:49:58 GMT",
-        "link": "https://www.infotimao.com.br/post/corinthians-desliga-profissionais-reformulacao-futebol-2027",
-        "publisher_url": "https://www.infotimao.com.br/post/corinthians-desliga-profissionais-reformulacao-futebol-2027",
-        "image": "https://static.wixstatic.com/media/9d39e6_dc3d1b8b5eba4488acdbbe96ef628fd6~mv2.jpg/v1/fit/w_1000,h_675,al_c,q_80/file.png",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians fica livre de transfer bans que poderiam causar rebaixamento no Brasileirão de 2026",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 01:40:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546202/corinthians-fica-livre-de-transfer-bans-que-poderiam-causar-rebaixamento-no-brasileirao-de-2026",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546202/corinthians-fica-livre-de-transfer-bans-que-poderiam-causar-rebaixamento-no-brasileirao-de-2026",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQWxOaWNwUTZJQ05EOGZLdWlNVW90UzR6WFRKd1BQdVFJc2htaHJuRzBVMlNaOEFyQkc4azdKUTRWRU1sajU2WHpyVS1PaEZsV1BIWUdoaGtFeEdPOWlfeGRXal9JaGVKZVkwTFhfUkNtUjdZZ2pLYVF1ZkZ3V093cEd4LWIzQWhkX1ktQUEzczRyZWRGazFkMXp4MklrXzlfUVcwY0xISlowSV9wa2FnSEtmWjNYSTN5NmRtdzlpbzVRLVJVMVFfODhUMWZma2tjbk9BVmlFbHFTUjF0UHhsLW4tTzNJLXFqS2c?oc=5",
-        "last_enrichment_attempt": "2026-12-27T16:43:15.290399+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
         "related_sources": []
     }
 ]
