@@ -1,5 +1,32 @@
 [
     {
+        "title": "Corinthians encaminha venda de André para o Napoli por 11 milhões de euros",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 23:01:16 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/corinthians-encaminha-venda-de-andre-para-o-napoli-por-11-milhoes-de-euros.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/corinthians-encaminha-venda-de-andre-para-o-napoli-por-11-milhoes-de-euros.ghtml",
+        "image": "https://s2-ge.glbimg.com/OPmpbHQWwz36zBkrwE01hT1NdB8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/k/kKzCT2QVa4n61qZatXLQ/agif26052422182320.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
+        "title": "Hugo Souza fala sobre saída de Yuri Alberto do Corinthians: 'Direito dele'",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 22:21:53 GMT",
+        "link": "https://www.lance.com.br/corinthians/hugo-souza-fala-sobre-saida-de-yuri-alberto-do-corinthians-direito-dele.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/hugo-souza-fala-sobre-saida-de-yuri-alberto-do-corinthians-direito-dele.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Hugo-Souza-e-Yuri-Alberto-scaled-aspect-ratio-512-320.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV05nUm1jME9VTFBFaF82ZzlBQW9KNUI2SUIzSUl2NVg0OVdJVWRfTThjb3hiNTYwT1hOSnpnR3R1Q0tVSTItWk1xTGJIZi1MMzhxbXBNZVlMb2RUS2V3ODhBc3JCYVZGQ3VoLVZwRi1XQm1Rb2NQbVk4X25TZDNoNlBrVkl3aTBrUlBKbV91dFdpRWN0T2pfY2c5WFpDRUloRnlyV1h1T1RMbjg0NFBvbXY2VQ?oc=5",
+        "last_enrichment_attempt": "2026-12-27T23:09:49.499991+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Hugo Souza diz que nova gestão se reuniu com líderes do Corinthians: \"Estão se empenhando\"",
         "source": "GE Corinthians",
         "language": "Portuguese",
@@ -10,6 +37,51 @@
         "discovery_url": null,
         "last_enrichment_attempt": "",
         "related_sources": []
+    },
+    {
+        "title": "Marcelinho Carioca detona Memphis no Corinthians e mantém críticas: 'Não vou chamar de craque'",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 21:20:42 GMT",
+        "link": "https://www.espn.com.br/video/clipe/_/id/17681115",
+        "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17681115",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVSi1MUThlVHFRYzg1b01GZk9lSC00U0JjcnduTXNMeHZmN2ZzMDZxN1FvRVQ5THhmazZ3dUV2a3pPSmw4WWZEc1lwWDJoWFBQSXlsZFlnU1E1cUVDZFE?oc=5",
+        "last_enrichment_attempt": "2026-12-27T23:09:49.542218+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
+    },
+    {
+        "title": "Hugo Souza fala sobre saída de jogadores do Corinthians",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 21:15:56 GMT",
+        "link": "https://www.lance.com.br/videos/hugo-souza-fala-sobre-saida-de-jogadores-do-corinthians",
+        "publisher_url": "https://www.lance.com.br/videos/hugo-souza-fala-sobre-saida-de-jogadores-do-corinthians",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1280,height=720,quality=75,fit=cover,format=webp/https://s2.dmcdn.net/v/i8vXc1hCO0KkOeIsn/x720",
+        "discovery_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaFNKTldKdEZiU1pvTDFDSDVfcFh1WWFyR1VndU5xdTV4QUIzeFY2elpSX1pscTJ4NHp0SE5TblVud1JwZUQ0cVUtaEpiTWM1eDRBS2ZhRmhuVC1QSHJ2YV9CUGNYX3JkUGRrU3hhMUFBUDJXd1E1dnljbW1jSzFsa19CalVRdldQSGUzbFQ4UUk?oc=5",
+        "last_enrichment_attempt": "2026-12-27T23:09:49.524384+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "Breno Bidon comenta saída de Yuri Alberto do Corinthians e revela conversa com atacante",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 21:05:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546673/breno-bidon-comenta-saida-de-yuri-alberto-do-corinthians-e-revela-conversa-com-atacante",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546673/breno-bidon-comenta-saida-de-yuri-alberto-do-corinthians-e-revela-conversa-com-atacante",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWUlnV2NYVXo2aXg5SFdPRDVVbTRTMlJnbGFlUVFDeHBfcFhzVWswM0VLLWlpV2NvcXR2akJFakU5RERCSmx4WlhvMmEwU3NSaHFac3pjUnJUQzMtYXAyVmphTTRwcGJKeGVPcElCc0hXX0U5YkF4by1QTUVkcElYODM4eWtuaWl3aFZ4Z1dYRU55YXdOZkVTb0VNeXNUcktGQVN6cHpGcm53RGNUbThMYkF6SkE5S0pUMExyRkljMWZ1eXhwQV9HcWp0YnJKdFFxN1VySHZFQ19Ga0hneDVJ?oc=5",
+        "last_enrichment_attempt": "2026-12-27T23:09:49.455166+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Breno Bidon revela conversa e reage à saída de Yuri Alberto do Corinthians: \"Respeito a decisão\"",
@@ -36,7 +108,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Jogos do Corinthians com presença de Levi Gomes",
@@ -83,6 +156,21 @@
             "photo_found"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Jogos do Corinthians com presença de Leandro Peres",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 14:25:41 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/leandro-peres",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/leandro-peres",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBc1k0c3ZlbnFwZTRCSVBYekpTWmhVaGpNUnAtai1pQXcwT1FXMk15M0JYSlVROVlEcHk3THl6UFgzRjMycUk1Wmo2QXV4OU9UOWp2M0FjQlFEX2lSU3pVQ2MtQVlCSDdLX1c0aTZ1cElfc1dscTZvbk92UlltUQ?oc=5",
+        "last_enrichment_attempt": "2026-12-27T23:09:49.784901+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Jogos do Corinthians com presença de Alberis Silva",
@@ -376,6 +464,12 @@
                 "title": "Jogos do Corinthians com presença de Egua Man",
                 "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/egua-man",
                 "published": "Sun, 27 Dec 2026 01:01:49 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Egua Man",
+                "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aakNlS2JYQ0VOWTN0UEpKQ3RjZUZPVW8tX0U3MWpWaFJmbV9BWXlBa2pPa1lMYXR6amgtcWlTbkpCUy03TW1McU83TWZYbGd2QVBjVm5TMlp1bGFHb20xSnZwTXRPUmlGb3VkUG90Nm9TcGg0WXM0?oc=5",
+                "published": "Sun, 27 Dec 2026 01:01:49 GMT"
             }
         ]
     },
@@ -469,7 +563,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546579/meia-do-corinthians-iguala-recorde-de-jogos-por-clubes-na-carreira-aos-41-anos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQkZzU1hqRXlZNXhqZ0hCT2dGX25iUW8wd2M3dC12RXhhbFQ0azNJb2xPc1Bia01KdVZtQWMwYjJqNGlISE5YVVBqTHNveFJIZkFDcEQ3SkpQRzJYWXdQSE9uNWJYMnNKV2s5TWxWVk1SRlhyMTVBQURvR3lUQWk2M2doazRkcmZmaUJlX3prZzlXX3oxaTF6Y2ZEU2VEQlg2ZXpJcWI2Vl9xbjJDVllwSEpoNUhXNy1sZkZCWHZkc1Aybi0yUWd0dWZ0Q01BcE1NZjhF?oc=5",
-        "last_enrichment_attempt": "2026-12-27T16:43:15.165066+00:00",
+        "last_enrichment_attempt": "2026-12-27T23:09:49.536012+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -528,7 +622,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546631/pai-de-lucca-caramico-ve-filho-realizar-sonho-com-chance-no-profissional-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZXFJMHU5R0VQb3RDeFEtYnliZTJRc294OGdxaXdHUEZUdkxtSS1KT0NPSWw3ZXhoTm52UFM3Q0lOdTRIWnFEejhnZldYOExLbkpuY043eEdfelI4SkFwN1h6WjV1QmZuQy0xbHIxSEFlSnFMR20yMnU4dDFMV3Vra3RfclE0c3NCdEUwR3FNMlJqMHFnbnlBWlBzd19VMkRPQlFpYVJrLThHY2F6M0Nid200elc0OXVPem9PVW9QTkw5UGlNb0FKcEROUUFTNTM2QUQ5UF9FMWhhQW56cUpj?oc=5",
-        "last_enrichment_attempt": "2026-12-27T16:43:15.162329+00:00",
+        "last_enrichment_attempt": "2026-12-27T23:09:49.566157+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -563,6 +657,21 @@
         "related_sources": []
     },
     {
+        "title": "Jogos do Corinthians com presença de Cesar Mattos",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 26 Dec 2026 19:23:15 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/cesar-mattos",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/cesar-mattos",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ubEdmZFVIY2NXSDdkYjl0ZGptd09QY1h4ME9Bd0IyakJFR0VUQzZDVUlvS3NEOF91YnRiWkFJRXNWYV9pUDFSbnNHYjZqWHFCOEVqa1dlakNZYkNFNml6aUdLWUpHamU1M2FUWGwtcGUzRjd4aHpQVHRMY18?oc=5",
+        "last_enrichment_attempt": "2026-12-27T23:09:49.896126+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Sylvinho diz que teve conversa para voltar ao Corinthians: 'Não funcionou'",
         "source": "UOL",
         "language": "Portuguese",
@@ -587,7 +696,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546634/sylvinho-relembra-passagem-pelo-corinthians-e-revela-conversa-para-retornar-ao-clube-em-2026",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVHNpYjRhSTByMm9NaGN5aUctMTBWY1lzNUg5Z21DbkExcmhFZzdLMXllNEhqeFZ6WEZITVFBS05ycUtDUzdQNU5TMnc2QjZsTkNuWGF2ZDd3U3dOMEhDRE9qUjJ2TjdmSEpiNDBzVjM0QVNpSUtLczc0Slp2YWwzYTFBQmRROXp5LUxYc29Qd0FnQUdPbnNrRnpzeWREblNTbkozajg4LUpDMXQ2SWxDZHZ4UmFOZ1MxMzZzVDN2YlB6dnpZTW15ZlhMV0xJdDEtVkNRZW1NSEhjRmsxRGFsLVhJekVpdw?oc=5",
-        "last_enrichment_attempt": "2026-12-27T16:43:15.168226+00:00",
+        "last_enrichment_attempt": "2026-12-27T23:09:49.575761+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -617,7 +726,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546627/patrocinador-do-corinthians-projeta-chegar-a-5-milhoes-de-assinantes-em-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdy10Z3NYRXA4cDVEZHNFa3YxbEhZYk9tY096RGt6azFrQ2pwQVlqc3ZleUdlc3FDbkNsaGlxUzAwVGdmQzkwS3o5RUdnVDgwa013dTlRRk9mREVrTkFtWUZlNEJGMEdvM1I1dGRFYXdFYWU4WXhJeTJ0eFBjVDVCRUZEekFPZkhwdTJxaGxlLW1XUzVyV3I0R1ZrVGtTWkhSbnlqU2ZtTFhFNVd4N3k3MHJaV1cyU0VVbWY1S1FuNS0xZWVrTENKNkotLUxubzBq?oc=5",
-        "last_enrichment_attempt": "2026-12-27T16:43:15.164625+00:00",
+        "last_enrichment_attempt": "2026-12-27T23:09:49.607048+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -758,7 +867,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131223/corinthians-estreia-dia-9-no-paulistao-e-segue-com-pendencias-no-futebol",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbi1sZGxhYllWMFJTYUpsUVdrRE5tcUVEWDZPNVlmX2RoWkd2UVlfMEJvUDc0NXVXUHZWbldUZk1lNDdqeG4xLXZnZVRVaHk3cWZLSDZPdVlYSFVzY1ByVlNYVm1XZnVKQ3ZnOHJOSFVraTd5ZUlyNWZSQmMzb3laQW5jWWVvdGJmOU54VHJXS1o1cjRQa3QzQzZ6a3JSUXllNVd0cVAwczlnWEFRMVNoRXQ2NFhPZUVhcThkbDdDY1hEdDRuUUFWaw?oc=5",
-        "last_enrichment_attempt": "2026-12-27T16:43:15.187017+00:00",
+        "last_enrichment_attempt": "2026-12-27T23:09:49.605886+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1017,7 +1126,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546586/torcedor-mirim-do-corinthians-supera-mais-de-80-fraturas-e-realiza-sonho-no-ct-e-na-arena",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcF9tZ3ZsUnNFeVIxejdHeFVkUWMyN1FtYXUyTDAwSGRkYXM2bVhUdk5POXA3bEU3bUI0RDRHS0Z0QjNYZG1LbkhaR3Q3N1BYa3RPejJmU3dOUENBcmNPWlhDd3MxWHBfZTBJUXQzeEVsQVdPQy1nbU1XSnVhY3JlSTlBNElHR3VRbHVjcE50bTU3eGpKbGZmdWFhTkpnWjRPU3VlSnNKai1aX3NXUktSQXRDelotcFZfVUR3b3NsOUpaajFrQnQzUHZmS19nUWV6MlBfMC1UeVcwUHYzaDlPa1BB?oc=5",
-        "last_enrichment_attempt": "2026-12-27T16:43:15.189102+00:00",
+        "last_enrichment_attempt": "2026-12-27T23:09:49.636367+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1064,7 +1173,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546612/corinthians-iguala-recorde-de-tecnicos-utilizados-em-uma-temporada-no-seculo-xxi",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZGJDaVF5cDZuUEloX1Q2OFNKblpBQW5nTXJXcmlfVUpfM0Q0NTZWV2VJMlRrZHc3bzBNbVpoVjRudkhvTktkcVNjSzVSdDQ5VmttY0lEMXZVNDdBYXFvZmNvcExTN19wUXlpTmFTbE9MLTc4cHM5V1ZQY183MHk2YnVHamlsUjJSa01PQUw4cmZCRUVjenBOdEh6UzZIVjUyYl9oT2NuOHNoOHliV0xQeFE1ZC1YeGJhNmhDSWw3RFRBTDQ3aklYYVY5eF9NSlhhY25qdmhR?oc=5",
-        "last_enrichment_attempt": "2026-12-27T16:43:15.191018+00:00",
+        "last_enrichment_attempt": "2026-12-27T23:09:49.637786+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1196,7 +1305,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546599/corinthians-tem-menor-arrecadacao-na-neo-quimica-arena-desde-a-pandemia-veja-os-numeros",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSWg1MThKY19kTFBQSDhCRDF6X0MtejNCUFN5Tk16bFJxcU5PY3ZXdTktZXlVT2ZqRWgzZi0zS0FqM1UzSFV6VkJfXzg1Zm9uU05TbjlLS3dUaVVHcDlnQjVxWU9rUHJJd203M0JQY1BuWkRuN3NSaEM0TTZMbW0tUFZ1S04yOEdhN2RsLWl2OXVRNThDbld0WDg3WDRNQVM2VFhpOHEyTmpyai1hNGtyc2pKYmJUdUZZZFRYRWxlOHptd2ROTmRZS3FVejBtbDhlaHRydE5PeTdoalVyVnNB?oc=5",
-        "last_enrichment_attempt": "2026-12-27T16:43:15.193157+00:00",
+        "last_enrichment_attempt": "2026-12-27T23:09:49.677542+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1316,7 +1425,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546560/relembre-o-desempenho-dos-sete-jogadores-contratados-pelo-corinthians-em-2026",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZ3lpS3FVb2FFWXRuWnphTHViY0dMRUVFMmk0cFUycWJORERKT01SelI2Sk9tZ1k1cHFIVXRmSUhYY3daYnFhVGV5a0cxNUJsZ2ZxeHRMM1VrZWUxY1lEbFUzY3lMckQ0czBXTkdTV1pmVXpSTkVJbFVkd20taU9NQ0JmZHdTVFZXdU1ZUzg1U09lZm9hUmhwQWtOVUdzbm1zZ2pPNTZTTjJyWWMzSGxtRW94MHo3Qml5b3JZZHlGbFFYclE3eFY5SXZaYnZ4cTNFbkE?oc=5",
-        "last_enrichment_attempt": "2026-12-27T16:43:15.225532+00:00",
+        "last_enrichment_attempt": "2026-12-27T23:09:49.677050+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1469,119 +1578,6 @@
         "image": "https://static.wixstatic.com/media/9d39e6_30aef85d8a2344e280e031e46ea4cdf4~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
         "discovery_url": null,
         "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Menino com doença rara conhece elenco do Corinthians e emociona Garro com agradecimento",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 22:00:49 -0000",
-        "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/24/menino-com-doenca-rara-conhece-elenco-do-corinthians-e-emociona-garro-com-agradecimento.ghtml",
-        "publisher_url": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/24/menino-com-doenca-rara-conhece-elenco-do-corinthians-e-emociona-garro-com-agradecimento.ghtml",
-        "image": "https://s2-ge.glbimg.com/VD_lcWniJFD3oCUf4h43PAw0i6c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/z/OieqaGTLyYQDiezrBNPg/miguelzinho.3.jpg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians registra aumento de lesões pelo segundo ano consecutivo; confira",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 21:07:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546469/corinthians-registra-aumento-de-lesoes-pelo-segundo-ano-consecutivo-confira",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546469/corinthians-registra-aumento-de-lesoes-pelo-segundo-ano-consecutivo-confira",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUEdBaDBpUVdEMHR4WjFBcmEtRUJTLW5xOU5velM4UzFxX2I3NTdEbDZrOUlsSzFZRF9zaXR5M3NkdU1SSzQ4bGtvQTUzalNqc1dHSmFlamJyR00zWUV2d01XOUJnWTJmdXVQalRTcTdGY0F6eGk3Rjh0WmxDMVJnYVFLUFpxRndVakxrOG8zUTJ4LUtlYkExZFJaSFE5NmYxNVNNbE5xOGYzVEZ4LXBLbUNkeE00X2VXWS1rYnVlS1AyMXhHYXlJMFlaTmRSX2M?oc=5",
-        "last_enrichment_attempt": "2026-12-27T16:43:15.460247+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Contratações do Corinthians: quem chega, quem sai e atualizações sobre o mercado para 2027",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 20:43:56 GMT",
-        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17672170/contratacoes-corinthians-quem-chega-quem-sai-atualizacoes-mercado-2027",
-        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17672170/contratacoes-corinthians-quem-chega-quem-sai-atualizacoes-mercado-2027",
-        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0423%2Fr1647950_1296x729_16%2D9.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV0NIMzZ5ekt2cFFhSmpFOEloR0NTT1ZYdHladG5YYmJET21QbUFra2RaUXBfZnVXaW0zSVJDam9fVUhNYUxiS2YwR2JCV1BCeXA3Y00wcXpYbEd4NWVXN3piN0dHZXFSRWJySWpwYnFneUdvWlU4WVVNUzMyOEF3OEdXX00yTEVQRm5fWW4wY2hDN0EzU0RDRGRLTmJjTFZYQVFBZkhvVWM5dU5xR1RoV0Fwel9Fc1h1azdfNXpHTnU5QTBrbVBHM25ueHUzaFlw?oc=5",
-        "last_enrichment_attempt": "2026-12-25T03:27:53.211721+00:00",
-        "enrichment_status": [
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians recebe R$ 40 milhões da XP e paga salários e 13º. Veja o que ainda está em aberto",
-        "source": "InfoTimao",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 19:34:30 GMT",
-        "link": "https://www.infotimao.com.br/post/corinthians-recebe-40-milhoes-xp-salarios-13-dividas",
-        "publisher_url": "https://www.infotimao.com.br/post/corinthians-recebe-40-milhoes-xp-salarios-13-dividas",
-        "image": "https://static.wixstatic.com/media/9d39e6_9ce6234e1d09474abdf95f586a6c494a~mv2.jpg/v1/fit/w_1000,h_720,al_c,q_80/file.png",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Qual a expectativa para 2027 com a nova diretoria do Corinthians?",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 19:10:32 GMT",
-        "link": "https://www.redetv.uol.com.br/central-de-videos/qual-a-expectativa-para-2027-com-a-nova-diretoria-do-corinthians/",
-        "publisher_url": "https://www.redetv.uol.com.br/central-de-videos/qual-a-expectativa-para-2027-com-a-nova-diretoria-do-corinthians/",
-        "image": "https://www.redetv.uol.com.br/wp-content/uploads/2026/12/qual-a-expectativa-para-2027-com-a-nova-diretoria-do-corinthians-1-780x439.webp",
-        "related_sources": [
-            {
-                "source": "UOL",
-                "title": "Qual a expectativa para 2027 com a nova diretoria do Corinthians?",
-                "link": "https://www.redetv.uol.com.br/videos/qual-a-expectativa-para-2027-com-a-nova-diretoria-do-corinthians/",
-                "published": "Thu, 24 Dec 2026 16:10:00 GMT"
-            },
-            {
-                "source": "UOL",
-                "title": "Qual a expectativa para 2027 com a nova diretoria do Corinthians?",
-                "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNG9VY0VlOTZweGlUb3NrWFUtdXk2RHZTMGVXMXViTTR3b1ZyVEJTc1pWWUlWVGxBOVY4V3BFZUYweWp5T05xZFRLbG9ucThGS3RIRVg0U0pqakh1ZXppZEZBMDNaSndrLTZkZzBndjBqZ3hwUzdydWdvYnpacDRacHgxVWtWcHdDWW8xYmlWYmEyZHdMMmxCSy1nOEhNTnlpZ0taYw?oc=5",
-                "published": "Thu, 24 Dec 2026 16:10:00 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWWpERDh1VE1LM1V3ZVgxeEQyN3ZCSlAyclNMc0pFenktZGJBZUZLVW5RS2NubVpvU29uOEY3UFhfZVdETkxobHhZcGZEV2xWTkRFdUpUZGF4enNqWGRWamNBQVE0SkhWcko4N1JXT242NFJ5cjF6SU55OEZCMk1LQmNRX3FFLURqRWJJY1JPWVYxTlVkdml5YU1JSTJTa2Jhd2Q2endWZkp2UlRMMDAtR2NxNA?oc=5",
-        "last_enrichment_attempt": "2026-12-25T17:42:50.998285+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians recebe nota máxima em transparência contábil em estudo sobre clubes das Américas",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 18:49:26 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546517/corinthians-recebe-nota-maxima-em-transparencia-contabil-em-estudo-sobre-clubes-das-americas",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546517/corinthians-recebe-nota-maxima-em-transparencia-contabil-em-estudo-sobre-clubes-das-americas",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX0NjMjlvS2FUNldWWERxZnpmczZLb1hQSml5QXd6TmN3OGVzUTNQLTRja2NjMjJRblM3cUpJRzNOQjNtQmRiZEhQUHRfaWpCMFlSd0VFU3YtcnBuTG1TenJXY3ZKaE53Z09SNC1oNE5TTGYwM25NTExVOFlGWXJtbTN1bDRtRjZLUGxVS3ZZbF82NVpoSnpNQm9NRFdxNllsTEpJMjdYNTMzTmczbFNuRFZDWXZyUndza0d5RmFxMnIzSHViZWhnVVdPWE9nbWloZnRkelVnQmI3ckRZeUZuV3ZtS3Vqdw?oc=5",
-        "last_enrichment_attempt": "2026-12-27T21:11:50.331108+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Sylvinho confirma que teve conversas com o Corinthians para assumir o time em 2026; VEJA bastidores",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 18:06:20 GMT",
-        "link": "https://www.espn.com.br/video/clipe/_/id/17674351",
-        "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17674351",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/Hu_261224_Br_futebol_sylvinho_bola_da_vez_volta_ao_corinthians_interview/Hu_261224_Br_futebol_sylvinho_bola_da_vez_volta_ao_corinthians_interview.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pZkZNeWN0ZHhldXVqckYxMXdMZnFkc3MwcVhYdmtmN2NpOXBFNXU0dHVXZlNtR3VVWlNPbnJkYjd3RGphVHBuWHVKaVNYR25PSXQydDUyMjlTdGp4WGc?oc=5",
-        "last_enrichment_attempt": "2026-12-26T18:47:42.828041+00:00",
-        "enrichment_status": [
-            "photo_found"
-        ],
         "related_sources": []
     }
 ]
