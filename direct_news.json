@@ -153,6 +153,21 @@
         "related_sources": []
     },
     {
+        "title": "Jogos do Corinthians com presença de Davi Riganti",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 26 Dec 2026 18:51:47 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/davi.riganti",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/davi.riganti",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91V281N1NlRzJWRzFzcDR6b215clVsSDRyY0VEYXhXcWJ3MmcybkdIVE8ydjlkenZGakl1dlNUTkpzTmFmeW9PbGtpNWwyYkhwVjBjRDJnUWdFLXlJM1dPYWxFdkxCdkVEdGJOclkyeF9GSTBqMzFxZkpGSmo?oc=5",
+        "last_enrichment_attempt": "2026-12-27T06:57:24.899763+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Patrocinador do Corinthians projeta chegar a 5 milhões de assinantes em 2027",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -941,9 +956,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/lucas-santiago",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uZnR2aGlpc05tSmhRbnllWVdGNE9kWGJyS1FfMUpjbS1oRjk1VUg2bzlIVmZQRWxKTnJfeUl0QXZ3WGNDZlZFWmhBMXdTajhDUnF3dTFDQ1J1aVozNlFTQ3UyOHNxUmktNVlGUkgtcF9zOWRoWi05WW9VYlhmMUU?oc=5",
-        "last_enrichment_attempt": "2026-12-27T00:10:09.937957+00:00",
+        "last_enrichment_attempt": "2026-12-27T06:57:24.868799+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": [
@@ -1097,9 +1111,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/nhigt",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hNDNRT3RiZ1VuaVlLanZiSmN1VWtyQzdUQ0x1S3VLYXA3UW00WkJzVmFCdktFZDFrUlptdzFnMVZvVmZzR1IzX25ZdFVVUFlIcF9UdHVFdUxZYWJoanNjZlpSamIxdnpfOTZHTGgxVU5HcGM?oc=5",
-        "last_enrichment_attempt": "2026-12-27T00:10:09.941008+00:00",
+        "last_enrichment_attempt": "2026-12-27T06:57:24.856627+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": [
@@ -1535,40 +1548,5 @@
         ],
         "discovery_url": null,
         "related_sources": []
-    },
-    {
-        "title": "Zenit ameaça acionar a Fifa contra o Corinthians após acordo com Yuri Alberto",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Wed, 23 Dec 2026 22:20:00 GMT",
-        "link": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/23/zenit-ameaca-acionar-a-fifa-contra-o-corinthians-apos-acordo-com-yuri-alberto.htm",
-        "publisher_url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/23/zenit-ameaca-acionar-a-fifa-contra-o-corinthians-apos-acordo-com-yuri-alberto.htm",
-        "image": "https://conteudo.imguol.com.br/c/_layout/v3/logo-30-anos/share-30-anos.png",
-        "related_sources": [
-            {
-                "source": "UOL",
-                "title": "Zenit ameaça acionar Fifa contra Corinthians por Yuri Alberto",
-                "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/zenit-ameaca-acionar-fifa-contra-corinthians-por-yuri-alberto.ghtm",
-                "published": "Wed, 23 Dec 2026 19:28:36 GMT"
-            },
-            {
-                "source": "UOL",
-                "title": "Zenit ameaça acionar Fifa contra Corinthians por Yuri Alberto",
-                "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTVNOalVNSVBhenY0TjBjdWVsZk40a1RSSV81SW1JR1lZQWE0VGNOemVidmhjWUlDRXdBamppMkFTcEdNMDF6QmRaT193NFIwZ0VNSDY2Q2hfS2pQZ0pidmxwNkxqZXlILTJLN2pRV1VhY25ZRFhUZXJuQjdyYUxzNDgzVU01ODRtLXdVR3cwTEdjRGVWX2d3cTl0QjZjSXZNTmVXa1Q1Y0wtQWNWREQ1RkgxREZOREVMZHhTeXNCb3NYOG5UODBfekp0YVpvZw?oc=5",
-                "published": "Wed, 23 Dec 2026 19:28:36 GMT"
-            },
-            {
-                "source": "BOL",
-                "title": "Zenit ameaça acionar Fifa contra Corinthians por Yuri Alberto",
-                "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHExbldCUzJZc1JlZ0pOVTVSWXBXajQwZFlRVGJ4elZTVDdadXRMTUpBcDZrQ1c1cGRXUWJQRi15WmZjOHpHRURwdTNhYUhyVmtkOWRRdk9VSmYwSlRBRGlXalpsZGkyYzZ4RTVON2FxMS12NnU4V1h1VGdvdUxROC13aWc0Z09pdVVGbDlEWUFFQTNYNVlQRVdMREd1MGZIY3loMXUtdGM5SUNGWnVVNVhheWpid9IBtgFBVV95cUxPcHExbldCUzJZc1JlZ0pOVTVSWXBXajQwZFlRVGJ4elZTVDdadXRMTUpBcDZrQ1c1cGRXUWJQRi15WmZjOHpHRURwdTNhYUhyVmtkOWRRdk9VSmYwSlRBRGlXalpsZGkyYzZ4RTVON2FxMS12NnU4V1h1VGdvdUxROC13aWc0Z09pdVVGbDlEWUFFQTNYNVlQRVdMREd1MGZIY3loMXUtdGM5SUNGWnVVNVhheWpidw?oc=5",
-                "published": "Wed, 23 Dec 2026 19:28:36 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMXRvYVA1aFlOX0tnMmlKYXBWYkZWeDdQa3pwQXBOcUJmTW5iVVdUWlBQSjFWbEdlSlhVRVpqSENnQWV1Uk1YQnVfdVVaUVNvWGJmM2lnNDdjQ19TYXk5SkdSWGNEd09udmVsbkp6R1JZMUlEUy1lU3RRbFdRMVhjNC1rZzNGZ1VTLVJQaE9aUEFrMHJEdkhsd0ZTZlFEYzdCamtoNmFjR1JwUW5namJibnVTdWt6aWJBN1hDdjVrZGpBbzZZRFo2SnVfazd5OVh5NmFFVy05N0p0TFVZYUF2d2h3?oc=5",
-        "last_enrichment_attempt": "2026-12-23T22:45:09.780596+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
     }
 ]
