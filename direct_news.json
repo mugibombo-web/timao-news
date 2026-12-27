@@ -6,7 +6,10 @@
         "published": "Sun, 27 Dec 2026 02:05:42 GMT",
         "link": "https://www.infotimao.com.br/post/corinthians-posse-sergio-janikian-janeiro-2027",
         "publisher_url": "https://www.infotimao.com.br/post/corinthians-posse-sergio-janikian-janeiro-2027",
-        "image": "https://static.wixstatic.com/media/9d39e6_891890bd257e4886926d0b038c667152~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+        "image": "https://static.wixstatic.com/media/9d39e6_891890bd257e4886926d0b038c667152~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Corinthians aparece entre os três clubes mais valiosos do Brasil em 2026; veja avaliação",
@@ -57,9 +60,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546579/meia-do-corinthians-iguala-recorde-de-jogos-por-clubes-na-carreira-aos-41-anos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQkZzU1hqRXlZNXhqZ0hCT2dGX25iUW8wd2M3dC12RXhhbFQ0azNJb2xPc1Bia01KdVZtQWMwYjJqNGlISE5YVVBqTHNveFJIZkFDcEQ3SkpQRzJYWXdQSE9uNWJYMnNKV2s5TWxWVk1SRlhyMTVBQURvR3lUQWk2M2doazRkcmZmaUJlX3prZzlXX3oxaTF6Y2ZEU2VEQlg2ZXpJcWI2Vl9xbjJDVllwSEpoNUhXNy1sZkZCWHZkc1Aybi0yUWd0dWZ0Q01BcE1NZjhF?oc=5",
-        "last_enrichment_attempt": "2026-12-26T21:38:29.380271+00:00",
+        "last_enrichment_attempt": "2026-12-27T03:53:50.517658+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
