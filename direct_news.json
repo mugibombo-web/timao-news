@@ -1,5 +1,35 @@
 [
     {
+        "title": "Corinthians aparece entre os 50 clubes com maior média de público do mundo",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 15:04:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546624/corinthians-e-o-segundo-clube-brasileiro-com-maior-media-de-publico-mundo",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546624/corinthians-e-o-segundo-clube-brasileiro-com-maior-media-de-publico-mundo",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHFONEhIcjRrcm9ZTTRjRVNfQVR6ak40RkV2bEZTbnlZOWlraUdiYVJGWF9aT0puMGtBX25QSE9JdDNfbGJxSXRFdGtrUnhaRmxiNmpsSGowd0x4bWxkTTUzek03Z25FRkJkcE96UXI2VGdjemUzeGU5ZlVpQTlWN3BtS0pQU1NHOVRmRTV1Z2NYcmpsNU9IZlA2aTZhNjVCajZMWW1LdjBJc1pSTWhVQi1Fd2pqdThhcEtQRl9KU00xUV9OMUV2MS1mWUY?oc=5",
+        "last_enrichment_attempt": "2026-12-27T15:39:13.314933+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Sylvinho revela negociação para retornar ao Corinthians em 2026: ‘Tive uma conversa’",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 14:50:00 GMT",
+        "link": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/27/sylvinho-revela-negociacao-para-retornar-ao-corinthians-em-2026-tive-uma-conversa.htm",
+        "publisher_url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/27/sylvinho-revela-negociacao-para-retornar-ao-corinthians-em-2026-tive-uma-conversa.htm",
+        "image": "https://conteudo.imguol.com.br/c/_layout/v3/logo-30-anos/share-30-anos.png",
+        "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdXc3LTF6LTlZMjJ0WlozU1o3SDFtSHp2aW5BV01VT2JIVXBjV3h3SlJ6T2UwSk1lVUdvVzk0SGZMc3RHWElRcUhwQ3l2bER1WUhnc0l3c1lmbDV5ZjV3NXZEWWlKV2FEaDdWcEJsVHdBdl9WUk5QOG8waFhTQ3V2aTVCRm9iaFN0OTVfZGxBYzJRc091WTFlQkg2WHNWdjNqdXNZSlpacFQ3NUhMa2RQSnVKTDlSYU80OG5ldUlOR2VoOFNPLTFCdlFoMWJTbnJZbjVZOFdwekJadjlRcVJlcDlIU2ozNmc?oc=5",
+        "last_enrichment_attempt": "2026-12-27T15:39:14.495128+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Exclusivo: como ficou a divisão do salário de Pedro Raul entre Corinthians e Inter",
         "source": "R7 Esportes",
         "language": "Portuguese",
@@ -12,7 +42,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Paulo Sérgio exalta personalidade do Corinthians de 1990 e evita eleger maior título da carreira",
@@ -1499,37 +1530,6 @@
         "last_enrichment_attempt": "2026-12-27T09:43:44.002516+00:00",
         "enrichment_status": [
             "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Torcida do Corinthians aprova renovação de Kaio César para 2027 em meio à indefinição",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 01:00:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546519/torcida-do-corinthians-aprova-renovacao-de-kaio-cesar-para-2027-em-meio-a-indefinicao",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546519/torcida-do-corinthians-aprova-renovacao-de-kaio-cesar-para-2027-em-meio-a-indefinicao",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTU92RDEzcUxNRVIwZ05YU3Y3Nk96cjYtWWVPSnJJZ2lDaThiVkktaHE2dkpWNGI3LU45Y1EtaHBzS3hLbGI0bTFZSHhJTTNNcFpaRG9vMlZVSE5SZ3BiVVNOdDloWnhjdGFJbTNHZTU1V2ZnTXZqeVVIcjJ6dVBVc0dadktXRFJaeHkzbDREUVdBQzlwQ1pqX2NCSDAtdGJMMDN6NEZoTUhPWUxxM3VlMC1BNFRCMlBtSVVCLVJoam4tY0RrNDFpLXFYV01wTHhRQ3VQb0ppVzZGaVFK?oc=5",
-        "last_enrichment_attempt": "2026-12-27T09:43:43.992927+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Jornal espanhol chama reação de jogadores do Corinthians de 'rebelião'",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 00:31:26 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/jornal-espanhol-chama-reacao-de-jogadores-do-corinthians-de-rebeliao.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/jornal-espanhol-chama-reacao-de-jogadores-do-corinthians-de-rebeliao.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/38/2026/12/21/elenco-do-corinthians-nao-recebe-direitos-de-imagem-desde-junho-1797884559239_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUHl0UXJTUUhObFVfT1pHOXZHaXVrTldNRVZzV3VfNktBRUE4YkxhUXpPNHppcXhfQ19YbUxxb1hhSjdiaHB2Zzd3TWg5SjBrNlM5QlpxbUZiQ1lUb1FneTRlVGRyTnVIcGxjSzhmMUpURXNtdVdFNzJpbFJHcmptb2ljU3VjTHdIbW9rU05YZFdWMjVEUmNsZDlkQXlSNW9CSklkWENLSS02bU5zV0ltT3NUVGo0QzBwaVlnOEFKazBmWFliRnBxSTFZSDJ4LVJEN21WSjV2aw?oc=5",
-        "last_enrichment_attempt": "2026-12-24T01:04:16.952023+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
         ],
         "related_sources": []
     }
