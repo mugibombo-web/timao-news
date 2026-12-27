@@ -1,5 +1,20 @@
 [
     {
+        "title": "Exclusivo: como ficou a divisão do salário de Pedro Raul entre Corinthians e Inter",
+        "source": "R7 Esportes",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 13:57:26 GMT",
+        "link": "https://esportes.r7.com/prisma/blog-do-nicola/exclusivo-como-ficou-a-divisao-do-salario-de-pedro-raul-entre-corinthians-e-inter-27122026/",
+        "publisher_url": "https://esportes.r7.com/prisma/blog-do-nicola/exclusivo-como-ficou-a-divisao-do-salario-de-pedro-raul-entre-corinthians-e-inter-27122026/",
+        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/D3UVYDAN3RDA3ABLH4LOQPNRIQ.jpeg?smart=true&auth=e00e3cd452633abf270bb157755c365bad1936117b4f37729c274125be4ca492&width=1200&height=630",
+        "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSW1ZZGpOelA2TklsU2hhU2RFcFloY3ViOG9VTmZ2V3J6UFM5VzVLM3RIZHd1Uzg3ejlGdnVQVjZrYWpUWnByZGF1Ml9PRm1oNFE2Q0F1RUh1UFZvTUlDWXVLaXNGQ0FYWDIzcXRHN25YRGVzMlZ5WUJmYlZCdjlJWEpLTVRGWHhYQ1JpTnp6R1lTV1MxSUJuUEJEdUdWZ1ZDZGlzR3dqLUtOcmt4dVlRZTJvN0RqS1lyb1FZVGpMNE1RcXJvRzRKQWRPU25GVUhWZ0xN?oc=5",
+        "last_enrichment_attempt": "2026-12-27T14:41:00.180631+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Paulo Sérgio exalta personalidade do Corinthians de 1990 e evita eleger maior título da carreira",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -12,7 +27,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Sylvinho revela motivo para não retornar ao Corinthians em 2026",
@@ -115,7 +131,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Jogos do Corinthians com presença de Andrei Rodrigues",
@@ -154,7 +171,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546613/corinthians-aparece-entre-os-tres-clubes-mais-valiosos-do-brasil-em-2026-veja-avaliacao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHRmZGRmSTQ4M1VfZmlFcVdsS0t1VGJhaC1YOHcwNG5SeDlBWjNVenNpSTVXb25RenJYS2J3alZRMWJ5QTVrS0pEV2ROVG1QX1pIZEFvMzFtb0hmRmh5SDZNWnJzeUhsckNkT25jWlFMUzU1TU82R3g4dFN4U2RVd0I3S1F4NkhNZjlZcUhvcUxGNmZQTHp2a25oejR4M09qN2xmQ0Y4MmFDMjFFRXlhaTloQ3QtQnp5VWlhWU5hWlNCdDNXdWlrTVNwVUhjV1RINlBueG1xc19la182Q0NJ?oc=5",
-        "last_enrichment_attempt": "2026-12-27T07:56:55.014029+00:00",
+        "last_enrichment_attempt": "2026-12-27T14:40:59.736448+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -492,9 +509,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jose-ramon-silva-lac",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORW41Zk1YdU9hbGpCSm1YWFROR0xaejdkcG5lSS1ic2liMUs3eTA2RWp0dXBvRWRCWUtwczFYRTMyYWdlQ3NCdmhzMVhtMWVORldla00yVVJWLTJrc1BUc1ZPelRIcklyVVZjbGxhc1FyTVUyczNpdjFmQVRMVFk1WHlVNDRmOUU?oc=5",
-        "last_enrichment_attempt": "2026-12-27T07:56:55.096292+00:00",
+        "last_enrichment_attempt": "2026-12-27T14:40:59.747053+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -714,7 +730,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546577/relembre-as-vezes-em-que-o-corinthians-entrou-em-campo-no-natal",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYV8yX1Q0UlNhSk5lb0QwcHk2b09nckpmZERwWkQ1cHFLcU9xTmpoSldrR1pucjBrYi1XXzBBbXA0TGh4WnlBdmFtMF82a29iY09FUmFTT19Gby13dWh6aVM5bUVpRjNNcVYtUndTSm5sM2JXTUZYekFXdXlqOXNMcjFISlpvYk16ZWhuc3lveTg2Y3hiWGM0UTA0N2pzVzJBT0l3aHkwZG5vTlF2VkEwQnotaERoYk51ekNaX3dlSQ?oc=5",
-        "last_enrichment_attempt": "2026-12-27T07:56:55.018983+00:00",
+        "last_enrichment_attempt": "2026-12-27T14:40:59.749227+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -908,7 +924,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546572/ala-do-corinthians-aponta-queda-ofensiva-diante-do-minas-e-projeta-reacao-por-vaga-no-super-8",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbFJsNWttQlVIT094RGI2dWhUTll3TkRlb2trTGZVeVlveW95TjVmdmNndGdvQmpEeDNCYVFXODJtbHZyTHJXeUw1WDl6T1g2XzNxejRydi11VEliSkR5YXI3cEtzYWpWeVV0OVBaYzN3c3I3ZmJLdlFCblN3SUd5b1pNcTZYOVVUS21uZEpzUzNTQjZtYTBodUdlVkstLXYxR3RKNnhMbnJOT3UyaUFrbmtUanZoQ0htUWR6bjltQ3NDSlVkbXd3NFIxZEszYkVSZFFSb1pwelBLUURUb01UeFVMSnJWMHM?oc=5",
-        "last_enrichment_attempt": "2026-12-27T07:56:55.014597+00:00",
+        "last_enrichment_attempt": "2026-12-27T14:40:59.761245+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1034,7 +1050,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546517/corinthians-recebe-nota-maxima-em-transparencia-contabil-em-estudo-sobre-clubes-das-americas",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX0NjMjlvS2FUNldWWERxZnpmczZLb1hQSml5QXd6TmN3OGVzUTNQLTRja2NjMjJRblM3cUpJRzNOQjNtQmRiZEhQUHRfaWpCMFlSd0VFU3YtcnBuTG1TenJXY3ZKaE53Z09SNC1oNE5TTGYwM25NTExVOFlGWXJtbTN1bDRtRjZLUGxVS3ZZbF82NVpoSnpNQm9NRFdxNllsTEpJMjdYNTMzTmczbFNuRFZDWXZyUndza0d5RmFxMnIzSHViZWhnVVdPWE9nbWloZnRkelVnQmI3ckRZeUZuV3ZtS3Vqdw?oc=5",
-        "last_enrichment_attempt": "2026-12-27T07:56:55.044946+00:00",
+        "last_enrichment_attempt": "2026-12-27T14:40:59.771795+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1282,7 +1298,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546400/corinthians-fecha-2026-com-segundo-pior-aproveitamento-desde-2016-veja-a-tabela",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUDFidjVwQTZQeDZGa3dZSEtrN0VUOHFrZ3dyd0JNRGJBcDNzWlRYeFd3V1hhLXloanVOQ0QyVVg0Q3U3aEdSSjVLRGdmZkkzdWowOHZZN21na2lhQVJHY2E2ZFdwdmY0dzJWTXAwUmQ0YW1neXhTbzl4ck9BRWQ4NHJWREFINkoxOHRpRG50SUYtckpGcDJxNm9QVTVWVERFRkhFQWFIWnpHWlU0d2p1YUNiY2Z2NlVpeE5NaVR2SEt5dV96T0otbWg3V09nb3l1bTg3Vw?oc=5",
-        "last_enrichment_attempt": "2026-12-27T07:56:55.045426+00:00",
+        "last_enrichment_attempt": "2026-12-27T14:40:59.765561+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1511,22 +1527,6 @@
         "image": "https://conteudo.imguol.com.br/c/esporte/38/2026/12/21/elenco-do-corinthians-nao-recebe-direitos-de-imagem-desde-junho-1797884559239_v2_615x300.jpg",
         "discovery_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUHl0UXJTUUhObFVfT1pHOXZHaXVrTldNRVZzV3VfNktBRUE4YkxhUXpPNHppcXhfQ19YbUxxb1hhSjdiaHB2Zzd3TWg5SjBrNlM5QlpxbUZiQ1lUb1FneTRlVGRyTnVIcGxjSzhmMUpURXNtdVdFNzJpbFJHcmptb2ljU3VjTHdIbW9rU05YZFdWMjVEUmNsZDlkQXlSNW9CSklkWENLSS02bU5zV0ltT3NUVGo0QzBwaVlnOEFKazBmWFliRnBxSTFZSDJ4LVJEN21WSjV2aw?oc=5",
         "last_enrichment_attempt": "2026-12-24T01:04:16.952023+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians lamenta morte de ex-vice-presidente: 'Momento de tristeza'",
-        "source": "LANCE!",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 00:28:35 GMT",
-        "link": "https://www.lance.com.br/corinthians/corinthians-lamenta-morte-de-ex-vice-presidente-momento-de-tristeza.html",
-        "publisher_url": "https://www.lance.com.br/corinthians/corinthians-lamenta-morte-de-ex-vice-presidente-momento-de-tristeza.html",
-        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Luis-Paulo-Rosenberg-aspect-ratio-512-320.jpeg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZjFKSFA5b3lqeXpEaFhzZzRPdUFCX0xTaUpLRHFKaFJFRUVReGJNTDRHSE5WODRHSUJKMTkzRGZWcUFFLVB1X1RPcEs5QXp2RkM2aE13U3JnTDc3R3FwR1k1STc0VERqTHRzcHhzZlp0blJqalRjY2ZIazYxZmpNem9sS2k1M3ljZDAxWTRQTDkxaDYwRm9uQjRiY0xWeWFqTXFYeGdEMTJxaUtyWXc?oc=5",
-        "last_enrichment_attempt": "2026-12-24T01:04:14.164631+00:00",
         "enrichment_status": [
             "modern",
             "photo_found"
