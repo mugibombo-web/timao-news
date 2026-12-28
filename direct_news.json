@@ -12,7 +12,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Armando Mendonça diz que teria demitido Memphis do Corinthians após clipe polêmico",
@@ -21,7 +22,10 @@
         "published": "Mon, 28 Dec 2026 21:33:36 +0000",
         "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-mendonca-demitido-memphis-depay-polemica/",
         "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-mendonca-demitido-memphis-depay-polemica/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/08/AFP__20260821__marina_uezima_brazil_photo_press_14797__v1__HighRes__CorinthiansAndRo.webp"
+        "image": "https://static.gazetaesportiva.com/uploads/2026/08/AFP__20260821__marina_uezima_brazil_photo_press_14797__v1__HighRes__CorinthiansAndRo.webp",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Novo executivo do Corinthians, Ricardinho se reúne com comissão técnica de olho em 2027",
@@ -38,7 +42,9 @@
                 "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVS1XbGtNLUZ2Ml9jWFBMVWxqcXRubXNobkNGTzlWZHA2SGZBRWdkNy1MYV9yMkx5SGNkWVhtNE9CcHFkWTNFdFlYaGpnZ2lXZU4zOU1FWHdkbEk5aEhISlJfZEdiTFREUExvZG5RcFYxTWhROFZoUGFTV1Fhd3IybXBvajV5akJRallBRDdkOWJWNUE0SGhSbkd6Zk1JUHAxazJ2S2gwMXpzcElSTkxiampmcXJWdG9LOTMxX0lhSWdHdm8xamlj?oc=5",
                 "published": "Mon, 28 Dec 2026 19:34:00 GMT"
             }
-        ]
+        ],
+        "discovery_url": null,
+        "last_enrichment_attempt": ""
     },
     {
         "title": "Ricardinho inicia trabalho no Corinthians, que promove saídas na comissão técnica",
@@ -53,7 +59,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Presidente do Corinthians anuncia venda recorde de Duda Sampaio e busca de acordo por André Luiz",
@@ -177,6 +184,21 @@
             "image_HTTPError"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Armando Mendonça, presidente em exercício do Corinthians, revela tranquilidade com situação envolvendo Yuri Alberto e Zenit; VEJA",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Mon, 28 Dec 2026 20:00:21 GMT",
+        "link": "https://www.espn.com.br/video/clipe/_/id/17683405",
+        "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17683405",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RcllYVS1zN1h5RGh4REdXM0ZQR0hFSEFOd3pxWTYxT3YwSmRvNE9CUXRkN0UxSHhKdlhWTk15bVZqanJ3ODhNUXRlMnpjSTZsbFZTbUxiZjVobUIzWUE?oc=5",
+        "last_enrichment_attempt": "2026-12-28T22:47:08.643724+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
     },
     {
         "title": "Presidente em exercício do Corinthians admite negociação avançada por saída de André e revela acordo com staff do jogador: 'Vejo isso como uma vitória...'",
@@ -489,9 +511,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546664/corinthians-aparece-entre-clubes-da-serie-a-sem-reforcos-encaminhados-para-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYlIweE5lSmJCQWp1MWxFdk9PM2R4ZTMycDhWSmZMclhMWTZvV1JvbXBpcEJneC0wZ2xjdGV5dXRYc216ajVLN210Z1poLTh5aXdZMUdESkoxdUNYMGdhd3VXMnFmaEstYmNJLUtMb0VISDk4c2VUTmpxR3NQMEZWR1pBblBjNjJPYmJRZTFuZjdNYTFFWlRUTENWTGVGTTJXajlCMEdha1RDNDhsTVBkazdTcERnVGwwLWZUZmFVUFlMaHhBZ3pMWElEUGM1Qy1wT3pDNw?oc=5",
-        "last_enrichment_attempt": "2026-12-28T15:54:52.255171+00:00",
+        "last_enrichment_attempt": "2026-12-28T22:47:08.477148+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -521,9 +542,8 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131231/corinthians-aumenta-seu-percentual-e-encaminha-venda-de-andre-ao-napoli",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSm9SVXBZcXhOZG1ZamNvZXlOZlF2ZEFGeDhxREg2SjhMNTg2WHhKSVc3d2w1RnJfVnY5dDBtRXhRazFpOUVfMlNDNzgzRmlMQ04wWHVwUzdyUGlxQUZ5Y2xqTEdjc3l1WHlaYWFSaWRRcGdhbTlvdkZjS0dRaGxLY2VqOEVQa0twdDY1dFlGOHFIS2hiaDcxTkhLNmhCOS1Ra00xaEFZUmJ0d2tKOEVpeHFCSlJsZW82alpKX0F0bGR6aHNPMGNJ?oc=5",
-        "last_enrichment_attempt": "2026-12-28T15:54:52.258199+00:00",
+        "last_enrichment_attempt": "2026-12-28T22:47:08.472144+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -851,7 +871,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Jogos do Corinthians com presença de Kleber Alves",
@@ -1282,7 +1303,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546644/paulo-sergio-exalta-personalidade-do-corinthians-de-1990-e-evita-eleger-maior-titulo-da-carreira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONmJsdVluT0o5djVFY0JFUHhwR0VkbnpGYzhTZ19CSUNVd3JHWWl5elk4TkF5bHAyM29ibE9ucFFXUFhlN1dzRmRDNklVWmlRRkVZRGJ6RWxVUlFoQlNySmZscUpORHNrTFNBdnN5SUZWTEV1YlE1cG95VjJhR0x2VVhQQ0RfMk9GZWZ0Q2h4dHVWMk1tRmtnSS16RDN2LVZVUHpiRl9HNENsTl9lUDVSeDBSa0pHbWY5aXVTd3dqQ0FQNHlIdXVudmJnWGxrMmp2Q0o0ajBRYjBWS1BLSDFLVUJObDRpVmhVUGRz?oc=5",
-        "last_enrichment_attempt": "2026-12-28T15:54:52.294587+00:00",
+        "last_enrichment_attempt": "2026-12-28T22:47:08.472854+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1550,7 +1571,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jonathan-alves2",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcktEUV9VN0Y3OU5OYjBYRlhQcktnbVUwam1SaDUwMWlaWXVaM1djampQT25jY2JldVIyeU9mRGd2M3BBZ3BLdFhOcERwM05heHFJRU5aZWVZam85MTQyTDMtSC02bHFxWElnVDlVZW5vcmhIMGtMY2NWZWU5S0F4ag?oc=5",
-        "last_enrichment_attempt": "2026-12-28T15:54:52.320452+00:00",
+        "last_enrichment_attempt": "2026-12-28T22:47:08.500961+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1601,20 +1622,5 @@
                 "published": "Sun, 27 Dec 2026 01:01:49 GMT"
             }
         ]
-    },
-    {
-        "title": "Jogos do Corinthians com presença de André Matsushita",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 04:24:29 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/andre-matsushita",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/andre-matsushita",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU0JCQWxhUkxWWkVQY2prc2liSmhoSjlyWlRwcGw1Nm9YdzVvcWlaQkZTVTRWWFk4N2hySGh5ejdTM0hXV2hpaVgwZlM0QW1GcUhhYVF6OVRtak5kd1F2ZDlmSTFQR011dXM4am84V3V6Yi1GZXYtRnpOaE00ZU8zbDlR?oc=5",
-        "last_enrichment_attempt": "2026-12-28T21:44:10.443665+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
     }
 ]
