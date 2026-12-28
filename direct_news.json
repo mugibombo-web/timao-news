@@ -1,5 +1,44 @@
 [
     {
+        "title": "Corinthians oficializa mudanças no departamento de futebol profissional para 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Mon, 28 Dec 2026 18:47:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546722/corinthians-oficializa-mudancas-no-departamento-de-futebol-profissional-para-2027",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546722/corinthians-oficializa-mudancas-no-departamento-de-futebol-profissional-para-2027",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ0pWREpLamJYWFdpZFRELTI2NE1CRGxSdjN2X0M3eHk4UW1hTldxdE5veGQyYzRvRF9lcEtZeDlIVFNjdHE3NG9jOWxFOGlnaVhMQnR1T3NhdE9rV0xySEh2b0hHdlVDOGNGeS1rTTU4SVVmYi1RX2hnNjZVVnRJNzVCVjhsY29zM21LajU3ZFpLS2pKeUJ5bmE5ZkNrTmsxMzBuNnl6RFBuVmR3cS1NR3dDNTJlaGkxeWVDYXBMV01BTFRsazNvYU85Q2lQT3V5MkltVDZZQQ?oc=5",
+        "last_enrichment_attempt": "2026-12-28T18:54:08.487766+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Corinthians chega a acordo com Napoli por André e aguarda assinatura",
+        "source": "Gazeta Esportiva",
+        "language": "Portuguese",
+        "published": "Mon, 28 Dec 2026 18:18:13 +0000",
+        "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-acerta-venda-andre-napoli-66-milhoes/",
+        "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-acerta-venda-andre-napoli-66-milhoes/",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/250452.webp"
+    },
+    {
+        "title": "Corinthians promove mudanças na preparação de goleiros do elenco profissional",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Mon, 28 Dec 2026 18:15:08 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546720/corinthians-promove-mudancas-na-preparacao-de-goleiros-do-elenco-profissional",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546720/corinthians-promove-mudancas-na-preparacao-de-goleiros-do-elenco-profissional",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObUJZT1JucWhCYndwZEExaU9CU3czZlpyaFpwZ1k5dGxaLWdYNWlraWlGUm5lNzBZQW9WOFVmZV9sMkp3czFHTUVMZHhzdEY1V0NOaXZHRVhaT1Nqc2xZY3BlN2Y1MU16Q3ZuVEhZZVlDc0ZIeGpNUk9haU9ZUkVDck1wUjBBTTd6c2diNENJVmdRbGtoejZqVk8yenphZWg4WGFXQTZERGRJYy1Ha09jMUNpbF9vY0tfYWVRYVRCSFlMempCT296Tm0xTVRvblVBVGc?oc=5",
+        "last_enrichment_attempt": "2026-12-28T18:54:08.471435+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Corinthians determina fim de gratuidades para convidados e estacionamento no Parque São Jorge",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -12,7 +51,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Bidon admite sonho de jogar fora, mas descarta saída do Corinthians na Justiça",
@@ -27,7 +67,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians encaminha venda de André Luiz ao Napoli e deve receber R$ 33 milhões",
@@ -36,7 +77,10 @@
         "published": "Mon, 28 Dec 2026 17:32:31 GMT",
         "link": "https://www.infotimao.com.br/post/corinthians-venda-andre-luiz-napoli-11-milhoes-euros",
         "publisher_url": "https://www.infotimao.com.br/post/corinthians-venda-andre-luiz-napoli-11-milhoes-euros",
-        "image": "https://static.wixstatic.com/media/9d39e6_9d0d4064ac7241cb9458e81c50720b20~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+        "image": "https://static.wixstatic.com/media/9d39e6_9d0d4064ac7241cb9458e81c50720b20~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Torcida do Corinthians espera mais oportunidades para zagueiro em 2027",
@@ -51,7 +95,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Breno Bidon abre o jogo sobre saída de Yuri Alberto do Corinthians",
@@ -89,6 +134,22 @@
         "enrichment_status": [
             "modern",
             "photo_found"
+        ],
+        "related_sources": []
+    },
+    {
+        "title": "Corinthians faz jogo duro para negociar atacante alvo do futebol europeu! André Hernan e Bruno Andrade trazem os detalhes do mercado alvinegro",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Mon, 28 Dec 2026 16:05:58 GMT",
+        "link": "https://www.espn.com.br/video/clipe/_/id/17682889",
+        "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17682889",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBraF9rd0tHYU9GN204bzlkcE50VFVacnJSb3dJbTlpNkU0QUtJVENMaE5tY1ItMFJaeGVwRUVQc01aQ2RoeG51d0Q4V3hJbFNzOUdCMGM0UmtqYndleUE?oc=5",
+        "last_enrichment_attempt": "2026-12-28T18:54:08.501209+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
         ]
     },
     {
@@ -106,6 +167,21 @@
             "photo_found"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Corinthians deve assinar venda de André nesta segunda por mais de 66 milhões de reais, afirma Bruno Andrade",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Mon, 28 Dec 2026 15:54:30 GMT",
+        "link": "https://www.espn.com.br/video/clipe/_/id/17682834",
+        "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17682834",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAybUdZU3Fab0o5MVo4c0ZvM0F1blZoZDloRWRRTHFfYi1hSU5rYVl5cjJZWHRYU3dtMF9oNlVBam13S1U5dHZHSlo3WWJjWUhsN3JGenNaV19iRkFLQ1E?oc=5",
+        "last_enrichment_attempt": "2026-12-28T18:54:08.502329+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
     },
     {
         "title": "Troféus e camisa preta: como Seedorf mobilizou o Corinthians em fuga do Z4",
@@ -468,7 +544,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Hugo Souza revela reuniões no Corinthians e comenta decisões de Yuri Alberto e André Luiz",
@@ -596,7 +673,14 @@
         "enrichment_status": [
             "photo_found"
         ],
-        "related_sources": []
+        "related_sources": [
+            {
+                "source": "ESPN Brasil",
+                "title": "Marcelinho Carioca detona Memphis no Corinthians e mantém críticas: 'Não vou chamar de craque'",
+                "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3Q0pJZDk2TjBzRTFUWkpJbWsyU0IwT0dPVDQ3QkpJY3FxNmIwM0ViZ1Vuc2xoSUFndFhsS1I4VjY1cVFKa0l6bWIxRUxEVzlWX1VXamVmS051M1E?oc=5",
+                "published": "Sun, 27 Dec 2026 21:20:42 GMT"
+            }
+        ]
     },
     {
         "title": "Hugo Souza fala sobre saída de jogadores do Corinthians",
@@ -717,7 +801,14 @@
             "modern",
             "photo_found"
         ],
-        "related_sources": []
+        "related_sources": [
+            {
+                "source": "TNOnline",
+                "title": "Sylvinho revela negociação para retornar ao Corinthians em 2026: ?Tive uma conversa?",
+                "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZjRtZ0xlME5qcW5BOW45MVdTaHVmdW5qcERmSXNqcUJOR2ZNNjVHM01KRElEZ3hXeUtGZGp1YkttY0R0ZV9WNzRwT0NxUWdJTlNaTk12d1p0cmtkSGtLX0ZhYWR1OENyYzZHX2czLWFRaVN1U3Q5dlp3NW8tRHo4RkhfNmFmY1FjUE9KaGZFdmRFVzRkWTQxSEhhdU1ZdUVZSk00cWVZMVJDZnFRS19kS1o2WmU3V2tFWWREMkhRY0JmZjdBb29ObGkxQXgxdkQt0gHbAUFVX3lxTE9UVHpSS3Q3WXQwX2JRZEpabWM3X0E2eVRpM2JjVkctMDJ5elhVQjRudExBRnNhUmFqUG1vUGlwZS1WRmtlU0dMWnREelg0OThyS1ZpU0UxajBZdHp3R1BEMC1pa3R1eklhT2F3d2xxUW9HMFlMakxhSDFZT3FrUVczRUsxOFR0MjNFRUplckIwVWoyMFVkWXdpa2RUVG1XN0E5bWpSR0JFcklaVHVXV3ZDRDE0TWpaeGdOcERZaUF2Q1N4dzd3elRZcm5kbTkwdmhQeklZMThEQ01LVQ?oc=5",
+                "published": "Sun, 27 Dec 2026 14:50:00 GMT"
+            }
+        ]
     },
     {
         "title": "Jogos do Corinthians com presença de Leandro Peres",
@@ -955,7 +1046,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Jogos do Corinthians com presença de Rafael Cavalcanti",
@@ -1510,83 +1602,6 @@
         "last_enrichment_attempt": "2026-12-26T16:41:33.065989+00:00",
         "enrichment_status": [
             "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Pai de zagueiro do Corinthians revela inspiração em ídolo para escolher nome do filho",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sat, 26 Dec 2026 14:15:29 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546618/pai-de-zagueiro-do-corinthians-revela-inspiracao-em-idolo-para-escolher-nome-do-filho",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546618/pai-de-zagueiro-do-corinthians-revela-inspiracao-em-idolo-para-escolher-nome-do-filho",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMXE0Q1NrekNqLTVIRnV5NEVDZzA0T29YLVd5aEtxblI5R0NvWEF0WVpIOGNWSVVIcVNYb0JRUTFYWmhXYk9Ibkw2bTV1NEZ1Zlo4dFhRTy14Nm9leGpXWks1YmgzY1loRVBEeGhwQmFOd3o5am9JRnpNTGlLM0h4TjJNZktBZGhPb19VUHFtQmV6RjJINlBKQ1VaSU1xUm9tYWR6bTJYQzFBbzdlSEJlWUpudGJ0RTVwYkMwT0tvbTJaQldVNEtPTWQtX29SYWRnLXpjbTYzd09GRk9Y?oc=5",
-        "last_enrichment_attempt": "2026-12-28T14:57:37.117631+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians e São Paulo de olho em volante do Grêmio",
-        "source": "R7 Esportes",
-        "language": "Portuguese",
-        "published": "Sat, 26 Dec 2026 13:29:14 GMT",
-        "link": "https://esportes.r7.com/prisma/blog-do-nicola/corinthians-e-sao-paulo-de-olho-em-volante-do-gremio-26122026/",
-        "publisher_url": "https://esportes.r7.com/prisma/blog-do-nicola/corinthians-e-sao-paulo-de-olho-em-volante-do-gremio-26122026/",
-        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/Q35I4QOB7ZEWXPMA2PFIO4ZDCI.jpg?smart=true&auth=03e963bfdb9f8b7175f32782962ff94cd15c3eb6959bd79252fcdf1b3caadea0&width=1200&height=630",
-        "discovery_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWTFtMU93Y0lRWGNUcmU4THB1SGtxTmxLb0VGR2dIMTdqTEgwN2RzaWhTdnhZbWM5dFpkeF96R0lKMzVlZnRITElDbXF5WUhvOS1tWUZ2cEZmUXFLUDc5d3pZdG9mZWlaYUsySWZZaTBEUFUyZXprcFhCdEcwb1lnT2VGLXh5ZGJPWDFOeWt0NTl1RlB4MW9GLWktLVQzZklPN3l5SlB4OW9QZFRo?oc=5",
-        "last_enrichment_attempt": "2026-12-26T13:48:07.183449+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians estreia dia 9 no paulistão e segue com pendências no futebol",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sat, 26 Dec 2026 13:00:00 GMT",
-        "link": "https://www.meutimao.com.br/videos-do-corinthians/131223/corinthians-estreia-dia-9-no-paulistao-e-segue-com-pendencias-no-futebol",
-        "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131223/corinthians-estreia-dia-9-no-paulistao-e-segue-com-pendencias-no-futebol",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbi1sZGxhYllWMFJTYUpsUVdrRE5tcUVEWDZPNVlmX2RoWkd2UVlfMEJvUDc0NXVXUHZWbldUZk1lNDdqeG4xLXZnZVRVaHk3cWZLSDZPdVlYSFVzY1ByVlNYVm1XZnVKQ3ZnOHJOSFVraTd5ZUlyNWZSQmMzb3laQW5jWWVvdGJmOU54VHJXS1o1cjRQa3QzQzZ6a3JSUXllNVd0cVAwczlnWEFRMVNoRXQ2NFhPZUVhcThkbDdDY1hEdDRuUUFWaw?oc=5",
-        "last_enrichment_attempt": "2026-12-28T17:52:04.261506+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Atacante do Corinthians desperta interesse de clubes da Série A",
-        "source": "LANCE!",
-        "language": "Portuguese",
-        "published": "Sat, 26 Dec 2026 12:24:45 GMT",
-        "link": "https://www.lance.com.br/corinthians/corinthians-dieguinho-desperta-interesse-de-clubes-da-serie-a.html",
-        "publisher_url": "https://www.lance.com.br/corinthians/corinthians-dieguinho-desperta-interesse-de-clubes-da-serie-a.html",
-        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Dieguinho-Corinthians-aspect-ratio-512-320.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOalgtVU94cjlPa1lrWmFLYzktWHROdTZHSC1Fd3gtTEs0U1dHbHZjRlRRVElURkFhU3ZGRUhIZmFQU1Zmczk1UmNUMkQyS2xiOVQ2T1I1WnFVai1LRHg2RTR3N1E1YnhESDA2V2xRWGl5ZS1ESnRLRXp2TnFNTFBRZXRWaVE3TnFPZ0dyUG1nOWVpdnJVYjN0U1Zyd0pyODczcXA4MUd3?oc=5",
-        "last_enrichment_attempt": "2026-12-26T12:52:03.040241+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Sat, 26 Dec 2026 11:26:12 GMT",
-        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
-        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
-        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0528%2Fr860253_1296x729_16%2D9.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRGpEdTRCdlFpQmhITVBUSFk5MDNQMTMzNmZEVm80bWY1MHhuV0I0T2hGT1NpNF9BNXdZUDNJeVNGLWJrOHRnd1ljbVU3LU0yZWc5Y21TWUFVV2JJc0VCY2FRQ3E0eHJ0cFY2WE9ZeF9LS2VOYkhZMnh0SkhoLWp2Sk52N244dTNsYzFxNjM2UXhWQ3RQTnU1Si1EZ1dLTlhqUFByZFNZMGh4djNXTlJLSUdFTEY2eDUwb2ItX2QyUzA?oc=5",
-        "last_enrichment_attempt": "2026-12-26T18:47:42.679204+00:00",
-        "enrichment_status": [
             "photo_found"
         ],
         "related_sources": []
