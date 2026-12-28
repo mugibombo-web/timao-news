@@ -1,5 +1,26 @@
 [
     {
+        "title": "Seedorf revela que encontrou Corinthians “desconectado” e detalha trabalho para recuperar elenco",
+        "source": "Gazeta Esportiva",
+        "language": "Portuguese",
+        "published": "Mon, 28 Dec 2026 12:11:31 +0000",
+        "link": "https://www.gazetaesportiva.com/times/corinthians/seedorf-revela-que-encontrou-corinthians-desconectado-e-detalha-trabalho-para-recuperar-elenco/",
+        "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/seedorf-revela-que-encontrou-corinthians-desconectado-e-detalha-trabalho-para-recuperar-elenco/",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/seedorf_Corinthians_281226.webp"
+    },
+    {
+        "title": "Seedorf conta bastidores da reação do Corinthians e diz que luta contra o racismo motivou volta",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Mon, 28 Dec 2026 12:00:49 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/seedorf-conta-bastidores-da-reacao-do-corinthians-e-diz-que-luta-contra-o-racismo-motivou-volta.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/seedorf-conta-bastidores-da-reacao-do-corinthians-e-diz-que-luta-contra-o-racismo-motivou-volta.ghtml",
+        "image": "https://s2-ge.glbimg.com/XdcKzgG4h3mNDcYRkZ_lBdD3kH4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/l/1QDaMYRqC61PAnxn9rCA/rib4195.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
         "title": "Jogos do Corinthians com presença de Matheus Ramos",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -1542,35 +1563,5 @@
                 "published": "Fri, 25 Dec 2026 07:55:48 GMT"
             }
         ]
-    },
-    {
-        "title": "Corinthians tem menor arrecadação na Neo Química Arena desde a pandemia; veja os números",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Fri, 25 Dec 2026 17:02:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546599/corinthians-tem-menor-arrecadacao-na-neo-quimica-arena-desde-a-pandemia-veja-os-numeros",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546599/corinthians-tem-menor-arrecadacao-na-neo-quimica-arena-desde-a-pandemia-veja-os-numeros",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSWg1MThKY19kTFBQSDhCRDF6X0MtejNCUFN5Tk16bFJxcU5PY3ZXdTktZXlVT2ZqRWgzZi0zS0FqM1UzSFV6VkJfXzg1Zm9uU05TbjlLS3dUaVVHcDlnQjVxWU9rUHJJd203M0JQY1BuWkRuN3NSaEM0TTZMbW0tUFZ1S04yOEdhN2RsLWl2OXVRNThDbld0WDg3WDRNQVM2VFhpOHEyTmpyai1hNGtyc2pKYmJUdUZZZFRYRWxlOHptd2ROTmRZS3FVejBtbDhlaHRydE5PeTdoalVyVnNB?oc=5",
-        "last_enrichment_attempt": "2026-12-28T11:27:08.227451+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Relembre as vezes em que o Corinthians entrou em campo no Natal",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Fri, 25 Dec 2026 15:02:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546577/relembre-as-vezes-em-que-o-corinthians-entrou-em-campo-no-natal",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546577/relembre-as-vezes-em-que-o-corinthians-entrou-em-campo-no-natal",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYV8yX1Q0UlNhSk5lb0QwcHk2b09nckpmZERwWkQ1cHFLcU9xTmpoSldrR1pucjBrYi1XXzBBbXA0TGh4WnlBdmFtMF82a29iY09FUmFTT19Gby13dWh6aVM5bUVpRjNNcVYtUndTSm5sM2JXTUZYekFXdXlqOXNMcjFISlpvYk16ZWhuc3lveTg2Y3hiWGM0UTA0N2pzVzJBT0l3aHkwZG5vTlF2VkEwQnotaERoYk51ekNaX3dlSQ?oc=5",
-        "last_enrichment_attempt": "2026-12-28T10:09:45.693535+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
     }
 ]
