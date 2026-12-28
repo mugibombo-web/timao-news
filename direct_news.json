@@ -1,12 +1,30 @@
 [
     {
+        "title": "Alvo do São Paulo, Adson foi revelado pelo Corinthians e passou pelo futebol francês",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Mon, 28 Dec 2026 13:00:00 GMT",
+        "link": "https://www.lance.com.br/sao-paulo/alvo-do-sao-paulo-adson-foi-revelado-pelo-corinthians-e-passou-pelo-futebol-frances.html",
+        "publisher_url": "https://www.lance.com.br/sao-paulo/alvo-do-sao-paulo-adson-foi-revelado-pelo-corinthians-e-passou-pelo-futebol-frances.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Adson-Corinthians-aspect-ratio-512-320.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQnA4SlRQREVfVnpwWXF2clRrNkNobWNWTllrS21VMHJLSXVMd2lyLXdTRFRrME5RdlJUeUxpb3RHWHdNWVpBYmdzMmRhOHd4VnFfMktyQjJCa2I5OVdrM1dteVVFSGtjY2lvVlNfOG82b0xFLUpaVE1YQjZqcDdNYlJGVkFxajhqU0hHNm9YX0ZwVTE3NE1SRnpYYVU5WUV6YmJ5M0dndU9ScDZSa3ROdC1oZU9NclNMWEhvQ3pqSlM?oc=5",
+        "last_enrichment_attempt": "2026-12-28T13:45:37.658426+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Seedorf revela que encontrou Corinthians “desconectado” e detalha trabalho para recuperar elenco",
         "source": "Gazeta Esportiva",
         "language": "Portuguese",
         "published": "Mon, 28 Dec 2026 12:11:31 +0000",
         "link": "https://www.gazetaesportiva.com/times/corinthians/seedorf-revela-que-encontrou-corinthians-desconectado-e-detalha-trabalho-para-recuperar-elenco/",
         "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/seedorf-revela-que-encontrou-corinthians-desconectado-e-detalha-trabalho-para-recuperar-elenco/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/seedorf_Corinthians_281226.webp"
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/seedorf_Corinthians_281226.webp",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Seedorf conta bastidores da reação do Corinthians e diz que luta contra o racismo motivou volta",
@@ -161,7 +179,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546681/hugo-souza-revela-reuniao-de-nova-gestao-com-lideres-de-elenco-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMllhWjNIM1ZEeVR6UDlVQkVIUWJTYkhkSlVJZ1pLTmVEaVpGdThBTUtIUzFsQ1FHaTBCR3pKMGF6QnZmSWN3UXNCX0xSb0l4angyNUR6U1VVNE94YlhzMEdUSzRDeFZtQVROUDZBdlRrUFE5V2ZMN2FfTFdJQm5ZZjdjUmpvUHpFUXRZWGhGRmt3UzdROWkyZFo3N0lzaTdvNWVfRG5Od1o1MVl0dUJsV21FeG0tR2gtMWtOOUZMWlZucDhXTzhjLVUxakdjRzlHdkE?oc=5",
-        "last_enrichment_attempt": "2026-12-28T06:32:17.655429+00:00",
+        "last_enrichment_attempt": "2026-12-28T13:45:37.238652+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -176,7 +194,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546637/volante-do-corinthians-reencontrara-irmao-como-adversario-no-campeonato-paulista",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZXVUVFNWZ01lbzdIRlRzR3lGSUhwc0VhQUtldlA2UkVpYW14R3dQUWJDdGV6OWg4QVB0ZENHblh4Vk9nU2JiczlreXVTWWlzcVU3ODFZM010cGNDMnZlUWFYQmVJbnY4VVp6ZjdBbEZVWWtEWnEtam5Sb0ZqRjVkcGNiZVVKOGVITE9RaVBmN2hLb2NGT3dyUnhJYVpqQ0s0LUluc1Z6U0NERllRUUFnWFIzSXo5MWtCNGFsZ1NCalA2MFN2V1pJTEt5eU5oUk1tN2dBOE53?oc=5",
-        "last_enrichment_attempt": "2026-12-28T06:32:17.675084+00:00",
+        "last_enrichment_attempt": "2026-12-28T13:45:37.246097+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1036,7 +1054,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/isabella-bergamini",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUXdFNXpaVkZqbVN6aUFCdS1TY0k3RUpWQk1JZDlPejZja242QVNoZWxxQ3Nnd2ZUeDFyTkVveUR6bzl2aTI5dk1DSUNtMmM1ZGxMWlc5UVplcE03bnNCRDlmMkU0R2JDV1M3dTZoc0haVUQ0UWtPUDZqa0VvdDNVb2FOR3E?oc=5",
-        "last_enrichment_attempt": "2026-12-28T06:32:17.650683+00:00",
+        "last_enrichment_attempt": "2026-12-28T13:45:37.242023+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1411,7 +1429,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/angelica-nascimento",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa2lMaU45WUI0UTR5Y1hOTzJrb0trUFhVOTNzMUd0UG82VzhfUG1YMFBrX3EtTUlyNU94RlVOS2lPeGZmektDSkhyLUtkOVBIRHhmVm5fS2E5ZjBEVHhSaWtjcmpFT3BUMkIzRGZVN2FiTkZodlBNdjFadzgzQmgtbTRiQlpDUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-28T06:32:17.650021+00:00",
+        "last_enrichment_attempt": "2026-12-28T13:45:37.290792+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1541,27 +1559,5 @@
             "photo_found"
         ],
         "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Maise Santos",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Fri, 25 Dec 2026 18:27:53 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/maise-santos",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/maise-santos",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FWTZYRDNCbU8zNzZScXdZZjU4TUI1QjNvYzNyMGxqODJjOVFCSnNCNWtmbnh1dWxwMFhjYkExTkFMSVJHZUdOOTFBVmlscUhKOGl0T1Y3OGs3OFIzdFZuTndSbmhkb1RtU3RtRHlXeF9wWmxpZFEzMUhiM3U?oc=5",
-        "last_enrichment_attempt": "2026-12-28T06:32:17.694871+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "Jogos do Corinthians com presença de Jose Santos",
-                "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMExST1owWllTUTgxNzRPZkF6ckxrMUw0TDJ3T3lLRGY1cl9Pc0RrdHQ1Um5ET2dXMXFZNlF5VGkwYWZqWFZjdTc1TWtSVDU2bVRSR01QOHZhb1pSdEZ5a0JnYmF4U29wNHN5VVJRb2xaQXhGWTBzN0JsS3FRTDVzX0Jvc0FUb0k?oc=5",
-                "published": "Fri, 25 Dec 2026 07:55:48 GMT"
-            }
-        ]
     }
 ]
