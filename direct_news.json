@@ -198,7 +198,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Presidente em exercício do Corinthians admite negociação avançada por saída de André e revela acordo com staff do jogador: 'Vejo isso como uma vitória...'",
@@ -798,15 +799,29 @@
         "related_sources": []
     },
     {
-        "title": "Jogos do Corinthians com presença de Ana Silvia",
+        "title": "Jogos do Corinthians com presença de Jordan Silva",
         "source": "Meu Timão",
         "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 06:38:38 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/ana-silvia",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/ana-silvia",
+        "published": "Mon, 28 Dec 2026 06:39:43 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jordan-silva",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jordan-silva",
         "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KUmJjQjBRem9WTVYyY1IwZ2hEQ3NESkNyYnlxaGJLT1NOa25HZlRVTGE3YWlFeVBKcmhtVEU2bDhpU3JFa184Z29fZHdjZ0ZUbmxIN2lpdGVOWUNKUEI3V3ZnMVhjazllMlo2QTh6N3BRRy1GYzFKWmpB?oc=5",
-        "last_enrichment_attempt": "2026-12-28T19:52:44.834900+00:00",
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Ana Silvia",
+                "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/ana-silvia",
+                "published": "Mon, 28 Dec 2026 06:38:38 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Ana Silvia",
+                "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KUmJjQjBRem9WTVYyY1IwZ2hEQ3NESkNyYnlxaGJLT1NOa25HZlRVTGE3YWlFeVBKcmhtVEU2bDhpU3JFa184Z29fZHdjZ0ZUbmxIN2lpdGVOWUNKUEI3V3ZnMVhjazllMlo2QTh6N3BRRy1GYzFKWmpB?oc=5",
+                "published": "Mon, 28 Dec 2026 06:38:38 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85RTlMMUJlODJyd0hBSEt2bnJzUk94bm1WQ0sxR3hvTlJtazA0aVNBTUxpX0tQRHF0U0JONXdNOElRb0pqR1p1RGRQa3pIQkhOYU1FckVRSTh4dU9nVDJnOXlvRmlxWVhIQzFjVGVaQ3RTOTJTcVZSbi1weTU?oc=5",
+        "last_enrichment_attempt": "2026-12-28T23:45:12.181934+00:00",
         "enrichment_status": [
             "modern",
             "image_HTTPError"
@@ -836,7 +851,7 @@
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR2NGZmFzaVNGc0FINDZFcW1jRDhXRnNqdk1uaVpfZDMxVUFtRnpsd2JYMnpFRjR2YkJWbF9Mb1ZzNklla3hTZ0dLcHI5Uk9BQ2FQVDdpaTA3N0Jod01lel8wODFCbFBZLUVuSmRGcXpkLXBpVU5sY1A0cTJPSUNRVHZidWZoM2xKUFFfMU1WT2JmeHhCdC1POTEwTkFMVWVRZHlMdGNXTWJmbTBfQjQxUUdnTmxJNGJsZkdxUWNlV1UwTWlwblhnejNNRUh3X29ZZ0hDNHJqWQ?oc=5",
         "publisher_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR2NGZmFzaVNGc0FINDZFcW1jRDhXRnNqdk1uaVpfZDMxVUFtRnpsd2JYMnpFRjR2YkJWbF9Mb1ZzNklla3hTZ0dLcHI5Uk9BQ2FQVDdpaTA3N0Jod01lel8wODFCbFBZLUVuSmRGcXpkLXBpVU5sY1A0cTJPSUNRVHZidWZoM2xKUFFfMU1WT2JmeHhCdC1POTEwTkFMVWVRZHlMdGNXTWJmbTBfQjQxUUdnTmxJNGJsZkdxUWNlV1UwTWlwblhnejNNRUh3X29ZZ0hDNHJqWQ?oc=5",
         "image": null,
-        "last_enrichment_attempt": "2026-12-28T16:57:15.144429+00:00",
+        "last_enrichment_attempt": "2026-12-28T23:45:11.977156+00:00",
         "enrichment_status": [
             "unknown_publisher"
         ],
@@ -887,7 +902,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Sheik lamenta atrasos no Corinthians e revela que também jogou sem salário",
@@ -1273,7 +1289,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/bruno-nocdkrli",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yYnJnWGdfd1U0b3RuNmNDZWJiY0RTUjNvV0d0NEpRUUJHb0ZTOVVwMnlrR1preHRGVHBQMzZrR0E0ZWdnN2JwZnJSRXpkMEdnX3lYY3ZUb2pwdjBEaEQ2czd0Y1FTWE9OS09hRUI5RXNvNDhUcGEta21fTkRyYnc?oc=5",
-        "last_enrichment_attempt": "2026-12-28T16:57:15.210449+00:00",
+        "last_enrichment_attempt": "2026-12-28T23:45:12.189255+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1377,7 +1393,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/kaique-o-santos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjJscjNDSk9Wb1g0ZmtGQnhfeWM4dS1LZHpqeWxRQjdub0g1cUJkUlhwYTg4VXVLSlNZMGR3WHQ0THZuWEtrVkJEaDVMekZCV1VTcDBKQjd2clI1Um1ZXzhYNEVEcXMxa0s4eTRvTmR4ZEtSUU9TTjY1dXkzbjBxZw?oc=5",
-        "last_enrichment_attempt": "2026-12-28T16:57:15.249760+00:00",
+        "last_enrichment_attempt": "2026-12-28T23:45:12.183601+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1586,7 +1602,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/gustavo-cunha-rosa",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa2Q3MlU0UlhjOVMwVzVTMkc0dVllOFFxUGZXd3lsbFQ2X3ljeDJqV2YyTlFUS1djOTRyaDFUaUViTzZ6RkN0QVNUNzhWWFE3czVIOXFVTlhfUGl6c3VGdWRNQlJoQzVLWmU2eW15YmY4TlJ3aGxwaFZEeGVTd1JNcjdycTU?oc=5",
-        "last_enrichment_attempt": "2026-12-28T16:57:15.309335+00:00",
+        "last_enrichment_attempt": "2026-12-28T23:45:12.196780+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
