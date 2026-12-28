@@ -12,7 +12,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Tuma faz balanço da gestão do Conselho do Corinthians: \"Não me arrependo, mas saio frustrado\"",
@@ -34,7 +35,7 @@
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR2NGZmFzaVNGc0FINDZFcW1jRDhXRnNqdk1uaVpfZDMxVUFtRnpsd2JYMnpFRjR2YkJWbF9Mb1ZzNklla3hTZ0dLcHI5Uk9BQ2FQVDdpaTA3N0Jod01lel8wODFCbFBZLUVuSmRGcXpkLXBpVU5sY1A0cTJPSUNRVHZidWZoM2xKUFFfMU1WT2JmeHhCdC1POTEwTkFMVWVRZHlMdGNXTWJmbTBfQjQxUUdnTmxJNGJsZkdxUWNlV1UwTWlwblhnejNNRUh3X29ZZ0hDNHJqWQ?oc=5",
         "publisher_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR2NGZmFzaVNGc0FINDZFcW1jRDhXRnNqdk1uaVpfZDMxVUFtRnpsd2JYMnpFRjR2YkJWbF9Mb1ZzNklla3hTZ0dLcHI5Uk9BQ2FQVDdpaTA3N0Jod01lel8wODFCbFBZLUVuSmRGcXpkLXBpVU5sY1A0cTJPSUNRVHZidWZoM2xKUFFfMU1WT2JmeHhCdC1POTEwTkFMVWVRZHlMdGNXTWJmbTBfQjQxUUdnTmxJNGJsZkdxUWNlV1UwTWlwblhnejNNRUh3X29ZZ0hDNHJqWQ?oc=5",
         "image": null,
-        "last_enrichment_attempt": "2026-12-28T04:00:00.823034+00:00",
+        "last_enrichment_attempt": "2026-12-28T10:09:45.529461+00:00",
         "enrichment_status": [
             "unknown_publisher"
         ],
@@ -387,6 +388,21 @@
         "related_sources": []
     },
     {
+        "title": "Jogos do Corinthians com presença de Bruno Nocdkrli",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 13:56:15 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/bruno-nocdkrli",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/bruno-nocdkrli",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yYnJnWGdfd1U0b3RuNmNDZWJiY0RTUjNvV0d0NEpRUUJHb0ZTOVVwMnlrR1preHRGVHBQMzZrR0E0ZWdnN2JwZnJSRXpkMEdnX3lYY3ZUb2pwdjBEaEQ2czd0Y1FTWE9OS09hRUI5RXNvNDhUcGEta21fTkRyYnc?oc=5",
+        "last_enrichment_attempt": "2026-12-28T10:09:45.722762+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Jogos do Corinthians com presença de Marcelo Matheus",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -484,9 +500,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/kaique-o-santos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjJscjNDSk9Wb1g0ZmtGQnhfeWM4dS1LZHpqeWxRQjdub0g1cUJkUlhwYTg4VXVLSlNZMGR3WHQ0THZuWEtrVkJEaDVMekZCV1VTcDBKQjd2clI1Um1ZXzhYNEVEcXMxa0s4eTRvTmR4ZEtSUU9TTjY1dXkzbjBxZw?oc=5",
-        "last_enrichment_attempt": "2026-12-28T04:00:01.029462+00:00",
+        "last_enrichment_attempt": "2026-12-28T10:09:45.665582+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -637,7 +652,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/gustavo-cunha-rosa",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa2Q3MlU0UlhjOVMwVzVTMkc0dVllOFFxUGZXd3lsbFQ2X3ljeDJqV2YyTlFUS1djOTRyaDFUaUViTzZ6RkN0QVNUNzhWWFE3czVIOXFVTlhfUGl6c3VGdWRNQlJoQzVLWmU2eW15YmY4TlJ3aGxwaFZEeGVTd1JNcjdycTU?oc=5",
-        "last_enrichment_attempt": "2026-12-28T04:00:00.977317+00:00",
+        "last_enrichment_attempt": "2026-12-28T10:09:45.666022+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -754,7 +769,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546613/corinthians-aparece-entre-os-tres-clubes-mais-valiosos-do-brasil-em-2026-veja-avaliacao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHRmZGRmSTQ4M1VfZmlFcVdsS0t1VGJhaC1YOHcwNG5SeDlBWjNVenNpSTVXb25RenJYS2J3alZRMWJ5QTVrS0pEV2ROVG1QX1pIZEFvMzFtb0hmRmh5SDZNWnJzeUhsckNkT25jWlFMUzU1TU82R3g4dFN4U2RVd0I3S1F4NkhNZjlZcUhvcUxGNmZQTHp2a25oejR4M09qN2xmQ0Y4MmFDMjFFRXlhaTloQ3QtQnp5VWlhWU5hWlNCdDNXdWlrTVNwVUhjV1RINlBueG1xc19la182Q0NJ?oc=5",
-        "last_enrichment_attempt": "2026-12-28T04:00:00.980062+00:00",
+        "last_enrichment_attempt": "2026-12-28T10:09:45.679131+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1234,7 +1249,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jose-ramon-silva-lac",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORW41Zk1YdU9hbGpCSm1YWFROR0xaejdkcG5lSS1ic2liMUs3eTA2RWp0dXBvRWRCWUtwczFYRTMyYWdlQ3NCdmhzMVhtMWVORldla00yVVJWLTJrc1BUc1ZPelRIcklyVVZjbGxhc1FyTVUyczNpdjFmQVRMVFk1WHlVNDRmOUU?oc=5",
-        "last_enrichment_attempt": "2026-12-28T04:00:00.968015+00:00",
+        "last_enrichment_attempt": "2026-12-28T10:09:45.695594+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1522,7 +1537,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546577/relembre-as-vezes-em-que-o-corinthians-entrou-em-campo-no-natal",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYV8yX1Q0UlNhSk5lb0QwcHk2b09nckpmZERwWkQ1cHFLcU9xTmpoSldrR1pucjBrYi1XXzBBbXA0TGh4WnlBdmFtMF82a29iY09FUmFTT19Gby13dWh6aVM5bUVpRjNNcVYtUndTSm5sM2JXTUZYekFXdXlqOXNMcjFISlpvYk16ZWhuc3lveTg2Y3hiWGM0UTA0N2pzVzJBT0l3aHkwZG5vTlF2VkEwQnotaERoYk51ekNaX3dlSQ?oc=5",
-        "last_enrichment_attempt": "2026-12-28T04:00:00.994168+00:00",
+        "last_enrichment_attempt": "2026-12-28T10:09:45.693535+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1567,21 +1582,6 @@
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcUxQNG1GVmZpeWZ6SGdmZmhVUEg0eExaNlM3MWo5WS04ZkNBMDVGdjBTYmZXOGlyNDBuc1JrNDM4RlpnSF9kTHZORG54TGxHVHpXQ2hQamFhV0Rad0k2alp0M1N2RTd1VEREVGVsWEtkRG9PUFZSRDlBTjFkV2ktVEs5TFZnNlNiR3lKblVCUTFvUXhZVXdxLTVQSGhtbmp1TGFzZE9JSDRvNVpOQ04xRExjNDl3VWNpVnRUbWFkS2dDY0RWNld2cnlSRWdsUzZ3?oc=5",
         "last_enrichment_attempt": "2026-12-28T08:02:37.421686+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Confira em fotos como foi a noite de Natal dos jogadores do Corinthians",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Fri, 25 Dec 2026 13:07:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546588/jogadores-do-corinthians-compartilham-comemoracoes-de-natal-nas-redes-sociais-veja-fotos",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546588/jogadores-do-corinthians-compartilham-comemoracoes-de-natal-nas-redes-sociais-veja-fotos",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVkttSl90TzRYYS1ta0xVYmdpTk9BczZsc2xQakRSMEVXOTM1b2tjLXpzVUVOdElnRGpSWHVCYjNjNUlFRDJuR19TSF9MRFBaQmJqOHdocEtlclRsdXExeG1mYU1La1FzSXhWQVJjbmJEQVgxLTEtcGlWVkxWWTFEc1kwb3FYSWo4cWc3bXlVWkduMkFfM0hRZnh2dmVnaXI1S0dpb2NLOXZCSmQ2c2pWWksteko3ZFRTWXZLd2lBem1vcnB6UEd4MkYtR0JlWVFRS0Y4cXF0VlI5eWZ4aEtORw?oc=5",
-        "last_enrichment_attempt": "2026-12-28T08:02:37.424004+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
