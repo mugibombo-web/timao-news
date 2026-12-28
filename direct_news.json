@@ -10,7 +10,9 @@
         "last_enrichment_attempt": "2026-12-28T04:00:00.823034+00:00",
         "enrichment_status": [
             "unknown_publisher"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Sheik lamenta atrasos no Corinthians e revela que também jogou sem salário",
@@ -169,9 +171,8 @@
         "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17681115",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVSi1MUThlVHFRYzg1b01GZk9lSC00U0JjcnduTXNMeHZmN2ZzMDZxN1FvRVQ5THhmazZ3dUV2a3pPSmw4WWZEc1lwWDJoWFBQSXlsZFlnU1E1cUVDZFE?oc=5",
-        "last_enrichment_attempt": "2026-12-27T23:09:49.542218+00:00",
+        "last_enrichment_attempt": "2026-12-28T05:13:06.344669+00:00",
         "enrichment_status": [
-            "modern",
             "no_image_metadata"
         ],
         "related_sources": []
@@ -201,9 +202,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546673/breno-bidon-comenta-saida-de-yuri-alberto-do-corinthians-e-revela-conversa-com-atacante",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWUlnV2NYVXo2aXg5SFdPRDVVbTRTMlJnbGFlUVFDeHBfcFhzVWswM0VLLWlpV2NvcXR2akJFakU5RERCSmx4WlhvMmEwU3NSaHFac3pjUnJUQzMtYXAyVmphTTRwcGJKeGVPcElCc0hXX0U5YkF4by1QTUVkcElYODM4eWtuaWl3aFZ4Z1dYRU55YXdOZkVTb0VNeXNUcktGQVN6cHpGcm53RGNUbThMYkF6SkE5S0pUMExyRkljMWZ1eXhwQV9HcWp0YnJKdFFxN1VySHZFQ19Ga0hneDVJ?oc=5",
-        "last_enrichment_attempt": "2026-12-27T23:09:49.455166+00:00",
+        "last_enrichment_attempt": "2026-12-28T05:13:06.241116+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -260,7 +260,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546624/corinthians-e-o-segundo-clube-brasileiro-com-maior-media-de-publico-mundo",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHFONEhIcjRrcm9ZTTRjRVNfQVR6ak40RkV2bEZTbnlZOWlraUdiYVJGWF9aT0puMGtBX25QSE9JdDNfbGJxSXRFdGtrUnhaRmxiNmpsSGowd0x4bWxkTTUzek03Z25FRkJkcE96UXI2VGdjemUzeGU5ZlVpQTlWN3BtS0pQU1NHOVRmRTV1Z2NYcmpsNU9IZlA2aTZhNjVCajZMWW1LdjBJc1pSTWhVQi1Fd2pqdThhcEtQRl9KU00xUV9OMUV2MS1mWUY?oc=5",
-        "last_enrichment_attempt": "2026-12-27T22:12:01.339982+00:00",
+        "last_enrichment_attempt": "2026-12-28T05:13:06.241717+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -291,9 +291,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/leandro-peres",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBc1k0c3ZlbnFwZTRCSVBYekpTWmhVaGpNUnAtai1pQXcwT1FXMk15M0JYSlVROVlEcHk3THl6UFgzRjMycUk1Wmo2QXV4OU9UOWp2M0FjQlFEX2lSU3pVQ2MtQVlCSDdLX1c0aTZ1cElfc1dscTZvbk92UlltUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-27T23:09:49.784901+00:00",
+        "last_enrichment_attempt": "2026-12-28T05:13:06.242132+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": [
@@ -653,6 +652,35 @@
         "related_sources": []
     },
     {
+        "title": "Jogos do Corinthians com presença de Cesar Cartacho",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 04:23:19 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/cesar-cartacho",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/cesar-cartacho",
+        "image": null,
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Cesar Mattos",
+                "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/cesar-mattos",
+                "published": "Sat, 26 Dec 2026 19:23:15 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Cesar Mattos",
+                "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ubEdmZFVIY2NXSDdkYjl0ZGptd09QY1h4ME9Bd0IyakJFR0VUQzZDVUlvS3NEOF91YnRiWkFJRXNWYV9pUDFSbnNHYjZqWHFCOEVqa1dlakNZYkNFNml6aUdLWUpHamU1M2FUWGwtcGUzRjd4aHpQVHRMY18?oc=5",
+                "published": "Sat, 26 Dec 2026 19:23:15 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HMWUzZGRzUzZUdGRNVnNKQzJjLVRoUHFDeUMxelU1YkN1NTlJcFBnS3ZzM2dfa0lXRTJVT3pmblBoV3JlUUJNMXlXNkZNUGVlbGJMNGJsY1hwMXRKUEtwVG0zLWpMRE5uLVZTXzlNZTgzX01LYUx4RGt6SHItZzQ?oc=5",
+        "last_enrichment_attempt": "2026-12-28T05:13:06.551666+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Jogos do Corinthians com presença de Andrei Rodrigues",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -727,7 +755,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546579/meia-do-corinthians-iguala-recorde-de-jogos-por-clubes-na-carreira-aos-41-anos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQkZzU1hqRXlZNXhqZ0hCT2dGX25iUW8wd2M3dC12RXhhbFQ0azNJb2xPc1Bia01KdVZtQWMwYjJqNGlISE5YVVBqTHNveFJIZkFDcEQ3SkpQRzJYWXdQSE9uNWJYMnNKV2s5TWxWVk1SRlhyMTVBQURvR3lUQWk2M2doazRkcmZmaUJlX3prZzlXX3oxaTF6Y2ZEU2VEQlg2ZXpJcWI2Vl9xbjJDVllwSEpoNUhXNy1sZkZCWHZkc1Aybi0yUWd0dWZ0Q01BcE1NZjhF?oc=5",
-        "last_enrichment_attempt": "2026-12-27T23:09:49.536012+00:00",
+        "last_enrichment_attempt": "2026-12-28T05:13:06.285286+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -785,7 +813,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546631/pai-de-lucca-caramico-ve-filho-realizar-sonho-com-chance-no-profissional-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZXFJMHU5R0VQb3RDeFEtYnliZTJRc294OGdxaXdHUEZUdkxtSS1KT0NPSWw3ZXhoTm52UFM3Q0lOdTRIWnFEejhnZldYOExLbkpuY043eEdfelI4SkFwN1h6WjV1QmZuQy0xbHIxSEFlSnFMR20yMnU4dDFMV3Vra3RfclE0c3NCdEUwR3FNMlJqMHFnbnlBWlBzd19VMkRPQlFpYVJrLThHY2F6M0Nid200elc0OXVPem9PVW9QTkw5UGlNb0FKcEROUUFTNTM2QUQ5UF9FMWhhQW56cUpj?oc=5",
-        "last_enrichment_attempt": "2026-12-27T23:09:49.566157+00:00",
+        "last_enrichment_attempt": "2026-12-28T05:13:06.293064+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -819,22 +847,6 @@
         "related_sources": []
     },
     {
-        "title": "Jogos do Corinthians com presença de Cesar Mattos",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sat, 26 Dec 2026 19:23:15 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/cesar-mattos",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/cesar-mattos",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ubEdmZFVIY2NXSDdkYjl0ZGptd09QY1h4ME9Bd0IyakJFR0VUQzZDVUlvS3NEOF91YnRiWkFJRXNWYV9pUDFSbnNHYjZqWHFCOEVqa1dlakNZYkNFNml6aUdLWUpHamU1M2FUWGwtcGUzRjd4aHpQVHRMY18?oc=5",
-        "last_enrichment_attempt": "2026-12-27T23:09:49.896126+00:00",
-        "enrichment_status": [
-            "modern",
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
         "title": "Sylvinho diz que teve conversa para voltar ao Corinthians: 'Não funcionou'",
         "source": "UOL",
         "language": "Portuguese",
@@ -859,7 +871,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546634/sylvinho-relembra-passagem-pelo-corinthians-e-revela-conversa-para-retornar-ao-clube-em-2026",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVHNpYjRhSTByMm9NaGN5aUctMTBWY1lzNUg5Z21DbkExcmhFZzdLMXllNEhqeFZ6WEZITVFBS05ycUtDUzdQNU5TMnc2QjZsTkNuWGF2ZDd3U3dOMEhDRE9qUjJ2TjdmSEpiNDBzVjM0QVNpSUtLczc0Slp2YWwzYTFBQmRROXp5LUxYc29Qd0FnQUdPbnNrRnpzeWREblNTbkozajg4LUpDMXQ2SWxDZHZ4UmFOZ1MxMzZzVDN2YlB6dnpZTW15ZlhMV0xJdDEtVkNRZW1NSEhjRmsxRGFsLVhJekVpdw?oc=5",
-        "last_enrichment_attempt": "2026-12-27T23:09:49.575761+00:00",
+        "last_enrichment_attempt": "2026-12-28T05:13:06.347288+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -889,7 +901,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546627/patrocinador-do-corinthians-projeta-chegar-a-5-milhoes-de-assinantes-em-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdy10Z3NYRXA4cDVEZHNFa3YxbEhZYk9tY096RGt6azFrQ2pwQVlqc3ZleUdlc3FDbkNsaGlxUzAwVGdmQzkwS3o5RUdnVDgwa013dTlRRk9mREVrTkFtWUZlNEJGMEdvM1I1dGRFYXdFYWU4WXhJeTJ0eFBjVDVCRUZEekFPZkhwdTJxaGxlLW1XUzVyV3I0R1ZrVGtTWkhSbnlqU2ZtTFhFNVd4N3k3MHJaV1cyU0VVbWY1S1FuNS0xZWVrTENKNkotLUxubzBq?oc=5",
-        "last_enrichment_attempt": "2026-12-27T23:09:49.607048+00:00",
+        "last_enrichment_attempt": "2026-12-28T05:13:06.345241+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1027,7 +1039,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131223/corinthians-estreia-dia-9-no-paulistao-e-segue-com-pendencias-no-futebol",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbi1sZGxhYllWMFJTYUpsUVdrRE5tcUVEWDZPNVlmX2RoWkd2UVlfMEJvUDc0NXVXUHZWbldUZk1lNDdqeG4xLXZnZVRVaHk3cWZLSDZPdVlYSFVzY1ByVlNYVm1XZnVKQ3ZnOHJOSFVraTd5ZUlyNWZSQmMzb3laQW5jWWVvdGJmOU54VHJXS1o1cjRQa3QzQzZ6a3JSUXllNVd0cVAwczlnWEFRMVNoRXQ2NFhPZUVhcThkbDdDY1hEdDRuUUFWaw?oc=5",
-        "last_enrichment_attempt": "2026-12-27T23:09:49.605886+00:00",
+        "last_enrichment_attempt": "2026-12-28T05:13:06.400119+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1280,7 +1292,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546586/torcedor-mirim-do-corinthians-supera-mais-de-80-fraturas-e-realiza-sonho-no-ct-e-na-arena",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcF9tZ3ZsUnNFeVIxejdHeFVkUWMyN1FtYXUyTDAwSGRkYXM2bVhUdk5POXA3bEU3bUI0RDRHS0Z0QjNYZG1LbkhaR3Q3N1BYa3RPejJmU3dOUENBcmNPWlhDd3MxWHBfZTBJUXQzeEVsQVdPQy1nbU1XSnVhY3JlSTlBNElHR3VRbHVjcE50bTU3eGpKbGZmdWFhTkpnWjRPU3VlSnNKai1aX3NXUktSQXRDelotcFZfVUR3b3NsOUpaajFrQnQzUHZmS19nUWV6MlBfMC1UeVcwUHYzaDlPa1BB?oc=5",
-        "last_enrichment_attempt": "2026-12-27T23:09:49.636367+00:00",
+        "last_enrichment_attempt": "2026-12-28T05:13:06.400458+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1326,7 +1338,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546612/corinthians-iguala-recorde-de-tecnicos-utilizados-em-uma-temporada-no-seculo-xxi",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZGJDaVF5cDZuUEloX1Q2OFNKblpBQW5nTXJXcmlfVUpfM0Q0NTZWV2VJMlRrZHc3bzBNbVpoVjRudkhvTktkcVNjSzVSdDQ5VmttY0lEMXZVNDdBYXFvZmNvcExTN19wUXlpTmFTbE9MLTc4cHM5V1ZQY183MHk2YnVHamlsUjJSa01PQUw4cmZCRUVjenBOdEh6UzZIVjUyYl9oT2NuOHNoOHliV0xQeFE1ZC1YeGJhNmhDSWw3RFRBTDQ3aklYYVY5eF9NSlhhY25qdmhR?oc=5",
-        "last_enrichment_attempt": "2026-12-27T23:09:49.637786+00:00",
+        "last_enrichment_attempt": "2026-12-28T05:13:06.405481+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1457,7 +1469,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546599/corinthians-tem-menor-arrecadacao-na-neo-quimica-arena-desde-a-pandemia-veja-os-numeros",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSWg1MThKY19kTFBQSDhCRDF6X0MtejNCUFN5Tk16bFJxcU5PY3ZXdTktZXlVT2ZqRWgzZi0zS0FqM1UzSFV6VkJfXzg1Zm9uU05TbjlLS3dUaVVHcDlnQjVxWU9rUHJJd203M0JQY1BuWkRuN3NSaEM0TTZMbW0tUFZ1S04yOEdhN2RsLWl2OXVRNThDbld0WDg3WDRNQVM2VFhpOHEyTmpyai1hNGtyc2pKYmJUdUZZZFRYRWxlOHptd2ROTmRZS3FVejBtbDhlaHRydE5PeTdoalVyVnNB?oc=5",
-        "last_enrichment_attempt": "2026-12-27T23:09:49.677542+00:00",
+        "last_enrichment_attempt": "2026-12-28T05:13:06.446124+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1576,7 +1588,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546560/relembre-o-desempenho-dos-sete-jogadores-contratados-pelo-corinthians-em-2026",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZ3lpS3FVb2FFWXRuWnphTHViY0dMRUVFMmk0cFUycWJORERKT01SelI2Sk9tZ1k1cHFIVXRmSUhYY3daYnFhVGV5a0cxNUJsZ2ZxeHRMM1VrZWUxY1lEbFUzY3lMckQ0czBXTkdTV1pmVXpSTkVJbFVkd20taU9NQ0JmZHdTVFZXdU1ZUzg1U09lZm9hUmhwQWtOVUdzbm1zZ2pPNTZTTjJyWWMzSGxtRW94MHo3Qml5b3JZZHlGbFFYclE3eFY5SXZaYnZ4cTNFbkE?oc=5",
-        "last_enrichment_attempt": "2026-12-27T23:09:49.677050+00:00",
+        "last_enrichment_attempt": "2026-12-28T05:13:06.446870+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
