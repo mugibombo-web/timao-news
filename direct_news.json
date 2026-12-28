@@ -1,5 +1,35 @@
 [
     {
+        "title": "Hugo Souza revela reunião de nova gestão com líderes de elenco do Corinthians",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 23:08:43 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546681/hugo-souza-revela-reuniao-de-nova-gestao-com-lideres-de-elenco-do-corinthians",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546681/hugo-souza-revela-reuniao-de-nova-gestao-com-lideres-de-elenco-do-corinthians",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMllhWjNIM1ZEeVR6UDlVQkVIUWJTYkhkSlVJZ1pLTmVEaVpGdThBTUtIUzFsQ1FHaTBCR3pKMGF6QnZmSWN3UXNCX0xSb0l4angyNUR6U1VVNE94YlhzMEdUSzRDeFZtQVROUDZBdlRrUFE5V2ZMN2FfTFdJQm5ZZjdjUmpvUHpFUXRZWGhGRmt3UzdROWkyZFo3N0lzaTdvNWVfRG5Od1o1MVl0dUJsV21FeG0tR2gtMWtOOUZMWlZucDhXTzhjLVUxakdjRzlHdkE?oc=5",
+        "last_enrichment_attempt": "2026-12-28T00:09:51.864683+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Volante do Corinthians reencontrará irmão como adversário no Campeonato Paulista",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 23:02:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546637/volante-do-corinthians-reencontrara-irmao-como-adversario-no-campeonato-paulista",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546637/volante-do-corinthians-reencontrara-irmao-como-adversario-no-campeonato-paulista",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZXVUVFNWZ01lbzdIRlRzR3lGSUhwc0VhQUtldlA2UkVpYW14R3dQUWJDdGV6OWg4QVB0ZENHblh4Vk9nU2JiczlreXVTWWlzcVU3ODFZM010cGNDMnZlUWFYQmVJbnY4VVp6ZjdBbEZVWWtEWnEtam5Sb0ZqRjVkcGNiZVVKOGVITE9RaVBmN2hLb2NGT3dyUnhJYVpqQ0s0LUluc1Z6U0NERllRUUFnWFIzSXo5MWtCNGFsZ1NCalA2MFN2V1pJTEt5eU5oUk1tN2dBOE53?oc=5",
+        "last_enrichment_attempt": "2026-12-28T00:09:51.851739+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Corinthians encaminha venda de André para o Napoli por 11 milhões de euros",
         "source": "GE Corinthians",
         "language": "Portuguese",
@@ -21,6 +51,22 @@
         "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Hugo-Souza-e-Yuri-Alberto-scaled-aspect-ratio-512-320.jpg",
         "discovery_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV05nUm1jME9VTFBFaF82ZzlBQW9KNUI2SUIzSUl2NVg0OVdJVWRfTThjb3hiNTYwT1hOSnpnR3R1Q0tVSTItWk1xTGJIZi1MMzhxbXBNZVlMb2RUS2V3ODhBc3JCYVZGQ3VoLVZwRi1XQm1Rb2NQbVk4X25TZDNoNlBrVkl3aTBrUlBKbV91dFdpRWN0T2pfY2c5WFpDRUloRnlyV1h1T1RMbjg0NFBvbXY2VQ?oc=5",
         "last_enrichment_attempt": "2026-12-27T23:09:49.499991+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ],
+        "related_sources": []
+    },
+    {
+        "title": "Hugo Souza manda a real sobre a crise no Corinthians e saída de Yuri Alberto!",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 21:37:14 GMT",
+        "link": "https://www.lance.com.br/videos/hugo-souza-manda-a-real-sobre-a-crise-no-corinthians-e-saida-de-yuri-alberto",
+        "publisher_url": "https://www.lance.com.br/videos/hugo-souza-manda-a-real-sobre-a-crise-no-corinthians-e-saida-de-yuri-alberto",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1280,height=720,quality=75,fit=cover,format=webp/https://i.ytimg.com/vi/2nz_WoW36Aw/hqdefault.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR2pVR1VXX2VIQk5UVEhFZlZhQ25fT2U1UzBDRVlwaHM0VV9GdDFFWWF1S2llcThUcHo3SDI4QTJxMjlDUGRuSzNrelBnR0ZJRnpBX3pYQ2N3U18zbUd2UHN4UlRCckU5aXVacUdKNGZsNndteXhHYlUta1haWGFwVnBEcjJKTXVXdHJuQ1g5VXJXcXNmTG80MENMcE9EQ0JfSVVTTTl0VmJ2cDhI?oc=5",
+        "last_enrichment_attempt": "2026-12-28T00:09:52.149907+00:00",
         "enrichment_status": [
             "modern",
             "photo_found"
@@ -51,7 +97,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Hugo Souza fala sobre saída de jogadores do Corinthians",
@@ -66,7 +113,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Breno Bidon comenta saída de Yuri Alberto do Corinthians e revela conversa com atacante",
@@ -81,7 +129,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Breno Bidon revela conversa e reage à saída de Yuri Alberto do Corinthians: \"Respeito a decisão\"",
@@ -124,7 +173,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians aparece entre os 50 clubes com maior média de público do mundo",
@@ -170,6 +220,14 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
+        ],
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Sandro Cardoso",
+                "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QbWJpci13N1c2VXMtQmZuY0RWdHVSOTZnVmtkQ1NLaTlkUl9oWUxoSUJRYWMzTGRMaVg3RHctLU1vZFB0aGhkYmk4LVJtRUM1WTBRMlEyVERmWHBOZE5KLURxdGlSQ2NtdVJMMElQSmlRRGs0RHc?oc=5",
+                "published": "Sun, 27 Dec 2026 14:02:37 GMT"
+            }
         ]
     },
     {
@@ -375,6 +433,12 @@
                 "title": "Jogos do Corinthians com presença de Estevão Mota",
                 "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWR3h3cXBVeERlWlhGWk1SbmFWdkx1NDdUMVlqY2FCTHJZQ0xjalAxd21SZEVoRHBGU3NhUkZweWdKZzZGTUZsZUU3R1VYaTVNZXk4b3RrX241cTNqOHhjVXQxOElrUlJEWmNFZG5adHB6WWdYdDNhanQwVmc?oc=5",
                 "published": "Sun, 27 Dec 2026 07:28:56 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Ary Luz",
+                "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtTW9zYlhZUHN2dXNFakt5RGQ4enlWZ0ttdlowSy1DbXRZWmdTLTdLbDdzVnRKQXI3T3NvNkRJbVVZZTF5Z3E1ekVGeEpTTlpuM1ZEX0FYMUFwVEQ2c0EzSHRvcFFVdUhVX3QxUXZBekRCeUF5dWc?oc=5",
+                "published": "Sun, 27 Dec 2026 07:28:57 GMT"
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1Q2NDUjRlSjd4bUEwU0dOQXJiWjFOMlBndlgtdGExelBVRjV5MFRLRV9tYVFVOTlLdk0weGJmNFBYZXZldTV2SWJ2VVZiX1NpRDFuc2REcE1FZzgwZk0wMGIwSm9YUzg1S2VDNXBlaVhNT3gxVVBuWUlGUFo?oc=5",
@@ -409,7 +473,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Jogos do Corinthians com presença de Jonathan Alves",
@@ -486,7 +551,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Jogos do Corinthians com presença de Andrei Rodrigues",
@@ -669,7 +735,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Sylvinho diz que teve conversa para voltar ao Corinthians: 'Não funcionou'",
@@ -757,9 +824,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/isabella-bergamini",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUXdFNXpaVkZqbVN6aUFCdS1TY0k3RUpWQk1JZDlPejZja242QVNoZWxxQ3Nnd2ZUeDFyTkVveUR6bzl2aTI5dk1DSUNtMmM1ZGxMWlc5UVplcE03bnNCRDlmMkU0R2JDV1M3dTZoc0haVUQ0UWtPUDZqa0VvdDNVb2FOR3E?oc=5",
-        "last_enrichment_attempt": "2026-12-27T17:37:33.807818+00:00",
+        "last_enrichment_attempt": "2026-12-28T00:09:51.772873+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -1141,9 +1207,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/angelica-nascimento",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa2lMaU45WUI0UTR5Y1hOTzJrb0trUFhVOTNzMUd0UG82VzhfUG1YMFBrX3EtTUlyNU94RlVOS2lPeGZmektDSkhyLUtkOVBIRHhmVm5fS2E5ZjBEVHhSaWtjcmpFT3BUMkIzRGZVN2FiTkZodlBNdjFadzgzQmgtbTRiQlpDUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-27T17:37:33.816496+00:00",
+        "last_enrichment_attempt": "2026-12-28T00:09:51.815232+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -1282,9 +1347,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/maise-santos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FWTZYRDNCbU8zNzZScXdZZjU4TUI1QjNvYzNyMGxqODJjOVFCSnNCNWtmbnh1dWxwMFhjYkExTkFMSVJHZUdOOTFBVmlscUhKOGl0T1Y3OGs3OFIzdFZuTndSbmhkb1RtU3RtRHlXeF9wWmxpZFEzMUhiM3U?oc=5",
-        "last_enrichment_attempt": "2026-12-27T17:37:33.834947+00:00",
+        "last_enrichment_attempt": "2026-12-28T00:09:51.869276+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": [
@@ -1468,9 +1532,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/maura-izabel",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXSkFpUDhrdXlCR3JaS0oxaHBCMzI4WHZISHpkQWdjb0FWYXZqY1FMWGVVcnZtYU1DbHlLT3VteFRWaGc4YmRDQURMTF9mZklqYXMyTGtYczBSUVdYVnJJY3lVVTJhUTBHNUdCSUxHWS1waXN1YmdwbGRSNHg?oc=5",
-        "last_enrichment_attempt": "2026-12-27T17:37:33.810422+00:00",
+        "last_enrichment_attempt": "2026-12-28T00:09:51.901844+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -1535,49 +1598,6 @@
         "enrichment_status": [
             "image_HTTPError"
         ],
-        "related_sources": []
-    },
-    {
-        "title": "Ala do Corinthians aponta queda ofensiva diante do Minas e projeta reação por vaga no Super 8",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Fri, 25 Dec 2026 01:00:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546572/ala-do-corinthians-aponta-queda-ofensiva-diante-do-minas-e-projeta-reacao-por-vaga-no-super-8",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546572/ala-do-corinthians-aponta-queda-ofensiva-diante-do-minas-e-projeta-reacao-por-vaga-no-super-8",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbFJsNWttQlVIT094RGI2dWhUTll3TkRlb2trTGZVeVlveW95TjVmdmNndGdvQmpEeDNCYVFXODJtbHZyTHJXeUw1WDl6T1g2XzNxejRydi11VEliSkR5YXI3cEtzYWpWeVV0OVBaYzN3c3I3ZmJLdlFCblN3SUd5b1pNcTZYOVVUS21uZEpzUzNTQjZtYTBodUdlVkstLXYxR3RKNnhMbnJOT3UyaUFrbmtUanZoQ0htUWR6bjltQ3NDSlVkbXd3NFIxZEszYkVSZFFSb1pwelBLUURUb01UeFVMSnJWMHM?oc=5",
-        "last_enrichment_attempt": "2026-12-27T21:11:50.298590+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians recebe aporte de R$ 40 milhões da XP e quita parte de dívidas, mas débitos seguem",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Fri, 25 Dec 2026 00:00:00 GMT",
-        "link": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/24/corinthians-recebe-aporte-de-r-40-milhoes-da-xp-e-quita-parte-de-dividas-mas-debitos-seguem.htm",
-        "publisher_url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/24/corinthians-recebe-aporte-de-r-40-milhoes-da-xp-e-quita-parte-de-dividas-mas-debitos-seguem.htm",
-        "image": "https://conteudo.imguol.com.br/c/_layout/v3/logo-30-anos/share-30-anos.png",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMHVBMXdYMFNPUHNNNzJ1ZU9ydGdIaGJnNUgtMlkwLUNXbHBWbnE3b2pLOEw1bnZpU1hWeURFdjZTbV9qOXZEaWtOWU5TSkNndVZZSFk0QWplVnhsRDAzTzRCdnFxd3dvRkdsaUdNV0hHdU5YZWJmTG1JWl9mTDVYNEJJZG5rbVg4OVQ5NWtGVDk1YTExVnZYUXhfZ1MwaHpYcXdHckw0d2xIblVucDg3ZElpamx5WTNPQ1pmbmdBNmUxME5fNEFqd3hQMl9QODFvVlRvS2RzNmt5dGFpV0g0SjkxZTlZVmdSdEZhU0NqOE0ybFNm?oc=5",
-        "last_enrichment_attempt": "2026-12-25T01:05:25.331149+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians convida Guilherme Nascimento para integrar comissão técnica de Seedorf",
-        "source": "InfoTimao",
-        "language": "Portuguese",
-        "published": "Thu, 24 Dec 2026 23:23:31 GMT",
-        "link": "https://www.infotimao.com.br/post/corinthians-guilherme-nascimento-comissao-tecnica-seedorf-2027",
-        "publisher_url": "https://www.infotimao.com.br/post/corinthians-guilherme-nascimento-comissao-tecnica-seedorf-2027",
-        "image": "https://static.wixstatic.com/media/9d39e6_30aef85d8a2344e280e031e46ea4cdf4~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
         "related_sources": []
     }
 ]
