@@ -12,7 +12,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians lidera ranking de lesões da Série A em temporada de queda geral",
@@ -27,7 +28,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Hugo Souza revela reuniões no Corinthians e comenta decisões de Yuri Alberto e André Luiz",
@@ -36,7 +38,10 @@
         "published": "Mon, 28 Dec 2026 00:32:40 GMT",
         "link": "https://www.infotimao.com.br/post/hugo-souza-corinthians-reunioes-janikian-yuri-alberto-andre-luiz",
         "publisher_url": "https://www.infotimao.com.br/post/hugo-souza-corinthians-reunioes-janikian-yuri-alberto-andre-luiz",
-        "image": "https://static.wixstatic.com/media/9d39e6_53e317504c0d41e18b59ec045d139287~mv2.png/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+        "image": "https://static.wixstatic.com/media/9d39e6_53e317504c0d41e18b59ec045d139287~mv2.png/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Corinthians encaminha acordo pela venda de André ao Napoli; saiba os detalhes",
@@ -51,7 +56,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Hugo Souza revela reunião de nova gestão com líderes de elenco do Corinthians",
@@ -354,7 +360,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546644/paulo-sergio-exalta-personalidade-do-corinthians-de-1990-e-evita-eleger-maior-titulo-da-carreira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONmJsdVluT0o5djVFY0JFUHhwR0VkbnpGYzhTZ19CSUNVd3JHWWl5elk4TkF5bHAyM29ibE9ucFFXUFhlN1dzRmRDNklVWmlRRkVZRGJ6RWxVUlFoQlNySmZscUpORHNrTFNBdnN5SUZWTEV1YlE1cG95VjJhR0x2VVhQQ0RfMk9GZWZ0Q2h4dHVWMk1tRmtnSS16RDN2LVZVUHpiRl9HNENsTl9lUDVSeDBSa0pHbWY5aXVTd3dqQ0FQNHlIdXVudmJnWGxrMmp2Q0o0ajBRYjBWS1BLSDFLVUJObDRpVmhVUGRz?oc=5",
-        "last_enrichment_attempt": "2026-12-27T20:08:40.846606+00:00",
+        "last_enrichment_attempt": "2026-12-28T02:55:22.235726+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -524,7 +530,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Jogos do Corinthians com presença de Edivaldo Nascimento",
@@ -550,9 +557,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jonathan-alves2",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcktEUV9VN0Y3OU5OYjBYRlhQcktnbVUwam1SaDUwMWlaWXVaM1djampQT25jY2JldVIyeU9mRGd2M3BBZ3BLdFhOcERwM05heHFJRU5aZWVZam85MTQyTDMtSC02bHFxWElnVDlVZW5vcmhIMGtMY2NWZWU5S0F4ag?oc=5",
-        "last_enrichment_attempt": "2026-12-27T20:08:40.928367+00:00",
+        "last_enrichment_attempt": "2026-12-28T02:55:22.232034+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ]
     },
@@ -840,7 +846,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/davi.riganti",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91V281N1NlRzJWRzFzcDR6b215clVsSDRyY0VEYXhXcWJ3MmcybkdIVE8ydjlkenZGakl1dlNUTkpzTmFmeW9PbGtpNWwyYkhwVjBjRDJnUWdFLXlJM1dPYWxFdkxCdkVEdGJOclkyeF9GSTBqMzFxZkpGSmo?oc=5",
-        "last_enrichment_attempt": "2026-12-27T20:08:40.844833+00:00",
+        "last_enrichment_attempt": "2026-12-28T02:55:22.227512+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
