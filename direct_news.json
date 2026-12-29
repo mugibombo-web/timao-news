@@ -1,5 +1,50 @@
 [
     {
+        "title": "Corinthians terá retorno de emprestados e monitora mercado por propostas",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 13:15:00 GMT",
+        "link": "https://www.lance.com.br/corinthians/corinthians-tera-retorno-de-emprestados-e-monitora-mercado-por-propostas.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/corinthians-tera-retorno-de-emprestados-e-monitora-mercado-por-propostas.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/33122228-high-scaled-aspect-ratio-512-320.jpeg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGdTTWFxQjdpZzJEanY2SXo3OXdTa3pJYzJGR1U3cnZpQWticXFfSEZqdGpuXzRrUkZwVVNZNkFHS2NiSUhIUUZieERtMmV1UEhLTWtZVmhyMzdtYmpDS2F5b1M3Y3Zua05CNlZkekRDLUVqMEI3RHhoai0xalVLVUhtSm1YQ3BJTEptb1Z0TVBjNXAxTkktdmlHMnBJZUcxcWFmZjJXR2Zpb2N2M1RHZVJtSks?oc=5",
+        "last_enrichment_attempt": "2026-12-29T13:42:58.223997+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "Interesse de Corinthians e Flamengo? A resposta de Edu Gaspar à ESPN sobre possível procura de gigantes do Brasil",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 12:56:03 GMT",
+        "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
+        "publisher_url": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQOXA2TXpYcVB1MGtRUEh1a2FhODFZeHlpeTNuVXUwTGYtSmpSZkxSb09pVWhvVk1hZjJIN1Fjc0hycGhFbUVPRHQySUFXb0lLU0hEN01oeF8wdHVscW9rOFlyMzZIV1F4dFNvZWxhRTk2LWxmM3BNeUk5LTFWVTJTOG41eDZPWTRFc2ZQOWhGbHo3a0NiNWxmV1J0T0VQM3c1aTMxbC1TQm51dng1QVZXTVpRX1h0TTNuN08yQzQyWjgyQ1RTUklNeFFCdmpFZzJqYm5Gei1za2dlVnJ5VUM4UWthYUdmSmpsbmtVejlmakIwQzl6UWpvM01yZ0xGNlZyUmpXSXpMRHd6dzNMSWc?oc=5",
+        "last_enrichment_attempt": "2026-12-29T13:42:58.189513+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
+    },
+    {
+        "title": "Presidente em exercício do Corinthians afirma que teria demitido Memphis por clipe polêmico",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 12:33:59 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546747/presidente-em-exercicio-do-corinthians-afirma-que-teria-demitido-memphis-por-clipe-polemico",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546747/presidente-em-exercicio-do-corinthians-afirma-que-teria-demitido-memphis-por-clipe-polemico",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTmt1NnRXS016d2c0ZDlocUdyWUl2aXJjZTFnUXpzUm5wUWY3dU9TLUl4dmtlSUM5V3V4V21vZW52RFA3bk9zNmR1TXNGM2ZyeU8wUjFTcWF2T0daS3c2X1Q4ZGVFU1ZSWmJzWER3SWFwMk8wVHphSkdwb2ltclVNVFNIb3A3VDViUFlEYWdmbjU5a2xPcTVVU2h2Y1Blem04RFI2dUNLbTlDS2p4UW5DQVJJNnlaWUVmWGktaWRsNGk3Y0xOa0NTb0U3a0JwWWVSZ0lxSDFQczNiRGg1NjN0aVRjVmU?oc=5",
+        "last_enrichment_attempt": "2026-12-29T13:42:58.089517+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Humberto Carrão revela surpresa com torcida do Corinthians",
         "source": "LANCE!",
         "language": "Portuguese",
@@ -44,7 +89,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians inicia reformulação e chega a quase 20 mudanças no departamento de futebol",
@@ -57,6 +103,21 @@
         "discovery_url": null,
         "last_enrichment_attempt": "",
         "related_sources": []
+    },
+    {
+        "title": "Jogos do Corinthians com presença de Hagi Martins",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 03:55:00 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/hagi-martins",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/hagi-martins",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9raGxCQ2pyM0JCd2ZsZnlTaXRHLVUtdDdoTGR6YXBaUmxQOXY2U3BfbVhRNnJZb2Z1T0tMeHhMRV9wbEhpcXA4c1RFejY3Wl9TSzBfWWpGVWxNRV9qNjZPd1o1MURHSmV2UE1oYUcySWtfVkc3NnQyd0hndXE?oc=5",
+        "last_enrichment_attempt": "2026-12-29T13:42:58.093984+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Jogos do Corinthians com presença de Matheus Sucupira",
@@ -73,6 +134,21 @@
             "image_HTTPError"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Jogos do Corinthians com presença de Andra Souza",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 02:03:34 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/andra-souza",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/andra-souza",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FTXZ2RlhXVkp3d3ZSYlFEVm40bUlJTkpGU29xaXpBWEQxTVA3MTNNdzNoaXlydGZHakpwZ0Y0cTdnaXZQUDhVR2thTDJfSEtmTVBRYmNRSlNGYWxGZzVwUDMzRG5CYUctc3ZZbmpFWTVSMEZ4b0ZQNmJOZw?oc=5",
+        "last_enrichment_attempt": "2026-12-29T13:42:58.506755+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Jogos do Corinthians com presença de Lipe Hard",
@@ -484,9 +560,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/marco-anthonio-ribei",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZlhFbTI3dU5JQlJmWFRoOTE3MlFud3lkUUtjOGNiUmJHRDJnM3lPMWpMWXBGSFpIcFhoVVo2VVE3X2VzeTU4SjktNjBJbFlfY1FEVHIxRE9YRUdKSm1EcWRwR3FHN2RSNmJ6S1d0T0UxX1RRY3k2RTVibjZiN0RtNEJEVXpVZzA?oc=5",
-        "last_enrichment_attempt": "2026-12-29T07:23:21.857889+00:00",
+        "last_enrichment_attempt": "2026-12-29T13:42:58.151523+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -717,7 +792,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Troféus e camisa preta: como Seedorf mobilizou o Corinthians em fuga do Z4",
@@ -1147,9 +1223,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/genesis-albert",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EU2tVWm9YaUpCSFEwdWhFbUNYLVBYWkVISVNTMDc2UEo4YTVUb0pqZ29WcU41d3h4d3lEWVlnZ1hKUTl4U041ZFgyMFhoT2hxOHNPZmRsb09jSWhLRTl4WFdZdm1QUXBSSmV2cVFoT0lzV1ZmS1huY0VKd0dpcEk?oc=5",
-        "last_enrichment_attempt": "2026-12-29T07:23:21.846957+00:00",
+        "last_enrichment_attempt": "2026-12-29T13:42:58.186195+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -1432,9 +1507,8 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90SlV6dG1iYm5lYXlkZmNCeXBpX2tHV21zWl9PZXg1U3dRbWZ6LXVRM2Fwdk1GbGdNd2lDZ1FoS3NJRHI0VTlnM0hyZDl0Qk5ZNGQweVhLekx2M1RGQlN5c2Mtaks2eHNDQjRtc2l5YlI3SXB0Y3pLMFlzZEU?oc=5",
-        "last_enrichment_attempt": "2026-12-29T07:23:21.854811+00:00",
+        "last_enrichment_attempt": "2026-12-29T13:42:58.226568+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ]
     },
@@ -1514,107 +1588,9 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJMjlHNXpfZWE0TnBJZGJRbHF6T2g5ekZ2NkV2SW1OdzFGeURQR3lDeFB1amhHRTZ1S3NKRUMybk5wVkYwMG5CckQ5bHlyeWVtN29KMkY2dkhqZVVCZk9Sck1LVmF0OTR3V2hkdWpzcHdwb1Btd3NoTHV3?oc=5",
-        "last_enrichment_attempt": "2026-12-29T07:23:21.853450+00:00",
+        "last_enrichment_attempt": "2026-12-29T13:42:58.226236+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ]
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Leandro Peres",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 14:25:41 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/leandro-peres",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/leandro-peres",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBc1k0c3ZlbnFwZTRCSVBYekpTWmhVaGpNUnAtai1pQXcwT1FXMk15M0JYSlVROVlEcHk3THl6UFgzRjMycUk1Wmo2QXV4OU9UOWp2M0FjQlFEX2lSU3pVQ2MtQVlCSDdLX1c0aTZ1cElfc1dscTZvbk92UlltUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-29T08:35:24.687960+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "Jogos do Corinthians com presença de Sandro Cardoso",
-                "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QbWJpci13N1c2VXMtQmZuY0RWdHVSOTZnVmtkQ1NLaTlkUl9oWUxoSUJRYWMzTGRMaVg3RHctLU1vZFB0aGhkYmk4LVJtRUM1WTBRMlEyVERmWHBOZE5KLURxdGlSQ2NtdVJMMElQSmlRRGs0RHc?oc=5",
-                "published": "Sun, 27 Dec 2026 14:02:37 GMT"
-            }
-        ]
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Alberis Silva",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 14:24:49 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/alberis.da.silva",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/alberis.da.silva",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdC1KWEx2WDhTWUxWeXR4eDRMMWVaNkNERFlhWmZLNzVJSXhjY0NNQlFjWVFfcGZLX2xBRXRTemptRWEwQWhOM1FjUlVPcWx6V3RrcUlWcVZ2UWIycWlYTHlmUVZmZElQMFR1ZG9oSkMxLTVWOURaRENveWowWlFES2lR?oc=5",
-        "last_enrichment_attempt": "2026-12-29T10:29:18.561044+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "Jogos do Corinthians com presença de Miluju Silva",
-                "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkbG5EM01vQi1XazE3T3lKZzktOEhZa2NaZFBDNG9UTWREWHl0T1pxX0NJME1CbzBuOFlEYTBsX1pNZkhRYzhMTDNxZGl4MGRIbVpaVGVZWl9hWU1BZms3WjNSQlI3cVFPcWE2cUE0cU9QNmhCUjFTamVkQjM?oc=5",
-                "published": "Sun, 27 Dec 2026 07:28:34 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Jogos do Corinthians com presença de Bebeto Silva",
-                "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yNGlZTmh5WjBiOEl2ZWVacEkxendmS1Z4LUJ6OEJwVmx6Ynp4WFB2SExtT1VYdHQ1TUR6QUU2QWNBbTFrMm9wa2VtdFpDVUZuZ3BHMUN3N2hxd0JYU0V5MUtlQl9KWm8wTGU3VFU1UHYwVlREQ1V0RnhreW4?oc=5",
-                "published": "Sun, 27 Dec 2026 03:53:28 GMT"
-            }
-        ]
-    },
-    {
-        "title": "Exclusivo: como ficou a divisão do salário de Pedro Raul entre Corinthians e Inter",
-        "source": "R7 Esportes",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 13:57:26 GMT",
-        "link": "https://esportes.r7.com/prisma/blog-do-nicola/exclusivo-como-ficou-a-divisao-do-salario-de-pedro-raul-entre-corinthians-e-inter-27122026/",
-        "publisher_url": "https://esportes.r7.com/prisma/blog-do-nicola/exclusivo-como-ficou-a-divisao-do-salario-de-pedro-raul-entre-corinthians-e-inter-27122026/",
-        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/D3UVYDAN3RDA3ABLH4LOQPNRIQ.jpeg?smart=true&auth=e00e3cd452633abf270bb157755c365bad1936117b4f37729c274125be4ca492&width=1200&height=630",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSW1ZZGpOelA2TklsU2hhU2RFcFloY3ViOG9VTmZ2V3J6UFM5VzVLM3RIZHd1Uzg3ejlGdnVQVjZrYWpUWnByZGF1Ml9PRm1oNFE2Q0F1RUh1UFZvTUlDWXVLaXNGQ0FYWDIzcXRHN25YRGVzMlZ5WUJmYlZCdjlJWEpLTVRGWHhYQ1JpTnp6R1lTV1MxSUJuUEJEdUdWZ1ZDZGlzR3dqLUtOcmt4dVlRZTJvN0RqS1lyb1FZVGpMNE1RcXJvRzRKQWRPU25GVUhWZ0xN?oc=5",
-        "last_enrichment_attempt": "2026-12-27T14:41:00.180631+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Thomaz Souza",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 13:56:04 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/thomaz-ferraz-dos-sa",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/thomaz-ferraz-dos-sa",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcXVxUDJ3OVp6b0RrTnhkYUlpSThjekhNWmk5SkI4WGQ1aS1xeU52eXVPV0kxZEVlUnF6QkI5QTNXQTdQbWszOFJ6a2NXMXZ4al9DdjZEdGNLbTlGVDNVTllxaTRJVGx6Q0hUZmQySDZwSG56bG1qLTd4YWhpeEpwZVQyczlKRVE?oc=5",
-        "last_enrichment_attempt": "2026-12-29T07:23:22.031946+00:00",
-        "enrichment_status": [
-            "modern",
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Marcelo Matheus",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 13:54:30 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/marcelo.matheus1",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/marcelo.matheus1",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWVFoRVBuYTQ4N0x1NldtcEhLNklwSDJyQzZvY0xfQTJWMkpPdGZGNm5VT2FobkV6LXNFSURPMGdFYkdwbnVkaWpGUVMxdEtWR3hwVFVxc0p2Y2swMEZWMmRKWWtxdURxSGlUOWxpeWM0NU9mQTR4UGxIN19TTzFFdHJ3?oc=5",
-        "last_enrichment_attempt": "2026-12-29T10:29:18.571590+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
     }
 ]
