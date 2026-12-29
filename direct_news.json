@@ -1,21 +1,79 @@
 [
     {
+        "title": "Ídolo do Corinthians aponta que Yuri Alberto deixará o clube pelas portas dos fundos",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 21:35:20 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546746/idolo-do-corinthians-aponta-que-yuri-alberto-deixara-o-clube-pelas-portas-dos-fundos",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546746/idolo-do-corinthians-aponta-que-yuri-alberto-deixara-o-clube-pelas-portas-dos-fundos",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQekJ3SW12NEpOTHhKLURkME92VWJ6UUQtRWZmd2pNYmYtMDYwakRqWk9BYzRxU1NGSlBpTVhDc3FXYWhMcGxxa19ZcHlja2t6MEJEcjJMSjBwTWp1ZS1QbkpGLUNiYnpOSGlUQi1CVEllYmt1azlBbFd3eVJoM0U5U2lITnU0aDM0TDlRWEJsRUN5VlQxTERtdGV5eW1OcXFRYW9yZEtoeVA0VlUzaHNRNFFzanBOa2g1SUlUREw3bnQ1bmxWYVJrQ1UyUjJDbFo5d1R5T0J2VlNJZnc?oc=5",
+        "last_enrichment_attempt": "2026-12-29T21:46:14.262129+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Corinthians libera André para viajar à Itália e realizar exames pelo Napoli",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 21:13:13 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/29/corinthians-libera-andre-para-viajar-a-italia-e-realizar-exames-pelo-napoli.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/29/corinthians-libera-andre-para-viajar-a-italia-e-realizar-exames-pelo-napoli.ghtml",
+        "image": "https://s2-ge.glbimg.com/J6V98HG-3dcy9waOulw67ckRQk0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/B/45scQWTYSHeWAbaxVo0A/whatsapp-image-2026-05-30-at-20.42.08.jpeg",
+        "related_sources": [
+            {
+                "source": "Gazeta Esportiva",
+                "title": "Corinthians libera André para viajar à Itália e realizar exames no Napoli",
+                "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-libera-andre-exames-napoli-italia/",
+                "published": "Tue, 29 Dec 2026 20:08:03 +0000"
+            }
+        ],
+        "discovery_url": null,
+        "last_enrichment_attempt": ""
+    },
+    {
+        "title": "Corinthians aguarda nova proposta por Gui Negão | Ricardinho se reúne com staff no CT",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 21:00:00 GMT",
+        "link": "https://www.meutimao.com.br/videos-do-corinthians/131240/corinthians-aguarda-nova-proposta-por-gui-negao-ricardinho-se-reune-com-staff-no-ct",
+        "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131240/corinthians-aguarda-nova-proposta-por-gui-negao-ricardinho-se-reune-com-staff-no-ct",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNGxMUUFLeXlYSHNua2NzNnpQWDB4anZWVXp4YjY2QWdZR0V1WVYtMDJ2RkFjekxXQ2tHZ0tEejV5S1A4eWdONld5OGJSeXJCMnFrQ0I3Vk5US0huM01QVk1DczBwU1RWVjZpaElBb01jT21YTndSR2tSemV3VnJMZndmSy1nbExMRk5jTG51S1JDUW5ZM21SenFsUmthanZPX0Q5ajRPRmtRSEd2QklDVDBaVVJyV3VrcVRiLVhkcElZak5sR1pWVHJwU0tkX2dOQUlJdzgwdw?oc=5",
+        "last_enrichment_attempt": "2026-12-29T21:46:14.262609+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Corinthians anuncia novo superintendente de comunicação",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 20:52:07 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546782/corinthians-anuncia-novo-superintendente-de-comunicacao",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546782/corinthians-anuncia-novo-superintendente-de-comunicacao",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaU56cEZJSGF6aTdseEVVRjh1b3ZHc3dlMXVRQ2w5c1FjektmTk11RXVNQ2lvZDVOajB3TUpfME8yWVNJNnVuanY3RGFOdXVuSXp0aGgzZUtqU2M1WmZOWnZiUzNqZDVpcTFUcERLYmhVd3FIY0d6X2NGY0hxM3hCOFBZazhTYWRoN3dWT01HYTlKQWxDVWRobXBtYlhKYmdQQnQ5Q253aWVYdERDYVBBUzdWbkg?oc=5",
+        "last_enrichment_attempt": "2026-12-29T21:46:14.273040+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Corinthians muda negócio e pode vender Gui Negão a clube turco; veja detalhes",
         "source": "Gazeta Esportiva",
         "language": "Portuguese",
         "published": "Tue, 29 Dec 2026 20:25:20 +0000",
         "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-negociacao-venda-gui-negao-clube-turco/",
         "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-negociacao-venda-gui-negao-clube-turco/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/250540.webp"
-    },
-    {
-        "title": "Corinthians libera André para viajar à Itália e realizar exames no Napoli",
-        "source": "Gazeta Esportiva",
-        "language": "Portuguese",
-        "published": "Tue, 29 Dec 2026 20:08:03 +0000",
-        "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-libera-andre-exames-napoli-italia/",
-        "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-libera-andre-exames-napoli-italia/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/251509.webp"
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/250540.webp",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Funcionários demitidos reclamam da condução do Corinthians nas dispensas",
@@ -48,6 +106,21 @@
             "image_HTTPError"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Atacante pede para sair, e Corinthians busca venda para aliviar caixa",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 18:50:14 GMT",
+        "link": "https://www.lance.com.br/corinthians/atacante-pede-para-sair-e-corinthians-busca-venda-para-aliviar-caixa.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/atacante-pede-para-sair-e-corinthians-busca-venda-para-aliviar-caixa.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/20260206-015415_2377554_3103-scaled-aspect-ratio-512-320.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWW9IZHdZWGNhVjBMYnJJdmFneW1oaDZHTEFERWotRXUtY3duV0hpUE14UUlraFFjNDlsRk1RckN3QjRVTnNXaDNhMzB0MHAzM3p3blBPRXRqdnk4ejl2VzVadUpCd0o4VEpiTkZnTlMySDVnajkxVE41eTkyN3pCTTZjUk9kSWxGNmxabXFrcHlUbHZZemZSSFlpUEE2Uk9EV0NHRFdQanYzOGM1QTQw?oc=5",
+        "last_enrichment_attempt": "2026-12-29T21:46:14.359491+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
     },
     {
         "title": "Corinthians libera André para exames no Napoli e quer antecipar 1ª parcela",
@@ -238,9 +311,8 @@
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZ2xaVXlYSFhRbWRCTVJnRmdKZWQzY195Vjl2S1NzeHU4ODZFTzNIakFLMEF4MUhfdlVZVUlvQmFNTVJ1eXhVd1ZpLU1JcVE2dUNHNkxMWmJwTzZkZTdvbE5ZZHZpOWdvM2M1dE1USlA1bzBnbFp6Zlk5dmYwS3ZpUUkwdERibnR2ZnZmT0ItV1JRTGtldGx2SDlOa2M1MWo5eTIzb2tuRkJOcjVTTHU1enZCaHFSdVhKRDk1NUd5d0xYVURHMEM5X3kxTnFNNlR1SXItWUZURUsydWMwTW9WdkZvQTBtaU9YekpLQTJadFZIOVhhNlMxQi13?oc=5",
-        "last_enrichment_attempt": "2026-12-29T14:55:11.763382+00:00",
+        "last_enrichment_attempt": "2026-12-29T21:46:14.594882+00:00",
         "enrichment_status": [
-            "modern",
             "no_image_metadata"
         ],
         "related_sources": []
@@ -301,9 +373,8 @@
         "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17684655",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03T0Vmd2d6dVRUVDNDWlJMQzRnUy1rcTRLdTlid2d5cFZqUnQ4M05LSVFRY0U2VjB0ektFdklpMnVSWXk3Q1oxVjBXTWI0dVc0cklUTjdqdDRYaVU1TFE?oc=5",
-        "last_enrichment_attempt": "2026-12-29T14:55:11.763201+00:00",
+        "last_enrichment_attempt": "2026-12-29T21:46:14.586808+00:00",
         "enrichment_status": [
-            "modern",
             "no_image_metadata"
         ],
         "related_sources": [
@@ -451,7 +522,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/matheus-sucupira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaTZQZ3hkQjVfZHlDVGt0eXE3TlhVc2xHc1ByZFpuMVQzeGdXX0pPblYwMy04eDg2Mkg2UHRjZ09MaFZBOFhHbjQ2VFlkampDUzFqc1FDUVdHclBlSXE3djZOWEpzc3VNd0cxb3JFRm00ekY5Y3FIc0FpMDZjUTBxM213?oc=5",
-        "last_enrichment_attempt": "2026-12-29T14:55:11.555712+00:00",
+        "last_enrichment_attempt": "2026-12-29T21:46:14.313838+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -503,7 +574,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546737/executivo-do-novorizontino-detalha-concorrencia-em-busca-por-atacante-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOWRWZEY4MmRuQW9PWjR2Y0c4WVBYMFhEVndYOGRtc0w5aHpsLVF6Z0g5dFk0V0V0c1prMGdRUlJVbUpkSTlvTVlOXzJSbmwzNGJEc1N6aFVMSGVueTVuMklGYzRmV2ZBTTRuQ3Z2MURlbFBVelJEUDc1SkNKRUpRV3RMNGd6N295ei1mXzZNY1Q2MWdTQmxLU2FZQllrQ09wakZyRFdPUnFYZHZPNnVTejRHMFlLUzNsMXlJZUh1dmlRX1NadHBGNXpJOXRTNFZFWXFjeE1wR2JudXc?oc=5",
-        "last_enrichment_attempt": "2026-12-29T14:55:11.596374+00:00",
+        "last_enrichment_attempt": "2026-12-29T21:46:14.347305+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -797,7 +868,7 @@
         "publisher_url": "https://www.espn.com.br/video/clipe?id=17683389",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WeGd1a1kwTktUWDlEMlFKdWVzWklKUy15d1kxalFxdHNJSVRmNWYtUXpIWWJOTm1zY2VSUFoyb2JYQmpoNWNZQk5xSUZfRVozU2Rzb0JJblVlMW8?oc=5",
-        "last_enrichment_attempt": "2026-12-29T14:55:11.763919+00:00",
+        "last_enrichment_attempt": "2026-12-29T21:46:14.590701+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -894,7 +965,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546722/corinthians-oficializa-mudancas-no-departamento-de-futebol-profissional-para-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ0pWREpLamJYWFdpZFRELTI2NE1CRGxSdjN2X0M3eHk4UW1hTldxdE5veGQyYzRvRF9lcEtZeDlIVFNjdHE3NG9jOWxFOGlnaVhMQnR1T3NhdE9rV0xySEh2b0hHdlVDOGNGeS1rTTU4SVVmYi1RX2hnNjZVVnRJNzVCVjhsY29zM21LajU3ZFpLS2pKeUJ5bmE5ZkNrTmsxMzBuNnl6RFBuVmR3cS1NR3dDNTJlaGkxeWVDYXBMV01BTFRsazNvYU85Q2lQT3V5MkltVDZZQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-29T14:55:11.795700+00:00",
+        "last_enrichment_attempt": "2026-12-29T21:46:14.402144+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -921,7 +992,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546720/corinthians-promove-mudancas-na-preparacao-de-goleiros-do-elenco-profissional",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObUJZT1JucWhCYndwZEExaU9CU3czZlpyaFpwZ1k5dGxaLWdYNWlraWlGUm5lNzBZQW9WOFVmZV9sMkp3czFHTUVMZHhzdEY1V0NOaXZHRVhaT1Nqc2xZY3BlN2Y1MU16Q3ZuVEhZZVlDc0ZIeGpNUk9haU9ZUkVDck1wUjBBTTd6c2diNENJVmdRbGtoejZqVk8yenphZWg4WGFXQTZERGRJYy1Ha09jMUNpbF9vY0tfYWVRYVRCSFlMempCT296Tm0xTVRvblVBVGc?oc=5",
-        "last_enrichment_attempt": "2026-12-29T14:55:11.797573+00:00",
+        "last_enrichment_attempt": "2026-12-29T21:46:14.456865+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -936,7 +1007,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546719/corinthians-determina-fim-de-gratuidades-para-convidados-e-estacionamento-no-parque-sao-jorge",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPV1BtX3lKX0MzVHBodzJiQkFWWmc5WmM4Y1BpUnc0WGt1Xy1peFpoV0hIcklLcGJ0OTVCcm5tVW4wZ0lDQXhGM09yalR3ODZCWVhZdkJ3UU1HUFBhbWxyWjdCYUFkS2NSWmZBdmw4dU5MVjFYRDVSMnNHanRtWEJSWThPMUdacTAzU3lmR1pIRF9mYWpWVlpENzg3QmgwM09VdFZQTXZCUWtkVW1ManFVSl8xenJjOFc1VmY5VVlkYkVrX0t6NUpxWHYyMkxTbVlzNTR3MGo3WGVwSkxWelU0SjdxVWdFMXM?oc=5",
-        "last_enrichment_attempt": "2026-12-29T14:55:11.809811+00:00",
+        "last_enrichment_attempt": "2026-12-29T21:46:14.500037+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -979,7 +1050,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546669/torcida-do-corinthians-espera-mais-oportunidades-para-zagueiro-em-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcGJNQ2FQZnMzWkFfR1hLQmMzM05peWoxTFN6c0NOcXhnRGdqWlZqek1wamRaeVFJXzlLV0VQTmRvOXVsU0xjV1NqMnkyalhXRi1CRDM0QWZaLUQxeG9mYk9TaTAzeDhMeG1JS0xpYm92cER3dU5uQ1RRdFZTSm8yZGg4SzBmZ2NPb2pHVW41WVJwaXNleUpmZzZEN0dQeGZyaWQ5bFp1NWppTl9yS09XdEJyWkxyZldZamY3MGFRYW9PeTJpQ1NQTA?oc=5",
-        "last_enrichment_attempt": "2026-12-29T14:55:11.836779+00:00",
+        "last_enrichment_attempt": "2026-12-29T21:46:14.536172+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1381,7 +1452,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/matheus-ramos3",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TZHpvVXM5em5KdU1JUzBFVHQ1Tm5neV9tdDRiUmU1RXlpWkpSc3ZVb1NkRHlvcm9jTjRMVF9nNW5KbjBSemdUMDd2R2tFTjRZbUdzUVk3UDFDSzI4amhzRDNXVWFZaExhOWtZdm9BRXhDc21jTzBoNVprQ3Vjdkk?oc=5",
-        "last_enrichment_attempt": "2026-12-29T14:55:11.829731+00:00",
+        "last_enrichment_attempt": "2026-12-29T21:46:14.573908+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1560,64 +1631,6 @@
         "enrichment_status": [
             "image_HTTPError"
         ],
-        "related_sources": []
-    },
-    {
-        "title": "Sheik lamenta atrasos no Corinthians e revela que também jogou sem salário",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 01:05:24 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/27/sheik-lamenta-atrasos-no-corinthians-e-revela-que-tambem-jogou-sem-salario.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/27/sheik-lamenta-atrasos-no-corinthians-e-revela-que-tambem-jogou-sem-salario.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/6b/2018/10/17/emerson-sheik-durante-partida-entre-corinthians-e-cruzeiro-1539829379249_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbTFfakZOMVlMWlVDTzFTSkFQLXJaRGZVN2QzNzBvSVBSRUhaZ2VfRmczd1NoWmhIX2gyUGFZUjJXNDR2VlkxN3FqUXFnWkNUZFJSQXlzeFNnTFpwbXJUQ0ZSa1gyaFBhdk5WRGtWZEVFdFJSRGp2MWhsQkFkUllUVE51cGEydEI3UXJaYlg2cU56RjM5VU1IU2RWNjgyN2E3Q282Wlg1eDFpSVJqUlZfNk5aTXBRRm5GREF6X3VMYnh3dnpYMExDQkFzZHMtMHotbFVzNFY4bC1IbVEwSVdN?oc=5",
-        "last_enrichment_attempt": "2026-12-28T01:50:34.142402+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians lidera ranking de lesões da Série A em temporada de queda geral",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 01:00:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546656/corinthians-lidera-ranking-de-lesoes-da-serie-a-em-temporada-de-queda-geral",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546656/corinthians-lidera-ranking-de-lesoes-da-serie-a-em-temporada-de-queda-geral",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeWJDWlpLUzNYQzZ5dzJsdWZUNlFybEEwREhOdzBDTVY0QUZRdE9Ia1ozRWRaTk16X0YwTTViLThyVklxTnJZUld0VHU4TXJyWVZwNnJxRmR4SUcwU1dqeVVrWlRvVXhmMWVSQXUwbE9nczVRME9FMmZMZ2g4dlgxYmZ5TVp0U3h3UWlncnMwZ2FKeUxNekZpWjZuNGVqOTZEb3BEWV9OQm9rNzFIWWhKM1h0dE05OUtmTEdOcG0tVHJhM0RGdTJaTFBjYVRhcG8?oc=5",
-        "last_enrichment_attempt": "2026-12-29T16:54:39.930041+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Victor Neto",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 00:59:10 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/victor-neto",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/victor-neto",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MZGVmdnIwU09kbXBScm1TX2xVZmE1OG9DdndCeDMtdlEtem5NMWpUbTMwbldoZ3Z6ajI5TUY1Zi1LVTh2cW42eW9UaU1JS2FFRmF2YmFlY1JNcXlPWjdZZXB3VTRsMEc4UklJdl9WOUItY2pxYzBDVlM2bw?oc=5",
-        "last_enrichment_attempt": "2026-12-29T14:55:11.836527+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Hugo Souza revela reuniões no Corinthians e comenta decisões de Yuri Alberto e André Luiz",
-        "source": "InfoTimao",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 00:32:40 GMT",
-        "link": "https://www.infotimao.com.br/post/hugo-souza-corinthians-reunioes-janikian-yuri-alberto-andre-luiz",
-        "publisher_url": "https://www.infotimao.com.br/post/hugo-souza-corinthians-reunioes-janikian-yuri-alberto-andre-luiz",
-        "image": "https://static.wixstatic.com/media/9d39e6_53e317504c0d41e18b59ec045d139287~mv2.png/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
         "related_sources": []
     }
 ]
