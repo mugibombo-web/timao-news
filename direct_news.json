@@ -1,5 +1,14 @@
 [
     {
+        "title": "Corinthians anuncia Pedro La Ferreira como novo superintendente de Comunicação",
+        "source": "InfoTimao",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 22:13:47 GMT",
+        "link": "https://www.infotimao.com.br/post/corinthians-pedro-la-ferreira-superintendente-comunicacao-2027",
+        "publisher_url": "https://www.infotimao.com.br/post/corinthians-pedro-la-ferreira-superintendente-comunicacao-2027",
+        "image": "https://static.wixstatic.com/media/9d39e6_01745c80e35a4668847608a8335c5210~mv2.jpg/v1/fit/w_1000,h_720,al_c,q_80/file.png"
+    },
+    {
         "title": "Ídolo do Corinthians aponta que Yuri Alberto deixará o clube pelas portas dos fundos",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -12,7 +21,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians libera André para viajar à Itália e realizar exames pelo Napoli",
@@ -46,7 +56,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians anuncia novo superintendente de comunicação",
@@ -61,7 +72,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians muda negócio e pode vender Gui Negão a clube turco; veja detalhes",
@@ -295,9 +307,8 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131237/corinthians-inicia-mudancas-para-2027-presidente-interino-confirma-vendas",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNHhBUGxzaWFGbVRlcnhhV2hobHQwQ3pYR1Ezd1FHRzhFSlJYRVI4UEE4dTY5c0VHVDhLYkVjT3ZJN0E3X1lRbU1lV3FYcE9aQ2poQmt6aDNESFZTRFB6R2tyZklyUUp1QnVrdVlPa3lyOEZaS1lvS3pfcjNwVFZGeURHNlFTNUV0YWN6elhHZWhaaGhNWDdnVXplRGppcURROGFzS0l6Q3FMZTQ5aFh3eDlBV0FmSm9NdUl6OXd3b1J2Mi1CNmxWRjdB?oc=5",
-        "last_enrichment_attempt": "2026-12-29T15:54:31.585801+00:00",
+        "last_enrichment_attempt": "2026-12-29T22:41:17.982614+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -415,6 +426,21 @@
             "image_HTTPError"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Jogos do Corinthians com presença de Murilo Pacheli",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 11:46:27 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/murilo-pacheli",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/murilo-pacheli",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04YkpLak5qa2lfRXhGSUJQSzNFLTBRN1FEVFgyZGZtbFdseG53VWF1RVFMNXg5YTFhYUJFS1RwV25VTE1WeEVSYWFpYzF4OUJLaFp5ZkFDUS1LTzlkRDdhM3dqanFDaURjWExJNmFPNlRtcFZnN0pvMmNLVTE1a0k?oc=5",
+        "last_enrichment_attempt": "2026-12-29T22:41:18.141951+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Humberto Carrão revela surpresa com torcida do Corinthians",
@@ -563,7 +589,14 @@
         "enrichment_status": [
             "image_HTTPError"
         ],
-        "related_sources": []
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Phelipe Lima",
+                "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aVGxYcExMOU9OalRBbVhGZmx5SVJ3RXk3enhlSFN5S2VFZTF3N2swSGZIMXltekc0NVBNcUp4R1diWjlZR0R1QjZNY1JUSm1OUGRmQXdwSGpYQ0kxUmFJUG1zcDh6OVN6N3luMDQtZVFEWGFVRkdKTTctelE?oc=5",
+                "published": "Mon, 28 Dec 2026 15:37:18 GMT"
+            }
+        ]
     },
     {
         "title": "Executivo do Novorizontino detalha concorrência em busca por atacante do Corinthians",
@@ -579,6 +612,21 @@
             "image_HTTPError"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Jogos do Corinthians com presença de Malu Lima",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Mon, 28 Dec 2026 23:56:00 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/malu-lima1",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/malu-lima1",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfbnpDZ3JOeFRLbF82YmJZaWZGR2JnNWNBejRZUVM3QWRKdFpyUklfUmVIRHh4SVdlN3F3bW9pWVdRbUtmLVB4Q1ZKbjJJWVdyWlF4VU1tb3I4YmhrV2VsNmdOOHYxM0RxY3IyejVDUmRUSWdkdm5TT0dB?oc=5",
+        "last_enrichment_attempt": "2026-12-29T22:41:18.130091+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Corinthians encaminha venda do volante André ao Napoli por cerca de R$ 66,5 milhões",
@@ -1586,51 +1634,6 @@
             "unknown_publisher"
         ],
         "discovery_url": null,
-        "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Jose Domingos",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 02:54:15 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jose.domingos3",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jose.domingos3",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aTWN3blI4M3l2MGpKNUtucXVrYnJtcFI0X09uX1pKam9RV1BLYmNmVDdVWGd6bW1iUzRFeDllRkh5YTFvd0YyVFp2OTBiMUpYcElNbjMxRmhBMVIydW4tc3U2dU9xdlNCcm9XaVNBNDBJVWx3N25NWXNlRk9XUEU?oc=5",
-        "last_enrichment_attempt": "2026-12-29T16:54:39.845238+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Delzina Maximiano",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 02:32:46 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/delzina-maximiano",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/delzina-maximiano",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdmYtMThpTlZUUnR1cU9LbEZGOV92QkJ5c01PZ21NQnBPbTZXTGhEajdZUjd0Rlc3ZnN0SFpSMVdhUkxwT3paS1d2RkZrOWExaGlJTEdyVUtNaWR4NjF1X1N2QkpLU3JKRXZOVXNhTTd2YUhrcE1JSVVPSnNLbWx2Yl92WQ?oc=5",
-        "last_enrichment_attempt": "2026-12-29T16:54:39.871934+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Genesis Albert",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 01:54:03 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/genesis-albert",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/genesis-albert",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EU2tVWm9YaUpCSFEwdWhFbUNYLVBYWkVISVNTMDc2UEo4YTVUb0pqZ29WcU41d3h4d3lEWVlnZ1hKUTl4U041ZFgyMFhoT2hxOHNPZmRsb09jSWhLRTl4WFdZdm1QUXBSSmV2cVFoT0lzV1ZmS1huY0VKd0dpcEk?oc=5",
-        "last_enrichment_attempt": "2026-12-29T19:55:02.831157+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
         "related_sources": []
     }
 ]
