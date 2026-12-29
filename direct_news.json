@@ -1,5 +1,35 @@
 [
     {
+        "title": "Executivo do Novorizontino detalha concorrência em busca por atacante do Corinthians",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 00:16:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546737/executivo-do-novorizontino-detalha-concorrencia-em-busca-por-atacante-do-corinthians",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546737/executivo-do-novorizontino-detalha-concorrencia-em-busca-por-atacante-do-corinthians",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOWRWZEY4MmRuQW9PWjR2Y0c4WVBYMFhEVndYOGRtc0w5aHpsLVF6Z0g5dFk0V0V0c1prMGdRUlJVbUpkSTlvTVlOXzJSbmwzNGJEc1N6aFVMSGVueTVuMklGYzRmV2ZBTTRuQ3Z2MURlbFBVelJEUDc1SkNKRUpRV3RMNGd6N295ei1mXzZNY1Q2MWdTQmxLU2FZQllrQ09wakZyRFdPUnFYZHZPNnVTejRHMFlLUzNsMXlJZUh1dmlRX1NadHBGNXpJOXRTNFZFWXFjeE1wR2JudXc?oc=5",
+        "last_enrichment_attempt": "2026-12-29T01:52:28.246207+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Corinthians encaminha venda do volante André ao Napoli por cerca de R$ 66,5 milhões",
+        "source": "R7",
+        "language": "Portuguese",
+        "published": "Mon, 28 Dec 2026 23:52:40 GMT",
+        "link": "https://noticias.r7.com/jr-na-tv/video/corinthians-encaminha-venda-do-volante-andre-ao-napoli-por-cerca-de-r-665-milhoes-28122026/",
+        "publisher_url": "https://noticias.r7.com/jr-na-tv/video/corinthians-encaminha-venda-do-volante-andre-ao-napoli-por-cerca-de-r-665-milhoes-28122026/",
+        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/https%3A%2F%2Fd22yf0mxeu0gma.cloudfront.net%2F12-28-2026%2Ft_d6b0e6001de84473921d6b2d92296b30_name_file_960x540_1600_v4_.jpg?smart=true&auth=e2940a19a4b4e9c6be453b1477119ed0b1888dfd917808befc07c3220af55835&width=1200&height=630",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWnZrSDUzTGhXNlZBVkFoZFdDeTI2Sk90cjJwa296c0xBSkFGdzVleVJsV290d09PQnZJT1VoWk1tVUNEbHBvSmRIeUpKSDZQLVVTbl84M2JRZ1JGVUkyN2Rwd1pHbTdBMnByZEVXc0VmLTVseXBEVG12VG54cC1UaS1WSW9ibDJrakZ1eElQN0FmalU2V0dZeHFRd3ZsN1lkc0FZd21ETlIwZDhxaDhHdkQzZjZfNl9JdngwZ2pocXptTzRrWmN3UFV3?oc=5",
+        "last_enrichment_attempt": "2026-12-29T01:52:28.614380+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Atual presidente do Corinthians diz que teria demitido Memphis após clipe",
         "source": "UOL",
         "language": "Portuguese",
@@ -217,6 +247,21 @@
         ]
     },
     {
+        "title": "Presidente em exercício do Corinthians, Armando Mendonça admite atrito com Memphis e revela que teria demitido jogador: 'É inadmissível ...'; VEJA",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Mon, 28 Dec 2026 19:43:43 GMT",
+        "link": "https://www.espn.com.br/video/clipe?id=17683389",
+        "publisher_url": "https://www.espn.com.br/video/clipe?id=17683389",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WeGd1a1kwTktUWDlEMlFKdWVzWklKUy15d1kxalFxdHNJSVRmNWYtUXpIWWJOTm1zY2VSUFoyb2JYQmpoNWNZQk5xSUZfRVozU2Rzb0JJblVlMW8?oc=5",
+        "last_enrichment_attempt": "2026-12-29T01:52:28.565385+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
+    },
+    {
         "title": "Executivo do Corinthians detalha reunião com funcionários e explica objetivos do futebol para 2027",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -293,9 +338,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546722/corinthians-oficializa-mudancas-no-departamento-de-futebol-profissional-para-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ0pWREpLamJYWFdpZFRELTI2NE1CRGxSdjN2X0M3eHk4UW1hTldxdE5veGQyYzRvRF9lcEtZeDlIVFNjdHE3NG9jOWxFOGlnaVhMQnR1T3NhdE9rV0xySEh2b0hHdlVDOGNGeS1rTTU4SVVmYi1RX2hnNjZVVnRJNzVCVjhsY29zM21LajU3ZFpLS2pKeUJ5bmE5ZkNrTmsxMzBuNnl6RFBuVmR3cS1NR3dDNTJlaGkxeWVDYXBMV01BTFRsazNvYU85Q2lQT3V5MkltVDZZQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-28T18:54:08.487766+00:00",
+        "last_enrichment_attempt": "2026-12-29T01:52:28.033641+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -321,9 +365,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546720/corinthians-promove-mudancas-na-preparacao-de-goleiros-do-elenco-profissional",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObUJZT1JucWhCYndwZEExaU9CU3czZlpyaFpwZ1k5dGxaLWdYNWlraWlGUm5lNzBZQW9WOFVmZV9sMkp3czFHTUVMZHhzdEY1V0NOaXZHRVhaT1Nqc2xZY3BlN2Y1MU16Q3ZuVEhZZVlDc0ZIeGpNUk9haU9ZUkVDck1wUjBBTTd6c2diNENJVmdRbGtoejZqVk8yenphZWg4WGFXQTZERGRJYy1Ha09jMUNpbF9vY0tfYWVRYVRCSFlMempCT296Tm0xTVRvblVBVGc?oc=5",
-        "last_enrichment_attempt": "2026-12-28T18:54:08.471435+00:00",
+        "last_enrichment_attempt": "2026-12-29T01:52:28.066056+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -337,9 +380,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546719/corinthians-determina-fim-de-gratuidades-para-convidados-e-estacionamento-no-parque-sao-jorge",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPV1BtX3lKX0MzVHBodzJiQkFWWmc5WmM4Y1BpUnc0WGt1Xy1peFpoV0hIcklLcGJ0OTVCcm5tVW4wZ0lDQXhGM09yalR3ODZCWVhZdkJ3UU1HUFBhbWxyWjdCYUFkS2NSWmZBdmw4dU5MVjFYRDVSMnNHanRtWEJSWThPMUdacTAzU3lmR1pIRF9mYWpWVlpENzg3QmgwM09VdFZQTXZCUWtkVW1ManFVSl8xenJjOFc1VmY5VVlkYkVrX0t6NUpxWHYyMkxTbVlzNTR3MGo3WGVwSkxWelU0SjdxVWdFMXM?oc=5",
-        "last_enrichment_attempt": "2026-12-28T17:52:04.081225+00:00",
+        "last_enrichment_attempt": "2026-12-29T01:52:28.099991+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -381,9 +423,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546669/torcida-do-corinthians-espera-mais-oportunidades-para-zagueiro-em-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcGJNQ2FQZnMzWkFfR1hLQmMzM05peWoxTFN6c0NOcXhnRGdqWlZqek1wamRaeVFJXzlLV0VQTmRvOXVsU0xjV1NqMnkyalhXRi1CRDM0QWZaLUQxeG9mYk9TaTAzeDhMeG1JS0xpYm92cER3dU5uQ1RRdFZTSm8yZGg4SzBmZ2NPb2pHVW41WVJwaXNleUpmZzZEN0dQeGZyaWQ5bFp1NWppTl9yS09XdEJyWkxyZldZamY3MGFRYW9PeTJpQ1NQTA?oc=5",
-        "last_enrichment_attempt": "2026-12-28T17:52:04.064317+00:00",
+        "last_enrichment_attempt": "2026-12-29T01:52:28.139367+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -454,7 +495,14 @@
             "modern",
             "photo_found"
         ],
-        "related_sources": []
+        "related_sources": [
+            {
+                "source": "UOL",
+                "title": "Romero, ídolo do Corinthians, fecha com clube que o revelou e volta a jogar com o irmão",
+                "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRjRMUkMxSy01WFRuQ3RpSjJTTkxYTUhiVkw2QkdkWE1KRVViVnI1NF9vVW83ZlFoekNaVXMtRVQ5QWRncFNJYzNjS2pHTkJfT20yV2RsSFhCU2x3QXBhNU5qVGlPVVN3b3ZWZVE4NzJZR0o0RzRWSWYzbGp5ellPRk9FNDQ3N0o5MlNuWkpCODkxQi1vTzNYN09aeGl2Zm9CaXpTc1FPLVVlaE5xMVhTSW55THJ3cGVnaHlnZ2RTZE9VdG94NzZUQUt6YXF4S1BDdHFqNkdkS1ViMVJKZDRBNEhnOXZxakpycEtoMmRrZzlYUQ?oc=5",
+                "published": "Mon, 28 Dec 2026 16:18:00 GMT"
+            }
+        ]
     },
     {
         "title": "Corinthians comemora receber R$ 32 milhões pela venda de André ao Napoli. Há dez meses teria R$ 61,8 milhões. Por um triz, não sai de graça",
@@ -481,9 +529,8 @@
         "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17682834",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAybUdZU3Fab0o5MVo4c0ZvM0F1blZoZDloRWRRTHFfYi1hSU5rYVl5cjJZWHRYU3dtMF9oNlVBam13S1U5dHZHSlo3WWJjWUhsN3JGenNaV19iRkFLQ1E?oc=5",
-        "last_enrichment_attempt": "2026-12-28T18:54:08.502329+00:00",
+        "last_enrichment_attempt": "2026-12-29T01:52:28.572534+00:00",
         "enrichment_status": [
-            "modern",
             "no_image_metadata"
         ]
     },
@@ -748,7 +795,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/matheus-ramos3",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TZHpvVXM5em5KdU1JUzBFVHQ1Tm5neV9tdDRiUmU1RXlpWkpSc3ZVb1NkRHlvcm9jTjRMVF9nNW5KbjBSemdUMDd2R2tFTjRZbUdzUVk3UDFDSzI4amhzRDNXVWFZaExhOWtZdm9BRXhDc21jTzBoNVprQ3Vjdkk?oc=5",
-        "last_enrichment_attempt": "2026-12-28T17:52:03.862634+00:00",
+        "last_enrichment_attempt": "2026-12-29T01:52:28.282420+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -945,9 +992,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/victor-neto",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MZGVmdnIwU09kbXBScm1TX2xVZmE1OG9DdndCeDMtdlEtem5NMWpUbTMwbldoZ3Z6ajI5TUY1Zi1LVTh2cW42eW9UaU1JS2FFRmF2YmFlY1JNcXlPWjdZZXB3VTRsMEc4UklJdl9WOUItY2pxYzBDVlM2bw?oc=5",
-        "last_enrichment_attempt": "2026-12-28T17:52:04.110791+00:00",
+        "last_enrichment_attempt": "2026-12-29T01:52:28.338047+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -1112,7 +1158,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546673/breno-bidon-comenta-saida-de-yuri-alberto-do-corinthians-e-revela-conversa-com-atacante",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWUlnV2NYVXo2aXg5SFdPRDVVbTRTMlJnbGFlUVFDeHBfcFhzVWswM0VLLWlpV2NvcXR2akJFakU5RERCSmx4WlhvMmEwU3NSaHFac3pjUnJUQzMtYXAyVmphTTRwcGJKeGVPcElCc0hXX0U5YkF4by1QTUVkcElYODM4eWtuaWl3aFZ4Z1dYRU55YXdOZkVTb0VNeXNUcktGQVN6cHpGcm53RGNUbThMYkF6SkE5S0pUMExyRkljMWZ1eXhwQV9HcWp0YnJKdFFxN1VySHZFQ19Ga0hneDVJ?oc=5",
-        "last_enrichment_attempt": "2026-12-28T17:52:04.109232+00:00",
+        "last_enrichment_attempt": "2026-12-29T01:52:28.375614+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1185,7 +1231,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546624/corinthians-e-o-segundo-clube-brasileiro-com-maior-media-de-publico-mundo",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHFONEhIcjRrcm9ZTTRjRVNfQVR6ak40RkV2bEZTbnlZOWlraUdiYVJGWF9aT0puMGtBX25QSE9JdDNfbGJxSXRFdGtrUnhaRmxiNmpsSGowd0x4bWxkTTUzek03Z25FRkJkcE96UXI2VGdjemUzeGU5ZlVpQTlWN3BtS0pQU1NHOVRmRTV1Z2NYcmpsNU9IZlA2aTZhNjVCajZMWW1LdjBJc1pSTWhVQi1Fd2pqdThhcEtQRl9KU00xUV9OMUV2MS1mWUY?oc=5",
-        "last_enrichment_attempt": "2026-12-28T17:52:04.138176+00:00",
+        "last_enrichment_attempt": "2026-12-29T01:52:28.422235+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1223,7 +1269,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/leandro-peres",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBc1k0c3ZlbnFwZTRCSVBYekpTWmhVaGpNUnAtai1pQXcwT1FXMk15M0JYSlVROVlEcHk3THl6UFgzRjMycUk1Wmo2QXV4OU9UOWp2M0FjQlFEX2lSU3pVQ2MtQVlCSDdLX1c0aTZ1cElfc1dscTZvbk92UlltUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-28T17:52:04.137086+00:00",
+        "last_enrichment_attempt": "2026-12-29T01:52:28.455926+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1415,7 +1461,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/caio-eduardo1",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1RmdTeXlRd0FsRTBsckMzRlA4VlZMcXoyN0t1MVpRbnRsamphZXY3VVY1YkxCSjZJcVVucm44TUUxaFZ6ZUl0Qmg0XzJpYWJkelhhdGhxNERueVNVQ0lqejdCNFAzcEs1dFk5M2Y2RDFuOGk0b0NCVHF6VmxaZw?oc=5",
-        "last_enrichment_attempt": "2026-12-28T17:52:04.169168+00:00",
+        "last_enrichment_attempt": "2026-12-29T01:52:28.496443+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1446,9 +1492,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jeferson5",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41VU9jTEJOazdzNE5UU091ZmZqeVlNZmltYUNUSHpyTVlrcWI3aVYtUzdPUVkzaXl0OVEwX3NONldTenRaTDQ4Ym1ILXlWMG45SmNyQTBFUV9YRVdXLUJVb1UyeFplRmZxWlJiQzJPNGtDMmRSWVpvSg?oc=5",
-        "last_enrichment_attempt": "2026-12-28T17:52:04.363481+00:00",
+        "last_enrichment_attempt": "2026-12-29T01:52:28.535075+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": [
@@ -1562,81 +1607,5 @@
             "image_HTTPError"
         ],
         "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Edivaldo Nascimento",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 05:24:06 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/edivaldo.perpetuo.na",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/edivaldo.perpetuo.na",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU0pIaU9oSWFqT1dXSzJKamRFYTA3LS12aU1ZVzRCYWlZOTBQNFNHSlpiYTRVMm1VaDNEWkp0U25YQjRBb240NTl2WGpWdmtIRnVUbWk4UWRGd3E1MHBqZjlmZGs2VmRieEktY1ZxMHY3N1JnRkFlM2l2OUUxZXc2OFFxTGdkNGs?oc=5",
-        "last_enrichment_attempt": "2026-12-28T21:44:10.434393+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Jonathan Alves",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 05:01:09 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jonathan-alves2",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jonathan-alves2",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcktEUV9VN0Y3OU5OYjBYRlhQcktnbVUwam1SaDUwMWlaWXVaM1djampQT25jY2JldVIyeU9mRGd2M3BBZ3BLdFhOcERwM05heHFJRU5aZWVZam85MTQyTDMtSC02bHFxWElnVDlVZW5vcmhIMGtMY2NWZWU5S0F4ag?oc=5",
-        "last_enrichment_attempt": "2026-12-28T22:47:08.500961+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Gustavo Rosa",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 04:24:30 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/gustavo-cunha-rosa",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/gustavo-cunha-rosa",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa2Q3MlU0UlhjOVMwVzVTMkc0dVllOFFxUGZXd3lsbFQ2X3ljeDJqV2YyTlFUS1djOTRyaDFUaUViTzZ6RkN0QVNUNzhWWFE3czVIOXFVTlhfUGl6c3VGdWRNQlJoQzVLWmU2eW15YmY4TlJ3aGxwaFZEeGVTd1JNcjdycTU?oc=5",
-        "last_enrichment_attempt": "2026-12-28T23:45:12.196780+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "Jogos do Corinthians com presença de Cesar Mattos",
-                "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/cesar-mattos",
-                "published": "Sat, 26 Dec 2026 19:23:15 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Jogos do Corinthians com presença de Cesar Mattos",
-                "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ubEdmZFVIY2NXSDdkYjl0ZGptd09QY1h4ME9Bd0IyakJFR0VUQzZDVUlvS3NEOF91YnRiWkFJRXNWYV9pUDFSbnNHYjZqWHFCOEVqa1dlakNZYkNFNml6aUdLWUpHamU1M2FUWGwtcGUzRjd4aHpQVHRMY18?oc=5",
-                "published": "Sat, 26 Dec 2026 19:23:15 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Jogos do Corinthians com presença de Léia Landim",
-                "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRk9KVjNyM25PNkNvMTJEb0NRcHNTZ1I1UVdIcGxSbmQtc1lLa1ZwUWZXYjlES2hYNEZTUXFKdzhnWFVFX1YxNmw5RXFXeUtWU1ZwTV9wemh3ZGgxUVZIcHlheDAxRmJKbWpuaGIwcWpPOTZadGhweFNvT2lvTERWMWdhVms0M1k?oc=5",
-                "published": "Sat, 26 Dec 2026 16:08:37 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Jogos do Corinthians com presença de Egua Man",
-                "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/egua-man",
-                "published": "Sun, 27 Dec 2026 01:01:49 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Jogos do Corinthians com presença de Egua Man",
-                "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aakNlS2JYQ0VOWTN0UEpKQ3RjZUZPVW8tX0U3MWpWaFJmbV9BWXlBa2pPa1lMYXR6amgtcWlTbkpCUy03TW1McU83TWZYbGd2QVBjVm5TMlp1bGFHb20xSnZwTXRPUmlGb3VkUG90Nm9TcGg0WXM0?oc=5",
-                "published": "Sun, 27 Dec 2026 01:01:49 GMT"
-            }
-        ]
     }
 ]
