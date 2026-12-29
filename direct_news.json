@@ -1,5 +1,50 @@
 [
     {
+        "title": "Zinho critica Corinthians por saída de André: 'Se fosse do Palmeiras seria vendido por 30 milhões de euros'",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 14:21:02 GMT",
+        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
+        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZ2xaVXlYSFhRbWRCTVJnRmdKZWQzY195Vjl2S1NzeHU4ODZFTzNIakFLMEF4MUhfdlVZVUlvQmFNTVJ1eXhVd1ZpLU1JcVE2dUNHNkxMWmJwTzZkZTdvbE5ZZHZpOWdvM2M1dE1USlA1bzBnbFp6Zlk5dmYwS3ZpUUkwdERibnR2ZnZmT0ItV1JRTGtldGx2SDlOa2M1MWo5eTIzb2tuRkJOcjVTTHU1enZCaHFSdVhKRDk1NUd5d0xYVURHMEM5X3kxTnFNNlR1SXItWUZURUsydWMwTW9WdkZvQTBtaU9YekpLQTJadFZIOVhhNlMxQi13?oc=5",
+        "last_enrichment_attempt": "2026-12-29T14:55:11.763382+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
+    },
+    {
+        "title": "Corinthians não tem jogadores para encher o banco de reservas",
+        "source": "R7 Esportes",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 13:59:19 GMT",
+        "link": "https://esportes.r7.com/prisma/blog-do-nicola/corinthians-nao-tem-jogadores-para-encher-o-banco-de-reservas-29122026/",
+        "publisher_url": "https://esportes.r7.com/prisma/blog-do-nicola/corinthians-nao-tem-jogadores-para-encher-o-banco-de-reservas-29122026/",
+        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/D6HSFRKUTFDMPNZNJM34PLZ7DI.jpg?smart=true&auth=47abd7246b4bf0a6ffdd1fe1715d028f324adb3ee9d7197660ef6b0465c7332e&width=1200&height=630",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS3NSbFB3azJSN2JTVEJyVXhwTFd5YUF1VjQxcHY4VWlWcElkVW9iRzNRSzA1dlh1S2NJei1jdl9ka0xLX3RaMHZHeGZ2VEJTV2dHdGNsUGpLVzVyYlVoVHZ5YmxwenpWRF85OWcyclNTVkozMm9mM1VTeW15aTN3ckhXQ3JOd0RheEE4UW8tTlRqdS1FVHU0MnZ5V0VJMzhXYnBGMTIwcW9kVXlpSnp0RUtTQUM0azY4?oc=5",
+        "last_enrichment_attempt": "2026-12-29T14:55:12.024816+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "'Se o André fosse do Palmeiras, seria vendido por 30 milhões de euros', dispara Zinho sobre mercado do Corinthians",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 13:47:46 GMT",
+        "link": "https://www.espn.com.br/video/clipe/_/id/17684655",
+        "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17684655",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03T0Vmd2d6dVRUVDNDWlJMQzRnUy1rcTRLdTlid2d5cFZqUnQ4M05LSVFRY0U2VjB0ektFdklpMnVSWXk3Q1oxVjBXTWI0dVc0cklUTjdqdDRYaVU1TFE?oc=5",
+        "last_enrichment_attempt": "2026-12-29T14:55:11.763201+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
+    },
+    {
         "title": "Corinthians terá retorno de emprestados e monitora mercado por propostas",
         "source": "LANCE!",
         "language": "Portuguese",
@@ -12,7 +57,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Interesse de Corinthians e Flamengo? A resposta de Edu Gaspar à ESPN sobre possível procura de gigantes do Brasil",
@@ -27,7 +73,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Presidente em exercício do Corinthians afirma que teria demitido Memphis por clipe polêmico",
@@ -42,7 +89,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Humberto Carrão revela surpresa com torcida do Corinthians",
@@ -128,9 +176,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/matheus-sucupira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaTZQZ3hkQjVfZHlDVGt0eXE3TlhVc2xHc1ByZFpuMVQzeGdXX0pPblYwMy04eDg2Mkg2UHRjZ09MaFZBOFhHbjQ2VFlkampDUzFqc1FDUVdHclBlSXE3djZOWEpzc3VNd0cxb3JFRm00ekY5Y3FIc0FpMDZjUTBxM213?oc=5",
-        "last_enrichment_attempt": "2026-12-29T08:35:24.636132+00:00",
+        "last_enrichment_attempt": "2026-12-29T14:55:11.555712+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -175,7 +222,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546737/executivo-do-novorizontino-detalha-concorrencia-em-busca-por-atacante-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOWRWZEY4MmRuQW9PWjR2Y0c4WVBYMFhEVndYOGRtc0w5aHpsLVF6Z0g5dFk0V0V0c1prMGdRUlJVbUpkSTlvTVlOXzJSbmwzNGJEc1N6aFVMSGVueTVuMklGYzRmV2ZBTTRuQ3Z2MURlbFBVelJEUDc1SkNKRUpRV3RMNGd6N295ei1mXzZNY1Q2MWdTQmxLU2FZQllrQ09wakZyRFdPUnFYZHZPNnVTejRHMFlLUzNsMXlJZUh1dmlRX1NadHBGNXpJOXRTNFZFWXFjeE1wR2JudXc?oc=5",
-        "last_enrichment_attempt": "2026-12-29T08:35:24.574196+00:00",
+        "last_enrichment_attempt": "2026-12-29T14:55:11.596374+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -478,7 +525,7 @@
         "publisher_url": "https://www.espn.com.br/video/clipe?id=17683389",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WeGd1a1kwTktUWDlEMlFKdWVzWklKUy15d1kxalFxdHNJSVRmNWYtUXpIWWJOTm1zY2VSUFoyb2JYQmpoNWNZQk5xSUZfRVozU2Rzb0JJblVlMW8?oc=5",
-        "last_enrichment_attempt": "2026-12-29T08:35:24.708733+00:00",
+        "last_enrichment_attempt": "2026-12-29T14:55:11.763919+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -575,7 +622,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546722/corinthians-oficializa-mudancas-no-departamento-de-futebol-profissional-para-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ0pWREpLamJYWFdpZFRELTI2NE1CRGxSdjN2X0M3eHk4UW1hTldxdE5veGQyYzRvRF9lcEtZeDlIVFNjdHE3NG9jOWxFOGlnaVhMQnR1T3NhdE9rV0xySEh2b0hHdlVDOGNGeS1rTTU4SVVmYi1RX2hnNjZVVnRJNzVCVjhsY29zM21LajU3ZFpLS2pKeUJ5bmE5ZkNrTmsxMzBuNnl6RFBuVmR3cS1NR3dDNTJlaGkxeWVDYXBMV01BTFRsazNvYU85Q2lQT3V5MkltVDZZQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-29T08:35:24.569744+00:00",
+        "last_enrichment_attempt": "2026-12-29T14:55:11.795700+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -602,7 +649,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546720/corinthians-promove-mudancas-na-preparacao-de-goleiros-do-elenco-profissional",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObUJZT1JucWhCYndwZEExaU9CU3czZlpyaFpwZ1k5dGxaLWdYNWlraWlGUm5lNzBZQW9WOFVmZV9sMkp3czFHTUVMZHhzdEY1V0NOaXZHRVhaT1Nqc2xZY3BlN2Y1MU16Q3ZuVEhZZVlDc0ZIeGpNUk9haU9ZUkVDck1wUjBBTTd6c2diNENJVmdRbGtoejZqVk8yenphZWg4WGFXQTZERGRJYy1Ha09jMUNpbF9vY0tfYWVRYVRCSFlMempCT296Tm0xTVRvblVBVGc?oc=5",
-        "last_enrichment_attempt": "2026-12-29T08:35:24.599218+00:00",
+        "last_enrichment_attempt": "2026-12-29T14:55:11.797573+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -617,7 +664,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546719/corinthians-determina-fim-de-gratuidades-para-convidados-e-estacionamento-no-parque-sao-jorge",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPV1BtX3lKX0MzVHBodzJiQkFWWmc5WmM4Y1BpUnc0WGt1Xy1peFpoV0hIcklLcGJ0OTVCcm5tVW4wZ0lDQXhGM09yalR3ODZCWVhZdkJ3UU1HUFBhbWxyWjdCYUFkS2NSWmZBdmw4dU5MVjFYRDVSMnNHanRtWEJSWThPMUdacTAzU3lmR1pIRF9mYWpWVlpENzg3QmgwM09VdFZQTXZCUWtkVW1ManFVSl8xenJjOFc1VmY5VVlkYkVrX0t6NUpxWHYyMkxTbVlzNTR3MGo3WGVwSkxWelU0SjdxVWdFMXM?oc=5",
-        "last_enrichment_attempt": "2026-12-29T08:35:24.596892+00:00",
+        "last_enrichment_attempt": "2026-12-29T14:55:11.809811+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -660,7 +707,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546669/torcida-do-corinthians-espera-mais-oportunidades-para-zagueiro-em-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcGJNQ2FQZnMzWkFfR1hLQmMzM05peWoxTFN6c0NOcXhnRGdqWlZqek1wamRaeVFJXzlLV0VQTmRvOXVsU0xjV1NqMnkyalhXRi1CRDM0QWZaLUQxeG9mYk9TaTAzeDhMeG1JS0xpYm92cER3dU5uQ1RRdFZTSm8yZGg4SzBmZ2NPb2pHVW41WVJwaXNleUpmZzZEN0dQeGZyaWQ5bFp1NWppTl9yS09XdEJyWkxyZldZamY3MGFRYW9PeTJpQ1NQTA?oc=5",
-        "last_enrichment_attempt": "2026-12-29T08:35:24.616492+00:00",
+        "last_enrichment_attempt": "2026-12-29T14:55:11.836779+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1062,7 +1109,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/matheus-ramos3",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TZHpvVXM5em5KdU1JUzBFVHQ1Tm5neV9tdDRiUmU1RXlpWkpSc3ZVb1NkRHlvcm9jTjRMVF9nNW5KbjBSemdUMDd2R2tFTjRZbUdzUVk3UDFDSzI4amhzRDNXVWFZaExhOWtZdm9BRXhDc21jTzBoNVprQ3Vjdkk?oc=5",
-        "last_enrichment_attempt": "2026-12-29T08:35:24.636984+00:00",
+        "last_enrichment_attempt": "2026-12-29T14:55:11.829731+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1269,7 +1316,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/victor-neto",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MZGVmdnIwU09kbXBScm1TX2xVZmE1OG9DdndCeDMtdlEtem5NMWpUbTMwbldoZ3Z6ajI5TUY1Zi1LVTh2cW42eW9UaU1JS2FFRmF2YmFlY1JNcXlPWjdZZXB3VTRsMEc4UklJdl9WOUItY2pxYzBDVlM2bw?oc=5",
-        "last_enrichment_attempt": "2026-12-29T08:35:24.654804+00:00",
+        "last_enrichment_attempt": "2026-12-29T14:55:11.836527+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1435,7 +1482,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546673/breno-bidon-comenta-saida-de-yuri-alberto-do-corinthians-e-revela-conversa-com-atacante",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWUlnV2NYVXo2aXg5SFdPRDVVbTRTMlJnbGFlUVFDeHBfcFhzVWswM0VLLWlpV2NvcXR2akJFakU5RERCSmx4WlhvMmEwU3NSaHFac3pjUnJUQzMtYXAyVmphTTRwcGJKeGVPcElCc0hXX0U5YkF4by1QTUVkcElYODM4eWtuaWl3aFZ4Z1dYRU55YXdOZkVTb0VNeXNUcktGQVN6cHpGcm53RGNUbThMYkF6SkE5S0pUMExyRkljMWZ1eXhwQV9HcWp0YnJKdFFxN1VySHZFQ19Ga0hneDVJ?oc=5",
-        "last_enrichment_attempt": "2026-12-29T08:35:24.656216+00:00",
+        "last_enrichment_attempt": "2026-12-29T14:55:11.867353+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1526,71 +1573,5 @@
             "image_HTTPError"
         ],
         "related_sources": []
-    },
-    {
-        "title": "Corinthians aparece entre os 50 clubes com maior média de público do mundo",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 15:04:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546624/corinthians-e-o-segundo-clube-brasileiro-com-maior-media-de-publico-mundo",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546624/corinthians-e-o-segundo-clube-brasileiro-com-maior-media-de-publico-mundo",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHFONEhIcjRrcm9ZTTRjRVNfQVR6ak40RkV2bEZTbnlZOWlraUdiYVJGWF9aT0puMGtBX25QSE9JdDNfbGJxSXRFdGtrUnhaRmxiNmpsSGowd0x4bWxkTTUzek03Z25FRkJkcE96UXI2VGdjemUzeGU5ZlVpQTlWN3BtS0pQU1NHOVRmRTV1Z2NYcmpsNU9IZlA2aTZhNjVCajZMWW1LdjBJc1pSTWhVQi1Fd2pqdThhcEtQRl9KU00xUV9OMUV2MS1mWUY?oc=5",
-        "last_enrichment_attempt": "2026-12-29T08:35:24.684958+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Sylvinho revela negociação para retornar ao Corinthians em 2026: ‘Tive uma conversa’",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 14:50:00 GMT",
-        "link": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/27/sylvinho-revela-negociacao-para-retornar-ao-corinthians-em-2026-tive-uma-conversa.htm",
-        "publisher_url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/27/sylvinho-revela-negociacao-para-retornar-ao-corinthians-em-2026-tive-uma-conversa.htm",
-        "image": "https://conteudo.imguol.com.br/c/_layout/v3/logo-30-anos/share-30-anos.png",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdXc3LTF6LTlZMjJ0WlozU1o3SDFtSHp2aW5BV01VT2JIVXBjV3h3SlJ6T2UwSk1lVUdvVzk0SGZMc3RHWElRcUhwQ3l2bER1WUhnc0l3c1lmbDV5ZjV3NXZEWWlKV2FEaDdWcEJsVHdBdl9WUk5QOG8waFhTQ3V2aTVCRm9iaFN0OTVfZGxBYzJRc091WTFlQkg2WHNWdjNqdXNZSlpacFQ3NUhMa2RQSnVKTDlSYU80OG5ldUlOR2VoOFNPLTFCdlFoMWJTbnJZbjVZOFdwekJadjlRcVJlcDlIU2ozNmc?oc=5",
-        "last_enrichment_attempt": "2026-12-27T15:39:14.495128+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": [
-            {
-                "source": "TNOnline",
-                "title": "Sylvinho revela negociação para retornar ao Corinthians em 2026: ?Tive uma conversa?",
-                "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZjRtZ0xlME5qcW5BOW45MVdTaHVmdW5qcERmSXNqcUJOR2ZNNjVHM01KRElEZ3hXeUtGZGp1YkttY0R0ZV9WNzRwT0NxUWdJTlNaTk12d1p0cmtkSGtLX0ZhYWR1OENyYzZHX2czLWFRaVN1U3Q5dlp3NW8tRHo4RkhfNmFmY1FjUE9KaGZFdmRFVzRkWTQxSEhhdU1ZdUVZSk00cWVZMVJDZnFRS19kS1o2WmU3V2tFWWREMkhRY0JmZjdBb29ObGkxQXgxdkQt0gHbAUFVX3lxTE9UVHpSS3Q3WXQwX2JRZEpabWM3X0E2eVRpM2JjVkctMDJ5elhVQjRudExBRnNhUmFqUG1vUGlwZS1WRmtlU0dMWnREelg0OThyS1ZpU0UxajBZdHp3R1BEMC1pa3R1eklhT2F3d2xxUW9HMFlMakxhSDFZT3FrUVczRUsxOFR0MjNFRUplckIwVWoyMFVkWXdpa2RUVG1XN0E5bWpSR0JFcklaVHVXV3ZDRDE0TWpaeGdOcERZaUF2Q1N4dzd3elRZcm5kbTkwdmhQeklZMThEQ01LVQ?oc=5",
-                "published": "Sun, 27 Dec 2026 14:50:00 GMT"
-            }
-        ]
-    },
-    {
-        "title": "Jogos do Corinthians com presença de João Wilde",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 14:26:41 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/joao-wilde",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/joao-wilde",
-        "image": null,
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "Jogos do Corinthians com presença de Paulo Leite",
-                "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/paulo-leite",
-                "published": "Sun, 27 Dec 2026 07:54:04 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Jogos do Corinthians com presença de Paulo Leite",
-                "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Qb2JnSlExdUNJVjN5OEpnMFZVc1lOalZLNl9RWl9PXzVrZV92U3daa3hrRTkwdTBxYURsR3hjVlBnaG0yZkJaM0ltVEZEbkRKZlNVWlY3d0hpQ01KdXliUHlDQncxQ0VyTW9FWGNCN1ViTUFCRXg1Wkt1NA?oc=5",
-                "published": "Sun, 27 Dec 2026 07:54:04 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJMjlHNXpfZWE0TnBJZGJRbHF6T2g5ekZ2NkV2SW1OdzFGeURQR3lDeFB1amhHRTZ1S3NKRUMybk5wVkYwMG5CckQ5bHlyeWVtN29KMkY2dkhqZVVCZk9Sck1LVmF0OTR3V2hkdWpzcHdwb1Btd3NoTHV3?oc=5",
-        "last_enrichment_attempt": "2026-12-29T13:42:58.226236+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ]
     }
 ]
