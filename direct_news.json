@@ -1,5 +1,20 @@
 [
     {
+        "title": "Corinthians inicia mudanças para 2027 | Presidente interino confirma vendas",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 15:00:00 GMT",
+        "link": "https://www.meutimao.com.br/videos-do-corinthians/131237/corinthians-inicia-mudancas-para-2027-presidente-interino-confirma-vendas",
+        "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131237/corinthians-inicia-mudancas-para-2027-presidente-interino-confirma-vendas",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNHhBUGxzaWFGbVRlcnhhV2hobHQwQ3pYR1Ezd1FHRzhFSlJYRVI4UEE4dTY5c0VHVDhLYkVjT3ZJN0E3X1lRbU1lV3FYcE9aQ2poQmt6aDNESFZTRFB6R2tyZklyUUp1QnVrdVlPa3lyOEZaS1lvS3pfcjNwVFZGeURHNlFTNUV0YWN6elhHZWhaaGhNWDdnVXplRGppcURROGFzS0l6Q3FMZTQ5aFh3eDlBV0FmSm9NdUl6OXd3b1J2Mi1CNmxWRjdB?oc=5",
+        "last_enrichment_attempt": "2026-12-29T15:54:31.585801+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Zinho critica Corinthians por saída de André: 'Se fosse do Palmeiras seria vendido por 30 milhões de euros'",
         "source": "ESPN Brasil",
         "language": "Portuguese",
@@ -12,6 +27,22 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
+        ],
+        "related_sources": []
+    },
+    {
+        "title": "Corinthians confirma venda de Duda Sampaio por valor recorde",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 14:20:00 GMT",
+        "link": "https://www.lance.com.br/corinthians/corinthians-confirma-venda-de-duda-sampaio-por-valor-recorde.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/corinthians-confirma-venda-de-duda-sampaio-por-valor-recorde.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Duda-Sampaio-aspect-ratio-512-320-1.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQREhNSG1pV1VrUzk4eHJaNGN4dEJFdWRUcVROMkp0b3ZFR1ZSRXZNT2pLZ3NxYm9feEJzcTNQTTNqU0I5TEZNTjkwZUs3Y0ZFRTh4SnBtWVBvLVB5cHNrUFA3a1JCeXJUYmJLSFI2Z2JRandqTS1WWGtsOHJLbGtVZUdxRnlGbThGOFZpWjE2b25sM2YzRGtSQXp4QnFJSUxnMTdBTQ?oc=5",
+        "last_enrichment_attempt": "2026-12-29T15:54:31.679812+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
         ]
     },
     {
@@ -27,7 +58,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "'Se o André fosse do Palmeiras, seria vendido por 30 milhões de euros', dispara Zinho sobre mercado do Corinthians",
@@ -42,7 +74,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians terá retorno de emprestados e monitora mercado por propostas",
@@ -195,6 +228,14 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
+        ],
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Medeirão",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CdUZ2eFVtUzZDTmdjTWpMTTdUZ2JxaDZnMlFKT0dtbWswV0FueWkzcVgyTnUzRmxldjFqVlc4c3BpYzV6QmdnSnd4ZGZaMElYV202VGJTUXVWRGMtVkZ5VUVtRTJmQndHRE9iaHpRZUlfVS1qR2ZQZnZyM3FyWVk?oc=5",
+                "published": "Mon, 28 Dec 2026 22:26:02 GMT"
+            }
         ]
     },
     {
@@ -390,6 +431,12 @@
                 "source": "TNOnline",
                 "title": "Ricardinho tem primeira reunião, e Corinthians promove saídas na comissão técnica",
                 "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUkQ4TzFCRF9CNldkd2U3TE5ybWZ5TVhZVEVQU0NlT0l4Q1dTeFhQaDRyR2tyd1dvV2JYZEpvbTZvREhHOXNRTU5oWWhvSFpIbTBSdjA5VHN1WkhYaXJRSzhLMjdfYnE2aXVGTXdGOWZmSkxMRC1JWURyN3NmODhKZ1VzNktLUHQ1WlI2QVpLUGtEVWdxSnhEbnJEczNIUFBrTS1MTmFWcHNfMUZWM2FfX3FnNXlEeGEyVUkzQjNNSEEySEozVGRPY0xaSk5ZbUnSAdoBQVVfeXFMUHpscWVpNU5xdlpydkNxcXFrZlZfUlhkSllya0UzMjltZmF2dENUelV1cjFlZnRtQmpWclJrTXdYSFkxbTdoeEZldHpjMXRGckVRVWt0QjZTME55ODNKRUExS2NpM3pVeEtxWFU1cjhnWWtRQUtWbXJ4MGMxX0RTUkIzNWQ3amFENzBCNkk4N2R4NUp4Zlg5Z2tfQ1VtTDZ2QjNuWXM5d2gwUlo3aWtMa0FsamNHWlZ0T0ZQUUN2ZEpmT3UySVdSSVlVUi1MLTZseUZQajI5cGttdFE?oc=5",
+                "published": "Mon, 28 Dec 2026 20:25:00 GMT"
+            },
+            {
+                "source": "BOL",
+                "title": "Ricardinho tem primeira reunião, e Corinthians promove saídas na comissão técnica",
+                "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdERBSWVibFJvb0dZLS0xdEE1SzlRZFFDVnd6SE11QTlOQl9TUDBmWmVwY0d2Snh3emFYQlBZdG9FeE51RTNmbHBTT2lPLXlIc3hSYTNYZGppVjhSajF2aEczVVJFY2g0SndPcG9nMlNPWms4SDBsMkEtRWNEdWlyTm4xNjBYRmpkd1duYzNXWFRiS0JpaTJCTjZhNW5mbWM1elJJQkxIVklHem9uR1F0ckRRUnZTdjVxNzQ5MzRlel9TNl91dV9nbWRIQjlFQVXSAc8BQVVfeXFMUHREQUllYmxSb29HWS0tMXRBNUs5UWRRQ1Z3ekhNdUE5TkJfU1AwZlplcGNHdkp4d3phWEJQWXRvRXhOdUUzZmxwU09pTy15SHN4UmEzWGRqaVY4UmoxdmhHM1VSRWNoNEp3T3BvZzJTT1prOEgwbDJBLUVjRHVpck5uMTYwWEZqZHdXbmMzV1hUYktCaWkyQk42YTVuZm1jNXpSSUJMSFZJR3pvbkdRdHJEUVJ2U3Y1cTc0OTM0ZXpfUzZfdXVfZ21kSEI5RUFV?oc=5",
                 "published": "Mon, 28 Dec 2026 20:25:00 GMT"
             }
         ],
@@ -1526,49 +1573,6 @@
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa1B6bndnak5RSERPRFluUWdvRW9xSU10b3V2X1BiWFJLdHFMMDJYQVk5SGVkNHktUXY1UEhqblIyTkh0QzVpMDlnWnN0WUtOLXNpcHV4eWdycG14R2Nkdld1aUdqRkczTG9rd1JoeXQxNFM0bjBiQWxRWTVGLWNUWVZ3?oc=5",
         "last_enrichment_attempt": "2026-12-29T10:29:18.529889+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Bruno Rapozo",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 16:26:01 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/bruno-rapozo",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/bruno-rapozo",
-        "image": null,
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "Jogos do Corinthians com presença de Bruno Nocdkrli",
-                "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/bruno-nocdkrli",
-                "published": "Sun, 27 Dec 2026 13:56:15 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Jogos do Corinthians com presença de Bruno Nocdkrli",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yYnJnWGdfd1U0b3RuNmNDZWJiY0RTUjNvV0d0NEpRUUJHb0ZTOVVwMnlrR1preHRGVHBQMzZrR0E0ZWdnN2JwZnJSRXpkMEdnX3lYY3ZUb2pwdjBEaEQ2czd0Y1FTWE9OS09hRUI5RXNvNDhUcGEta21fTkRyYnc?oc=5",
-                "published": "Sun, 27 Dec 2026 13:56:15 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90SlV6dG1iYm5lYXlkZmNCeXBpX2tHV21zWl9PZXg1U3dRbWZ6LXVRM2Fwdk1GbGdNd2lDZ1FoS3NJRHI0VTlnM0hyZDl0Qk5ZNGQweVhLekx2M1RGQlN5c2Mtaks2eHNDQjRtc2l5YlI3SXB0Y3pLMFlzZEU?oc=5",
-        "last_enrichment_attempt": "2026-12-29T13:42:58.226568+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ]
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Levi Gomes",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 16:23:42 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/levi-gomes",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/levi-gomes",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrOWdlR3RnbkwzcUtOVHNoeGphQUhKRTVQSjFoYjRIaDJ0NmgxZUJUT1p5dkNBMFhBalpwd3VUMHFLakk0blN5b3E3RTZKR1ppNWxiOWRtMWFMU2JLYkJiRE15TGYtY2czLXNCakwxeklHV3VUNk5qS1dn?oc=5",
-        "last_enrichment_attempt": "2026-12-29T10:29:18.543565+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
