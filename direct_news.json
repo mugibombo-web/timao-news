@@ -1,5 +1,17 @@
 [
     {
+        "title": "Corinthians inicia reformulação e chega a quase 20 mudanças no departamento de futebol",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 07:05:39 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/29/corinthians-inicia-reformulacao-e-chega-a-quase-20-mudancas-no-departamento-de-futebol.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/29/corinthians-inicia-reformulacao-e-chega-a-quase-20-mudancas-no-departamento-de-futebol.ghtml",
+        "image": "https://s2-ge.glbimg.com/zJKES7XlDV0cgfcp0EyQ_wmbx9Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/J/AZnv6ARZWY2tQdAmdrhg/251594.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
         "title": "Executivo do Novorizontino detalha concorrência em busca por atacante do Corinthians",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -371,6 +383,21 @@
             "photo_found"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Jogos do Corinthians com presença de Marco Alves",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Mon, 28 Dec 2026 18:52:24 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/marco-anthonio-ribei",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/marco-anthonio-ribei",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZlhFbTI3dU5JQlJmWFRoOTE3MlFud3lkUUtjOGNiUmJHRDJnM3lPMWpMWXBGSFpIcFhoVVo2VVE3X2VzeTU4SjktNjBJbFlfY1FEVHIxRE9YRUdKSm1EcWRwR3FHN2RSNmJ6S1d0T0UxX1RRY3k2RTVibjZiN0RtNEJEVXpVZzA?oc=5",
+        "last_enrichment_attempt": "2026-12-29T07:23:21.857889+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Corinthians oficializa mudanças no departamento de futebol profissional para 2027",
@@ -997,6 +1024,21 @@
         "related_sources": []
     },
     {
+        "title": "Jogos do Corinthians com presença de Genesis Albert",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Mon, 28 Dec 2026 01:54:03 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/genesis-albert",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/genesis-albert",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EU2tVWm9YaUpCSFEwdWhFbUNYLVBYWkVISVNTMDc2UEo4YTVUb0pqZ29WcU41d3h4d3lEWVlnZ1hKUTl4U041ZFgyMFhoT2hxOHNPZmRsb09jSWhLRTl4WFdZdm1QUXBSSmV2cVFoT0lzV1ZmS1huY0VKd0dpcEk?oc=5",
+        "last_enrichment_attempt": "2026-12-29T07:23:21.846957+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Sheik lamenta atrasos no Corinthians e revela que também jogou sem salário",
         "source": "UOL",
         "language": "Portuguese",
@@ -1252,6 +1294,35 @@
         "related_sources": []
     },
     {
+        "title": "Jogos do Corinthians com presença de Bruno Rapozo",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 16:26:01 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/bruno-rapozo",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/bruno-rapozo",
+        "image": null,
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Bruno Nocdkrli",
+                "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/bruno-nocdkrli",
+                "published": "Sun, 27 Dec 2026 13:56:15 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Bruno Nocdkrli",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yYnJnWGdfd1U0b3RuNmNDZWJiY0RTUjNvV0d0NEpRUUJHb0ZTOVVwMnlrR1preHRGVHBQMzZrR0E0ZWdnN2JwZnJSRXpkMEdnX3lYY3ZUb2pwdjBEaEQ2czd0Y1FTWE9OS09hRUI5RXNvNDhUcGEta21fTkRyYnc?oc=5",
+                "published": "Sun, 27 Dec 2026 13:56:15 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90SlV6dG1iYm5lYXlkZmNCeXBpX2tHV21zWl9PZXg1U3dRbWZ6LXVRM2Fwdk1GbGdNd2lDZ1FoS3NJRHI0VTlnM0hyZDl0Qk5ZNGQweVhLekx2M1RGQlN5c2Mtaks2eHNDQjRtc2l5YlI3SXB0Y3pLMFlzZEU?oc=5",
+        "last_enrichment_attempt": "2026-12-29T07:23:21.854811+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Jogos do Corinthians com presença de Levi Gomes",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -1302,6 +1373,35 @@
                 "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZjRtZ0xlME5qcW5BOW45MVdTaHVmdW5qcERmSXNqcUJOR2ZNNjVHM01KRElEZ3hXeUtGZGp1YkttY0R0ZV9WNzRwT0NxUWdJTlNaTk12d1p0cmtkSGtLX0ZhYWR1OENyYzZHX2czLWFRaVN1U3Q5dlp3NW8tRHo4RkhfNmFmY1FjUE9KaGZFdmRFVzRkWTQxSEhhdU1ZdUVZSk00cWVZMVJDZnFRS19kS1o2WmU3V2tFWWREMkhRY0JmZjdBb29ObGkxQXgxdkQt0gHbAUFVX3lxTE9UVHpSS3Q3WXQwX2JRZEpabWM3X0E2eVRpM2JjVkctMDJ5elhVQjRudExBRnNhUmFqUG1vUGlwZS1WRmtlU0dMWnREelg0OThyS1ZpU0UxajBZdHp3R1BEMC1pa3R1eklhT2F3d2xxUW9HMFlMakxhSDFZT3FrUVczRUsxOFR0MjNFRUplckIwVWoyMFVkWXdpa2RUVG1XN0E5bWpSR0JFcklaVHVXV3ZDRDE0TWpaeGdOcERZaUF2Q1N4dzd3elRZcm5kbTkwdmhQeklZMThEQ01LVQ?oc=5",
                 "published": "Sun, 27 Dec 2026 14:50:00 GMT"
             }
+        ]
+    },
+    {
+        "title": "Jogos do Corinthians com presença de João Wilde",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 14:26:41 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/joao-wilde",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/joao-wilde",
+        "image": null,
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Paulo Leite",
+                "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/paulo-leite",
+                "published": "Sun, 27 Dec 2026 07:54:04 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Paulo Leite",
+                "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Qb2JnSlExdUNJVjN5OEpnMFZVc1lOalZLNl9RWl9PXzVrZV92U3daa3hrRTkwdTBxYURsR3hjVlBnaG0yZkJaM0ltVEZEbkRKZlNVWlY3d0hpQ01KdXliUHlDQncxQ0VyTW9FWGNCN1ViTUFCRXg1Wkt1NA?oc=5",
+                "published": "Sun, 27 Dec 2026 07:54:04 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJMjlHNXpfZWE0TnBJZGJRbHF6T2g5ekZ2NkV2SW1OdzFGeURQR3lDeFB1amhHRTZ1S3NKRUMybk5wVkYwMG5CckQ5bHlyeWVtN29KMkY2dkhqZVVCZk9Sck1LVmF0OTR3V2hkdWpzcHdwb1Btd3NoTHV3?oc=5",
+        "last_enrichment_attempt": "2026-12-29T07:23:21.853450+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
         ]
     },
     {
@@ -1371,19 +1471,19 @@
         "related_sources": []
     },
     {
-        "title": "Jogos do Corinthians com presença de Bruno Nocdkrli",
+        "title": "Jogos do Corinthians com presença de Thomaz Souza",
         "source": "Meu Timão",
         "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 13:56:15 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/bruno-nocdkrli",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/bruno-nocdkrli",
+        "published": "Sun, 27 Dec 2026 13:56:04 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/thomaz-ferraz-dos-sa",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/thomaz-ferraz-dos-sa",
         "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yYnJnWGdfd1U0b3RuNmNDZWJiY0RTUjNvV0d0NEpRUUJHb0ZTOVVwMnlrR1preHRGVHBQMzZrR0E0ZWdnN2JwZnJSRXpkMEdnX3lYY3ZUb2pwdjBEaEQ2czd0Y1FTWE9OS09hRUI5RXNvNDhUcGEta21fTkRyYnc?oc=5",
-        "last_enrichment_attempt": "2026-12-29T05:55:37.703661+00:00",
+        "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcXVxUDJ3OVp6b0RrTnhkYUlpSThjekhNWmk5SkI4WGQ1aS1xeU52eXVPV0kxZEVlUnF6QkI5QTNXQTdQbWszOFJ6a2NXMXZ4al9DdjZEdGNLbTlGVDNVTllxaTRJVGx6Q0hUZmQySDZwSG56bG1qLTd4YWhpeEpwZVQyczlKRVE?oc=5",
+        "last_enrichment_attempt": "2026-12-29T07:23:22.031946+00:00",
         "enrichment_status": [
+            "modern",
             "image_HTTPError"
-        ],
-        "related_sources": []
+        ]
     },
     {
         "title": "Jogos do Corinthians com presença de Marcelo Matheus",
@@ -1399,6 +1499,21 @@
             "image_HTTPError"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Jogos do Corinthians com presença de Ivan Bittencourt",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sun, 27 Dec 2026 13:23:42 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/ivan-bittencourt",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/ivan-bittencourt",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN1c4dlFxd204NU5lLUktTW84U0F4UkNfdG90Vk5DODd2Q3NzbWE0VlBGdGkzeGZhTUd2eGxvX1NsNjEzcG44NklyMjI3aTIwY2pyUUxvU2ozb1pEblFvWGFaSEdlejZfLU9GZHQtTG5XdjBJM184aldGeERnaFEtNDN3?oc=5",
+        "last_enrichment_attempt": "2026-12-29T07:23:22.075127+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Paulo Sérgio exalta personalidade do Corinthians de 1990 e evita eleger maior título da carreira",
@@ -1471,111 +1586,6 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Kaique Santos",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 08:54:28 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/kaique-o-santos",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/kaique-o-santos",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjJscjNDSk9Wb1g0ZmtGQnhfeWM4dS1LZHpqeWxRQjdub0g1cUJkUlhwYTg4VXVLSlNZMGR3WHQ0THZuWEtrVkJEaDVMekZCV1VTcDBKQjd2clI1Um1ZXzhYNEVEcXMxa0s4eTRvTmR4ZEtSUU9TTjY1dXkzbjBxZw?oc=5",
-        "last_enrichment_attempt": "2026-12-29T05:55:37.741073+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "Jogos do Corinthians com presença de Lauri Santos",
-                "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ndGkyYmxjTHZqYTVkU01RUWZoRDFNNEdCenl2WXBpejhGc2h1VkctemEwcnE4MHBkSkg2SHBHLXRNbzFITEd5cmpVWDFlZThiV0w5R2phUVY0SFM1V3B3eldCMURxNTh4X3hBTHRidnRyb1NoM3RIanFManc?oc=5",
-                "published": "Sat, 26 Dec 2026 23:53:13 GMT"
-            }
-        ]
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Caio Eduardo",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 08:54:18 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/caio-eduardo1",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/caio-eduardo1",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1RmdTeXlRd0FsRTBsckMzRlA4VlZMcXoyN0t1MVpRbnRsamphZXY3VVY1YkxCSjZJcVVucm44TUUxaFZ6ZUl0Qmg0XzJpYWJkelhhdGhxNERueVNVQ0lqejdCNFAzcEs1dFk5M2Y2RDFuOGk0b0NCVHF6VmxaZw?oc=5",
-        "last_enrichment_attempt": "2026-12-29T01:52:28.496443+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians tem raio-x interno com financeiro à frente da transição",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 08:39:03 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/27/corinthians-tem-raio-x-interno-com-financeiro-a-frente-da-transicao.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/27/corinthians-tem-raio-x-interno-com-financeiro-a-frente-da-transicao.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/56/2026/11/30/sergio-janikian-comandara-o-corinthians-entre-2027-e-2029-1796010005029_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdVJPSHVTc1RLa1ZTMkYyZVB1eDVtbHRLRkVkc2RWQjZpN21VdmZIYmdvT2xBX0FVTmstcGI3Z3VJVHhZeER5cEFRNmhOOWo5cUlTSFBXMXZiV2xnRXZtb0E3Qy14Y0xNOHpxSGdLOVhwblVQaE5VQkdva1dZWDd0ZjlpXzNHYTcxeWNSY1JESGtlc0IwZ2p3WDZhOEpkQ2JZYWtjVmM5bklNZjhpUFQ4NTBZYmNhbk5iYWl2V0U3blZYYTJQeTJpNWN0TGdPbjBXTElyUFNn?oc=5",
-        "last_enrichment_attempt": "2026-12-27T08:49:09.326496+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Jeferson !",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 08:25:33 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jeferson5",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/jeferson5",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41VU9jTEJOazdzNE5UU091ZmZqeVlNZmltYUNUSHpyTVlrcWI3aVYtUzdPUVkzaXl0OVEwX3NONldTenRaTDQ4Ym1ILXlWMG45SmNyQTBFUV9YRVdXLUJVb1UyeFplRmZxWlJiQzJPNGtDMmRSWVpvSg?oc=5",
-        "last_enrichment_attempt": "2026-12-29T01:52:28.535075+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "Jogos do Corinthians com presença de Jefferson Santos",
-                "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUEFYQjh5OTNjNUVOdzZNLXlXdlBXeDNFN0VLX25MMWx1dkE2c1B4TUxLRi02NjA0TnRSX1ZrMkg4dDZqMDFreFRaSjlyTnZtdjdsNlpwOGlnYkFkME5HU2txSzVyLXRwQlIxWnRQZ1VQdlN1QmRWUWt1d0VPYTBVU25Vbw?oc=5",
-                "published": "Sun, 27 Dec 2026 00:28:01 GMT"
-            }
-        ]
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Rafael Cavalcanti",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 07:54:36 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/rafael-cavalcanti",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/rafael-cavalcanti",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcGozNk0wMUVHRDVVeG1aMmdXb3ZkMlJSTk8xNVhSSXhJVVFJc0ZlSldJS2Naa0RTSEV4Qjg4NU12X0REYUgzZlpjYXpuT1JvWnBHSlQ1WXV4ZFJTc05YanltUExBMG11X0xseXdBRWpNYjlCUC1xZTdHYzh2Wkp1S25Gbw?oc=5",
-        "last_enrichment_attempt": "2026-12-29T04:05:28.997422+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Paulo Leite",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 07:54:04 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/paulo-leite",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/paulo-leite",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Qb2JnSlExdUNJVjN5OEpnMFZVc1lOalZLNl9RWl9PXzVrZV92U3daa3hrRTkwdTBxYURsR3hjVlBnaG0yZkJaM0ltVEZEbkRKZlNVWlY3d0hpQ01KdXliUHlDQncxQ0VyTW9FWGNCN1ViTUFCRXg1Wkt1NA?oc=5",
-        "last_enrichment_attempt": "2026-12-29T04:05:29.004591+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
         ],
         "related_sources": []
     }
