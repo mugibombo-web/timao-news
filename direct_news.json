@@ -1,5 +1,50 @@
 [
     {
+        "title": "Humberto Carrão revela surpresa com torcida do Corinthians",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 11:00:00 GMT",
+        "link": "https://www.lance.com.br/corinthians/interprete-de-adilson-monteiro-alves-humberto-carrao-exalta-torcida-do-corinthians-fiquei-chocado.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/interprete-de-adilson-monteiro-alves-humberto-carrao-exalta-torcida-do-corinthians-fiquei-chocado.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Adilson-Monteiro-Alves-scaled-aspect-ratio-512-320.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNlFpTVM0NERqSjVpZ1llVy1VeVdld09zemt6ZUxYem55REVmVFRHdENGUHNtZlRxamJYazJRUms2NGlNSWVhaEhjNURDSzJLSFFXbUFvWkE1VXpzbF95VWo3NEVZZ3R1SlViLVREdnlILTZtUWxVNHIwWTdsOGlucm9fZXVKMERkVHdYejVfZHJaTWRjZmwtOFdtTUNxaU03RTlQa2JuTDZQXzZzZlNOQThMdGNIUm1ERGlzelIwZzZOY2VBVWoyUEJUVjBLTjhSeE1ERzR3?oc=5",
+        "last_enrichment_attempt": "2026-12-29T11:29:02.117175+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "Corinthians promove mudanças em comissão de Seedorf, que terá reunião com novo diretor",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 10:10:00 GMT",
+        "link": "https://www.lance.com.br/corinthians/corinthians-promove-mudancas-em-comissao-de-seedorf-que-tera-reuniao-com-novo-diretor.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/corinthians-promove-mudancas-em-comissao-de-seedorf-que-tera-reuniao-com-novo-diretor.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Seedorf-scaled-aspect-ratio-512-320-1.jpeg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPME91MEZ3U0VlczJSWXBBbEVRaGFqcWVBV09feXBWakRzaW1leGlCWHpBaHNYTXEyYTRfaWZlRlBhMjI1Y2ZrV2hFSldkTnZZOGVNcGFTSVB1NDVWZm5tNTk5OFNtOXdQSGo0UmtSUU1QZFNscGVkUnhvQk5QXzVjQ083MEdUdkhjMHVvRzlwV2FQelJmVHk1TnBtVFdsN09jblp5ZFJlVXItWlhzeVNpeVB3eFdJS0hpQUNITnVWY2ZLR0JjdWc?oc=5",
+        "last_enrichment_attempt": "2026-12-29T11:29:02.082443+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
+        "title": "Jogos do Corinthians com presença de Romualdo Pontes",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 08:27:37 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/romualdo-pontes",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/romualdo-pontes",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ2ptbDRQNlpfVkdNeUs1SkNzWmJ0MnRUTDg4UVFZR0dZUGZPb05VWmdFRXZkcnZqamlNV3hWVWNjNDZ5SklFRHhnbUo4WFBhbk55WHNxWDhRSWk4cUJrcTNIS2NPNXlfU050M3kwdmNQNmF0b2lRdE5HUHNONUZQag?oc=5",
+        "last_enrichment_attempt": "2026-12-29T11:29:02.068153+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Corinthians inicia reformulação e chega a quase 20 mudanças no departamento de futebol",
         "source": "GE Corinthians",
         "language": "Portuguese",
@@ -24,7 +69,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Jogos do Corinthians com presença de Lipe Hard",
@@ -298,7 +344,14 @@
         "enrichment_status": [
             "no_image_metadata"
         ],
-        "related_sources": []
+        "related_sources": [
+            {
+                "source": "ESPN Brasil",
+                "title": "Armando Mendonça, presidente em exercício do Corinthians, revela tranquilidade com situação envolvendo Yuri Alberto e Zenit; VEJA",
+                "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93WkVQUld1TlhYNTdfYW4wemZhMVA4U3J4WlhuNVhKVmtxNzY2aDZDT3JKRGtKVmpyWUhDNFhPZzZRQ2JaMUVvZ0F0NWdwaXRmV3ByQkFvOVZ5M3c?oc=5",
+                "published": "Mon, 28 Dec 2026 20:00:21 GMT"
+            }
+        ]
     },
     {
         "title": "Presidente em exercício do Corinthians admite negociação avançada por saída de André e revela acordo com staff do jogador: 'Vejo isso como uma vitória...'",
@@ -312,6 +365,14 @@
         "last_enrichment_attempt": "2026-12-29T10:29:18.302188+00:00",
         "enrichment_status": [
             "no_image_metadata"
+        ],
+        "related_sources": [
+            {
+                "source": "ESPN Brasil",
+                "title": "Presidente em exercício do Corinthians admite negociação avançada por saída de André e revela acordo com staff do jogador: 'Vejo isso como uma vitória...'",
+                "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPd0JaVE1sRXZPYTFfR05XYXU2MmxzZFVocDViLVc5by1tdlFHOFgzajEwWlJJRVpubG1Nc1cxWjVKUEdZczk2eW10a0hIMDUyOU92QjBzQlp3eTA?oc=5",
+                "published": "Mon, 28 Dec 2026 19:46:30 GMT"
+            }
         ]
     },
     {
@@ -551,6 +612,29 @@
         ]
     },
     {
+        "title": "Corinthians deve assinar venda de André nesta segunda por mais de 66 milhões de reais, afirma Bruno Andrade",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Mon, 28 Dec 2026 16:30:07 GMT",
+        "link": "https://www.espn.com.br/video/clipe?id=17682834",
+        "publisher_url": "https://www.espn.com.br/video/clipe?id=17682834",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/evc__20261228_no_event_name_c3053067_29d3_4443_9e1636/evc__20261228_no_event_name_c3053067_29d3_4443_9e1636.jpg",
+        "related_sources": [
+            {
+                "source": "ESPN Brasil",
+                "title": "Corinthians deve assinar venda de André nesta segunda por mais de 66 milhões de reais, afirma Bruno Andrade",
+                "link": "https://www.espn.com.br/video/clipe/_/id/17682834",
+                "published": "Mon, 28 Dec 2026 15:54:30 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3RGl0b21sVG5Bak9lWXF2cjRIQ1cyOFBPbExydUpfajR4dksyd182dXcwS1E0UXZQRnZYeGpGRzNXUjR6aExWU016R05yQ1dtTUNjbDFLZ2w0REE?oc=5",
+        "last_enrichment_attempt": "2026-12-29T11:29:02.358159+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Corinthians faz jogo duro para negociar atacante alvo do futebol europeu! André Hernan e Bruno Andrade trazem os detalhes do mercado alvinegro",
         "source": "ESPN Brasil",
         "language": "Portuguese",
@@ -618,25 +702,18 @@
         "related_sources": []
     },
     {
-        "title": "Corinthians deve assinar venda de André nesta segunda por mais de 66 milhões de reais, afirma Bruno Andrade",
+        "title": "Yuri Alberto, com contrato no Corinthians até 4 de janeiro, vira alvo 'secundário' para substituir Lukaku, segundo Bruno Andrade",
         "source": "ESPN Brasil",
         "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 15:54:30 GMT",
-        "link": "https://www.espn.com.br/video/clipe/_/id/17682834",
-        "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17682834",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAybUdZU3Fab0o5MVo4c0ZvM0F1blZoZDloRWRRTHFfYi1hSU5rYVl5cjJZWHRYU3dtMF9oNlVBam13S1U5dHZHSlo3WWJjWUhsN3JGenNaV19iRkFLQ1E?oc=5",
-        "last_enrichment_attempt": "2026-12-29T08:35:24.708825+00:00",
+        "published": "Mon, 28 Dec 2026 15:52:13 GMT",
+        "link": "https://www.espn.com.br/video/clipe?id=17682797",
+        "publisher_url": "https://www.espn.com.br/video/clipe?id=17682797",
+        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/evc__20261228_no_event_name_91481d56_e5cc_43a5_99c740/evc__20261228_no_event_name_91481d56_e5cc_43a5_99c740.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41TU5FUlVzUllOS2hvbmJuQ0pzeUk0WlZFMDZFdkhaemNFTUN3dDRBcTV6N1VEeS1fS1JSTU1zS0xyUGVuQWtKcjFOMl9TWlJxcnBBRjN6TUhORGc?oc=5",
+        "last_enrichment_attempt": "2026-12-29T11:29:02.390348+00:00",
         "enrichment_status": [
-            "no_image_metadata"
-        ],
-        "related_sources": [
-            {
-                "source": "ESPN Brasil",
-                "title": "Corinthians deve assinar venda de André nesta segunda por mais de 66 milhões de reais, afirma Bruno Andrade",
-                "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3RGl0b21sVG5Bak9lWXF2cjRIQ1cyOFBPbExydUpfajR4dksyd182dXcwS1E0UXZQRnZYeGpGRzNXUjR6aExWU016R05yQ1dtTUNjbDFLZ2w0REE?oc=5",
-                "published": "Mon, 28 Dec 2026 15:24:30 GMT"
-            }
+            "modern",
+            "photo_found"
         ]
     },
     {
@@ -1532,68 +1609,6 @@
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWVFoRVBuYTQ4N0x1NldtcEhLNklwSDJyQzZvY0xfQTJWMkpPdGZGNm5VT2FobkV6LXNFSURPMGdFYkdwbnVkaWpGUVMxdEtWR3hwVFVxc0p2Y2swMEZWMmRKWWtxdURxSGlUOWxpeWM0NU9mQTR4UGxIN19TTzFFdHJ3?oc=5",
         "last_enrichment_attempt": "2026-12-29T10:29:18.571590+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Ivan Bittencourt",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 13:23:42 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/ivan-bittencourt",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/ivan-bittencourt",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN1c4dlFxd204NU5lLUktTW84U0F4UkNfdG90Vk5DODd2Q3NzbWE0VlBGdGkzeGZhTUd2eGxvX1NsNjEzcG44NklyMjI3aTIwY2pyUUxvU2ozb1pEblFvWGFaSEdlejZfLU9GZHQtTG5XdjBJM184aldGeERnaFEtNDN3?oc=5",
-        "last_enrichment_attempt": "2026-12-29T07:23:22.075127+00:00",
-        "enrichment_status": [
-            "modern",
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Paulo Sérgio exalta personalidade do Corinthians de 1990 e evita eleger maior título da carreira",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 13:03:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546644/paulo-sergio-exalta-personalidade-do-corinthians-de-1990-e-evita-eleger-maior-titulo-da-carreira",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546644/paulo-sergio-exalta-personalidade-do-corinthians-de-1990-e-evita-eleger-maior-titulo-da-carreira",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONmJsdVluT0o5djVFY0JFUHhwR0VkbnpGYzhTZ19CSUNVd3JHWWl5elk4TkF5bHAyM29ibE9ucFFXUFhlN1dzRmRDNklVWmlRRkVZRGJ6RWxVUlFoQlNySmZscUpORHNrTFNBdnN5SUZWTEV1YlE1cG95VjJhR0x2VVhQQ0RfMk9GZWZ0Q2h4dHVWMk1tRmtnSS16RDN2LVZVUHpiRl9HNENsTl9lUDVSeDBSa0pHbWY5aXVTd3dqQ0FQNHlIdXVudmJnWGxrMmp2Q0o0ajBRYjBWS1BLSDFLVUJObDRpVmhVUGRz?oc=5",
-        "last_enrichment_attempt": "2026-12-29T05:55:37.740613+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Sylvinho revela motivo para não retornar ao Corinthians em 2026",
-        "source": "LANCE!",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 12:21:37 GMT",
-        "link": "https://www.lance.com.br/corinthians/sylvinho-revela-motivo-para-nao-retornar-ao-corinthians-em-2026.html",
-        "publisher_url": "https://www.lance.com.br/corinthians/sylvinho-revela-motivo-para-nao-retornar-ao-corinthians-em-2026.html",
-        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Sylvinho-Corinthians-aspect-ratio-512-320.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM3Z6WUxuRFRqOGFpN2hrUURZV2J5WmxUblFUZWdjZllpMzBMVEFEYjM0bmtUcWxqVGZ4WUFhY2UtTFFSUk9UVkFaUENVM3Ezc3Y1VjdmSEZZZkRMWk90QnU0ajZYRmpCRFdINmpBOEtPTHZtdWlzQ2JYcEhhVHZGMWhKa1Fzd2U5OTNKNUx1aGd1T2IxeDEtcUl5aW1wZjBhbW45aDMtSzU?oc=5",
-        "last_enrichment_attempt": "2026-12-27T12:54:35.587270+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians termina 2026 com quinto maior percentual de derrotas do século XXI",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Sun, 27 Dec 2026 12:05:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546629/corinthians-termina-2026-com-quinto-maior-percentual-de-derrotas-do-seculo-xxi",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546629/corinthians-termina-2026-com-quinto-maior-percentual-de-derrotas-do-seculo-xxi",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONzBiVUl1dEIyLXA1UzNBeXJsYkFKMkYwU1k5d29fT2ZCaWxHNG1OQmxJOW5BNE9aR3JSWHFhU3gtTkMxSWZpbDRkLUo2X0kxWEItdlVlTUgzNDhqcnFEdWNYV2FwYnQ2Tk1SVEVwQkdCdS1CYkkwZGY3MXVtbTZmb2lISkVGVElEa2ZvNFZ2Y3RoQlNMcDRwcWZzd212TnpYclZ6aHhwZ2tHd0xFZks4c1Nici1OTEFMc052cUxwYlVsSnE3bG5GNFNoSVRfYks0dzA0?oc=5",
-        "last_enrichment_attempt": "2026-12-29T10:29:18.562687+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
