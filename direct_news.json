@@ -1,5 +1,32 @@
 [
     {
+        "title": "Corinthians anuncia saída de Duda Sampaio por valor recorde; meia defenderá clube dos EUA",
+        "source": "GE Corinthians",
+        "language": "Portuguese",
+        "published": "Wed, 30 Dec 2026 15:31:11 -0000",
+        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/30/corinthians-anuncia-saida-de-duda-sampaio-meia-defendera-clube-norte-americano.ghtml",
+        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/30/corinthians-anuncia-saida-de-duda-sampaio-meia-defendera-clube-norte-americano.ghtml",
+        "image": "https://s2-ge.glbimg.com/TwgZswceCcuHxI5RUpV5Rszv1lQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/h/iPn1whRJeLEfH2VdAkxw/8ff1053f95349d0c77bda77816746eee12666a34.jpg",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
+    },
+    {
+        "title": "Corinthians oficializa saída de Duda Sampaio em transferência recorde",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Wed, 30 Dec 2026 15:04:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546811/corinthians-oficializa-saida-de-duda-sampaio-em-transferencia-recorde",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546811/corinthians-oficializa-saida-de-duda-sampaio-em-transferencia-recorde",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaHM2QWJsam9NbExEcnJjNG9hV0VlTUR1c2lOYjFsbmlUOTdLMzAxS2lmSVNuR1plODZ1cm5tLVAzMDlrMXZkbFV1YWZJdUtZSFl2TmRWSmtsV0pUS0FWVm9FZ3lhZ19KajhCRHc5RE1fUmVuMVphamR2RmZiSnYzT0hRaWJVOGE4YlRRUmhadUlFOXJHa1hqNjBwczNaZC0wY2ExTDNtYkctRFB4TWRPM1FVZmI0al95Nnd5Uk55YmgyMEJZLUdN?oc=5",
+        "last_enrichment_attempt": "2026-12-30T15:54:31.320290+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Presidente afirma que demitiria Memphis do Corinthians: 'Não sou amigo dele'",
         "source": "LANCE!",
         "language": "Portuguese",
@@ -12,7 +39,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "André chega para assinar com o Napoli; Veja quanto Corinthians irá faturar com venda",
@@ -27,7 +55,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians lamenta falecimento de Diógenes Vinicius, goleiro do Santos",
@@ -42,7 +71,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians anuncia patrocínio de R$ 24 milhões com a Ademicon e terá consórcio exclusivo",
@@ -835,7 +865,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM0pDNGFrQlZGTS1IVC1MMEJoMFEzdEphVWVsSDR2enh2ODRWQjE4NWxjMjBhVVBURnZyRnd5V3FkckR2TkpUQTlRbmlITUZvQnAxc05mS0gyXzJVN2ZhY1NGMWVDOXlIcC1hNVY5WEhiVFU0cjE5N1NINU9YNUszbjVZYw?oc=5",
-        "last_enrichment_attempt": "2026-12-30T09:26:30.813525+00:00",
+        "last_enrichment_attempt": "2026-12-30T15:54:31.321131+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1562,6 +1592,21 @@
         "related_sources": []
     },
     {
+        "title": "Corinthians resiste e quer segurar Gui Negão; agentes marcam reunião e tentam 'destravar' saída",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Mon, 28 Dec 2026 15:43:00 GMT",
+        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17682749/corinthians-resiste-quer-segurar-gui-negao-agentes-marcam-reuniao-tentam-destravar-saida",
+        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17682749/corinthians-resiste-quer-segurar-gui-negao-agentes-marcam-reuniao-tentam-destravar-saida",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdDRmUDN6MXRQTFRDVkx3Uk5ydXhhYmRfdFNFdjZidVJqVzItRjBSVlE2VzFlRDM3R0VscE9FZkd4SmRNLUVTRUplYzFzTlhCbmtQNWVWNExzU3htejV1Y1FqbzVOamx4cmNvbDlVN1IxajVQZ1lKWXB6SFVzMVFncDFmY0lQbl9TYVVGenZGelA5Q2c4U1hwdDNwUEFlem1oSEN1VGpTbDE2TDZ6OGVuSVQ2VHpndXJYMC1WSU1URHhtTmRwYmZ1LUJmaDJ6NmJ4ZkY5Qkd2b1pmanNzbGtTdHQ3TF9WemNi?oc=5",
+        "last_enrichment_attempt": "2026-12-30T15:54:31.511629+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
+    },
+    {
         "title": "Troféus e camisa preta: como Seedorf mobilizou o Corinthians em fuga do Z4",
         "source": "UOL",
         "language": "Portuguese",
@@ -1585,65 +1630,18 @@
         ]
     },
     {
-        "title": "Corinthians aparece entre clubes da Série A sem reforços encaminhados para 2027",
-        "source": "Meu Timão",
+        "title": "Ainda no Corinthians, Yuri Alberto entra no radar do Fenerbahce para substituir carrasco do Brasil na Copa",
+        "source": "ESPN Brasil",
         "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 15:07:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546664/corinthians-aparece-entre-clubes-da-serie-a-sem-reforcos-encaminhados-para-2027",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546664/corinthians-aparece-entre-clubes-da-serie-a-sem-reforcos-encaminhados-para-2027",
+        "published": "Mon, 28 Dec 2026 15:11:00 GMT",
+        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17682657/ainda-no-corinthians-yuri-alberto-entra-no-radar-do-fenerbahce-para-substituir-carrasco-do-brasil-na-copa",
+        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17682657/ainda-no-corinthians-yuri-alberto-entra-no-radar-do-fenerbahce-para-substituir-carrasco-do-brasil-na-copa",
         "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYlIweE5lSmJCQWp1MWxFdk9PM2R4ZTMycDhWSmZMclhMWTZvV1JvbXBpcEJneC0wZ2xjdGV5dXRYc216ajVLN210Z1poLTh5aXdZMUdESkoxdUNYMGdhd3VXMnFmaEstYmNJLUtMb0VISDk4c2VUTmpxR3NQMEZWR1pBblBjNjJPYmJRZTFuZjdNYTFFWlRUTENWTGVGTTJXajlCMEdha1RDNDhsTVBkazdTcERnVGwwLWZUZmFVUFlMaHhBZ3pMWElEUGM1Qy1wT3pDNw?oc=5",
-        "last_enrichment_attempt": "2026-12-30T13:38:46.354489+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Joia do Corinthians lamenta saída de Yuri: 'Alguém que me ajudou muito'",
-        "source": "LANCE!",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 15:05:22 GMT",
-        "link": "https://www.lance.com.br/corinthians/joia-do-corinthians-lamenta-saida-de-yuri-alguem-que-me-ajudou-muito.html",
-        "publisher_url": "https://www.lance.com.br/corinthians/joia-do-corinthians-lamenta-saida-de-yuri-alguem-que-me-ajudou-muito.html",
-        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Breno-Bidon-aspect-ratio-512-320.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ1pkQW1TUFkzN2xBVHpqOHdoVUFFYjg5dVlyMzVzbmJIQllTdDlsT3ZvcmdGRXp4cWJwODRUT2VFTGJRNmI4SzJsYzhDRHdyaGNDZy0xNDdsUHpTY0RuZTVhSC1tN1NWcnVuSVVsRHpqcTFMSlBkRDA2R2stUTJmMHNaQlhKQ1hxTjQ4bHhBNU1aMzZPampsRFV6MFlaQ1dscDFUa19CbHZCc1Bsd3p3?oc=5",
-        "last_enrichment_attempt": "2026-12-28T15:54:52.267691+00:00",
+        "discovery_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRUppUlNCVFcyb3VuVV9mX2RjMm1UdDUxSTlpT3M3YVlhV3piSkE0TXNWMXd4TUg3OHpVbkM3WUxsbXJmV1JVWVJZS1cwYkpJMEoxOEtpeDB4S0dfZ0t4MXJ4NWZtREdXbXZnUWFJTWRGdVNLeTQ1VGpmU1ljZU5KTHpicjM3ZUNJZXZnck9lNzhvYnVtRnc3aWNEQTA4SG84cU5hTWRyUTJSLVlCZFhBTnJvem5IcWZnTi1uaVgxSVhGYW1SeDdfU3M3emRaZGZqNkloN05YWmJ2VmJEVHZmY1NYWGRPc2YwTnJMQngwSkF0WjZOSjE1ZW04TURzRXc?oc=5",
+        "last_enrichment_attempt": "2026-12-30T15:54:31.508987+00:00",
         "enrichment_status": [
             "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians aumenta seu percentual e encaminha venda de André ao Napoli",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 15:00:00 GMT",
-        "link": "https://www.meutimao.com.br/videos-do-corinthians/131231/corinthians-aumenta-seu-percentual-e-encaminha-venda-de-andre-ao-napoli",
-        "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131231/corinthians-aumenta-seu-percentual-e-encaminha-venda-de-andre-ao-napoli",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSm9SVXBZcXhOZG1ZamNvZXlOZlF2ZEFGeDhxREg2SjhMNTg2WHhKSVc3d2w1RnJfVnY5dDBtRXhRazFpOUVfMlNDNzgzRmlMQ04wWHVwUzdyUGlxQUZ5Y2xqTEdjc3l1WHlaYWFSaWRRcGdhbTlvdkZjS0dRaGxLY2VqOEVQa0twdDY1dFlGOHFIS2hiaDcxTkhLNmhCOS1Ra00xaEFZUmJ0d2tKOEVpeHFCSlJsZW82alpKX0F0bGR6aHNPMGNJ?oc=5",
-        "last_enrichment_attempt": "2026-12-30T13:38:46.356810+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Torcida do Corinthians revela principal objetivo do clube para 2027",
-        "source": "LANCE!",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 15:00:00 GMT",
-        "link": "https://www.lance.com.br/corinthians/torcida-do-corinthians-revela-principal-objetivo-do-clube-para-2027.html",
-        "publisher_url": "https://www.lance.com.br/corinthians/torcida-do-corinthians-revela-principal-objetivo-do-clube-para-2027.html",
-        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Torcida-Corinthians-aspect-ratio-512-320.jpeg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdDFiUWNMYVl0MXRCelJVZ3kwbVhacDMzNU9QUEc0TjRkVkJob1VRWGw4Ui1Ecnc4UHNNR3NtcFRKNHdqMnQ5RWJkTTJjbUwzUmxmZWxXNG1KYnZ5ZVo3LVEybGlraVpSTmE0WjE5dXQwYkRqVnpTbmhQd0RJOFRuSXM4V3h6bUFyQWx5YW1IMk9JQTMzeTRpazNVaE5kcGJIV3piOWhMYjZKeXJnVUE?oc=5",
-        "last_enrichment_attempt": "2026-12-28T15:54:52.520385+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
+            "no_image_metadata"
+        ]
     }
 ]
