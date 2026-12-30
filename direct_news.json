@@ -1,5 +1,55 @@
 [
     {
+        "title": "Corinthians anuncia mais dois desligamentos no departamento de comunicação em meio à reformulação",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Wed, 30 Dec 2026 23:27:24 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546823/corinthians-anuncia-mais-dois-desligamentos-no-departamento-de-comunicacao-em-meio-a-reformulacao",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546823/corinthians-anuncia-mais-dois-desligamentos-no-departamento-de-comunicacao-em-meio-a-reformulacao",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb2o0U2FoZzZSdmNFcDJXU3ltRHRHVDBYZ2dqeDRjWndtLVVIcXVhUVM3V096cUJ0UHpES05ROXotQ0dLX2tHelpCVmQ3X1VpQjd5R2UySnoxNWQ5T0pzd2lwMmI0MnVQV2tKbHhnbld0YlJGc3poZk5YUFNYYzZobUtDazJGcVBvUHhzNGJJWEpEOG82UEJKeHBSa2g0RXJvLUNORm5kZGFGcFF3TDA2a0lFc0tQakp0SlJQUGNhVnA5S2lUNzhnQWxtajZwSHhBSGYzVVV4dFo2SnBFeXFqc1h4WnRFX3ZPb09DOA?oc=5",
+        "last_enrichment_attempt": "2026-12-30T23:41:36.735463+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Corinthians lamenta falecimento de Diógenes Vinicius, goleiro do Santos",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Wed, 30 Dec 2026 22:31:25 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546807/corinthians-lamenta-falecimento-de-diogenes-vinicius-goleiro-do-santos",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546807/corinthians-lamenta-falecimento-de-diogenes-vinicius-goleiro-do-santos",
+        "image": null,
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Corinthians lamenta falecimento de Diógenes Vinicius, goleiro do Santos",
+                "link": "https://www.meutimao.com.br/noticias-do-corinthians/546807/corinthians-lamenta-falecimento-de-diogenes-vinicius-goleiro-do-santos",
+                "published": "Wed, 30 Dec 2026 13:34:00 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Corinthians publica nota lamentando o falecimento de Diógenes Vinicius, goleiro do Santos",
+                "link": "https://www.meutimao.com.br/noticias-do-corinthians/546807/corinthians-publica-nota-lamentando-o-falecimento-de-diogenes-vinicius-goleiro-do-santos",
+                "published": "Wed, 30 Dec 2026 13:34:25 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "Corinthians publica nota lamentando o falecimento de Diógenes Vinicius, goleiro do Santos",
+                "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZFJvOERadUxrcnQ0M2JVeHBFbWhYWHBrY2V1VkVsWThWTXFyN0wzSDN6RERCcWE4OTl1N3B1Vzl1by1KMURZNndWTW9Zem45bkhEUFpwcFdobXlFdEY2ZVdwSklwaTdRajlxeGlrT3FxaWRXSnJxcGJZYmRGbV9MeFhqLWN2OWJNYTJSLWp6b0xuMG4yZmZRSklWRHVTMVhRcmRPUUJqNGozaHhQOE1oVk1jUzFabUg2UUpkclFlV1VYUENHSzJ0ZEFVV2RvTGFYOHhBZHdkQVZYOGNvVURDNg?oc=5",
+                "published": "Wed, 30 Dec 2026 13:34:25 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaWMzTmN1dGhrLWlsVTRGblNsel9jR0s4cXNaVW5fd2ZobHAyRU5lS1FPaGhVSmZxZllqLVBvR0ZIbkIxRjVHQWdoRExJN1U5YWVWaG51elF5SWlxeWNmUGVQNmJXb1BBbGFYYmRld1Zzd3VaaTF2blgzaGFqLU54cnh0aHFNUmlweUNHNFNSWF9mX0F5ZHpabmRSMEFxU3hmbURBWmtWTFZYV2tETVVkLU9vWWRxNkpNY05WdVRoaVFIY2dGanJubg?oc=5",
+        "last_enrichment_attempt": "2026-12-30T23:41:36.699808+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Corinthians publica despedida de Duda Sampaio e destaca fim de 'primeira passagem' pelo clube",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -12,7 +62,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians lamenta a morte de Diógenes, do Santos, e das demais vítimas de Búzios",
@@ -234,35 +285,6 @@
             "photo_found"
         ],
         "related_sources": []
-    },
-    {
-        "title": "Corinthians publica nota lamentando o falecimento de Diógenes Vinicius, goleiro do Santos",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Wed, 30 Dec 2026 13:34:25 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546807/corinthians-publica-nota-lamentando-o-falecimento-de-diogenes-vinicius-goleiro-do-santos",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546807/corinthians-publica-nota-lamentando-o-falecimento-de-diogenes-vinicius-goleiro-do-santos",
-        "image": null,
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "Corinthians lamenta falecimento de Diógenes Vinicius, goleiro do Santos",
-                "link": "https://www.meutimao.com.br/noticias-do-corinthians/546807/corinthians-lamenta-falecimento-de-diogenes-vinicius-goleiro-do-santos",
-                "published": "Wed, 30 Dec 2026 13:34:00 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Corinthians lamenta falecimento de Diógenes Vinicius, goleiro do Santos",
-                "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaWMzTmN1dGhrLWlsVTRGblNsel9jR0s4cXNaVW5fd2ZobHAyRU5lS1FPaGhVSmZxZllqLVBvR0ZIbkIxRjVHQWdoRExJN1U5YWVWaG51elF5SWlxeWNmUGVQNmJXb1BBbGFYYmRld1Zzd3VaaTF2blgzaGFqLU54cnh0aHFNUmlweUNHNFNSWF9mX0F5ZHpabmRSMEFxU3hmbURBWmtWTFZYV2tETVVkLU9vWWRxNkpNY05WdVRoaVFIY2dGanJubg?oc=5",
-                "published": "Wed, 30 Dec 2026 13:34:00 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZFJvOERadUxrcnQ0M2JVeHBFbWhYWHBrY2V1VkVsWThWTXFyN0wzSDN6RERCcWE4OTl1N3B1Vzl1by1KMURZNndWTW9Zem45bkhEUFpwcFdobXlFdEY2ZVdwSklwaTdRajlxeGlrT3FxaWRXSnJxcGJZYmRGbV9MeFhqLWN2OWJNYTJSLWp6b0xuMG4yZmZRSklWRHVTMVhRcmRPUUJqNGozaHhQOE1oVk1jUzFabUg2UUpkclFlV1VYUENHSzJ0ZEFVV2RvTGFYOHhBZHdkQVZYOGNvVURDNg?oc=5",
-        "last_enrichment_attempt": "2026-12-30T16:52:08.900508+00:00",
-        "enrichment_status": [
-            "modern",
-            "image_HTTPError"
-        ]
     },
     {
         "title": "Corinthians anuncia patrocínio de R$ 24 milhões com a Ademicon e terá consórcio exclusivo",
@@ -548,7 +570,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131240/corinthians-aguarda-nova-proposta-por-gui-negao-ricardinho-se-reune-com-staff-no-ct",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNGxMUUFLeXlYSHNua2NzNnpQWDB4anZWVXp4YjY2QWdZR0V1WVYtMDJ2RkFjekxXQ2tHZ0tEejV5S1A4eWdONld5OGJSeXJCMnFrQ0I3Vk5US0huM01QVk1DczBwU1RWVjZpaElBb01jT21YTndSR2tSemV3VnJMZndmSy1nbExMRk5jTG51S1JDUW5ZM21SenFsUmthanZPX0Q5ajRPRmtRSEd2QklDVDBaVVJyV3VrcVRiLVhkcElZak5sR1pWVHJwU0tkX2dOQUlJdzgwdw?oc=5",
-        "last_enrichment_attempt": "2026-12-30T16:52:08.839313+00:00",
+        "last_enrichment_attempt": "2026-12-30T23:41:36.693232+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -563,7 +585,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546782/corinthians-anuncia-novo-superintendente-de-comunicacao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaU56cEZJSGF6aTdseEVVRjh1b3ZHc3dlMXVRQ2w5c1FjektmTk11RXVNQ2lvZDVOajB3TUpfME8yWVNJNnVuanY3RGFOdXVuSXp0aGgzZUtqU2M1WmZOWnZiUzNqZDVpcTFUcERLYmhVd3FIY0d6X2NGY0hxM3hCOFBZazhTYWRoN3dWT01HYTlKQWxDVWRobXBtYlhKYmdQQnQ5Q253aWVYdERDYVBBUzdWbkg?oc=5",
-        "last_enrichment_attempt": "2026-12-30T16:52:08.825626+00:00",
+        "last_enrichment_attempt": "2026-12-30T23:41:36.696636+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -849,7 +871,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZ2xaVXlYSFhRbWRCTVJnRmdKZWQzY195Vjl2S1NzeHU4ODZFTzNIakFLMEF4MUhfdlVZVUlvQmFNTVJ1eXhVd1ZpLU1JcVE2dUNHNkxMWmJwTzZkZTdvbE5ZZHZpOWdvM2M1dE1USlA1bzBnbFp6Zlk5dmYwS3ZpUUkwdERibnR2ZnZmT0ItV1JRTGtldGx2SDlOa2M1MWo5eTIzb2tuRkJOcjVTTHU1enZCaHFSdVhKRDk1NUd5d0xYVURHMEM5X3kxTnFNNlR1SXItWUZURUsydWMwTW9WdkZvQTBtaU9YekpLQTJadFZIOVhhNlMxQi13?oc=5",
-        "last_enrichment_attempt": "2026-12-30T16:52:08.940728+00:00",
+        "last_enrichment_attempt": "2026-12-30T23:41:36.858754+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -939,7 +961,7 @@
         "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17684655",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03T0Vmd2d6dVRUVDNDWlJMQzRnUy1rcTRLdTlid2d5cFZqUnQ4M05LSVFRY0U2VjB0ektFdklpMnVSWXk3Q1oxVjBXTWI0dVc0cklUTjdqdDRYaVU1TFE?oc=5",
-        "last_enrichment_attempt": "2026-12-30T16:52:08.938749+00:00",
+        "last_enrichment_attempt": "2026-12-30T23:41:36.859397+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1093,7 +1115,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/matheus-sucupira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaTZQZ3hkQjVfZHlDVGt0eXE3TlhVc2xHc1ByZFpuMVQzeGdXX0pPblYwMy04eDg2Mkg2UHRjZ09MaFZBOFhHbjQ2VFlkampDUzFqc1FDUVdHclBlSXE3djZOWEpzc3VNd0cxb3JFRm00ekY5Y3FIc0FpMDZjUTBxM213?oc=5",
-        "last_enrichment_attempt": "2026-12-30T16:52:08.882205+00:00",
+        "last_enrichment_attempt": "2026-12-30T23:41:36.719978+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1152,7 +1174,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546737/executivo-do-novorizontino-detalha-concorrencia-em-busca-por-atacante-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOWRWZEY4MmRuQW9PWjR2Y0c4WVBYMFhEVndYOGRtc0w5aHpsLVF6Z0g5dFk0V0V0c1prMGdRUlJVbUpkSTlvTVlOXzJSbmwzNGJEc1N6aFVMSGVueTVuMklGYzRmV2ZBTTRuQ3Z2MURlbFBVelJEUDc1SkNKRUpRV3RMNGd6N295ei1mXzZNY1Q2MWdTQmxLU2FZQllrQ09wakZyRFdPUnFYZHZPNnVTejRHMFlLUzNsMXlJZUh1dmlRX1NadHBGNXpJOXRTNFZFWXFjeE1wR2JudXc?oc=5",
-        "last_enrichment_attempt": "2026-12-30T16:52:08.923752+00:00",
+        "last_enrichment_attempt": "2026-12-30T23:41:36.752189+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1461,7 +1483,7 @@
         "publisher_url": "https://www.espn.com.br/video/clipe?id=17683389",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WeGd1a1kwTktUWDlEMlFKdWVzWklKUy15d1kxalFxdHNJSVRmNWYtUXpIWWJOTm1zY2VSUFoyb2JYQmpoNWNZQk5xSUZfRVozU2Rzb0JJblVlMW8?oc=5",
-        "last_enrichment_attempt": "2026-12-30T16:52:08.939248+00:00",
+        "last_enrichment_attempt": "2026-12-30T23:41:36.859117+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1558,7 +1580,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546722/corinthians-oficializa-mudancas-no-departamento-de-futebol-profissional-para-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ0pWREpLamJYWFdpZFRELTI2NE1CRGxSdjN2X0M3eHk4UW1hTldxdE5veGQyYzRvRF9lcEtZeDlIVFNjdHE3NG9jOWxFOGlnaVhMQnR1T3NhdE9rV0xySEh2b0hHdlVDOGNGeS1rTTU4SVVmYi1RX2hnNjZVVnRJNzVCVjhsY29zM21LajU3ZFpLS2pKeUJ5bmE5ZkNrTmsxMzBuNnl6RFBuVmR3cS1NR3dDNTJlaGkxeWVDYXBMV01BTFRsazNvYU85Q2lQT3V5MkltVDZZQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-30T16:52:08.970213+00:00",
+        "last_enrichment_attempt": "2026-12-30T23:41:36.771664+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1585,7 +1607,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546720/corinthians-promove-mudancas-na-preparacao-de-goleiros-do-elenco-profissional",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObUJZT1JucWhCYndwZEExaU9CU3czZlpyaFpwZ1k5dGxaLWdYNWlraWlGUm5lNzBZQW9WOFVmZV9sMkp3czFHTUVMZHhzdEY1V0NOaXZHRVhaT1Nqc2xZY3BlN2Y1MU16Q3ZuVEhZZVlDc0ZIeGpNUk9haU9ZUkVDck1wUjBBTTd6c2diNENJVmdRbGtoejZqVk8yenphZWg4WGFXQTZERGRJYy1Ha09jMUNpbF9vY0tfYWVRYVRCSFlMempCT296Tm0xTVRvblVBVGc?oc=5",
-        "last_enrichment_attempt": "2026-12-30T16:52:08.971049+00:00",
+        "last_enrichment_attempt": "2026-12-30T23:41:36.793604+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1600,25 +1622,9 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546719/corinthians-determina-fim-de-gratuidades-para-convidados-e-estacionamento-no-parque-sao-jorge",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPV1BtX3lKX0MzVHBodzJiQkFWWmc5WmM4Y1BpUnc0WGt1Xy1peFpoV0hIcklLcGJ0OTVCcm5tVW4wZ0lDQXhGM09yalR3ODZCWVhZdkJ3UU1HUFBhbWxyWjdCYUFkS2NSWmZBdmw4dU5MVjFYRDVSMnNHanRtWEJSWThPMUdacTAzU3lmR1pIRF9mYWpWVlpENzg3QmgwM09VdFZQTXZCUWtkVW1ManFVSl8xenJjOFc1VmY5VVlkYkVrX0t6NUpxWHYyMkxTbVlzNTR3MGo3WGVwSkxWelU0SjdxVWdFMXM?oc=5",
-        "last_enrichment_attempt": "2026-12-30T16:52:08.988597+00:00",
+        "last_enrichment_attempt": "2026-12-30T23:41:36.826810+00:00",
         "enrichment_status": [
             "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Bidon admite sonho de jogar fora, mas descarta saída do Corinthians na Justiça",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 17:43:19 GMT",
-        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683118/bidon-admite-sonho-jogar-europa-descarta-saida-corinthians-justica-nao-passou-pela-minha-cabeca",
-        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683118/bidon-admite-sonho-jogar-europa-descarta-saida-corinthians-justica-nao-passou-pela-minha-cabeca",
-        "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0821%2Fr1704679_1296x729_16%2D9.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNX1gxMDJUWXZUTFV3Yl9qRlE1VWJRVDEtWHFUVHpIQUpUcE40a1NVUjdRMHpFLVlQRXpqQkdCREI2TUk0X2wwWU5ybkxta1FnMk9lNXk5a0pLZ2FUR1pnS2ZmREJxaGg2dFVBTkpoem9SbVlraDd0eGIwVU81UFVXY3lsRU0waC1WSk1pemh0VEtzLUJWRVNpQ0hQaXhhQ1hnUG9rSXdQUUpicEpnYmxHZXlYMFdpbWV2bG82TVdwcDRFODRaVm11R0NKZk9mR0hTMURrTFJlNXBuUUVVZ0JBVkdzM2JSV0Y5QlF5V29wMDBMQQ?oc=5",
-        "last_enrichment_attempt": "2026-12-28T17:52:04.165234+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
         ],
         "related_sources": []
     }
