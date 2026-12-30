@@ -1,5 +1,20 @@
 [
     {
+        "title": "Corinthians fecha patrocínio de R$ 8 milhões por ano até 2029",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Wed, 30 Dec 2026 19:45:58 GMT",
+        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/30/corinthians-fecha-patrocinio-de-r-8-milhoes-por-ano-ate-2029.ghtm",
+        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/30/corinthians-fecha-patrocinio-de-r-8-milhoes-por-ano-ate-2029.ghtm",
+        "image": "https://conteudo.imguol.com.br/c/esporte/51/2024/05/28/bandeirinha-de-escanteio-da-neo-quimica-arena-com-o-simbolo-do-corinthians-1716930366042_v2_615x300.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOakw5di1lZmF6clUxZDV6VmZobmhTQ2pzR0xNVG96bGFaSF9seGVZWUwxRndYMHBMTlZHMmhuRjJZOTRuWDNHeHpia3UtYzBpcDREOVRjazZ5SDg1V1E1QUxSM1lNMkdDeGhZcGctTnNyUzVTR0tKS2cyVVctclZlby02YUZ1R05nTFFMWC1UeG5vWkg5Q0phdDdTU1M4eFdCcU9ZaWNhcEVsWGN5ek1pakVta0lva05pX0txVTBNSkVwSGItQ0J3bDEyejk?oc=5",
+        "last_enrichment_attempt": "2026-12-30T19:54:48.451107+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Zinho critica Corinthians por saída de André: 'Se fosse do Palmeiras'",
         "source": "LANCE!",
         "language": "Portuguese",
@@ -42,7 +57,9 @@
         "last_enrichment_attempt": "2026-12-30T18:55:15.897977+00:00",
         "enrichment_status": [
             "unknown_publisher"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Corinthians fatura milhões com vendas, mas segue impedido de contratar",
@@ -210,9 +227,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546803/corinthians-anuncia-acordo-de-patrocinio-com-empresa-de-consorcio",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVR6OHZkclFzc0FWbjdLcHIzakNfbFFsVzAwRmg1UzctX2FEUkZsLS1ubVlVMUJlTUp6ZDIweEJUQ2ZkSFpfVGtYNjBpTEhVQ19sREk0eHNNM2Fadmk5WDhvamRQdDZJNmJ0UjlxSGtSS1l5Nk8tbm96VzE4ckxHaEo5ZkZCYUkwZ1haUTRJRVN1bGZMMlRTMk9wQkZlYjZxRkJTUDdLSElzTjkzbEU3VFZzRllCeDA2LUZpSXp4VDVqdw?oc=5",
-        "last_enrichment_attempt": "2026-12-30T13:38:46.320470+00:00",
+        "last_enrichment_attempt": "2026-12-30T19:54:48.451926+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -367,7 +383,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546788/volante-do-corinthians-embarca-a-italia-para-concluir-transferencia-ao-napoli-diz-jornalista",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM042N3MzRUNPbEEydHJXYXc3bk8zVjJEQ2wxcGRFVFhobWE2MDZpd1ktZmVIaEtJZjg2a28xdHJoSThPd3lxSm5Sc3Y2NXFlN0xaNGRqWWdsOG1ZVFZXbWRvQmFMdGhYVUNQeUFTem9VTVlDeTRuTHI5dGQ2ZEpZNlg1NUtTNUl3UFNubXBrb3FDN0FlOTlDYU1yc2Z2ZGNNX0VxaUZjQnd1S2ZXaWpZNTNVUWJRcEpWTGRxQUJTQVBhckxqLU9yNXlrVFN6bl8zN3dhQVJ0RnFGMzdISkNWVi1LTC11UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-30T13:38:46.309843+00:00",
+        "last_enrichment_attempt": "2026-12-30T19:54:48.456090+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -402,9 +418,8 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2NqdlItVEo0NlkyQ1liUmIzVkxxN1M0aGE1d1JYY0RLQ1lHUEV2Tjg4dUtMelJpWlRrckNhYnd4U3RMbUVjQ1lKUDRFcXB4RU9NUTRHaWZ1S0xWdEk5SXVjckZucEVEamZXR29ndkNHN1p5WF9SUzdSTWY5eGszZndsa2RMNXVtbkI5OFFQOVYzM2YzVDM0ak1pVFl0YjNpdllqUWVhTnlaeDlJeXNJTHFnb2FUMzVMY1NZQTRlOXROVkpRN3NpcVVjbEZ6QnRpblJ1RGR1MlU1WTA?oc=5",
-        "last_enrichment_attempt": "2026-12-30T13:38:46.369813+00:00",
+        "last_enrichment_attempt": "2026-12-30T19:54:48.457450+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ]
     },
@@ -605,7 +620,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546688/marcelinho-carioca-critica-temporada-de-camisa-10-do-corinthians-e-contesta-contrato",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUC12NXV3N0pOc2ZqZ1Zyb2tPVGVCdk84YVpNbmstWVJpcnFEUEpoNzJUakVtby1rNFZ6eG5zcjJRVmstSS1CVkFfT3BnQk1DRGNzbkNSNlZWNnY4NUZzdGpUTG80bXZxYW5RazMzNjBXZmZUcW4zLUZRY3hHNVFTSUVESVNiSXAxcmZuMVdjOWlpaFhKNGgtcUxzSElMVy12S2E0SDJlNE5ZR3I5WEN5eWdyTTR4enRLWklndXFEY1BVQTB4Ml9od2V5OXhBMjExOFlVbUItMmI4Vk0?oc=5",
-        "last_enrichment_attempt": "2026-12-30T13:38:46.304716+00:00",
+        "last_enrichment_attempt": "2026-12-30T19:54:48.484150+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -620,7 +635,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546773/clube-turco-prepara-nova-proposta-por-atacante-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPck5HbUxXY1QzSV9BbElXcWQtUFZ5Wi1Tc1o0T2tONFF2cEZFTW9ZdDdtYnQ3OHctZEdMWTBWeERoVHF6b0w2YnBwcTJuanpZTDZlSFJKTlJKQjlQS3ZBaURpeTFWOUFoa2ZzYU5YMmk1WThCSXBPUG84X2NsYUx3X21fU1JiaUNMWlhnMXhOelEyMjl6eEhKdnlHcTBFUVZic3dWNGk5ZVppNURHOE1ILW5BQlhtR0FUSXBlYg?oc=5",
-        "last_enrichment_attempt": "2026-12-30T13:38:46.325747+00:00",
+        "last_enrichment_attempt": "2026-12-30T19:54:48.496669+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -690,7 +705,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546735/corinthians-encerra-temporada-com-o-decimo-melhor-aproveitamento-entre-clubes-da-serie-a",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOU15ekJpLWUxMU5paEJBdFBqNnRDYVJmSl9aSWxXeFl6RVRRbGlNV2NFeDlVTWhvMS1iV1Z3ZVZ0WHVQR1A2dVNlaExJSFd1RzZQbmh5Q09kWkRlenFQWEEyTVF1QWk5U1NkYW52ODJyQ2c1dUlVMTNBNFh3bTZjZGdRRDhGNktUZjFGWEFKZ1RXY3VpanBXN1pBek1Cam5zTkEySmZJTWdVLUd0OVhnbkVHS0ZhdFgxQUw2R2ZoQkRRbU5jbjZvZGxxSzcwUnAxM3R2NkVuZWZOQjBOTDNhMA?oc=5",
-        "last_enrichment_attempt": "2026-12-30T13:38:46.333453+00:00",
+        "last_enrichment_attempt": "2026-12-30T19:54:48.501192+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -981,7 +996,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/romualdo-pontes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ2ptbDRQNlpfVkdNeUs1SkNzWmJ0MnRUTDg4UVFZR0dZUGZPb05VWmdFRXZkcnZqamlNV3hWVWNjNDZ5SklFRHhnbUo4WFBhbk55WHNxWDhRSWk4cUJrcTNIS2NPNXlfU050M3kwdmNQNmF0b2lRdE5HUHNONUZQag?oc=5",
-        "last_enrichment_attempt": "2026-12-30T13:38:46.350054+00:00",
+        "last_enrichment_attempt": "2026-12-30T19:54:48.496294+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1608,34 +1623,6 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians faz jogo duro para negociar atacante alvo do futebol europeu! André Hernan e Bruno Andrade trazem os detalhes do mercado alvinegro",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 16:28:57 GMT",
-        "link": "https://www.espn.com.br/video/clipe?id=17682889",
-        "publisher_url": "https://www.espn.com.br/video/clipe?id=17682889",
-        "image": null,
-        "related_sources": [
-            {
-                "source": "ESPN Brasil",
-                "title": "Corinthians faz jogo duro para negociar atacante alvo do futebol europeu! André Hernan e Bruno Andrade trazem os detalhes do mercado alvinegro",
-                "link": "https://www.espn.com.br/video/clipe/_/id/17682889",
-                "published": "Mon, 28 Dec 2026 16:05:58 GMT"
-            },
-            {
-                "source": "ESPN Brasil",
-                "title": "Corinthians faz jogo duro para negociar atacante alvo do futebol europeu! André Hernan e Bruno Andrade trazem os detalhes do mercado alvinegro",
-                "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBraF9rd0tHYU9GN204bzlkcE50VFVacnJSb3dJbTlpNkU0QUtJVENMaE5tY1ItMFJaeGVwRUVQc01aQ2RoeG51d0Q4V3hJbFNzOUdCMGM0UmtqYndleUE?oc=5",
-                "published": "Mon, 28 Dec 2026 16:05:58 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40RmhFSHpOTFo3LUtmWnoxNGZIeWdEeVNNYUsyTURpdVlrNk9CQ2QwOU92Y0V3WmFTRnlEMkstS3pLNmxhZWNDSnNSWVFoU1BrZHpDTUFpSFlmVHc?oc=5",
-        "last_enrichment_attempt": "2026-12-30T18:55:16.226778+00:00",
-        "enrichment_status": [
-            "no_image_metadata"
         ]
     }
 ]
