@@ -1,12 +1,30 @@
 [
     {
+        "title": "Negociações na janela rendem valor milionário ao Corinthians",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Wed, 30 Dec 2026 10:30:00 GMT",
+        "link": "https://www.lance.com.br/corinthians/negociacoes-na-janela-rendem-valor-milionario-ao-corinthians.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/negociacoes-na-janela-rendem-valor-milionario-ao-corinthians.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Andre-Corinthians-aspect-ratio-512-320-3.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR2R0TG1iaW9RWUZPQkZjYkRHbUw2ZmVoNE1Nby1iSXdNNWd5Wm9Mc3JrWUZ5NlBtek5Oa3VyMzl3ZjNOeDlFOEx3c1BGQkJXSHJ6ZWF2aFkwLW11c2NvZzlQNV9PUlBLdHFqdkE3TGt0WW92WldnbUg3N0VxMmlxRW5wRnJiV1cybXFFZlo2Zm1ZTkxfeV8yaUdYSm1iRTdYRlEwQw?oc=5",
+        "last_enrichment_attempt": "2026-12-30T11:22:01.624327+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Raio-X do Corinthians em 2026: aproveitamento, artilheiros e números da temporada",
         "source": "Gazeta Esportiva",
         "language": "Portuguese",
         "published": "Wed, 30 Dec 2026 10:00:36 +0000",
         "link": "https://www.gazetaesportiva.com/times/corinthians/raio-x-do-corinthians-em-2026-aproveitamento-artilheiros-e-numeros-da-temporada/",
         "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/raio-x-do-corinthians-em-2026-aproveitamento-artilheiros-e-numeros-da-temporada/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/251049.webp"
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/251049.webp",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Paz diz que saída do Corinthians o surpreendeu e pensa em voltar no futuro",
@@ -405,7 +423,14 @@
             "modern",
             "photo_found"
         ],
-        "related_sources": []
+        "related_sources": [
+            {
+                "source": "BOL",
+                "title": "Corinthians muda operação e negocia venda de Gui Negão por R$ 22 milhões",
+                "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdzlhYXlhZ0xrSjF3dUthSVRFeVJCdGVzbVhaR2tOeHFKZGhUek01Y3R3SXlIUFlGTmxpS3FIejdqRE9SQVYzY1hOakNHNTROUUZtZm9jeWRPSG1IRHpOY0FBVmRmRHNzMHNweV91bWxOVjFiX1N0VmdJOHJZQ2lWM2hDRUdubTNpd3FtRE51WXlpRHBXRTNuN3dLZURFTVNKVHlkOW9raTVfajhGYllVRTlEbng1MnBaay1BSUFSM1BTZ9IBwgFBVV95cUxOdzlhYXlhZ0xrSjF3dUthSVRFeVJCdGVzbVhaR2tOeHFKZGhUek01Y3R3SXlIUFlGTmxpS3FIejdqRE9SQVYzY1hOakNHNTROUUZtZm9jeWRPSG1IRHpOY0FBVmRmRHNzMHNweV91bWxOVjFiX1N0VmdJOHJZQ2lWM2hDRUdubTNpd3FtRE51WXlpRHBXRTNuN3dLZURFTVNKVHlkOW9raTVfajhGYllVRTlEbng1MnBaay1BSUFSM1BTZw?oc=5",
+                "published": "Tue, 29 Dec 2026 17:04:56 GMT"
+            }
+        ]
     },
     {
         "title": "Corinthians encerra temporada com o décimo melhor aproveitamento entre clubes da Série A",
@@ -475,7 +500,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131237/corinthians-inicia-mudancas-para-2027-presidente-interino-confirma-vendas",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNHhBUGxzaWFGbVRlcnhhV2hobHQwQ3pYR1Ezd1FHRzhFSlJYRVI4UEE4dTY5c0VHVDhLYkVjT3ZJN0E3X1lRbU1lV3FYcE9aQ2poQmt6aDNESFZTRFB6R2tyZklyUUp1QnVrdVlPa3lyOEZaS1lvS3pfcjNwVFZGeURHNlFTNUV0YWN6elhHZWhaaGhNWDdnVXplRGppcURROGFzS0l6Q3FMZTQ5aFh3eDlBV0FmSm9NdUl6OXd3b1J2Mi1CNmxWRjdB?oc=5",
-        "last_enrichment_attempt": "2026-12-30T05:00:04.113012+00:00",
+        "last_enrichment_attempt": "2026-12-30T11:22:01.151361+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -632,7 +657,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/murilo-pacheli",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04YkpLak5qa2lfRXhGSUJQSzNFLTBRN1FEVFgyZGZtbFdseG53VWF1RVFMNXg5YTFhYUJFS1RwV25VTE1WeEVSYWFpYzF4OUJLaFp5ZkFDUS1LTzlkRDdhM3dqanFDaURjWExJNmFPNlRtcFZnN0pvMmNLVTE1a0k?oc=5",
-        "last_enrichment_attempt": "2026-12-30T05:00:04.117167+00:00",
+        "last_enrichment_attempt": "2026-12-30T11:22:01.152623+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -808,7 +833,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/malu-lima1",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfbnpDZ3JOeFRLbF82YmJZaWZGR2JnNWNBejRZUVM3QWRKdFpyUklfUmVIRHh4SVdlN3F3bW9pWVdRbUtmLVB4Q1ZKbjJJWVdyWlF4VU1tb3I4YmhrV2VsNmdOOHYxM0RxY3IyejVDUmRUSWdkdm5TT0dB?oc=5",
-        "last_enrichment_attempt": "2026-12-30T05:00:04.122494+00:00",
+        "last_enrichment_attempt": "2026-12-30T11:22:01.150899+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1603,21 +1628,6 @@
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc20wcV9OWEVObDNOQV9UZEhBQ3VhLVYtR05zeEFzQjlyaHhib0N1OGJQc0ZqQzRxYmNva0xuazFsSmNXVlo4TFFxMXcxVnNSSTdtRXdMUElrbUF1X0pWZTdXOXZJcTJMRHRYbkQyc3ZvLVYzV21aTktWNmJyNXRXZ19PUzd0V3RfNEt6T0xMZ0dqQ3lVOE5BalhfT1JvM0M5V2t4LWNzcEJaWl92ei12d01naWhZSnphT0VzdTlvN3lPNy1WWE16d3BzM2t6b0xxdE1MNkFzc2tlNXlxNjEwTWRvMkRMTldkN2c?oc=5",
         "last_enrichment_attempt": "2026-12-30T05:56:56.237833+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians encaminha acordo com Napoli pela venda de André Luiz",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 13:00:00 GMT",
-        "link": "https://www.meutimao.com.br/videos-do-corinthians/131228/corinthians-encaminha-acordo-com-napoli-pela-venda-de-andre-luiz",
-        "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131228/corinthians-encaminha-acordo-com-napoli-pela-venda-de-andre-luiz",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObm1qbVViOHB1TzU2eklNc2ZDTTE5cmIyQ2M2aVFXeHRTUi1FMUhVa3g4S1JTZ3gzRGVrcDNkdWF3SVdxQ0dzdXI4MkNJOFRXX2V4U1ZrclBMdEc3LUtfY2tJRThvdzA2bVdvWUJqMVRfekVBb1JrVHVlNWRJZkVQMUFFeE1kOTBhSl90bS1tYkZxVm5peS1KZHlaM1pkT2Q4WTctbVhmdEVIS3p4WmkzNjFBV2o0dkVzOWtJcHVR?oc=5",
-        "last_enrichment_attempt": "2026-12-30T05:56:56.254759+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
