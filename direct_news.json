@@ -12,7 +12,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Volante do Corinthians embarca à Itália para concluir transferência ao Napoli, diz jornalista",
@@ -615,9 +616,8 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM0pDNGFrQlZGTS1IVC1MMEJoMFEzdEphVWVsSDR2enh2ODRWQjE4NWxjMjBhVVBURnZyRnd5V3FkckR2TkpUQTlRbmlITUZvQnAxc05mS0gyXzJVN2ZhY1NGMWVDOXlIcC1hNVY5WEhiVFU0cjE5N1NINU9YNUszbjVZYw?oc=5",
-        "last_enrichment_attempt": "2026-12-29T20:50:04.988119+00:00",
+        "last_enrichment_attempt": "2026-12-30T02:56:11.492856+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ]
     },
