@@ -1,5 +1,38 @@
 [
     {
+        "title": "Corinthians anuncia patrocínio de R$ 24 milhões com a Ademicon e terá consórcio exclusivo",
+        "source": "InfoTimao",
+        "language": "Portuguese",
+        "published": "Wed, 30 Dec 2026 13:15:05 GMT",
+        "link": "https://www.infotimao.com.br/post/corinthians-ademicon-patrocinio-24-milhoes-consorcio-2029",
+        "publisher_url": "https://www.infotimao.com.br/post/corinthians-ademicon-patrocinio-24-milhoes-consorcio-2029",
+        "image": "https://static.wixstatic.com/media/9d39e6_5d55399b66f5458681a6187c3e960cc9~mv2.jpg/v1/fit/w_1000,h_720,al_c,q_80/file.png"
+    },
+    {
+        "title": "Corinthians anuncia novo patrocinador para a camisa até 2029",
+        "source": "Gazeta Esportiva",
+        "language": "Portuguese",
+        "published": "Wed, 30 Dec 2026 13:04:30 +0000",
+        "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-anuncia-patrocinio-ademicon-tres-anos/",
+        "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-anuncia-patrocinio-ademicon-tres-anos/",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/1798633860f29a179746902e331572c483c45e5086.webp"
+    },
+    {
+        "title": "Corinthians anuncia acordo de patrocínio com empresa de consórcio",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Wed, 30 Dec 2026 12:42:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546803/corinthians-anuncia-acordo-de-patrocinio-com-empresa-de-consorcio",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546803/corinthians-anuncia-acordo-de-patrocinio-com-empresa-de-consorcio",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVR6OHZkclFzc0FWbjdLcHIzakNfbFFsVzAwRmg1UzctX2FEUkZsLS1ubVlVMUJlTUp6ZDIweEJUQ2ZkSFpfVGtYNjBpTEhVQ19sREk0eHNNM2Fadmk5WDhvamRQdDZJNmJ0UjlxSGtSS1l5Nk8tbm96VzE4ckxHaEo5ZkZCYUkwZ1haUTRJRVN1bGZMMlRTMk9wQkZlYjZxRkJTUDdLSElzTjkzbEU3VFZzRllCeDA2LUZpSXp4VDVqdw?oc=5",
+        "last_enrichment_attempt": "2026-12-30T13:38:46.320470+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Negociações na janela rendem valor milionário ao Corinthians",
         "source": "LANCE!",
         "language": "Portuguese",
@@ -104,6 +137,14 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
+        ],
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Jogos do Corinthians com presença de Josue Oliveira",
+                "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWmdEZWJDMUgwMzRMTFVBRE9LaC1adTdxOVhCUG9ja2dnLUw0Y0owUE5UVnpPWGFXTzFSRllJbEdRU1hMY1NCOTcwYlBoMVIzenYweFZtWnh4aVV0d3FGdF9LMERIRnNkc05fcUxPU3RvUVdjS0dmNllySWt4YUp0OUJvc0RWYWxvLUxycUpBVQ?oc=5",
+                "published": "Tue, 29 Dec 2026 19:55:06 GMT"
+            }
         ]
     },
     {
@@ -142,7 +183,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546788/volante-do-corinthians-embarca-a-italia-para-concluir-transferencia-ao-napoli-diz-jornalista",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM042N3MzRUNPbEEydHJXYXc3bk8zVjJEQ2wxcGRFVFhobWE2MDZpd1ktZmVIaEtJZjg2a28xdHJoSThPd3lxSm5Sc3Y2NXFlN0xaNGRqWWdsOG1ZVFZXbWRvQmFMdGhYVUNQeUFTem9VTVlDeTRuTHI5dGQ2ZEpZNlg1NUtTNUl3UFNubXBrb3FDN0FlOTlDYU1yc2Z2ZGNNX0VxaUZjQnd1S2ZXaWpZNTNVUWJRcEpWTGRxQUJTQVBhckxqLU9yNXlrVFN6bl8zN3dhQVJ0RnFGMzdISkNWVi1LTC11UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-30T07:10:11.237225+00:00",
+        "last_enrichment_attempt": "2026-12-30T13:38:46.309843+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -161,6 +202,29 @@
         "related_sources": []
     },
     {
+        "title": "Ídolo do Corinthians afirma que Yuri Alberto deixará o clube pelas portas dos fundos",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Tue, 29 Dec 2026 22:33:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546746/idolo-do-corinthians-afirma-que-yuri-alberto-deixara-o-clube-pelas-portas-dos-fundos",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546746/idolo-do-corinthians-afirma-que-yuri-alberto-deixara-o-clube-pelas-portas-dos-fundos",
+        "image": null,
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Ídolo do Corinthians aponta que Yuri Alberto deixará o clube pelas portas dos fundos",
+                "link": "https://www.meutimao.com.br/noticias-do-corinthians/546746/idolo-do-corinthians-aponta-que-yuri-alberto-deixara-o-clube-pelas-portas-dos-fundos",
+                "published": "Tue, 29 Dec 2026 21:35:20 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2NqdlItVEo0NlkyQ1liUmIzVkxxN1M0aGE1d1JYY0RLQ1lHUEV2Tjg4dUtMelJpWlRrckNhYnd4U3RMbUVjQ1lKUDRFcXB4RU9NUTRHaWZ1S0xWdEk5SXVjckZucEVEamZXR29ndkNHN1p5WF9SUzdSTWY5eGszZndsa2RMNXVtbkI5OFFQOVYzM2YzVDM0ak1pVFl0YjNpdllqUWVhTnlaeDlJeXNJTHFnb2FUMzVMY1NZQTRlOXROVkpRN3NpcVVjbEZ6QnRpblJ1RGR1MlU1WTA?oc=5",
+        "last_enrichment_attempt": "2026-12-30T13:38:46.369813+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Corinthians anuncia Pedro La Ferreira como novo superintendente de Comunicação",
         "source": "InfoTimao",
         "language": "Portuguese",
@@ -170,21 +234,6 @@
         "image": "https://static.wixstatic.com/media/9d39e6_01745c80e35a4668847608a8335c5210~mv2.jpg/v1/fit/w_1000,h_720,al_c,q_80/file.png",
         "discovery_url": null,
         "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Ídolo do Corinthians aponta que Yuri Alberto deixará o clube pelas portas dos fundos",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Tue, 29 Dec 2026 21:35:20 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546746/idolo-do-corinthians-aponta-que-yuri-alberto-deixara-o-clube-pelas-portas-dos-fundos",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546746/idolo-do-corinthians-aponta-que-yuri-alberto-deixara-o-clube-pelas-portas-dos-fundos",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQekJ3SW12NEpOTHhKLURkME92VWJ6UUQtRWZmd2pNYmYtMDYwakRqWk9BYzRxU1NGSlBpTVhDc3FXYWhMcGxxa19ZcHlja2t6MEJEcjJMSjBwTWp1ZS1QbkpGLUNiYnpOSGlUQi1CVEllYmt1azlBbFd3eVJoM0U5U2lITnU0aDM0TDlRWEJsRUN5VlQxTERtdGV5eW1OcXFRYW9yZEtoeVA0VlUzaHNRNFFzanBOa2g1SUlUREw3bnQ1bmxWYVJrQ1UyUjJDbFo5d1R5T0J2VlNJZnc?oc=5",
-        "last_enrichment_attempt": "2026-12-30T10:25:21.121512+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
         "related_sources": []
     },
     {
@@ -372,7 +421,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546688/marcelinho-carioca-critica-temporada-de-camisa-10-do-corinthians-e-contesta-contrato",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUC12NXV3N0pOc2ZqZ1Zyb2tPVGVCdk84YVpNbmstWVJpcnFEUEpoNzJUakVtby1rNFZ6eG5zcjJRVmstSS1CVkFfT3BnQk1DRGNzbkNSNlZWNnY4NUZzdGpUTG80bXZxYW5RazMzNjBXZmZUcW4zLUZRY3hHNVFTSUVESVNiSXAxcmZuMVdjOWlpaFhKNGgtcUxzSElMVy12S2E0SDJlNE5ZR3I5WEN5eWdyTTR4enRLWklndXFEY1BVQTB4Ml9od2V5OXhBMjExOFlVbUItMmI4Vk0?oc=5",
-        "last_enrichment_attempt": "2026-12-30T07:10:11.244386+00:00",
+        "last_enrichment_attempt": "2026-12-30T13:38:46.304716+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -387,7 +436,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546773/clube-turco-prepara-nova-proposta-por-atacante-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPck5HbUxXY1QzSV9BbElXcWQtUFZ5Wi1Tc1o0T2tONFF2cEZFTW9ZdDdtYnQ3OHctZEdMWTBWeERoVHF6b0w2YnBwcTJuanpZTDZlSFJKTlJKQjlQS3ZBaURpeTFWOUFoa2ZzYU5YMmk1WThCSXBPUG84X2NsYUx3X21fU1JiaUNMWlhnMXhOelEyMjl6eEhKdnlHcTBFUVZic3dWNGk5ZVppNURHOE1ILW5BQlhtR0FUSXBlYg?oc=5",
-        "last_enrichment_attempt": "2026-12-30T07:10:11.231645+00:00",
+        "last_enrichment_attempt": "2026-12-30T13:38:46.325747+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -457,7 +506,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546735/corinthians-encerra-temporada-com-o-decimo-melhor-aproveitamento-entre-clubes-da-serie-a",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOU15ekJpLWUxMU5paEJBdFBqNnRDYVJmSl9aSWxXeFl6RVRRbGlNV2NFeDlVTWhvMS1iV1Z3ZVZ0WHVQR1A2dVNlaExJSFd1RzZQbmh5Q09kWkRlenFQWEEyTVF1QWk5U1NkYW52ODJyQ2c1dUlVMTNBNFh3bTZjZGdRRDhGNktUZjFGWEFKZ1RXY3VpanBXN1pBek1Cam5zTkEySmZJTWdVLUd0OVhnbkVHS0ZhdFgxQUw2R2ZoQkRRbU5jbjZvZGxxSzcwUnAxM3R2NkVuZWZOQjBOTDNhMA?oc=5",
-        "last_enrichment_attempt": "2026-12-30T07:10:11.233076+00:00",
+        "last_enrichment_attempt": "2026-12-30T13:38:46.333453+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -748,7 +797,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/romualdo-pontes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ2ptbDRQNlpfVkdNeUs1SkNzWmJ0MnRUTDg4UVFZR0dZUGZPb05VWmdFRXZkcnZqamlNV3hWVWNjNDZ5SklFRHhnbUo4WFBhbk55WHNxWDhRSWk4cUJrcTNIS2NPNXlfU050M3kwdmNQNmF0b2lRdE5HUHNONUZQag?oc=5",
-        "last_enrichment_attempt": "2026-12-30T07:10:11.248250+00:00",
+        "last_enrichment_attempt": "2026-12-30T13:38:46.350054+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1492,7 +1541,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546664/corinthians-aparece-entre-clubes-da-serie-a-sem-reforcos-encaminhados-para-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYlIweE5lSmJCQWp1MWxFdk9PM2R4ZTMycDhWSmZMclhMWTZvV1JvbXBpcEJneC0wZ2xjdGV5dXRYc216ajVLN210Z1poLTh5aXdZMUdESkoxdUNYMGdhd3VXMnFmaEstYmNJLUtMb0VISDk4c2VUTmpxR3NQMEZWR1pBblBjNjJPYmJRZTFuZjdNYTFFWlRUTENWTGVGTTJXajlCMEdha1RDNDhsTVBkazdTcERnVGwwLWZUZmFVUFlMaHhBZ3pMWElEUGM1Qy1wT3pDNw?oc=5",
-        "last_enrichment_attempt": "2026-12-30T07:10:11.260614+00:00",
+        "last_enrichment_attempt": "2026-12-30T13:38:46.354489+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1523,7 +1572,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131231/corinthians-aumenta-seu-percentual-e-encaminha-venda-de-andre-ao-napoli",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSm9SVXBZcXhOZG1ZamNvZXlOZlF2ZEFGeDhxREg2SjhMNTg2WHhKSVc3d2w1RnJfVnY5dDBtRXhRazFpOUVfMlNDNzgzRmlMQ04wWHVwUzdyUGlxQUZ5Y2xqTEdjc3l1WHlaYWFSaWRRcGdhbTlvdkZjS0dRaGxLY2VqOEVQa0twdDY1dFlGOHFIS2hiaDcxTkhLNmhCOS1Ra00xaEFZUmJ0d2tKOEVpeHFCSlJsZW82alpKX0F0bGR6aHNPMGNJ?oc=5",
-        "last_enrichment_attempt": "2026-12-30T07:10:11.268145+00:00",
+        "last_enrichment_attempt": "2026-12-30T13:38:46.356810+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1585,49 +1634,6 @@
         "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/3ZTJBM254NEFRL63EK5THQQTSA.jpg?smart=true&auth=a8ab75e9cafba99494230f8fcda6733d1c231dff8c2d8e0bea3da77d81835880&width=1200&height=630",
         "discovery_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmpqS2hSallhcU5JY1NFc2t6VzRwOU1uMkI5ck9GWUp5OVpqYTBUMlFvdUhLOWxYTkdLTVpwMnlXV0dFS0wyX3Vvb2FyalFMdmxNNDVlaUlKaHFySjlNVnI4RHBuRElaUDhKVTdfTTFsSWYxM3o0T2FIckhLNVl2WWlIMzZFWV9kSVE0YzF1bTY1S2I5Ym9TMHJ5SVI0bTBMUFR4SzBBbFI?oc=5",
         "last_enrichment_attempt": "2026-12-28T15:54:53.039070+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Saiba quais são os dois transfer bans que ainda impedem o Corinthians de contratar",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 14:05:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546606/saiba-quais-sao-os-dois-transfer-bans-que-ainda-impedem-o-corinthians-de-contratar",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546606/saiba-quais-sao-os-dois-transfer-bans-que-ainda-impedem-o-corinthians-de-contratar",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZGthRV91WWwtbEZrRDc5SmdQWWhjdEFvLTdRTkhNZjRlUjNNd2JvVjhqUzZKWWc0cnE1Tk04ZVctcmRnOGJ1YmcwZGxZZnJtSmVGa2hyb0U4MGk4YllHR0dxR1I5Q0F2RjV3NzZlczhNTm1LbEhQUmxCdTlBYWlxajJHMDAyY0ZIM09QbTdmQ2tRRUZnalowVXFSV0xHNW1hdTJnUXg1Z0Q1Snpobmh5cEhDLTc2T0lXdXpON1daSjZyZHJUcVFZWVd4S3R5emctS1hzUWZSdHQ?oc=5",
-        "last_enrichment_attempt": "2026-12-30T12:20:00.279329+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Ídolos do Corinthians analisam saída de Yuri Alberto e dizem por que fariam diferente: \"Amor pela instituição\"",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 14:00:01 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/idolos-do-corinthians-analisam-saida-de-yuri-alberto-e-dizem-por-que-fariam-diferente-amor-pela-instituicao.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/idolos-do-corinthians-analisam-saida-de-yuri-alberto-e-dizem-por-que-fariam-diferente-amor-pela-instituicao.ghtml",
-        "image": "https://s2-ge.glbimg.com/C49jJBZobm_PiPsadmBvq-nO6-A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/t/LRECfdRs2jfvNUFd8BcA/rib8567.jpg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Alvo do São Paulo, Adson foi revelado pelo Corinthians e passou pelo futebol francês",
-        "source": "LANCE!",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 13:00:00 GMT",
-        "link": "https://www.lance.com.br/sao-paulo/alvo-do-sao-paulo-adson-foi-revelado-pelo-corinthians-e-passou-pelo-futebol-frances.html",
-        "publisher_url": "https://www.lance.com.br/sao-paulo/alvo-do-sao-paulo-adson-foi-revelado-pelo-corinthians-e-passou-pelo-futebol-frances.html",
-        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Adson-Corinthians-aspect-ratio-512-320.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQnA4SlRQREVfVnpwWXF2clRrNkNobWNWTllrS21VMHJLSXVMd2lyLXdTRFRrME5RdlJUeUxpb3RHWHdNWVpBYmdzMmRhOHd4VnFfMktyQjJCa2I5OVdrM1dteVVFSGtjY2lvVlNfOG82b0xFLUpaVE1YQjZqcDdNYlJGVkFxajhqU0hHNm9YX0ZwVTE3NE1SRnpYYVU5WUV6YmJ5M0dndU9ScDZSa3ROdC1oZU9NclNMWEhvQ3pqSlM?oc=5",
-        "last_enrichment_attempt": "2026-12-28T13:45:37.658426+00:00",
         "enrichment_status": [
             "modern",
             "photo_found"
