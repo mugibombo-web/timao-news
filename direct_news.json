@@ -1,5 +1,20 @@
 [
     {
+        "title": "Duda Sampaio se despede do Corinthians e destaca legado no clube",
+        "source": "R7 Esportes",
+        "language": "Portuguese",
+        "published": "Wed, 30 Dec 2026 20:09:00 GMT",
+        "link": "https://esportes.r7.com/futebol/duda-sampaio-se-despede-do-corinthians-e-destaca-legado-no-clube-30122026/",
+        "publisher_url": "https://esportes.r7.com/futebol/duda-sampaio-se-despede-do-corinthians-e-destaca-legado-no-clube-30122026/",
+        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/F5P5MZPYJFGEZMY5ER7UVY3AIE.jpg?smart=true&auth=4400b94dec8ae42cdb0937f65d90f2132c63ae86b0d39546b748b5dd36d2db8e&width=1200&height=630",
+        "discovery_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaXM0VHJ5RWpDSkotUTVlOEg1WTYxLWh3dlJldFNVQ1BZVVQyX2x5UTh3TllJNjZPRGVUclJ1MFpSb0MyTk1Sd0pBWXRLZ1hlQ2lmRkxlVlRtb3pNWW1ncUJ0ekVxNUUtdmI0SlRWd2ZmaXN2TmRDeFppRnFzSUlIcWJkZFpCa0IyTnVYaThpdy1wazFKbXI5ajYtT2lTUVY3bUtGREMxX2Utdw?oc=5",
+        "last_enrichment_attempt": "2026-12-30T20:49:06.359582+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Corinthians fecha patrocínio de R$ 8 milhões por ano até 2029",
         "source": "UOL",
         "language": "Portuguese",
@@ -12,7 +27,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Zinho critica Corinthians por saída de André: 'Se fosse do Palmeiras'",
@@ -132,6 +148,21 @@
             "image_HTTPError"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Jogos do Corinthians com presença de Arthur Max",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Wed, 30 Dec 2026 14:56:44 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/arthur-max",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/arthur-max",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SRlJ2OW1vZ0RNdlhRQVBRSFEwdEMtZE9Bc094UXBNa1kxd0FSVldsZlgtenlSTVZWODN2MldRdlE0d2xLVXUxeGp3S2JXQVZ5TmhGWmlHYlIzdTVaTGFmNHFzOGZBU0JIVEN3RkZ0dWhTTlJaY01kT05R?oc=5",
+        "last_enrichment_attempt": "2026-12-30T20:49:05.848976+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Presidente afirma que demitiria Memphis do Corinthians: 'Não sou amigo dele'",
@@ -1578,51 +1609,5 @@
             "image_HTTPError"
         ],
         "related_sources": []
-    },
-    {
-        "title": "Breno Bidon abre o jogo sobre saída de Yuri Alberto do Corinthians",
-        "source": "R7",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 16:44:48 GMT",
-        "link": "https://www.r7.com/lance/breno-bidon-abre-o-jogo-sobre-saida-de-yuri-alberto-do-corinthians-28122026/",
-        "publisher_url": "https://www.r7.com/lance/breno-bidon-abre-o-jogo-sobre-saida-de-yuri-alberto-do-corinthians-28122026/",
-        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/3MQC2IK2XVCCDBTPRKJBOBQ3AM.jpg?smart=true&auth=2952dea973a9cf2e734c89d27ec208b60f4c1abc77cc27e928efd002ca3a8748&width=1200&height=630",
-        "related_sources": [
-            {
-                "source": "R7 Esportes",
-                "title": "Breno Bidon abre o jogo sobre saída de Yuri Alberto do Corinthians",
-                "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONDVXUUU4a1JhRTlfWXpNNE9zWUZmYjQ2TEdSaFBOcXFBMTJaWExDUUt4RFVQdEpZYjJ6d0xsSmJDYUVZeC1QV253Ulhkc3o3a0RuazNJOHFNYzFKT2F5TzR4Q3ZJaHNGMzR4TFJHbUplVTlJcVYtbHhIN092RnFiU2taNm84a3VJeWVmY2E1RWcyeWNoYTVUQkZ1djkzeFk5NDdNNGpUVGttUQ?oc=5",
-                "published": "Mon, 28 Dec 2026 16:44:48 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd19XMlhYdVpPOEVUSy03TkllaFJzSzdNcjByUS16STU5aXhELUlFUVlfbEFhVVVtckRfamE0cmhjTGFNMGpwZGVkU19JejhCc05rdHlacGVZalN3dzBpalNSZmw1SFVwNnpyQ003bkVsa3ZGS0xpem5qUUhfSDlZalkwVVVjRnMteTJIX1NpRjIwUE9ORnZKZWpRVkJIdVVxR3Rv?oc=5",
-        "last_enrichment_attempt": "2026-12-28T16:57:15.692766+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians deve assinar venda de André nesta segunda por mais de 66 milhões de reais, afirma Bruno Andrade",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 16:30:07 GMT",
-        "link": "https://www.espn.com.br/video/clipe?id=17682834",
-        "publisher_url": "https://www.espn.com.br/video/clipe?id=17682834",
-        "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/evc__20261228_no_event_name_c3053067_29d3_4443_9e1636/evc__20261228_no_event_name_c3053067_29d3_4443_9e1636.jpg",
-        "related_sources": [
-            {
-                "source": "ESPN Brasil",
-                "title": "Corinthians deve assinar venda de André nesta segunda por mais de 66 milhões de reais, afirma Bruno Andrade",
-                "link": "https://www.espn.com.br/video/clipe/_/id/17682834",
-                "published": "Mon, 28 Dec 2026 15:54:30 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3RGl0b21sVG5Bak9lWXF2cjRIQ1cyOFBPbExydUpfajR4dksyd182dXcwS1E0UXZQRnZYeGpGRzNXUjR6aExWU016R05yQ1dtTUNjbDFLZ2w0REE?oc=5",
-        "last_enrichment_attempt": "2026-12-29T11:29:02.358159+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
     }
 ]
