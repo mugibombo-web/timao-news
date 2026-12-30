@@ -1,5 +1,43 @@
 [
     {
+        "title": "Corinthians publica despedida de Duda Sampaio e destaca fim de 'primeira passagem' pelo clube",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Wed, 30 Dec 2026 22:02:48 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546822/corinthians-publica-despedida-de-duda-sampaio-e-destaca-fim-de-primeira-passagem-pelo-clube",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546822/corinthians-publica-despedida-de-duda-sampaio-e-destaca-fim-de-primeira-passagem-pelo-clube",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUklVMng2Z2h1MEJqZ1R1cUc3NkN3MERzdEduQVVQajFPWVVLWlJuUkxROWFPRWJ1RldGS2ZqdnNXdGNaMjRuTVAyRk82ZjhqMEEyNGJNZXkzTjAtek9HYjZscnJXbkhBNGlaOFB2RmVCZW1nU1ZzY2pYOEN5TjhidktGd0s0M01lZHBaNUdQSnZiNmR4WnVJV3dTdjAzaWN6c0tZRGNhdUE4RVR0YkYxbUxPdnlIVGZsbGRhN25SS0xQNDdCc240cjRXa0w3dWpnVG55Y09VUkJ6bTBLUzFSUXdXY0g?oc=5",
+        "last_enrichment_attempt": "2026-12-30T22:45:25.793730+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Corinthians lamenta a morte de Diógenes, do Santos, e das demais vítimas de Búzios",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Wed, 30 Dec 2026 21:00:00 GMT",
+        "link": "https://www.meutimao.com.br/videos-do-corinthians/131245/corinthians-lamenta-a-morte-de-diogenes-do-santos-e-das-demais-vitimas-de-buzios",
+        "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131245/corinthians-lamenta-a-morte-de-diogenes-do-santos-e-das-demais-vitimas-de-buzios",
+        "image": null,
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "Corinthians lamenta a morte de Diógenes, do Santos, e das demais vítimas de Búzios",
+                "link": "https://www.meutimao.com.br/videos-do-corinthians/131243/corinthians-lamenta-a-morte-de-diogenes-do-santos-e-das-demais-vitimas-de-buzios",
+                "published": "Wed, 30 Dec 2026 15:00:00 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZnlFN1NnMUFhTjY5R2ZpZUdGaDVTTmprTWRIdEoyTk84aEtCSDV5Rm1TR2ZWdHFHdm5PdW5JVi05UllfWTMxQmVNZ1lDRUV1U2VBcnh1dkV3TW1YM1M5RFNkV2JoXzY5c09KNGJ3aXI3Y0xnTC1uRHFkekVYaWdRT19pWjZXVlhTUmJ1Wkp6T2ExSlUwY0IxZmRkcEZLbmFfZmtXWF9QV1MzSnlmQ0JwZkN1SUxBZFVVS0taeFpOUWpWeDNSR1A3S1hoUGVQWG9CQm9R?oc=5",
+        "last_enrichment_attempt": "2026-12-30T22:45:25.750269+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Duda Sampaio se despede do Corinthians e destaca legado no clube",
         "source": "R7 Esportes",
         "language": "Portuguese",
@@ -143,27 +181,11 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546811/corinthians-oficializa-saida-de-duda-sampaio-em-transferencia-recorde",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaHM2QWJsam9NbExEcnJjNG9hV0VlTUR1c2lOYjFsbmlUOTdLMzAxS2lmSVNuR1plODZ1cm5tLVAzMDlrMXZkbFV1YWZJdUtZSFl2TmRWSmtsV0pUS0FWVm9FZ3lhZ19KajhCRHc5RE1fUmVuMVphamR2RmZiSnYzT0hRaWJVOGE4YlRRUmhadUlFOXJHa1hqNjBwczNaZC0wY2ExTDNtYkctRFB4TWRPM1FVZmI0al95Nnd5Uk55YmgyMEJZLUdN?oc=5",
-        "last_enrichment_attempt": "2026-12-30T15:54:31.320290+00:00",
+        "last_enrichment_attempt": "2026-12-30T22:45:25.623141+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
-    },
-    {
-        "title": "Corinthians lamenta a morte de Diógenes, do Santos, e das demais vítimas de Búzios",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Wed, 30 Dec 2026 15:00:00 GMT",
-        "link": "https://www.meutimao.com.br/videos-do-corinthians/131243/corinthians-lamenta-a-morte-de-diogenes-do-santos-e-das-demais-vitimas-de-buzios",
-        "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131243/corinthians-lamenta-a-morte-de-diogenes-do-santos-e-das-demais-vitimas-de-buzios",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcHFxaDd4STN0WGd6cVd2VUpmUzg2ZjdhcjVzNTJ0ZDREeERfRUdla000cEpyTXhVVnoxZldSdF85M2NYUXRJcTY0LTJ4M1g3dHF3bFcwb0JEVzVhcjFpZm5ESXBBZm1zUWtrX2lLbUJ2ZVphcnZqalRmTXBaaF9ObjNsdThkNEdTdFZCOXFSaW9DQkdSaEg4enlCR3ItclJ4NG1zdnROY0g2V05SaWtDSS1aZUxvU29uQnpwQ3JRQXdkVWVuRm0tZmxGWnFvMXl0ZjJF?oc=5",
-        "last_enrichment_attempt": "2026-12-30T21:45:21.971204+00:00",
-        "enrichment_status": [
-            "modern",
-            "image_HTTPError"
-        ]
     },
     {
         "title": "Jogos do Corinthians com presença de Arthur Max",
@@ -1030,7 +1052,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM0pDNGFrQlZGTS1IVC1MMEJoMFEzdEphVWVsSDR2enh2ODRWQjE4NWxjMjBhVVBURnZyRnd5V3FkckR2TkpUQTlRbmlITUZvQnAxc05mS0gyXzJVN2ZhY1NGMWVDOXlIcC1hNVY5WEhiVFU0cjE5N1NINU9YNUszbjVZYw?oc=5",
-        "last_enrichment_attempt": "2026-12-30T15:54:31.321131+00:00",
+        "last_enrichment_attempt": "2026-12-30T22:45:25.625152+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1598,18 +1620,6 @@
             "modern",
             "photo_found"
         ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians encaminha venda de André Luiz ao Napoli e deve receber R$ 33 milhões",
-        "source": "InfoTimao",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 17:32:31 GMT",
-        "link": "https://www.infotimao.com.br/post/corinthians-venda-andre-luiz-napoli-11-milhoes-euros",
-        "publisher_url": "https://www.infotimao.com.br/post/corinthians-venda-andre-luiz-napoli-11-milhoes-euros",
-        "image": "https://static.wixstatic.com/media/9d39e6_9d0d4064ac7241cb9458e81c50720b20~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
         "related_sources": []
     }
 ]
