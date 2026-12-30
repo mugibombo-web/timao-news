@@ -12,7 +12,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Duda Sampaio destaca legado construído no Corinthians em despedida do clube",
@@ -27,6 +28,20 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
+        ],
+        "related_sources": []
+    },
+    {
+        "title": "Corinthians anuncia venda de Duda Sampaio por valor recorde",
+        "source": "UOL Notícias",
+        "language": "Portuguese",
+        "published": "Wed, 30 Dec 2026 17:23:55 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMzc2R1hIekN4a05ONnYwRlZuOFRPVFB0RXdyNjR0NmxQeEVXdjhOVG5zeFhXd0xYUzFSMUVnczNfcnVnSVFUaFdjZV8xbktmYWZlSkdqUHcwblVkR1pIUzY0dUFNN3g1R0pqTDJNdjA2NGtjVWhIT1lHQzVGdmlNZTdfZERNV2hkeW5LV0FHNFlfM3RRZDVYWmhiclcxQXVlRDVJNjU2MHFMWkxrbmtWWXhMMDIta3p0N2o1OFpvdWY?oc=5",
+        "publisher_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMzc2R1hIekN4a05ONnYwRlZuOFRPVFB0RXdyNjR0NmxQeEVXdjhOVG5zeFhXd0xYUzFSMUVnczNfcnVnSVFUaFdjZV8xbktmYWZlSkdqUHcwblVkR1pIUzY0dUFNN3g1R0pqTDJNdjA2NGtjVWhIT1lHQzVGdmlNZTdfZERNV2hkeW5LV0FHNFlfM3RRZDVYWmhiclcxQXVlRDVJNjU2MHFMWkxrbmtWWXhMMDIta3p0N2o1OFpvdWY?oc=5",
+        "image": null,
+        "last_enrichment_attempt": "2026-12-30T18:55:15.897977+00:00",
+        "enrichment_status": [
+            "unknown_publisher"
         ]
     },
     {
@@ -42,7 +57,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Multicampeã e protagonista: relembre a passagem de Duda Sampaio pelo Corinthians",
@@ -57,7 +73,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians oficializa saída de Duda Sampaio após venda recorde ao Kansas City Current",
@@ -301,9 +318,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/leandro.oliveira93",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONHNVRFZLQl9RTFhNOTNFMVlBZlFsUkpZelVudFczOTBOZy1TYTZKQWdMUWJhcEw0NzQ3MlBNQ1JlZmtvbzFPeXk0M01IRzU2T2xkRDhvbUdxcVZ1akFWemlTUWhvdVM1Q1ZPR01rcGluWENsUEc2ckZBT1o1U3FTYjJOUWY?oc=5",
-        "last_enrichment_attempt": "2026-12-30T12:19:59.915810+00:00",
+        "last_enrichment_attempt": "2026-12-30T18:55:16.059537+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": [
@@ -413,7 +429,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546784/fortaleza-anuncia-retorno-de-volante-que-estava-emprestado-ao-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQmItYUI1RS1XWHZMZ0pUM3pmeE5YRFZ5djFnblhZRUVFanBQTDczelJ1QjFJam9mbVpzeXdwQUROaTJmZktDQ0swTDF0QThRdTN0dmpGVzhINGFuRlJzQzRRd3c5V1k2QTg3bHk5UWlOdmNOODZZN1k4TnZnQ3lWbzRySkdrTl92Rk9lZ000NTcwWk1faGZIenh2V0lwRFNkWEl1ZVdUQWtoOWFHR0ctYUdIOU1kd1BGMjBndXIxeUZ2OGI1dVZDdU9zN3o?oc=5",
-        "last_enrichment_attempt": "2026-12-30T12:19:59.851280+00:00",
+        "last_enrichment_attempt": "2026-12-30T18:55:16.071023+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -477,7 +493,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/kontratudo-anti-fasc/artilharia",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcGVZcUVKa0M0QWVZb1JsUXFOaFJjTDJNbXB2cXZiOFlDOFBUX3VvckNSN3ZsSUo3V2hfV01KYnFFYVhOT0dNbjIyUkY1ME9oZ3QtQmhnN09XeWhlejRqaUtIS2xtYzBidTY4dnkzRVpmaHZsOEFKY0laVlVIbFduYVltNzdlSFVMTXRUX0xOSFRpLVE5ckE?oc=5",
-        "last_enrichment_attempt": "2026-12-30T12:19:59.857935+00:00",
+        "last_enrichment_attempt": "2026-12-30T18:55:16.066302+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -718,7 +734,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546730/tecnico-do-corinthians-exalta-coragem-do-elenco-e-desabafa-sobre-dificuldades-na-temporada",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcW0zeml5R3d1dVd6ck5PRm1mdVBLSl9sMmJrbVlOckhOU2ZYaHQ4eGNVX1FjdWZwWkFRUjJ6VzAtQ05CbV9HSm1aYTVCYlk2UW9MZWhQNUoyRXNXQm83ZmEzelhpMVc3c2hmSF83QkR1U2tubWNVb3JuQTlYRWNsWVNLcmYxaEd4a1hCQ1dmMU1iVXAzenZEcFBkeHVhU1E0MXRIVE5oeWRnbUYzWXQ4bFFxQ1RWZzE4U3FEemV2anJjSmdJWlYzN0taNXVINzdhcXFUOTIxSXVkczUtQ1BvT1ZQaw?oc=5",
-        "last_enrichment_attempt": "2026-12-30T12:19:59.855594+00:00",
+        "last_enrichment_attempt": "2026-12-30T18:55:16.072782+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1029,7 +1045,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/lipe-hard",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ha1RGS3Ywbk5BTzdOZEtWTTBxLXhYOHFjb3VOYXJKTnlkdFVBVzFWeld5THNEWG82QncxSXZVRGJ5Sm4xalIzU0JLU2d0WGlqWjd2WHRWYlNqRndKaVFzcG9yM0dYSmpzVndxcWEyWFdDZm8yek1EUw?oc=5",
-        "last_enrichment_attempt": "2026-12-30T12:19:59.888334+00:00",
+        "last_enrichment_attempt": "2026-12-30T18:55:16.082300+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1160,7 +1176,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546728/presidente-do-corinthians-anuncia-venda-recorde-de-duda-sampaio-e-busca-de-acordo-por-andre-luiz",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUlJ3V2YyM0VQVXU5dmctVndFOElGTFhTUEk0aExTUWlpcU9leE1TWEx5WDFQcnQyekh3OFUwaUgxVUV0VjQxaVZzQ1hwemI4bGgzeTlDV09uSkkyUE83NE0zWDhSYmU4MG9JaTVPYWhYVlRmemZMVzNvWnpsc1liUkZIRmxCRmVWUUhNaFkxdFl4Y1lnaVRVWmdlTGdPSWlJNHFOb1M0SDluYy05THhZc0RWeDA4TkZrTkd5dDQxUnYxcG5mVEF1cl80WVRQRmhlSlNBYkdxb3phRzRwTDd3SHhMMEtzOE83T3pZ?oc=5",
-        "last_enrichment_attempt": "2026-12-30T12:19:59.883747+00:00",
+        "last_enrichment_attempt": "2026-12-30T18:55:16.100593+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1215,7 +1231,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/el.condor",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LY3ZrLTczOWJCT1JDclpNVnVHTUFsbmN2Z0RBa2VQRVgxQlFjQXZzU1oyWUxuQUkwV2thSWdkZ19jR1U2SzlQcUNBMlNNaGt1WFo4LXJVdTRTeF9jMnY5T0EzcGpTRVhGaWQxVnF6R01IbmJrVTBuUw?oc=5",
-        "last_enrichment_attempt": "2026-12-30T12:19:59.895313+00:00",
+        "last_enrichment_attempt": "2026-12-30T18:55:16.091349+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1271,7 +1287,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYnRnajI0WjF1VXBOSTRxLVlSMl9pbUZ1MTR1RzEyOUpFNTdsMUdRLXJEeWp5bzV0bi16dnZhNWVYVnhGSmVVenBHZHBhV2Y2MFVkQmkzMkZ1RkpZa1lCWVI5QjdVdi12WkJpWklTVFU2T3EwR1VqekZaaUJhcXk4OXhfNlVzYXhDRDQ5TTFyZVdTbmFLZVRfM25CNUthRUc0MzluSU14RGxmUVBZUzV3b1RVSFEyb1pYaUpzeXMxWFo3akladHM1Sll0QlhaZFV0UXVkY2JZQWFfV2ZZZEhCeFVTaDREbkJa?oc=5",
-        "last_enrichment_attempt": "2026-12-30T12:20:00.237755+00:00",
+        "last_enrichment_attempt": "2026-12-30T18:55:16.228632+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1286,7 +1302,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTlQ3V0FUS2N5WmlpLUU1bHNzSDdVbWJQc2xoTGtUckpLX3JZdXlXSk1OOEc0czBSOG5GRUd4a241SkN6S3lBdDRDZ2NMak84Qm42OFloZWM4WWtzdkQ2UEVMcG1EdFkzZTlkeDZpQU5MTWQwanBiZm85dFdyRkx5b2VSQ01PQ25nak5qU1lMcDM4RjlydS1tX1NLdndtZUsyN2o1a3dTSzVXTE9kSWszVzZ5bVBhaUFzdHl5djBaQlhXMEhabkZaVVZZS3ZiaGNDMmdwWUM5cXd6Q0ZsQ2JJMDgtV0NncXl1ZWJr?oc=5",
-        "last_enrichment_attempt": "2026-12-30T12:20:00.238775+00:00",
+        "last_enrichment_attempt": "2026-12-30T18:55:16.228204+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1301,7 +1317,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546695/tuma-classifica-sua-presidencia-no-cd-do-corinthians-como-frustrante-e-aponta-legado-de-sua-gestao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOT0FJTGxLUmNTeUVXeHJ2VlZNNVZrcFBJTlZpMHdJU2VhTVdxdldRWUxZeEJ2R3NpOXR5WXB4dFBISXY2dHlMcFh0UXpWbVF3b3Zsbm51bDlINXQwWGdVQnFyb1FQUzZrXzZvNV9IZEJ2eDl0OGQ1MUQ5WFQ0M19hOXQ1Y3JoSE8yRzZHcXdjOXJBLWxTcDBHb1ZreHZRWXhsUTBzeGFBMjRHV2VSQ3RJZUpxSl9DSmdIZ2wxR0NOTnlzejd4WVMyT2szTGlRN1pQZmpEcV9rY0lvNk8tU3FxTjNtSWp6ZWNkM2lvY2ZR?oc=5",
-        "last_enrichment_attempt": "2026-12-30T12:19:59.938069+00:00",
+        "last_enrichment_attempt": "2026-12-30T18:55:16.111252+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1338,7 +1354,7 @@
         "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17683392",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ob2RuUklFdnphQzdSUERVWGx5UHFPMXF3U2lEcE1wR1ROY1B3QWw0WVh5U2FLS091SzJiaC1ZOGp4Q1djdVhmYVE4dlViYkR6QkdjWkFoTWR4NUNCRnc?oc=5",
-        "last_enrichment_attempt": "2026-12-30T12:20:00.238645+00:00",
+        "last_enrichment_attempt": "2026-12-30T18:55:16.227209+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1375,7 +1391,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546726/executivo-do-corinthians-detalha-reuniao-com-funcionarios-e-explica-objetivos-do-futebol-para-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeXdGdjcwTTVoWlJ3ZzUxQVRvc2VUblFkdzEyLTBCeFkyQVk3RERMRXBCRWRSeXc1TnVPc2Jid2JERnJ2blhINmdHRUVxb0ZDTGRaWUNnQ1hvajZoQ2xPUlFTVjNtcjRUMmx4WjV4SFFxM1VINTl6UTVRR1o4dkJEcEJQaUJqTTdkN2dKMWhnWUVzM1RwcHpQOEU0b25ubFR4bVNrYlViMUV6X2xJejVyYURhcHkxZ2Y5OTJJaFF0RzNfbHBua0ZpN3VudlM2SjM1RmhVdy1SaWJvUXMyLTZRQ0xGRnVvWE14YktwOWtB?oc=5",
-        "last_enrichment_attempt": "2026-12-30T12:19:59.981512+00:00",
+        "last_enrichment_attempt": "2026-12-30T18:55:16.138932+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1617,32 +1633,9 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40RmhFSHpOTFo3LUtmWnoxNGZIeWdEeVNNYUsyTURpdVlrNk9CQ2QwOU92Y0V3WmFTRnlEMkstS3pLNmxhZWNDSnNSWVFoU1BrZHpDTUFpSFlmVHc?oc=5",
-        "last_enrichment_attempt": "2026-12-30T12:20:00.238178+00:00",
+        "last_enrichment_attempt": "2026-12-30T18:55:16.226778+00:00",
         "enrichment_status": [
             "no_image_metadata"
-        ]
-    },
-    {
-        "title": "Romero, ídolo do Corinthians, fecha com clube que o revelou e volta a jogar com o irmão",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 16:18:00 GMT",
-        "link": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/28/romero-idolo-do-corinthians-fecha-com-clube-que-o-revelou-e-volta-a-jogar-com-o-irmao.htm",
-        "publisher_url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/28/romero-idolo-do-corinthians-fecha-com-clube-que-o-revelou-e-volta-a-jogar-com-o-irmao.htm",
-        "image": "https://conteudo.imguol.com.br/c/_layout/v3/logo-30-anos/share-30-anos.png",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNWppMmsyRGZmZ1hvYkVYRndGdUo4dXg0T0VLZFNpMURVMHJaMHhNX2Q2clAyZXZiLVhScU5ScmtqR0hyZkFBbHQtRU5wVUtRdFBXRExRN1ZybzhGTDFsR2tKZDBPODNqSjVEdGtBM1liZV81ZWpZR29nZnItVE5VYnZJUVByS1QxQk5Oc1pyU2tDc0tZUjdIWDZ0SjhfRHAwZFctYVd0ay1tUnNKQW1yYjU2dXo3NDhzQXZMVGJURFZJZnE2Qjd4YTRCdmdQLTNnT25NeHlRaDl4bjIzTGRFUnAwSGJKdkhBb1Bvaw?oc=5",
-        "last_enrichment_attempt": "2026-12-28T16:57:19.563579+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": [
-            {
-                "source": "UOL",
-                "title": "Romero, ídolo do Corinthians, fecha com clube que o revelou e volta a jogar com o irmão",
-                "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRjRMUkMxSy01WFRuQ3RpSjJTTkxYTUhiVkw2QkdkWE1KRVViVnI1NF9vVW83ZlFoekNaVXMtRVQ5QWRncFNJYzNjS2pHTkJfT20yV2RsSFhCU2x3QXBhNU5qVGlPVVN3b3ZWZVE4NzJZR0o0RzRWSWYzbGp5ellPRk9FNDQ3N0o5MlNuWkpCODkxQi1vTzNYN09aeGl2Zm9CaXpTc1FPLVVlaE5xMVhTSW55THJ3cGVnaHlnZ2RTZE9VdG94NzZUQUt6YXF4S1BDdHFqNkdkS1ViMVJKZDRBNEhnOXZxakpycEtoMmRrZzlYUQ?oc=5",
-                "published": "Mon, 28 Dec 2026 16:18:00 GMT"
-            }
         ]
     }
 ]
