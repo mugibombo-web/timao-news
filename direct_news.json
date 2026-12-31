@@ -1,5 +1,20 @@
 [
     {
+        "title": "Vendido ao Napoli, André se despede do Corinthians: 'Sempre dei o meu melhor'",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Thu, 31 Dec 2026 17:35:46 GMT",
+        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17690463/vendido-napoli-andre-despede-corinthians-sempre-dei-meu-melhor",
+        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17690463/vendido-napoli-andre-despede-corinthians-sempre-dei-meu-melhor",
+        "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0717%2Fr1690362_1296x729_16%2D9.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa0JEcWVkVDB5V21QandLM0VNc3ZQTFExd3BDNjZRaWppV2xJTlNnUDFnb0VfeHVtSDZCaHVITzlQbV9MejFSenZJcEpBb2tpN2lNUXh0Y2htQUZFZW9QaXhJY21UQmUzdEc5ZXQzSlh3M3RPSUl4aEV2ZlFVbUtDZ2tKdmwwN1dZenJKcXlUOVgxSFFFaEtDUVRnc1JhWm1ZQXR4dk4xNG1zYjJhZDFfeWE5T1BIUHByVmRVQTVBdDhENE01V1E?oc=5",
+        "last_enrichment_attempt": "2026-12-31T17:50:33.133845+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Empresário de André revela papel de Ancelotti em saída do Corinthians para o Napoli: 'Disse que...'",
         "source": "ESPN Brasil",
         "language": "Portuguese",
@@ -12,7 +27,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians confirma venda de André Luiz ao Napoli e vai receber R$ 33 milhões",
@@ -21,7 +37,10 @@
         "published": "Thu, 31 Dec 2026 16:29:15 GMT",
         "link": "https://www.infotimao.com.br/post/corinthians-confirma-venda-andre-luiz-napoli-33-milhoes",
         "publisher_url": "https://www.infotimao.com.br/post/corinthians-confirma-venda-andre-luiz-napoli-33-milhoes",
-        "image": "https://static.wixstatic.com/media/9d39e6_03ba23b8603b4b7abfebdab08289cd52~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+        "image": "https://static.wixstatic.com/media/9d39e6_03ba23b8603b4b7abfebdab08289cd52~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Armando Mendonça publica carta de despedida e agradecimento após presidir o Corinthians por 21 dias",
@@ -36,7 +55,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Napoli anuncia contratação de André, do Corinthians",
@@ -51,7 +71,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "André deixa o Corinthians para jogar no Napoli",
@@ -64,7 +85,9 @@
         "last_enrichment_attempt": "2026-12-31T16:53:37.835888+00:00",
         "enrichment_status": [
             "unknown_publisher"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Após batalha na Justiça, Corinthians vende André para o Napoli por R$ 33 milhões",
@@ -413,7 +436,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546822/corinthians-publica-despedida-de-duda-sampaio-e-destaca-fim-de-primeira-passagem-pelo-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUklVMng2Z2h1MEJqZ1R1cUc3NkN3MERzdEduQVVQajFPWVVLWlJuUkxROWFPRWJ1RldGS2ZqdnNXdGNaMjRuTVAyRk82ZjhqMEEyNGJNZXkzTjAtek9HYjZscnJXbkhBNGlaOFB2RmVCZW1nU1ZzY2pYOEN5TjhidktGd0s0M01lZHBaNUdQSnZiNmR4WnVJV3dTdjAzaWN6c0tZRGNhdUE4RVR0YkYxbUxPdnlIVGZsbGRhN25SS0xQNDdCc240cjRXa0w3dWpnVG55Y09VUkJ6bTBLUzFSUXdXY0g?oc=5",
-        "last_enrichment_attempt": "2026-12-31T11:25:32.530056+00:00",
+        "last_enrichment_attempt": "2026-12-31T17:50:32.927887+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -436,7 +459,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZnlFN1NnMUFhTjY5R2ZpZUdGaDVTTmprTWRIdEoyTk84aEtCSDV5Rm1TR2ZWdHFHdm5PdW5JVi05UllfWTMxQmVNZ1lDRUV1U2VBcnh1dkV3TW1YM1M5RFNkV2JoXzY5c09KNGJ3aXI3Y0xnTC1uRHFkekVYaWdRT19pWjZXVlhTUmJ1Wkp6T2ExSlUwY0IxZmRkcEZLbmFfZmtXWF9QV1MzSnlmQ0JwZkN1SUxBZFVVS0taeFpOUWpWeDNSR1A3S1hoUGVQWG9CQm9R?oc=5",
-        "last_enrichment_attempt": "2026-12-31T11:25:32.530758+00:00",
+        "last_enrichment_attempt": "2026-12-31T17:50:32.930319+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -568,7 +591,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546811/corinthians-oficializa-saida-de-duda-sampaio-em-transferencia-recorde",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaHM2QWJsam9NbExEcnJjNG9hV0VlTUR1c2lOYjFsbmlUOTdLMzAxS2lmSVNuR1plODZ1cm5tLVAzMDlrMXZkbFV1YWZJdUtZSFl2TmRWSmtsV0pUS0FWVm9FZ3lhZ19KajhCRHc5RE1fUmVuMVphamR2RmZiSnYzT0hRaWJVOGE4YlRRUmhadUlFOXJHa1hqNjBwczNaZC0wY2ExTDNtYkctRFB4TWRPM1FVZmI0al95Nnd5Uk55YmgyMEJZLUdN?oc=5",
-        "last_enrichment_attempt": "2026-12-31T11:25:32.528054+00:00",
+        "last_enrichment_attempt": "2026-12-31T17:50:32.953695+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1415,7 +1438,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM0pDNGFrQlZGTS1IVC1MMEJoMFEzdEphVWVsSDR2enh2ODRWQjE4NWxjMjBhVVBURnZyRnd5V3FkckR2TkpUQTlRbmlITUZvQnAxc05mS0gyXzJVN2ZhY1NGMWVDOXlIcC1hNVY5WEhiVFU0cjE5N1NINU9YNUszbjVZYw?oc=5",
-        "last_enrichment_attempt": "2026-12-31T11:25:32.530480+00:00",
+        "last_enrichment_attempt": "2026-12-31T17:50:32.958949+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1609,22 +1632,6 @@
         "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/QZCRLU5URZDBZG4TIAHRGR2ZNE.jpeg?smart=true&auth=605e25413e28d351605abcf0a691fe93e505084a4d4f385bab5df241a56137f0&width=1200&height=630",
         "discovery_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUjB6Uk9GdW9kMUpiOVdfV21QTXpTbEYxb0tOZHNNSVhFeEE1VlZVQ1JaMGRQVTN0OHpCR1l5LVpjZkxlTnpqTHktcjNXQmFMM0ZwTGIwWFphLVJhWTNlQmR6Y1UxTEVaam9hbmRMdkpCRDdzOVZoTUtTMlduWFZtYUxYeG9Xa1A4QnVLX3B5Y3doclJhZWlsZ0RZcXNBV0tMVzEtMXRXYUdwSWdhUnNuSmR6WHpieHNOd0RlU25DMHVSZw?oc=5",
         "last_enrichment_attempt": "2026-12-28T21:44:11.436768+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Zenit pode acionar o Corinthians na Fifa por Yuri Alberto? 'Questão que não me preocupa', diz Armando Mendonça",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 20:41:00 GMT",
-        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
-        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
-        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTlQ3V0FUS2N5WmlpLUU1bHNzSDdVbWJQc2xoTGtUckpLX3JZdXlXSk1OOEc0czBSOG5GRUd4a241SkN6S3lBdDRDZ2NMak84Qm42OFloZWM4WWtzdkQ2UEVMcG1EdFkzZTlkeDZpQU5MTWQwanBiZm85dFdyRkx5b2VSQ01PQ25nak5qU1lMcDM4RjlydS1tX1NLdndtZUsyN2o1a3dTSzVXTE9kSWszVzZ5bVBhaUFzdHl5djBaQlhXMEhabkZaVVZZS3ZiaGNDMmdwWUM5cXd6Q0ZsQ2JJMDgtV0NncXl1ZWJr?oc=5",
-        "last_enrichment_attempt": "2026-12-31T15:52:59.090398+00:00",
         "enrichment_status": [
             "modern",
             "photo_found"
