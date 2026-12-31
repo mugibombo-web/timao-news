@@ -31,7 +31,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Gramado de estádio do Corinthians é melhor de 2026, dizem colunistas do UOL",
@@ -46,7 +47,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Retrospectiva: Corinthians vai de título a luta contra o rebaixamento em ano caótico",
@@ -139,7 +141,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546822/corinthians-publica-despedida-de-duda-sampaio-e-destaca-fim-de-primeira-passagem-pelo-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUklVMng2Z2h1MEJqZ1R1cUc3NkN3MERzdEduQVVQajFPWVVLWlJuUkxROWFPRWJ1RldGS2ZqdnNXdGNaMjRuTVAyRk82ZjhqMEEyNGJNZXkzTjAtek9HYjZscnJXbkhBNGlaOFB2RmVCZW1nU1ZzY2pYOEN5TjhidktGd0s0M01lZHBaNUdQSnZiNmR4WnVJV3dTdjAzaWN6c0tZRGNhdUE4RVR0YkYxbUxPdnlIVGZsbGRhN25SS0xQNDdCc240cjRXa0w3dWpnVG55Y09VUkJ6bTBLUzFSUXdXY0g?oc=5",
-        "last_enrichment_attempt": "2026-12-31T04:59:54.499954+00:00",
+        "last_enrichment_attempt": "2026-12-31T11:25:32.530056+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -162,7 +164,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZnlFN1NnMUFhTjY5R2ZpZUdGaDVTTmprTWRIdEoyTk84aEtCSDV5Rm1TR2ZWdHFHdm5PdW5JVi05UllfWTMxQmVNZ1lDRUV1U2VBcnh1dkV3TW1YM1M5RFNkV2JoXzY5c09KNGJ3aXI3Y0xnTC1uRHFkekVYaWdRT19pWjZXVlhTUmJ1Wkp6T2ExSlUwY0IxZmRkcEZLbmFfZmtXWF9QV1MzSnlmQ0JwZkN1SUxBZFVVS0taeFpOUWpWeDNSR1A3S1hoUGVQWG9CQm9R?oc=5",
-        "last_enrichment_attempt": "2026-12-31T04:59:54.502404+00:00",
+        "last_enrichment_attempt": "2026-12-31T11:25:32.530758+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -294,7 +296,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546811/corinthians-oficializa-saida-de-duda-sampaio-em-transferencia-recorde",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaHM2QWJsam9NbExEcnJjNG9hV0VlTUR1c2lOYjFsbmlUOTdLMzAxS2lmSVNuR1plODZ1cm5tLVAzMDlrMXZkbFV1YWZJdUtZSFl2TmRWSmtsV0pUS0FWVm9FZ3lhZ19KajhCRHc5RE1fUmVuMVphamR2RmZiSnYzT0hRaWJVOGE4YlRRUmhadUlFOXJHa1hqNjBwczNaZC0wY2ExTDNtYkctRFB4TWRPM1FVZmI0al95Nnd5Uk55YmgyMEJZLUdN?oc=5",
-        "last_enrichment_attempt": "2026-12-31T04:59:54.496397+00:00",
+        "last_enrichment_attempt": "2026-12-31T11:25:32.528054+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1141,7 +1143,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM0pDNGFrQlZGTS1IVC1MMEJoMFEzdEphVWVsSDR2enh2ODRWQjE4NWxjMjBhVVBURnZyRnd5V3FkckR2TkpUQTlRbmlITUZvQnAxc05mS0gyXzJVN2ZhY1NGMWVDOXlIcC1hNVY5WEhiVFU0cjE5N1NINU9YNUszbjVZYw?oc=5",
-        "last_enrichment_attempt": "2026-12-31T04:59:54.500488+00:00",
+        "last_enrichment_attempt": "2026-12-31T11:25:32.530480+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
