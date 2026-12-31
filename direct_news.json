@@ -256,9 +256,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/arthur-max",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SRlJ2OW1vZ0RNdlhRQVBRSFEwdEMtZE9Bc094UXBNa1kxd0FSVldsZlgtenlSTVZWODN2MldRdlE0d2xLVXUxeGp3S2JXQVZ5TmhGWmlHYlIzdTVaTGFmNHFzOGZBU0JIVEN3RkZ0dWhTTlJaY01kT05R?oc=5",
-        "last_enrichment_attempt": "2026-12-30T20:49:05.848976+00:00",
+        "last_enrichment_attempt": "2026-12-31T02:55:35.921272+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
