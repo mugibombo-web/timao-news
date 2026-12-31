@@ -1,5 +1,14 @@
 [
     {
+        "title": "Resumo da Central: Corinthians vende André ao Napoli, Ganso se despede do Flu e Botafogo tem saídas",
+        "source": "GE Esportes",
+        "language": "Portuguese",
+        "published": "Thu, 31 Dec 2026 21:00:00 -0000",
+        "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/31/resumo-da-central-corinthians-vende-andre-ao-napoli-ganso-se-despede-do-flu-e-botafogo-tem-saidas.ghtml",
+        "publisher_url": "https://ge.globo.com/pe/futebol/noticia/2026/12/31/resumo-da-central-corinthians-vende-andre-ao-napoli-ganso-se-despede-do-flu-e-botafogo-tem-saidas.ghtml",
+        "image": "https://s2-ge.glbimg.com/OPmpbHQWwz36zBkrwE01hT1NdB8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/k/kKzCT2QVa4n61qZatXLQ/agif26052422182320.jpg"
+    },
+    {
         "title": "Turbulências, transfer bans e alívio final: relembre como foi o 2026 do futebol do Corinthians",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -12,7 +21,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Atacante revela desejo de deixar o Corinthians e descarta acionar o clube na Justiça",
@@ -218,12 +228,11 @@
         "published": "Thu, 31 Dec 2026 14:53:48 GMT",
         "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17690315/corinthians-anuncia-venda-de-andre-para-o-napoli",
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17690315/corinthians-anuncia-venda-de-andre-para-o-napoli",
-        "image": null,
+        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1231%2Fr1766015_1080x607_16%2D9.jpg",
         "discovery_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTWFoMXB6RERMX0FReGZrbXhab3pOMGlBaHIwV3FSaXdFLWNKMmV6MkhOWUMtWno2M2hCQ3pST0tjYzlPN29UcUJ5bkZRNjlNdzZjYzMzN21SOVZKVVFCVDN2UDk0UE8yX21ZMmdfc29mUkFfTnJwWkJqaHpWekxKS3pjVUZFN011eU1mQjNLSTBQYjJYdWVoNzVJRkktTmQzajlQcHEtOEl4OHlLVUpvMzRjNA?oc=5",
-        "last_enrichment_attempt": "2026-12-31T14:57:18.972030+00:00",
+        "last_enrichment_attempt": "2026-12-31T21:42:17.287912+00:00",
         "enrichment_status": [
-            "modern",
-            "no_image_metadata"
+            "photo_found"
         ],
         "related_sources": []
     },
@@ -315,9 +324,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546756/corinthians-acerta-transferencia-de-andre-luiz-para-o-futebol-italiano",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS2J4d1Zrb2VydGdDbGhsZVN0eG14S05sQ2RKVkhNUUo5ajA0MndhaC0tLVVwZFpJbTU4SGlmbkNOZXFqY1RFbDJ5UTRidExlbnFpclU2QnF6VERTaHZDc2Z6bG8yb08tTC1HUHcxX0FyNFhVT1F1N1N5MG12ejdNdHBGWlpTNWJZNlMxOHpfc2MtRTFPYktOTnBFeFF1b1Q2QWF3U1I1VVlPb3VhaVE4NjAzZ1VGME16N1hCWU85Sm1UWVdIR3R6UA?oc=5",
-        "last_enrichment_attempt": "2026-12-31T14:57:19.229060+00:00",
+        "last_enrichment_attempt": "2026-12-31T21:42:17.085242+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -759,7 +767,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546803/corinthians-anuncia-acordo-de-patrocinio-com-empresa-de-consorcio",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVR6OHZkclFzc0FWbjdLcHIzakNfbFFsVzAwRmg1UzctX2FEUkZsLS1ubVlVMUJlTUp6ZDIweEJUQ2ZkSFpfVGtYNjBpTEhVQ19sREk0eHNNM2Fadmk5WDhvamRQdDZJNmJ0UjlxSGtSS1l5Nk8tbm96VzE4ckxHaEo5ZkZCYUkwZ1haUTRJRVN1bGZMMlRTMk9wQkZlYjZxRkJTUDdLSElzTjkzbEU3VFZzRllCeDA2LUZpSXp4VDVqdw?oc=5",
-        "last_enrichment_attempt": "2026-12-31T14:57:19.468927+00:00",
+        "last_enrichment_attempt": "2026-12-31T21:42:17.087620+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -915,7 +923,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546788/volante-do-corinthians-embarca-a-italia-para-concluir-transferencia-ao-napoli-diz-jornalista",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM042N3MzRUNPbEEydHJXYXc3bk8zVjJEQ2wxcGRFVFhobWE2MDZpd1ktZmVIaEtJZjg2a28xdHJoSThPd3lxSm5Sc3Y2NXFlN0xaNGRqWWdsOG1ZVFZXbWRvQmFMdGhYVUNQeUFTem9VTVlDeTRuTHI5dGQ2ZEpZNlg1NUtTNUl3UFNubXBrb3FDN0FlOTlDYU1yc2Z2ZGNNX0VxaUZjQnd1S2ZXaWpZNTNVUWJRcEpWTGRxQUJTQVBhckxqLU9yNXlrVFN6bl8zN3dhQVJ0RnFGMzdISkNWVi1LTC11UQ?oc=5",
-        "last_enrichment_attempt": "2026-12-31T14:57:19.508923+00:00",
+        "last_enrichment_attempt": "2026-12-31T21:42:17.111960+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -956,7 +964,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2NqdlItVEo0NlkyQ1liUmIzVkxxN1M0aGE1d1JYY0RLQ1lHUEV2Tjg4dUtMelJpWlRrckNhYnd4U3RMbUVjQ1lKUDRFcXB4RU9NUTRHaWZ1S0xWdEk5SXVjckZucEVEamZXR29ndkNHN1p5WF9SUzdSTWY5eGszZndsa2RMNXVtbkI5OFFQOVYzM2YzVDM0ak1pVFl0YjNpdllqUWVhTnlaeDlJeXNJTHFnb2FUMzVMY1NZQTRlOXROVkpRN3NpcVVjbEZ6QnRpblJ1RGR1MlU1WTA?oc=5",
-        "last_enrichment_attempt": "2026-12-31T14:57:19.547403+00:00",
+        "last_enrichment_attempt": "2026-12-31T21:42:17.113689+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1158,7 +1166,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546688/marcelinho-carioca-critica-temporada-de-camisa-10-do-corinthians-e-contesta-contrato",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUC12NXV3N0pOc2ZqZ1Zyb2tPVGVCdk84YVpNbmstWVJpcnFEUEpoNzJUakVtby1rNFZ6eG5zcjJRVmstSS1CVkFfT3BnQk1DRGNzbkNSNlZWNnY4NUZzdGpUTG80bXZxYW5RazMzNjBXZmZUcW4zLUZRY3hHNVFTSUVESVNiSXAxcmZuMVdjOWlpaFhKNGgtcUxzSElMVy12S2E0SDJlNE5ZR3I5WEN5eWdyTTR4enRLWklndXFEY1BVQTB4Ml9od2V5OXhBMjExOFlVbUItMmI4Vk0?oc=5",
-        "last_enrichment_attempt": "2026-12-31T14:57:19.576877+00:00",
+        "last_enrichment_attempt": "2026-12-31T21:42:17.138512+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1173,7 +1181,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546773/clube-turco-prepara-nova-proposta-por-atacante-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPck5HbUxXY1QzSV9BbElXcWQtUFZ5Wi1Tc1o0T2tONFF2cEZFTW9ZdDdtYnQ3OHctZEdMWTBWeERoVHF6b0w2YnBwcTJuanpZTDZlSFJKTlJKQjlQS3ZBaURpeTFWOUFoa2ZzYU5YMmk1WThCSXBPUG84X2NsYUx3X21fU1JiaUNMWlhnMXhOelEyMjl6eEhKdnlHcTBFUVZic3dWNGk5ZVppNURHOE1ILW5BQlhtR0FUSXBlYg?oc=5",
-        "last_enrichment_attempt": "2026-12-31T14:57:19.605959+00:00",
+        "last_enrichment_attempt": "2026-12-31T21:42:17.141144+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1243,7 +1251,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546735/corinthians-encerra-temporada-com-o-decimo-melhor-aproveitamento-entre-clubes-da-serie-a",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOU15ekJpLWUxMU5paEJBdFBqNnRDYVJmSl9aSWxXeFl6RVRRbGlNV2NFeDlVTWhvMS1iV1Z3ZVZ0WHVQR1A2dVNlaExJSFd1RzZQbmh5Q09kWkRlenFQWEEyTVF1QWk5U1NkYW52ODJyQ2c1dUlVMTNBNFh3bTZjZGdRRDhGNktUZjFGWEFKZ1RXY3VpanBXN1pBek1Cam5zTkEySmZJTWdVLUd0OVhnbkVHS0ZhdFgxQUw2R2ZoQkRRbU5jbjZvZGxxSzcwUnAxM3R2NkVuZWZOQjBOTDNhMA?oc=5",
-        "last_enrichment_attempt": "2026-12-31T14:57:19.637159+00:00",
+        "last_enrichment_attempt": "2026-12-31T21:42:17.166039+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1534,7 +1542,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/romualdo-pontes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ2ptbDRQNlpfVkdNeUs1SkNzWmJ0MnRUTDg4UVFZR0dZUGZPb05VWmdFRXZkcnZqamlNV3hWVWNjNDZ5SklFRHhnbUo4WFBhbk55WHNxWDhRSWk4cUJrcTNIS2NPNXlfU050M3kwdmNQNmF0b2lRdE5HUHNONUZQag?oc=5",
-        "last_enrichment_attempt": "2026-12-31T14:57:19.675002+00:00",
+        "last_enrichment_attempt": "2026-12-31T21:42:17.168515+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1621,21 +1629,6 @@
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOWRWZEY4MmRuQW9PWjR2Y0c4WVBYMFhEVndYOGRtc0w5aHpsLVF6Z0g5dFk0V0V0c1prMGdRUlJVbUpkSTlvTVlOXzJSbmwzNGJEc1N6aFVMSGVueTVuMklGYzRmV2ZBTTRuQ3Z2MURlbFBVelJEUDc1SkNKRUpRV3RMNGd6N295ei1mXzZNY1Q2MWdTQmxLU2FZQllrQ09wakZyRFdPUnFYZHZPNnVTejRHMFlLUzNsMXlJZUh1dmlRX1NadHBGNXpJOXRTNFZFWXFjeE1wR2JudXc?oc=5",
         "last_enrichment_attempt": "2026-12-31T18:50:55.410088+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Malu Lima",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 23:56:00 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/malu-lima1",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/malu-lima1",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfbnpDZ3JOeFRLbF82YmJZaWZGR2JnNWNBejRZUVM3QWRKdFpyUklfUmVIRHh4SVdlN3F3bW9pWVdRbUtmLVB4Q1ZKbjJJWVdyWlF4VU1tb3I4YmhrV2VsNmdOOHYxM0RxY3IyejVDUmRUSWdkdm5TT0dB?oc=5",
-        "last_enrichment_attempt": "2026-12-31T19:47:52.482666+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
