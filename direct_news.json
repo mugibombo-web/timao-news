@@ -1,5 +1,20 @@
 [
     {
+        "title": "Turbulências, transfer bans e alívio final: relembre como foi o 2026 do futebol do Corinthians",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Thu, 31 Dec 2026 20:30:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546812/turbulencias-transfer-bans-e-alivio-final-relembre-como-foi-o-2026-do-futebol-do-corinthians",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546812/turbulencias-transfer-bans-e-alivio-final-relembre-como-foi-o-2026-do-futebol-do-corinthians",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLVJiY2xUZEU5Ykl5Z2E4MmF4WlhsdU5xdFp3UjlIc1Q4LXBQTGoyR0RfTHFpdnZuaUcza1owOTBsNTJSaEN2VC15dzhfQnp2OVBUUEJ0aWJvQkpLUzhtUGNEM1BJeU9ndHg2UkdpUnpLakVPM1pBMTZBMmZndFVmTUJ6T2hRTzA1dTctXzJwaTlTeVJTNlR4eDN1WmpCSFhFRDBNQ19MRTduMTQ2ejFaX2tiVUw0OUFlTkZ4cm9tNmNrQ3RiZVpzZUZZRV9VVFBmdmlQLUpDTGZ3X2czY2JVeUdlUTRJdw?oc=5",
+        "last_enrichment_attempt": "2026-12-31T20:45:35.005767+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Atacante revela desejo de deixar o Corinthians e descarta acionar o clube na Justiça",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -9,6 +24,30 @@
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM1dQSFJYd0RCZkVwekZLdnh6bllMUTZSYUM2dlZYV0dHdllEdEtua3gzSzI2ci1taUhfNzlqMnZPUzZpeFBFOHZ3YmpqRkd6bWVZYjhZb3haWUZFbnRKT21Gc083NXd5dUFESTBCdmxjODdQWThuT0dOd21lVTBZbFlaZk1zaWJOY0dYQmRHem9pOXQtQW10aVk3Qm9YbUxPb0pKUENSM1kyUVYyUUFGTVRraXZwM051UThIcDY1Qkp1MEI5bHZ5cmxTeUNkNEF6VU0wSkd6NW9KLTQ?oc=5",
         "last_enrichment_attempt": "2026-12-31T19:47:52.345447+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ],
+        "related_sources": []
+    },
+    {
+        "title": "André se despede do Corinthians e ressalta orgulho pela trajetória no clube",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Thu, 31 Dec 2026 19:19:13 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546850/andre-se-despede-do-corinthians-e-ressalta-orgulho-pela-trajetoria-no-clube",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546850/andre-se-despede-do-corinthians-e-ressalta-orgulho-pela-trajetoria-no-clube",
+        "image": null,
+        "related_sources": [
+            {
+                "source": "Meu Timão",
+                "title": "André se despede do Corinthians e revela orgulho pela trajetória no clube",
+                "link": "https://www.meutimao.com.br/noticias-do-corinthians/546850/andre-se-despede-do-corinthians-e-revela-orgulho-pela-trajetoria-no-clube",
+                "published": "Thu, 31 Dec 2026 14:36:15 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYnQ1QzBJblhKR0RhWDNBNnhJMm1zVnJtYkxxWVFUNHBScGtDTXJUTVl5U1d6bkJIQUhyYWw0a0pSdmJ2TUNvXzhpeDVuVkd4cjc2MHNoLUppLV9mdnQ2SUlJV0ZJUHlKQ1Z2UXFvTWJqQXdYdHMxclJTLWZodmotV1pKcjR0Um1FdVlIb0lWTi1pSDgyMDhGSDRVTkJPaFJTa3RZeFlmWUNuTzBfRWQtUlBEQzZpQ0ZZczV5XzZBQ3hoTk5EcG5IYXpkNzRwUnM?oc=5",
+        "last_enrichment_attempt": "2026-12-31T20:45:35.008205+00:00",
         "enrichment_status": [
             "modern",
             "image_HTTPError"
@@ -27,7 +66,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians anuncia saídas de Olavo Guerra e Vinicios Oliveira da comunicação do futebol",
@@ -54,7 +94,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Vendido ao Napoli, André se despede do Corinthians: 'Sempre dei o meu melhor'",
@@ -208,22 +249,6 @@
                 "published": "Thu, 31 Dec 2026 14:45:00 GMT"
             }
         ]
-    },
-    {
-        "title": "André se despede do Corinthians e revela orgulho pela trajetória no clube",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Thu, 31 Dec 2026 14:36:15 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546850/andre-se-despede-do-corinthians-e-revela-orgulho-pela-trajetoria-no-clube",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546850/andre-se-despede-do-corinthians-e-revela-orgulho-pela-trajetoria-no-clube",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTkZ0bllodTFfSGNUR1JxZTZ6d1kwYmQ5NjhvaW44UUdLc1QwQzhkOUdSa2VWSlV5YlBQUEV1eGJIWnhmekdfdk1fZXlHMmZDZG5YMXZOWWp5RHdOTEV1NC1ydUlLeHNObkdhbGU0TmpjR3hPa3diUUMxTzJJYzZVWGxLZ0JycUJudTJwbnBsSkcyaDdXMHpHZ3ZWbV9VZVpXQlY3bDVMZFdZLUh1am83VUJXdWZaYVpNZ2pwZWtpXy16aW8wQWxmcVNhN3Q?oc=5",
-        "last_enrichment_attempt": "2026-12-31T14:57:18.862411+00:00",
-        "enrichment_status": [
-            "modern",
-            "image_HTTPError"
-        ],
-        "related_sources": []
     },
     {
         "title": "Venda parcelada em 3 anos: Corinthians oficializa transferência de André para o Napoli",
@@ -1613,22 +1638,6 @@
         "last_enrichment_attempt": "2026-12-31T19:47:52.482666+00:00",
         "enrichment_status": [
             "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians encaminha venda do volante André ao Napoli por cerca de R$ 66,5 milhões",
-        "source": "R7",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 23:52:40 GMT",
-        "link": "https://noticias.r7.com/jr-na-tv/video/corinthians-encaminha-venda-do-volante-andre-ao-napoli-por-cerca-de-r-665-milhoes-28122026/",
-        "publisher_url": "https://noticias.r7.com/jr-na-tv/video/corinthians-encaminha-venda-do-volante-andre-ao-napoli-por-cerca-de-r-665-milhoes-28122026/",
-        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/https%3A%2F%2Fd22yf0mxeu0gma.cloudfront.net%2F12-28-2026%2Ft_d6b0e6001de84473921d6b2d92296b30_name_file_960x540_1600_v4_.jpg?smart=true&auth=e2940a19a4b4e9c6be453b1477119ed0b1888dfd917808befc07c3220af55835&width=1200&height=630",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWnZrSDUzTGhXNlZBVkFoZFdDeTI2Sk90cjJwa296c0xBSkFGdzVleVJsV290d09PQnZJT1VoWk1tVUNEbHBvSmRIeUpKSDZQLVVTbl84M2JRZ1JGVUkyN2Rwd1pHbTdBMnByZEVXc0VmLTVseXBEVG12VG54cC1UaS1WSW9ibDJrakZ1eElQN0FmalU2V0dZeHFRd3ZsN1lkc0FZd21ETlIwZDhxaDhHdkQzZjZfNl9JdngwZ2pocXptTzRrWmN3UFV3?oc=5",
-        "last_enrichment_attempt": "2026-12-29T01:52:28.614380+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
         ],
         "related_sources": []
     }
