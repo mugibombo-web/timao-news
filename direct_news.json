@@ -1,5 +1,20 @@
 [
     {
+        "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Thu, 31 Dec 2026 12:20:09 GMT",
+        "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
+        "publisher_url": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb2xfbUd6NFJZM1ByOTBjbG1uQ3lPUjh0bnY2MVlZU1NiMGFYTjVQb2VDcmVFQmJtS0xCTUpvZExSRUU2R2kwcEh4RjJOX3c5U2JqSTNRbG82dTNpdUU0eTBRSDIzMXJrNGdPUXpvQjVMcVI0bnR4bmo2NDk0NGg5WHJERDdocFRYVHlQTGwyMGJxdkxReUdYWGJFNzQ2YUtoUGd1Rlp6bnFVeUxnNnlKeFhpWjFGWUZ4VjBWbmNXOTAycUV5WWd2VVRXbm1zdjg?oc=5",
+        "last_enrichment_attempt": "2026-12-31T12:22:54.500669+00:00",
+        "enrichment_status": [
+            "modern",
+            "no_image_metadata"
+        ]
+    },
+    {
         "title": "Corinthians anuncia venda de Duda Sampaio por valor recorde",
         "source": "Gazeta Esportiva",
         "language": "Portuguese",
@@ -32,7 +47,14 @@
             "modern",
             "photo_found"
         ],
-        "related_sources": []
+        "related_sources": [
+            {
+                "source": "BOL",
+                "title": "Corinthians fecha gestão com três presidentes, impeachment e crise profunda",
+                "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWl4ZGdvdkR5b3hIamFQbVNCMmotdEdYeUs0NjFDVXp3S0RjbWZaaFBFUHNuV29UaDFyS0JYZFpnYnJZempWSFdJcUszT2FxOC1MX2lTVjZ0M3NjaUtNd0RLLW53QXlfNS1DcDFFWkpXekZHTTk0OVlrX1d6d29UbUZMTjZPdXlvXzU2QXp3RlpjdWJPZUlEb0hIYzJBZ09yQ2RPc2FRbDJ3ZzZYdEdHQVJDYW9xNVNuMmNEZ1NOMVdfZi1hWUVj0gHHAUFVX3lxTE5xaXhkZ292RHlveEhqYVBtU0Iyai10R1h5SzQ2MUNVendLRGNtZlpoUEVQc25Xb1RoMXJLQlhkWmdicll6alZIV0lxSzNPYXE4LUxfaVNWNnQzc2NpS013REstbndBeV81LUNwMUVaSld6RkdNOTQ5WWtfV3p3b1RtRkxONk91eW9fNTZBendGWmN1Yk9lSURvSEhjMkFnT3JDZE9zYVFsMndnNlh0R0dBUkNhb3E1U24yY0RnU04xV19mLWFZRWM?oc=5",
+                "published": "Thu, 31 Dec 2026 08:30:00 GMT"
+            }
+        ]
     },
     {
         "title": "Gramado de estádio do Corinthians é melhor de 2026, dizem colunistas do UOL",
@@ -98,7 +120,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546823/corinthians-anuncia-mais-dois-desligamentos-no-departamento-de-comunicacao-em-meio-a-reformulacao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb2o0U2FoZzZSdmNFcDJXU3ltRHRHVDBYZ2dqeDRjWndtLVVIcXVhUVM3V096cUJ0UHpES05ROXotQ0dLX2tHelpCVmQ3X1VpQjd5R2UySnoxNWQ5T0pzd2lwMmI0MnVQV2tKbHhnbld0YlJGc3poZk5YUFNYYzZobUtDazJGcVBvUHhzNGJJWEpEOG82UEJKeHBSa2g0RXJvLUNORm5kZGFGcFF3TDA2a0lFc0tQakp0SlJQUGNhVnA5S2lUNzhnQWxtajZwSHhBSGYzVVV4dFo2SnBFeXFqc1h4WnRFX3ZPb09DOA?oc=5",
-        "last_enrichment_attempt": "2026-12-31T05:57:22.082210+00:00",
+        "last_enrichment_attempt": "2026-12-31T12:22:54.283273+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -127,7 +149,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaWMzTmN1dGhrLWlsVTRGblNsel9jR0s4cXNaVW5fd2ZobHAyRU5lS1FPaGhVSmZxZllqLVBvR0ZIbkIxRjVHQWdoRExJN1U5YWVWaG51elF5SWlxeWNmUGVQNmJXb1BBbGFYYmRld1Zzd3VaaTF2blgzaGFqLU54cnh0aHFNUmlweUNHNFNSWF9mX0F5ZHpabmRSMEFxU3hmbURBWmtWTFZYV2tETVVkLU9vWWRxNkpNY05WdVRoaVFIY2dGanJubg?oc=5",
-        "last_enrichment_attempt": "2026-12-31T05:57:22.098329+00:00",
+        "last_enrichment_attempt": "2026-12-31T12:22:54.286779+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -639,7 +661,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131240/corinthians-aguarda-nova-proposta-por-gui-negao-ricardinho-se-reune-com-staff-no-ct",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNGxMUUFLeXlYSHNua2NzNnpQWDB4anZWVXp4YjY2QWdZR0V1WVYtMDJ2RkFjekxXQ2tHZ0tEejV5S1A4eWdONld5OGJSeXJCMnFrQ0I3Vk5US0huM01QVk1DczBwU1RWVjZpaElBb01jT21YTndSR2tSemV3VnJMZndmSy1nbExMRk5jTG51S1JDUW5ZM21SenFsUmthanZPX0Q5ajRPRmtRSEd2QklDVDBaVVJyV3VrcVRiLVhkcElZak5sR1pWVHJwU0tkX2dOQUlJdzgwdw?oc=5",
-        "last_enrichment_attempt": "2026-12-31T05:57:22.064182+00:00",
+        "last_enrichment_attempt": "2026-12-31T12:22:54.282717+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -654,7 +676,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546782/corinthians-anuncia-novo-superintendente-de-comunicacao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaU56cEZJSGF6aTdseEVVRjh1b3ZHc3dlMXVRQ2w5c1FjektmTk11RXVNQ2lvZDVOajB3TUpfME8yWVNJNnVuanY3RGFOdXVuSXp0aGgzZUtqU2M1WmZOWnZiUzNqZDVpcTFUcERLYmhVd3FIY0d6X2NGY0hxM3hCOFBZazhTYWRoN3dWT01HYTlKQWxDVWRobXBtYlhKYmdQQnQ5Q253aWVYdERDYVBBUzdWbkg?oc=5",
-        "last_enrichment_attempt": "2026-12-31T05:57:22.062792+00:00",
+        "last_enrichment_attempt": "2026-12-31T12:22:54.299962+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -940,7 +962,7 @@
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZ2xaVXlYSFhRbWRCTVJnRmdKZWQzY195Vjl2S1NzeHU4ODZFTzNIakFLMEF4MUhfdlVZVUlvQmFNTVJ1eXhVd1ZpLU1JcVE2dUNHNkxMWmJwTzZkZTdvbE5ZZHZpOWdvM2M1dE1USlA1bzBnbFp6Zlk5dmYwS3ZpUUkwdERibnR2ZnZmT0ItV1JRTGtldGx2SDlOa2M1MWo5eTIzb2tuRkJOcjVTTHU1enZCaHFSdVhKRDk1NUd5d0xYVURHMEM5X3kxTnFNNlR1SXItWUZURUsydWMwTW9WdkZvQTBtaU9YekpLQTJadFZIOVhhNlMxQi13?oc=5",
-        "last_enrichment_attempt": "2026-12-31T05:57:22.290363+00:00",
+        "last_enrichment_attempt": "2026-12-31T12:22:54.501868+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1030,7 +1052,7 @@
         "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17684655",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03T0Vmd2d6dVRUVDNDWlJMQzRnUy1rcTRLdTlid2d5cFZqUnQ4M05LSVFRY0U2VjB0ektFdklpMnVSWXk3Q1oxVjBXTWI0dVc0cklUTjdqdDRYaVU1TFE?oc=5",
-        "last_enrichment_attempt": "2026-12-31T05:57:22.289443+00:00",
+        "last_enrichment_attempt": "2026-12-31T12:22:54.500299+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1184,7 +1206,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/matheus-sucupira",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaTZQZ3hkQjVfZHlDVGt0eXE3TlhVc2xHc1ByZFpuMVQzeGdXX0pPblYwMy04eDg2Mkg2UHRjZ09MaFZBOFhHbjQ2VFlkampDUzFqc1FDUVdHclBlSXE3djZOWEpzc3VNd0cxb3JFRm00ekY5Y3FIc0FpMDZjUTBxM213?oc=5",
-        "last_enrichment_attempt": "2026-12-31T05:57:22.139822+00:00",
+        "last_enrichment_attempt": "2026-12-31T12:22:54.315710+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1243,7 +1265,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546737/executivo-do-novorizontino-detalha-concorrencia-em-busca-por-atacante-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOWRWZEY4MmRuQW9PWjR2Y0c4WVBYMFhEVndYOGRtc0w5aHpsLVF6Z0g5dFk0V0V0c1prMGdRUlJVbUpkSTlvTVlOXzJSbmwzNGJEc1N6aFVMSGVueTVuMklGYzRmV2ZBTTRuQ3Z2MURlbFBVelJEUDc1SkNKRUpRV3RMNGd6N295ei1mXzZNY1Q2MWdTQmxLU2FZQllrQ09wakZyRFdPUnFYZHZPNnVTejRHMFlLUzNsMXlJZUh1dmlRX1NadHBGNXpJOXRTNFZFWXFjeE1wR2JudXc?oc=5",
-        "last_enrichment_attempt": "2026-12-31T05:57:22.164400+00:00",
+        "last_enrichment_attempt": "2026-12-31T12:22:54.343748+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1552,7 +1574,7 @@
         "publisher_url": "https://www.espn.com.br/video/clipe?id=17683389",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WeGd1a1kwTktUWDlEMlFKdWVzWklKUy15d1kxalFxdHNJSVRmNWYtUXpIWWJOTm1zY2VSUFoyb2JYQmpoNWNZQk5xSUZfRVozU2Rzb0JJblVlMW8?oc=5",
-        "last_enrichment_attempt": "2026-12-31T05:57:22.289001+00:00",
+        "last_enrichment_attempt": "2026-12-31T12:22:54.501583+00:00",
         "enrichment_status": [
             "no_image_metadata"
         ],
@@ -1607,22 +1629,6 @@
         "image": "https://static.gazetaesportiva.com/uploads/2026/12/1798481104c44e503833b64e9f27197a484f4257c0.webp",
         "discovery_url": null,
         "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Samir Carvalho: Corinthians acerta com preparador de goleiros do Red Bull Bragantino",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 18:52:33 GMT",
-        "link": "https://www.uol.com.br/esporte/colunas/samir-carvalho/2026/12/28/corinthians-acerta-com-preparador-de-goleiros-do-red-bull-bragantino.htm",
-        "publisher_url": "https://www.uol.com.br/esporte/colunas/samir-carvalho/2026/12/28/corinthians-acerta-com-preparador-de-goleiros-do-red-bull-bragantino.htm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/aa/2026/12/28/rodrigo-guido-bruns-preparador-de-goleiros-do-red-bull-bragantino-1798483866140_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNzM4bEdhSVZSRzlvSVFaWmxWQ2ExeGU0MUJMelB2MDc1Nm5TMjRRdUdsSmlqR0E0TmtaeWtUZkh5ZjRNOTY5RGYxXzBnbUs4Uml5X3d1Z1U3RGpQR3AxZzBhbUMwX25PZ1NzUnA5NEVHQXdNUG95ZWR5V2xkb2Y4azU0RER3SlV2VUd2WExVV1hDQUhKdHRDa1RoNGcxQ3Qzdk9GeURmaVpIcUtkZWxZcEhsYmZyNDVWLTVzcVpFUnpjczdjVUxpMEZraGhHQ1l0c3ZZ?oc=5",
-        "last_enrichment_attempt": "2026-12-28T19:52:44.543918+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
         "related_sources": []
     }
 ]
