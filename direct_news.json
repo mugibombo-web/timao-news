@@ -1,5 +1,28 @@
 [
     {
+        "title": "Após batalha na Justiça, Corinthians vende André para o Napoli por R$ 33 milhões",
+        "source": "R7",
+        "language": "Portuguese",
+        "published": "Thu, 31 Dec 2026 15:00:13 GMT",
+        "link": "https://www.r7.com/futebol/apos-batalha-na-justica-corinthians-vende-andre-para-o-napoli-por-r-33-milhoes-31122026/",
+        "publisher_url": "https://www.r7.com/futebol/apos-batalha-na-justica-corinthians-vende-andre-para-o-napoli-por-r-33-milhoes-31122026/",
+        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/P5YNH4VCTJBSJIBG6AGC2XB4YY.jpg?smart=true&auth=ba2621c270d82608ac792e50739debffc8764e4af057ec35ce507d55a261d976&width=1200&height=630",
+        "related_sources": [
+            {
+                "source": "R7 Esportes",
+                "title": "Após batalha na Justiça, Corinthians vende André para o Napoli por R$ 33 milhões",
+                "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZlFMSTR5WmlYY3VxT2U4aU1xa3hGZG00Xy1FV1N3Q3NzNnduWmdFMklJeVA0UGdtMUN6YUFWR2xTRXBIMVZxNVNTaWpOTkU0ZWdwTzlxZDlBMktxQXdIRDA0TXppWHoyZHlCM0t1SUZZVmhoUnJuekUxcFVOYkJZTmE4aldWZE1jbUphZldWUFNQbGsxQ2wzQnVPTWlnQ0JyLUM2cmxxOU9pRExDQVBNUko5ZUtXcUZNLWVlWA?oc=5",
+                "published": "Thu, 31 Dec 2026 15:00:13 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcGlNY24wNlRjMmZ2MVlXdUlVWERfU05TS0R6ckNCUS10SUlQdmtLejdGUFg5ME5GNS1MU0RsVkxKcmRYWjNtc3VkNFp3c25jU0pud1M4MEpWY3U1ZEFvdHZBRHF5R0dCTkJLYnR0RkhDY29MbzFxZ014NXIyd0ZIRnhZZko3eFY2OFFHVzZSRlp1SWpfVFV3Y0tCdndWRlRJTHZ5NWkzNVhHM3g5OWh1bUxER3hBZw?oc=5",
+        "last_enrichment_attempt": "2026-12-31T15:53:00.108927+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Corinthians anuncia venda de André para o Napoli",
         "source": "ESPN Brasil",
         "language": "Portuguese",
@@ -12,7 +35,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "André tem saída do Corinthians oficializada rumo ao Napoli e vai render R$ 33 milhões ao clube",
@@ -27,6 +51,14 @@
         "enrichment_status": [
             "modern",
             "photo_found"
+        ],
+        "related_sources": [
+            {
+                "source": "TNOnline",
+                "title": "André tem saída do Corinthians oficializada rumo ao Napoli e vai render R$ 33 milhões ao clube",
+                "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYzBtS2xMRWdkX19YRGpWUUdLZE5Mb1NlcDNFaEgxak9VcVJGM3BfZEk4dDFWSUxoajQxdURxUTU5Ymt1T3BpaWJ5VUVJODBfNXIzangzT181Z1pXak5ZbzBwb3VUSWJhNnRqeHdVRDhTRGRNeElhc2hESk9faWRFVzFXV3lXQUs3WWJyS0pzS2ZlNEU0bzlZS0V4dUh3d05hWElYM096d1ppVGRncGpkdzBORFZod1NOaTc2SHNTb205OEtkVzVwSzNwVjZDWC1ZNjFzdG01cEVPUWk2cmZSU9IB6wFBVV95cUxOOW9NU28tZVIxaXlmel9QcXFYVkpfdVlIa2UyeGdFRGRSazkzLVRlQUEybWR1ckU2alZiLVI3Zi1rblZYQ2dsb3RYcHMzd0hILXJtY3lHa3gwZ3VQa0dBdUs1TFU3ZWVXZEpXQVhZMy16cW9yRHM5Z05DRDQzenVOR2E5V2owM3NiYXlTR3NLdjFjN0JZR1gxdS1SdV9zS0FmM1hTbW00NFY1a0FMc29SRkY3dmUtYklrMDRPdlZ1Z3NGaFM5YkcyS0VlT0U1UTZMWmhDTV9RSlJqLWFIal9pQl91bmMxOW5HQUpF?oc=5",
+                "published": "Thu, 31 Dec 2026 14:45:00 GMT"
+            }
         ]
     },
     {
@@ -42,7 +74,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Venda parcelada em 3 anos: Corinthians oficializa transferência de André para o Napoli",
@@ -57,7 +90,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians oficializa venda do volante André Luiz ao Napoli",
@@ -72,7 +106,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians oficializa venda de André ao Napoli após imbróglio; veja detalhes",
@@ -81,7 +116,10 @@
         "published": "Thu, 31 Dec 2026 14:18:05 +0000",
         "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-oficializa-venda-andre-napoli/",
         "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-oficializa-venda-andre-napoli/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/251506-2.webp"
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/251506-2.webp",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Corinthians vende André ao Napoli por 11 milhões de euros",
@@ -108,7 +146,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Reformulação no Corinthians: cinco jogadores deixam o clube e quatro seguem indefinidos",
@@ -125,6 +164,21 @@
             "photo_found"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Corinthians se despede de Duda Sampaio e André chega na Itália",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Thu, 31 Dec 2026 13:00:00 GMT",
+        "link": "https://www.meutimao.com.br/videos-do-corinthians/131247/corinthians-se-despede-de-duda-sampaio-e-andre-chega-na-italia",
+        "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131247/corinthians-se-despede-de-duda-sampaio-e-andre-chega-na-italia",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa0J2U3pXMlhVV1NIR2ppbDNNclR1X1FhZGI4NkNtYTBIQTY1YlI3cTBFSE9hLVpSd2RBUlJJOGI2a2ZtX1V5aVR0VDIyRXFxdFZpWENjdGZPMTBPZFFoTUNtN3Bzc28ycU4xamJKVmlHd1hwSGdiOERiMm1KYmxDZDFCaUlodERVNE14bVJpRjYwWVk0NW45UmNVTUNWcF93TjQzQkRoeGNsWU15QUlKc1lPV3ROQ3RDRGRn?oc=5",
+        "last_enrichment_attempt": "2026-12-31T15:52:58.778247+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
@@ -461,7 +515,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/arthur-max",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SRlJ2OW1vZ0RNdlhRQVBRSFEwdEMtZE9Bc094UXBNa1kxd0FSVldsZlgtenlSTVZWODN2MldRdlE0d2xLVXUxeGp3S2JXQVZ5TmhGWmlHYlIzdTVaTGFmNHFzOGZBU0JIVEN3RkZ0dWhTTlJaY01kT05R?oc=5",
-        "last_enrichment_attempt": "2026-12-31T09:29:28.184648+00:00",
+        "last_enrichment_attempt": "2026-12-31T15:52:58.628492+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1494,6 +1548,21 @@
         "related_sources": []
     },
     {
+        "title": "Zenit pode acionar o Corinthians na Fifa por Yuri Alberto? 'Questão que não me preocupa', diz Armando Mendonça",
+        "source": "ESPN Brasil",
+        "language": "Portuguese",
+        "published": "Mon, 28 Dec 2026 20:41:00 GMT",
+        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
+        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
+        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTlQ3V0FUS2N5WmlpLUU1bHNzSDdVbWJQc2xoTGtUckpLX3JZdXlXSk1OOEc0czBSOG5GRUd4a241SkN6S3lBdDRDZ2NMak84Qm42OFloZWM4WWtzdkQ2UEVMcG1EdFkzZTlkeDZpQU5MTWQwanBiZm85dFdyRkx5b2VSQ01PQ25nak5qU1lMcDM4RjlydS1tX1NLdndtZUsyN2o1a3dTSzVXTE9kSWszVzZ5bVBhaUFzdHl5djBaQlhXMEhabkZaVVZZS3ZiaGNDMmdwWUM5cXd6Q0ZsQ2JJMDgtV0NncXl1ZWJr?oc=5",
+        "last_enrichment_attempt": "2026-12-31T15:52:59.090398+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Presidente do Corinthians anuncia venda recorde de Duda Sampaio e busca de acordo por André Luiz",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -1560,62 +1629,6 @@
         "last_enrichment_attempt": "2026-12-31T13:40:26.793005+00:00",
         "enrichment_status": [
             "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Ricardinho tem primeira reunião, e Corinthians promove saídas na comissão técnica",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 20:25:00 GMT",
-        "link": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/28/ricardinho-tem-primeira-reuniao-e-corinthians-promove-saidas-na-comissao-tecnica.htm",
-        "publisher_url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/28/ricardinho-tem-primeira-reuniao-e-corinthians-promove-saidas-na-comissao-tecnica.htm",
-        "image": "https://conteudo.imguol.com.br/c/_layout/v3/logo-30-anos/share-30-anos.png",
-        "related_sources": [
-            {
-                "source": "TNOnline",
-                "title": "Ricardinho tem primeira reunião, e Corinthians promove saídas na comissão técnica",
-                "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUkQ4TzFCRF9CNldkd2U3TE5ybWZ5TVhZVEVQU0NlT0l4Q1dTeFhQaDRyR2tyd1dvV2JYZEpvbTZvREhHOXNRTU5oWWhvSFpIbTBSdjA5VHN1WkhYaXJRSzhLMjdfYnE2aXVGTXdGOWZmSkxMRC1JWURyN3NmODhKZ1VzNktLUHQ1WlI2QVpLUGtEVWdxSnhEbnJEczNIUFBrTS1MTmFWcHNfMUZWM2FfX3FnNXlEeGEyVUkzQjNNSEEySEozVGRPY0xaSk5ZbUnSAdoBQVVfeXFMUHpscWVpNU5xdlpydkNxcXFrZlZfUlhkSllya0UzMjltZmF2dENUelV1cjFlZnRtQmpWclJrTXdYSFkxbTdoeEZldHpjMXRGckVRVWt0QjZTME55ODNKRUExS2NpM3pVeEtxWFU1cjhnWWtRQUtWbXJ4MGMxX0RTUkIzNWQ3amFENzBCNkk4N2R4NUp4Zlg5Z2tfQ1VtTDZ2QjNuWXM5d2gwUlo3aWtMa0FsamNHWlZ0T0ZQUUN2ZEpmT3UySVdSSVlVUi1MLTZseUZQajI5cGttdFE?oc=5",
-                "published": "Mon, 28 Dec 2026 20:25:00 GMT"
-            },
-            {
-                "source": "BOL",
-                "title": "Ricardinho tem primeira reunião, e Corinthians promove saídas na comissão técnica",
-                "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdERBSWVibFJvb0dZLS0xdEE1SzlRZFFDVnd6SE11QTlOQl9TUDBmWmVwY0d2Snh3emFYQlBZdG9FeE51RTNmbHBTT2lPLXlIc3hSYTNYZGppVjhSajF2aEczVVJFY2g0SndPcG9nMlNPWms4SDBsMkEtRWNEdWlyTm4xNjBYRmpkd1duYzNXWFRiS0JpaTJCTjZhNW5mbWM1elJJQkxIVklHem9uR1F0ckRRUnZTdjVxNzQ5MzRlel9TNl91dV9nbWRIQjlFQVXSAc8BQVVfeXFMUHREQUllYmxSb29HWS0tMXRBNUs5UWRRQ1Z3ekhNdUE5TkJfU1AwZlplcGNHdkp4d3phWEJQWXRvRXhOdUUzZmxwU09pTy15SHN4UmEzWGRqaVY4UmoxdmhHM1VSRWNoNEp3T3BvZzJTT1prOEgwbDJBLUVjRHVpck5uMTYwWEZqZHdXbmMzV1hUYktCaWkyQk42YTVuZm1jNXpSSUJMSFZJR3pvbkdRdHJEUVJ2U3Y1cTc0OTM0ZXpfUzZfdXVfZ21kSEI5RUFV?oc=5",
-                "published": "Mon, 28 Dec 2026 20:25:00 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWU5sempFTllHbm5kbzdjaFNtZktpVlhLMzB6ckFQZnRBTGtqZWhaSmd0WWk3aVpBVmpzT1QzaFIzaDVpU2pJRnl4bEhSdW42TldORXFVRGhxSmJuZVY2YWFVaGJKcnhDYTJXNEg4MGt3RUN5dU50NmM3TzM5Y0kwemZiaDBNR0VFY2JSejJ0RmtMcWRmSURqOWhxZVd4WVVBbEVPbnhVdlBWNGhzQS0wT1V1VE9HVkdKbmkxVEVOaUpYLWRtX0xTLXlxVHlKTVBubVFYUXVzenJhckxldFpmdGo0VTltUQ?oc=5",
-        "last_enrichment_attempt": "2026-12-28T20:46:24.418747+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
-    },
-    {
-        "title": "Corinthians encerra acesso gratuito de convidados e veículos ao Parque São Jorge",
-        "source": "Gazeta Esportiva",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 20:12:17 +0000",
-        "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-fim-entrada-gratuita-parque-sao-jorge/",
-        "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-fim-entrada-gratuita-parque-sao-jorge/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/Foto-Jose-Manoel-Idalgo-Agencia-Corinthians.webp",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível'",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Mon, 28 Dec 2026 20:03:46 GMT",
-        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
-        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYnRnajI0WjF1VXBOSTRxLVlSMl9pbUZ1MTR1RzEyOUpFNTdsMUdRLXJEeWp5bzV0bi16dnZhNWVYVnhGSmVVenBHZHBhV2Y2MFVkQmkzMkZ1RkpZa1lCWVI5QjdVdi12WkJpWklTVFU2T3EwR1VqekZaaUJhcXk4OXhfNlVzYXhDRDQ5TTFyZVdTbmFLZVRfM25CNUthRUc0MzluSU14RGxmUVBZUzV3b1RVSFEyb1pYaUpzeXMxWFo3akladHM1Sll0QlhaZFV0UXVkY2JZQWFfV2ZZZEhCeFVTaDREbkJa?oc=5",
-        "last_enrichment_attempt": "2026-12-31T13:40:26.963656+00:00",
-        "enrichment_status": [
-            "no_image_metadata"
         ],
         "related_sources": []
     }
