@@ -35,7 +35,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians acerta venda de Cacá ao Vitória por R$ 14,3 milhões em quatro parcelas",
@@ -44,7 +45,10 @@
         "published": "Fri, 01 Jan 2027 00:15:59 GMT",
         "link": "https://www.infotimao.com.br/post/corinthians-venda-caca-vitoria-14-milhoes-parcelas-2027",
         "publisher_url": "https://www.infotimao.com.br/post/corinthians-venda-caca-vitoria-14-milhoes-parcelas-2027",
-        "image": "https://static.wixstatic.com/media/9d39e6_65c4740720ae4b7b979f12738dd40c38~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+        "image": "https://static.wixstatic.com/media/9d39e6_65c4740720ae4b7b979f12738dd40c38~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "CORINTHIANS VENDE DUDA SAMPAIO POR VALOR RECORDE #shorts - R7 Esportes",
@@ -142,9 +146,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546860/atacante-revela-desejo-de-deixar-o-corinthians-e-descarta-acionar-o-clube-na-justica",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM1dQSFJYd0RCZkVwekZLdnh6bllMUTZSYUM2dlZYV0dHdllEdEtua3gzSzI2ci1taUhfNzlqMnZPUzZpeFBFOHZ3YmpqRkd6bWVZYjhZb3haWUZFbnRKT21Gc083NXd5dUFESTBCdmxjODdQWThuT0dOd21lVTBZbFlaZk1zaWJOY0dYQmRHem9pOXQtQW10aVk3Qm9YbUxPb0pKUENSM1kyUVYyUUFGTVRraXZwM051UThIcDY1Qkp1MEI5bHZ5cmxTeUNkNEF6VU0wSkd6NW9KLTQ?oc=5",
-        "last_enrichment_attempt": "2026-12-31T19:47:52.345447+00:00",
+        "last_enrichment_attempt": "2027-01-01T02:31:14.805228+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -181,9 +184,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546857/corinthians-acerta-venda-parcelada-de-zagueiro-ao-vitoria",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc3U0UzZyaWxsZmxpclNBem1vSzZoazlFQ21lMmQ1R0RyZGhEbExSYTEzeFU1aXY5T01YXzI2RkVIeGRNdUJ3U1gyTkpTQXp1YkxhRktONDN0R0pET1VkbGVYQndLWTloRVAyQ2NoN1daOGlVSWluakJ2MHRYVzVvQlJqNTd6dW1yZlZZNXhwWDRueE9tQ1ViY1Jjb0hnZ1IzVWNtYjdqTzdFbW5TZHhuemFmRWVqbFk?oc=5",
-        "last_enrichment_attempt": "2026-12-31T19:47:52.366903+00:00",
+        "last_enrichment_attempt": "2027-01-01T02:31:14.801391+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -209,9 +211,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546844/ascensao-meteorica-e-briga-judicial-relembre-a-trajetoria-de-andre-luiz-no-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU0p0LWNCZVppb3BvWHdOak94MWwtWUhoUTZLZzZ6eXRaMEppU29BOFI3dTYzTkl6a0lxcnJVR1RuZXU2YW5Td2VhZHlfWTByR1pHM2JhOHFndjV5T3NiTzR6c2JicnMwYVoxY193YnQ0c3ZKUWNyVGRWM3BKb3RpNmJtRDZENWdUeDRmZzVPOVZBMnNiLUV5aHBMMTV4RHNQTnhuMGRLVVhuZmxiWTRMRlNDRWNkazlRQjdTV09wMWlDM3NiQU9QRTJWRzVGUm83MmI4aTFYNDRaektGWVE?oc=5",
-        "last_enrichment_attempt": "2026-12-31T19:47:52.343350+00:00",
+        "last_enrichment_attempt": "2027-01-01T02:31:14.789409+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -580,7 +581,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546802/fiel-elege-volante-revelado-pelo-corinthians-como-pior-contratacao-da-temporada",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ2QtcXpZS3hJdnhIT1VIeGMwMW1KeFktZzBEeXBndDhES2o3SXlkS1NILU9Qa1ozazJ0a2ZQTDN1SllWNU9HRG50WTdfTWNzR1pUdVQxSDQ2S1NWem5zSXR4RXlYOUhqWHBWcEVra0o4RFVjSjJZTUEzaFVfRHJUXzBBWHhjcWJuczh2UkVXV0xBN2ZONlhGb2JHTFpxV0hjR3VtQmhXVVRVRjJwX192TlBBdTZTWUpRV0JRdG11VDhibnoydGJYZTY2bThFdllCQWM1OA?oc=5",
-        "last_enrichment_attempt": "2026-12-31T19:47:52.340986+00:00",
+        "last_enrichment_attempt": "2027-01-01T02:31:14.834451+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -723,7 +724,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546816/duda-sampaio-destaca-legado-construido-no-corinthians-em-despedida-do-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbG93d1htVXE3NnhtM0JtQjdkVFlrb0V6MmRiaDZ0N2ExX2FnVVF6X0J1OTRZYmg4Q0lOV0F1Zy1tdEZkNG9mQ2tMcEk1bTRncFRlTkxxa3J0dkxRdzFINWF5dmJKejlkNEE5M3k4MDdBbVpkNjFqVndKbldUUi1JYXlGN0pIdjJhby1kUm54eXNVcDRLcXd5RXdDMXJSLUlqbVFkNVkzLWhlZ1V3S0xEazFjanV5b09BYU93LUhCY29uOTBCUXZQZFRqTlE4cGc?oc=5",
-        "last_enrichment_attempt": "2026-12-31T19:47:52.405783+00:00",
+        "last_enrichment_attempt": "2027-01-01T02:31:14.829317+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -754,7 +755,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546815/multicampea-e-protagonista-relembre-a-passagem-de-duda-sampaio-pelo-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVjE5NHpEc1lKQ1pUZ3BQYjdHMFgyVVZyaDFZbGNscHlieGlaeGl0OUZhU29PeHZQQkplRU5uVUNfaUtiTGFXelFla2laekswRVNzeHpwZlBNZ3ppdVhDS1hDNUh5NEw2OHd1WVRwemdLZG0zdHFkejZDXzBVU21LWXZJbHFOS1R2eFh4bzBsYkprR2tpenp0a21hSFVkZlo1elIzNGVFZEt6TnpYRWZOZHY0czNSRGtrc3VTdkZSZ2k4bWRVb3hMVTh4YTQzR2J3Zzk1OQ?oc=5",
-        "last_enrichment_attempt": "2026-12-31T19:47:52.397101+00:00",
+        "last_enrichment_attempt": "2027-01-01T02:31:14.841818+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -986,7 +987,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/leandro.oliveira93",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONHNVRFZLQl9RTFhNOTNFMVlBZlFsUkpZelVudFczOTBOZy1TYTZKQWdMUWJhcEw0NzQ3MlBNQ1JlZmtvbzFPeXk0M01IRzU2T2xkRDhvbUdxcVZ1akFWemlTUWhvdVM1Q1ZPR01rcGluWENsUEc2ckZBT1o1U3FTYjJOUWY?oc=5",
-        "last_enrichment_attempt": "2026-12-31T19:47:52.378858+00:00",
+        "last_enrichment_attempt": "2027-01-01T02:31:14.846098+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1102,7 +1103,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546784/fortaleza-anuncia-retorno-de-volante-que-estava-emprestado-ao-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQmItYUI1RS1XWHZMZ0pUM3pmeE5YRFZ5djFnblhZRUVFanBQTDczelJ1QjFJam9mbVpzeXdwQUROaTJmZktDQ0swTDF0QThRdTN0dmpGVzhINGFuRlJzQzRRd3c5V1k2QTg3bHk5UWlOdmNOODZZN1k4TnZnQ3lWbzRySkdrTl92Rk9lZ000NTcwWk1faGZIenh2V0lwRFNkWEl1ZVdUQWtoOWFHR0ctYUdIOU1kd1BGMjBndXIxeUZ2OGI1dVZDdU9zN3o?oc=5",
-        "last_enrichment_attempt": "2026-12-31T19:47:52.412561+00:00",
+        "last_enrichment_attempt": "2027-01-01T02:31:14.891315+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1166,7 +1167,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/kontratudo-anti-fasc/artilharia",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcGVZcUVKa0M0QWVZb1JsUXFOaFJjTDJNbXB2cXZiOFlDOFBUX3VvckNSN3ZsSUo3V2hfV01KYnFFYVhOT0dNbjIyUkY1ME9oZ3QtQmhnN09XeWhlejRqaUtIS2xtYzBidTY4dnkzRVpmaHZsOEFKY0laVlVIbFduYVltNzdlSFVMTXRUX0xOSFRpLVE5ckE?oc=5",
-        "last_enrichment_attempt": "2026-12-31T19:47:52.414235+00:00",
+        "last_enrichment_attempt": "2027-01-01T02:31:14.863837+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1407,7 +1408,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546730/tecnico-do-corinthians-exalta-coragem-do-elenco-e-desabafa-sobre-dificuldades-na-temporada",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcW0zeml5R3d1dVd6ck5PRm1mdVBLSl9sMmJrbVlOckhOU2ZYaHQ4eGNVX1FjdWZwWkFRUjJ6VzAtQ05CbV9HSm1aYTVCYlk2UW9MZWhQNUoyRXNXQm83ZmEzelhpMVc3c2hmSF83QkR1U2tubWNVb3JuQTlYRWNsWVNLcmYxaEd4a1hCQ1dmMU1iVXAzenZEcFBkeHVhU1E0MXRIVE5oeWRnbUYzWXQ4bFFxQ1RWZzE4U3FEemV2anJjSmdJWlYzN0taNXVINzdhcXFUOTIxSXVkczUtQ1BvT1ZQaw?oc=5",
-        "last_enrichment_attempt": "2026-12-31T19:47:52.442733+00:00",
+        "last_enrichment_attempt": "2027-01-01T02:31:14.882794+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1422,7 +1423,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131237/corinthians-inicia-mudancas-para-2027-presidente-interino-confirma-vendas",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNHhBUGxzaWFGbVRlcnhhV2hobHQwQ3pYR1Ezd1FHRzhFSlJYRVI4UEE4dTY5c0VHVDhLYkVjT3ZJN0E3X1lRbU1lV3FYcE9aQ2poQmt6aDNESFZTRFB6R2tyZklyUUp1QnVrdVlPa3lyOEZaS1lvS3pfcjNwVFZGeURHNlFTNUV0YWN6elhHZWhaaGhNWDdnVXplRGppcURROGFzS0l6Q3FMZTQ5aFh3eDlBV0FmSm9NdUl6OXd3b1J2Mi1CNmxWRjdB?oc=5",
-        "last_enrichment_attempt": "2026-12-31T19:47:52.455755+00:00",
+        "last_enrichment_attempt": "2027-01-01T02:31:14.896382+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1579,7 +1580,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/murilo-pacheli",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04YkpLak5qa2lfRXhGSUJQSzNFLTBRN1FEVFgyZGZtbFdseG53VWF1RVFMNXg5YTFhYUJFS1RwV25VTE1WeEVSYWFpYzF4OUJLaFp5ZkFDUS1LTzlkRDdhM3dqanFDaURjWExJNmFPNlRtcFZnN0pvMmNLVTE1a0k?oc=5",
-        "last_enrichment_attempt": "2026-12-31T19:47:52.443978+00:00",
+        "last_enrichment_attempt": "2027-01-01T02:31:14.913087+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
