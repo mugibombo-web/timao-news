@@ -12,7 +12,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians inicia 2027 com futuro político incerto e missão de reorganizar as finanças",
@@ -85,6 +86,21 @@
             "image_HTTPError"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Agenda do Corinthians - Guia de jogos do Corinthians em Janeiro de 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Fri, 01 Jan 2027 03:38:27 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians/?mes=janeiro",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians/?mes=janeiro",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TMW5YR3c4WTZUQm4wR0hncENWaDZQTmdGaHBxYzRCTTQ5M3ZYZmUxVFZmeUxVVXI2dlNYaVBGQ2RaRFR3SHFFTzFKQ3dkbTNvcE8tTV8xQ1diVGxrbklpSnFkNmFFTXFzZmpUVnln?oc=5",
+        "last_enrichment_attempt": "2027-01-01T11:24:07.123291+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "André manda recado à torcida do Corinthians após ida turbulenta ao Napoli | #JornalDaRecord #shorts",
@@ -528,7 +544,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546756/corinthians-acerta-transferencia-de-andre-luiz-para-o-futebol-italiano",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS2J4d1Zrb2VydGdDbGhsZVN0eG14S05sQ2RKVkhNUUo5ajA0MndhaC0tLVVwZFpJbTU4SGlmbkNOZXFqY1RFbDJ5UTRidExlbnFpclU2QnF6VERTaHZDc2Z6bG8yb08tTC1HUHcxX0FyNFhVT1F1N1N5MG12ejdNdHBGWlpTNWJZNlMxOHpfc2MtRTFPYktOTnBFeFF1b1Q2QWF3U1I1VVlPb3VhaVE4NjAzZ1VGME16N1hCWU85Sm1UWVdIR3R6UA?oc=5",
-        "last_enrichment_attempt": "2027-01-01T04:37:06.075045+00:00",
+        "last_enrichment_attempt": "2027-01-01T11:24:07.085075+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -970,7 +986,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546803/corinthians-anuncia-acordo-de-patrocinio-com-empresa-de-consorcio",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVR6OHZkclFzc0FWbjdLcHIzakNfbFFsVzAwRmg1UzctX2FEUkZsLS1ubVlVMUJlTUp6ZDIweEJUQ2ZkSFpfVGtYNjBpTEhVQ19sREk0eHNNM2Fadmk5WDhvamRQdDZJNmJ0UjlxSGtSS1l5Nk8tbm96VzE4ckxHaEo5ZkZCYUkwZ1haUTRJRVN1bGZMMlRTMk9wQkZlYjZxRkJTUDdLSElzTjkzbEU3VFZzRllCeDA2LUZpSXp4VDVqdw?oc=5",
-        "last_enrichment_attempt": "2027-01-01T04:37:06.081751+00:00",
+        "last_enrichment_attempt": "2027-01-01T11:24:07.082384+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1126,7 +1142,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546788/volante-do-corinthians-embarca-a-italia-para-concluir-transferencia-ao-napoli-diz-jornalista",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM042N3MzRUNPbEEydHJXYXc3bk8zVjJEQ2wxcGRFVFhobWE2MDZpd1ktZmVIaEtJZjg2a28xdHJoSThPd3lxSm5Sc3Y2NXFlN0xaNGRqWWdsOG1ZVFZXbWRvQmFMdGhYVUNQeUFTem9VTVlDeTRuTHI5dGQ2ZEpZNlg1NUtTNUl3UFNubXBrb3FDN0FlOTlDYU1yc2Z2ZGNNX0VxaUZjQnd1S2ZXaWpZNTNVUWJRcEpWTGRxQUJTQVBhckxqLU9yNXlrVFN6bl8zN3dhQVJ0RnFGMzdISkNWVi1LTC11UQ?oc=5",
-        "last_enrichment_attempt": "2027-01-01T04:37:06.073698+00:00",
+        "last_enrichment_attempt": "2027-01-01T11:24:07.101223+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1167,7 +1183,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2NqdlItVEo0NlkyQ1liUmIzVkxxN1M0aGE1d1JYY0RLQ1lHUEV2Tjg4dUtMelJpWlRrckNhYnd4U3RMbUVjQ1lKUDRFcXB4RU9NUTRHaWZ1S0xWdEk5SXVjckZucEVEamZXR29ndkNHN1p5WF9SUzdSTWY5eGszZndsa2RMNXVtbkI5OFFQOVYzM2YzVDM0ak1pVFl0YjNpdllqUWVhTnlaeDlJeXNJTHFnb2FUMzVMY1NZQTRlOXROVkpRN3NpcVVjbEZ6QnRpblJ1RGR1MlU1WTA?oc=5",
-        "last_enrichment_attempt": "2027-01-01T04:37:06.124589+00:00",
+        "last_enrichment_attempt": "2027-01-01T11:24:07.102509+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1369,7 +1385,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546688/marcelinho-carioca-critica-temporada-de-camisa-10-do-corinthians-e-contesta-contrato",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUC12NXV3N0pOc2ZqZ1Zyb2tPVGVCdk84YVpNbmstWVJpcnFEUEpoNzJUakVtby1rNFZ6eG5zcjJRVmstSS1CVkFfT3BnQk1DRGNzbkNSNlZWNnY4NUZzdGpUTG80bXZxYW5RazMzNjBXZmZUcW4zLUZRY3hHNVFTSUVESVNiSXAxcmZuMVdjOWlpaFhKNGgtcUxzSElMVy12S2E0SDJlNE5ZR3I5WEN5eWdyTTR4enRLWklndXFEY1BVQTB4Ml9od2V5OXhBMjExOFlVbUItMmI4Vk0?oc=5",
-        "last_enrichment_attempt": "2027-01-01T04:37:06.116599+00:00",
+        "last_enrichment_attempt": "2027-01-01T11:24:07.116044+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1384,7 +1400,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546773/clube-turco-prepara-nova-proposta-por-atacante-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPck5HbUxXY1QzSV9BbElXcWQtUFZ5Wi1Tc1o0T2tONFF2cEZFTW9ZdDdtYnQ3OHctZEdMWTBWeERoVHF6b0w2YnBwcTJuanpZTDZlSFJKTlJKQjlQS3ZBaURpeTFWOUFoa2ZzYU5YMmk1WThCSXBPUG84X2NsYUx3X21fU1JiaUNMWlhnMXhOelEyMjl6eEhKdnlHcTBFUVZic3dWNGk5ZVppNURHOE1ILW5BQlhtR0FUSXBlYg?oc=5",
-        "last_enrichment_attempt": "2027-01-01T04:37:06.128270+00:00",
+        "last_enrichment_attempt": "2027-01-01T11:24:07.126246+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1454,7 +1470,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546735/corinthians-encerra-temporada-com-o-decimo-melhor-aproveitamento-entre-clubes-da-serie-a",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOU15ekJpLWUxMU5paEJBdFBqNnRDYVJmSl9aSWxXeFl6RVRRbGlNV2NFeDlVTWhvMS1iV1Z3ZVZ0WHVQR1A2dVNlaExJSFd1RzZQbmh5Q09kWkRlenFQWEEyTVF1QWk5U1NkYW52ODJyQ2c1dUlVMTNBNFh3bTZjZGdRRDhGNktUZjFGWEFKZ1RXY3VpanBXN1pBek1Cam5zTkEySmZJTWdVLUd0OVhnbkVHS0ZhdFgxQUw2R2ZoQkRRbU5jbjZvZGxxSzcwUnAxM3R2NkVuZWZOQjBOTDNhMA?oc=5",
-        "last_enrichment_attempt": "2027-01-01T04:37:06.166930+00:00",
+        "last_enrichment_attempt": "2027-01-01T11:24:07.119732+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1592,21 +1608,5 @@
         "enrichment_status": [
             "image_HTTPError"
         ]
-    },
-    {
-        "title": "Corinthians não tem jogadores para encher o banco de reservas",
-        "source": "R7 Esportes",
-        "language": "Portuguese",
-        "published": "Tue, 29 Dec 2026 13:59:19 GMT",
-        "link": "https://esportes.r7.com/prisma/blog-do-nicola/corinthians-nao-tem-jogadores-para-encher-o-banco-de-reservas-29122026/",
-        "publisher_url": "https://esportes.r7.com/prisma/blog-do-nicola/corinthians-nao-tem-jogadores-para-encher-o-banco-de-reservas-29122026/",
-        "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/D6HSFRKUTFDMPNZNJM34PLZ7DI.jpg?smart=true&auth=47abd7246b4bf0a6ffdd1fe1715d028f324adb3ee9d7197660ef6b0465c7332e&width=1200&height=630",
-        "discovery_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS3NSbFB3azJSN2JTVEJyVXhwTFd5YUF1VjQxcHY4VWlWcElkVW9iRzNRSzA1dlh1S2NJei1jdl9ka0xLX3RaMHZHeGZ2VEJTV2dHdGNsUGpLVzVyYlVoVHZ5YmxwenpWRF85OWcyclNTVkozMm9mM1VTeW15aTN3ckhXQ3JOd0RheEE4UW8tTlRqdS1FVHU0MnZ5V0VJMzhXYnBGMTIwcW9kVXlpSnp0RUtTQUM0azY4?oc=5",
-        "last_enrichment_attempt": "2026-12-29T14:55:12.024816+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
     }
 ]
