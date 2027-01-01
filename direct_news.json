@@ -12,7 +12,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians e Bahia abrem conversas por Artur, do Botafogo e ex-São Paulo",
@@ -27,6 +28,14 @@
         "enrichment_status": [
             "modern",
             "photo_found"
+        ],
+        "related_sources": [
+            {
+                "source": "BOL",
+                "title": "Corinthians e Bahia abrem conversas por Artur, do Botafogo e ex-São Paulo",
+                "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObnVBWERuWjlwVzBKVDZoaTNIT1RHV19nVFJjeTZ6M3UwSDZlbTllcXNRMW9kV3B3dDJvSVBicVdQZnYwRzZMX2JVTEtyTS1ySXpZSXNzLXJGWTZtRzQ1Z0NfeE5LREhHZVcwdDRyb2piTkp0YS1WWVpKZmYwLVI3UXdSUXEzTGFlS3RUamNhQTN1cmh0cDlIalZ0TW5OekU3eVFsM0d2dnJfUVpsYU1hMEJEN2h2RVQ0eVJvcXdNMG5iY2vSAcMBQVVfeXFMTm51QVhEblo5cFcwSlQ2aGkzSE9UR1dfZ1RSY3k2ejN1MEg2ZW05ZXFzUTFvZFdwd3Qyb0lQYnFXUGZ2MEc2TF9iVUxLck0tckl6WUlzcy1yRlk2bUc0NWdDX3hOS0RIR2VXMHQ0cm9qYk5KdGEtVllaSmZmMC1SN1F3UlFxM0xhZUt0VGpjYUEzdXJodHA5SGpWdE1uTnpFN3lRbDNHdnZyX1FabGFNYTBCRDdodkVUNHlSb3F3TTBuYmNr?oc=5",
+                "published": "Fri, 01 Jan 2027 19:23:45 GMT"
+            }
         ]
     },
     {
@@ -466,6 +475,12 @@
                 "source": "Meu Timão",
                 "title": "André se despede do Corinthians e revela orgulho pela trajetória no clube",
                 "link": "https://www.meutimao.com.br/noticias-do-corinthians/546850/andre-se-despede-do-corinthians-e-revela-orgulho-pela-trajetoria-no-clube",
+                "published": "Thu, 31 Dec 2026 14:36:15 GMT"
+            },
+            {
+                "source": "Meu Timão",
+                "title": "André se despede do Corinthians e revela orgulho pela trajetória no clube",
+                "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTkZ0bllodTFfSGNUR1JxZTZ6d1kwYmQ5NjhvaW44UUdLc1QwQzhkOUdSa2VWSlV5YlBQUEV1eGJIWnhmekdfdk1fZXlHMmZDZG5YMXZOWWp5RHdOTEV1NC1ydUlLeHNObkdhbGU0TmpjR3hPa3diUUMxTzJJYzZVWGxLZ0JycUJudTJwbnBsSkcyaDdXMHpHZ3ZWbV9VZVpXQlY3bDVMZFdZLUh1am83VUJXdWZaYVpNZ2pwZWtpXy16aW8wQWxmcVNhN3Q?oc=5",
                 "published": "Thu, 31 Dec 2026 14:36:15 GMT"
             }
         ],
