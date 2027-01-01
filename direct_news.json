@@ -1,5 +1,20 @@
 [
     {
+        "title": "Corinthians se prepara para nova 'maratona' em janeiro com duas competições",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Fri, 01 Jan 2027 16:31:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546851/corinthians-se-prepara-para-nova-maratona-em-janeiro-com-duas-competicoes",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546851/corinthians-se-prepara-para-nova-maratona-em-janeiro-com-duas-competicoes",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONTRpNUdXSVNzcGU3YVhOUklqdmM3eF9pWmFwanZCN2F6UFlvVk1DTmlrVEdlVG04YVJ6aVF4cWRWZHZlNTlWZlV1d3lqUVlhYmRGSFBHX3lGNm1WTENDMktPZzB3dnhYaE8zYkdGWmR0SlplY0o2VUFfOVlTUmgxUmxqYXhUZzNrbGZTczVJNmFBc3Bxbm4wTGg5Ykx2YW9BVEFrWVUwaEpsU1VwcXdjSVM5aDFINUxJa3BxOWVFNGVkbzd2cTVydnRTbFo?oc=5",
+        "last_enrichment_attempt": "2027-01-01T16:50:23.538310+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Atletas do Corinthians comemoram virada de ano com família e amigos; veja fotos",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -348,7 +363,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546812/turbulencias-transfer-bans-e-alivio-final-relembre-como-foi-o-2026-do-futebol-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLVJiY2xUZEU5Ykl5Z2E4MmF4WlhsdU5xdFp3UjlIc1Q4LXBQTGoyR0RfTHFpdnZuaUcza1owOTBsNTJSaEN2VC15dzhfQnp2OVBUUEJ0aWJvQkpLUzhtUGNEM1BJeU9ndHg2UkdpUnpLakVPM1pBMTZBMmZndFVmTUJ6T2hRTzA1dTctXzJwaTlTeVJTNlR4eDN1WmpCSFhFRDBNQ19MRTduMTQ2ejFaX2tiVUw0OUFlTkZ4cm9tNmNrQ3RiZVpzZUZZRV9VVFBmdmlQLUpDTGZ3X2czY2JVeUdlUTRJdw?oc=5",
-        "last_enrichment_attempt": "2027-01-01T10:28:07.586834+00:00",
+        "last_enrichment_attempt": "2027-01-01T16:50:23.513863+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -386,7 +401,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYnQ1QzBJblhKR0RhWDNBNnhJMm1zVnJtYkxxWVFUNHBScGtDTXJUTVl5U1d6bkJIQUhyYWw0a0pSdmJ2TUNvXzhpeDVuVkd4cjc2MHNoLUppLV9mdnQ2SUlJV0ZJUHlKQ1Z2UXFvTWJqQXdYdHMxclJTLWZodmotV1pKcjR0Um1FdVlIb0lWTi1pSDgyMDhGSDRVTkJPaFJTa3RZeFlmWUNuTzBfRWQtUlBEQzZpQ0ZZczV5XzZBQ3hoTk5EcG5IYXpkNzRwUnM?oc=5",
-        "last_enrichment_attempt": "2027-01-01T10:28:07.588655+00:00",
+        "last_enrichment_attempt": "2027-01-01T16:50:23.518539+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1570,20 +1585,5 @@
                 "published": "Tue, 29 Dec 2026 17:04:56 GMT"
             }
         ]
-    },
-    {
-        "title": "Corinthians encerra temporada com o décimo melhor aproveitamento entre clubes da Série A",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Tue, 29 Dec 2026 17:04:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546735/corinthians-encerra-temporada-com-o-decimo-melhor-aproveitamento-entre-clubes-da-serie-a",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546735/corinthians-encerra-temporada-com-o-decimo-melhor-aproveitamento-entre-clubes-da-serie-a",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOU15ekJpLWUxMU5paEJBdFBqNnRDYVJmSl9aSWxXeFl6RVRRbGlNV2NFeDlVTWhvMS1iV1Z3ZVZ0WHVQR1A2dVNlaExJSFd1RzZQbmh5Q09kWkRlenFQWEEyTVF1QWk5U1NkYW52ODJyQ2c1dUlVMTNBNFh3bTZjZGdRRDhGNktUZjFGWEFKZ1RXY3VpanBXN1pBek1Cam5zTkEySmZJTWdVLUd0OVhnbkVHS0ZhdFgxQUw2R2ZoQkRRbU5jbjZvZGxxSzcwUnAxM3R2NkVuZWZOQjBOTDNhMA?oc=5",
-        "last_enrichment_attempt": "2027-01-01T11:24:07.119732+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
     }
 ]
