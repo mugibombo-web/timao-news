@@ -13,6 +13,12 @@
                 "title": "'Espero que...': André manda recado à torcida do Corinthians após ida turbulenta ao Napoli",
                 "link": "https://record.r7.com/esporte-record/video/espero-que-andre-manda-recado-a-torcida-do-corinthians-apos-ida-turbulenta-ao-napoli-31122026/",
                 "published": "Thu, 31 Dec 2026 22:33:42 GMT"
+            },
+            {
+                "source": "R7",
+                "title": "'Espero que...': André manda recado à torcida do Corinthians após ida turbulenta ao Napoli",
+                "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQnRtM2g2UG1QS3AwTnNiNHk4WWpScHNaNGtzQldSQ0lZUy1DQWFqa3oyVThuaXo1anNSeThLQmwyamZVVFN1QmJYRk0xaU1IaUgxS05PRUVxVTBodkd3dTdidzBocU1Ka3JwQTdKUkNJQVVpaWY1UFA0SnRBUmVjaW5QZmZzZzEwaEJ4VmJkNGczUFVMVzBHLXZoamRwVW5GenpISUNMUU1sZFBKOUpBTE94Y0RDRUowSEh0emktUE0yQ3lJMkI4MGNuWlI3d2NzYklZ?oc=5",
+                "published": "Thu, 31 Dec 2026 22:33:42 GMT"
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOTN1YlFnT3Vsa0l2RU9UNG1uTllNRzM0bVk0em15OWxlVU9tNDN5U3U0cHlHMFotRjBRWmZMMUx1TkttRVpNWWRQVWZMcmtPeXpCMkhOOWktUXVIajhFMFBhNFBIUndqMmtQa0hEZkpJb2F0LWRGQndrbFpUUF9tZ0FGc3A0NDI5eG9aNTh6TGJQQmhWWlh2YlZnZ2ZxTmVoWXg2STFwa1pweGs3MUYxS1picmNkQVZaSHFWSm5takEzRXRYVTRjN3VQUG0wWGJtWHJLRg?oc=5",
@@ -63,7 +69,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Empresário revela influência de Ancelotti em saída de André do Corinthians para o Napoli",
@@ -130,9 +137,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546812/turbulencias-transfer-bans-e-alivio-final-relembre-como-foi-o-2026-do-futebol-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLVJiY2xUZEU5Ykl5Z2E4MmF4WlhsdU5xdFp3UjlIc1Q4LXBQTGoyR0RfTHFpdnZuaUcza1owOTBsNTJSaEN2VC15dzhfQnp2OVBUUEJ0aWJvQkpLUzhtUGNEM1BJeU9ndHg2UkdpUnpLakVPM1pBMTZBMmZndFVmTUJ6T2hRTzA1dTctXzJwaTlTeVJTNlR4eDN1WmpCSFhFRDBNQ19MRTduMTQ2ejFaX2tiVUw0OUFlTkZ4cm9tNmNrQ3RiZVpzZUZZRV9VVFBmdmlQLUpDTGZ3X2czY2JVeUdlUTRJdw?oc=5",
-        "last_enrichment_attempt": "2026-12-31T20:45:35.005767+00:00",
+        "last_enrichment_attempt": "2027-01-01T03:30:30.993587+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -169,9 +175,8 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYnQ1QzBJblhKR0RhWDNBNnhJMm1zVnJtYkxxWVFUNHBScGtDTXJUTVl5U1d6bkJIQUhyYWw0a0pSdmJ2TUNvXzhpeDVuVkd4cjc2MHNoLUppLV9mdnQ2SUlJV0ZJUHlKQ1Z2UXFvTWJqQXdYdHMxclJTLWZodmotV1pKcjR0Um1FdVlIb0lWTi1pSDgyMDhGSDRVTkJPaFJTa3RZeFlmWUNuTzBfRWQtUlBEQzZpQ0ZZczV5XzZBQ3hoTk5EcG5IYXpkNzRwUnM?oc=5",
-        "last_enrichment_attempt": "2026-12-31T20:45:35.008205+00:00",
+        "last_enrichment_attempt": "2027-01-01T03:30:30.991351+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ]
     },
