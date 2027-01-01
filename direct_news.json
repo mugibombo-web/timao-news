@@ -1,5 +1,29 @@
 [
     {
+        "title": "Quando o Corinthians joga em janeiro de 2027? Veja datas, horários e onde assistir",
+        "source": "InfoTimao",
+        "language": "Portuguese",
+        "published": "Fri, 01 Jan 2027 17:38:59 GMT",
+        "link": "https://www.infotimao.com.br/post/quando-o-corinthians-joga-janeiro-2027",
+        "publisher_url": "https://www.infotimao.com.br/post/quando-o-corinthians-joga-janeiro-2027",
+        "image": "https://static.wixstatic.com/media/9d39e6_a94ac6f02076467bb9686b9c20d7e6da~mv2.jpg/v1/fit/w_1000,h_921,al_c,q_80/file.png"
+    },
+    {
+        "title": "Corinthians publica nota lamentando o falecimento de Arthur Sales, do Mamelodi Sundowns",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Fri, 01 Jan 2027 17:30:40 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546891/corinthians-publica-nota-lamentando-o-falecimento-de-arthur-sales-do-mamelodi-sundowns",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546891/corinthians-publica-nota-lamentando-o-falecimento-de-arthur-sales-do-mamelodi-sundowns",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTHhZb3NGbWxFN1YtQVJWaF9ibDZIRy03OFhOb2N4Mlk4VWFta3NyWFNWQktXUWFuZGRhQzZORlBlOGpWc0dzZHBQeU5STUo2NklKMXU4R0taeEhjWEZQbEoyWUl6N29aUkg1Ty1BcG5VMkdMWWJjYnlzWUxsV2dmQXZCV1dvMjExUktZajJicXJrS0ZLVVFZYkcxSk9zMldqaENSdmxpcV9TM1UyV1QyTmhZTi1ZWkJjUFhsbFFmaUZzOV9Ra2thdjhnZjk3RVU2am1hZWdTWGc3Yzc1WHc?oc=5",
+        "last_enrichment_attempt": "2027-01-01T17:40:35.676297+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Corinthians se prepara para nova 'maratona' em janeiro com duas competições",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -12,7 +36,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Atletas do Corinthians comemoram virada de ano com família e amigos; veja fotos",
@@ -220,9 +245,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians/?mes=janeiro",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TMW5YR3c4WTZUQm4wR0hncENWaDZQTmdGaHBxYzRCTTQ5M3ZYZmUxVFZmeUxVVXI2dlNYaVBGQ2RaRFR3SHFFTzFKQ3dkbTNvcE8tTV8xQ1diVGxrbklpSnFkNmFFTXFzZmpUVnln?oc=5",
-        "last_enrichment_attempt": "2027-01-01T11:24:07.123291+00:00",
+        "last_enrichment_attempt": "2027-01-01T17:40:35.585957+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -669,7 +693,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546756/corinthians-acerta-transferencia-de-andre-luiz-para-o-futebol-italiano",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS2J4d1Zrb2VydGdDbGhsZVN0eG14S05sQ2RKVkhNUUo5ajA0MndhaC0tLVVwZFpJbTU4SGlmbkNOZXFqY1RFbDJ5UTRidExlbnFpclU2QnF6VERTaHZDc2Z6bG8yb08tTC1HUHcxX0FyNFhVT1F1N1N5MG12ejdNdHBGWlpTNWJZNlMxOHpfc2MtRTFPYktOTnBFeFF1b1Q2QWF3U1I1VVlPb3VhaVE4NjAzZ1VGME16N1hCWU85Sm1UWVdIR3R6UA?oc=5",
-        "last_enrichment_attempt": "2027-01-01T11:24:07.085075+00:00",
+        "last_enrichment_attempt": "2027-01-01T17:40:35.582648+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1111,7 +1135,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546803/corinthians-anuncia-acordo-de-patrocinio-com-empresa-de-consorcio",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVR6OHZkclFzc0FWbjdLcHIzakNfbFFsVzAwRmg1UzctX2FEUkZsLS1ubVlVMUJlTUp6ZDIweEJUQ2ZkSFpfVGtYNjBpTEhVQ19sREk0eHNNM2Fadmk5WDhvamRQdDZJNmJ0UjlxSGtSS1l5Nk8tbm96VzE4ckxHaEo5ZkZCYUkwZ1haUTRJRVN1bGZMMlRTMk9wQkZlYjZxRkJTUDdLSElzTjkzbEU3VFZzRllCeDA2LUZpSXp4VDVqdw?oc=5",
-        "last_enrichment_attempt": "2027-01-01T11:24:07.082384+00:00",
+        "last_enrichment_attempt": "2027-01-01T17:40:35.653143+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1267,7 +1291,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546788/volante-do-corinthians-embarca-a-italia-para-concluir-transferencia-ao-napoli-diz-jornalista",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM042N3MzRUNPbEEydHJXYXc3bk8zVjJEQ2wxcGRFVFhobWE2MDZpd1ktZmVIaEtJZjg2a28xdHJoSThPd3lxSm5Sc3Y2NXFlN0xaNGRqWWdsOG1ZVFZXbWRvQmFMdGhYVUNQeUFTem9VTVlDeTRuTHI5dGQ2ZEpZNlg1NUtTNUl3UFNubXBrb3FDN0FlOTlDYU1yc2Z2ZGNNX0VxaUZjQnd1S2ZXaWpZNTNVUWJRcEpWTGRxQUJTQVBhckxqLU9yNXlrVFN6bl8zN3dhQVJ0RnFGMzdISkNWVi1LTC11UQ?oc=5",
-        "last_enrichment_attempt": "2027-01-01T11:24:07.101223+00:00",
+        "last_enrichment_attempt": "2027-01-01T17:40:35.657454+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1308,7 +1332,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2NqdlItVEo0NlkyQ1liUmIzVkxxN1M0aGE1d1JYY0RLQ1lHUEV2Tjg4dUtMelJpWlRrckNhYnd4U3RMbUVjQ1lKUDRFcXB4RU9NUTRHaWZ1S0xWdEk5SXVjckZucEVEamZXR29ndkNHN1p5WF9SUzdSTWY5eGszZndsa2RMNXVtbkI5OFFQOVYzM2YzVDM0ak1pVFl0YjNpdllqUWVhTnlaeDlJeXNJTHFnb2FUMzVMY1NZQTRlOXROVkpRN3NpcVVjbEZ6QnRpblJ1RGR1MlU1WTA?oc=5",
-        "last_enrichment_attempt": "2027-01-01T11:24:07.102509+00:00",
+        "last_enrichment_attempt": "2027-01-01T17:40:35.662738+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1510,7 +1534,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546688/marcelinho-carioca-critica-temporada-de-camisa-10-do-corinthians-e-contesta-contrato",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUC12NXV3N0pOc2ZqZ1Zyb2tPVGVCdk84YVpNbmstWVJpcnFEUEpoNzJUakVtby1rNFZ6eG5zcjJRVmstSS1CVkFfT3BnQk1DRGNzbkNSNlZWNnY4NUZzdGpUTG80bXZxYW5RazMzNjBXZmZUcW4zLUZRY3hHNVFTSUVESVNiSXAxcmZuMVdjOWlpaFhKNGgtcUxzSElMVy12S2E0SDJlNE5ZR3I5WEN5eWdyTTR4enRLWklndXFEY1BVQTB4Ml9od2V5OXhBMjExOFlVbUItMmI4Vk0?oc=5",
-        "last_enrichment_attempt": "2027-01-01T11:24:07.116044+00:00",
+        "last_enrichment_attempt": "2027-01-01T17:40:35.733086+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1525,7 +1549,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546773/clube-turco-prepara-nova-proposta-por-atacante-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPck5HbUxXY1QzSV9BbElXcWQtUFZ5Wi1Tc1o0T2tONFF2cEZFTW9ZdDdtYnQ3OHctZEdMWTBWeERoVHF6b0w2YnBwcTJuanpZTDZlSFJKTlJKQjlQS3ZBaURpeTFWOUFoa2ZzYU5YMmk1WThCSXBPUG84X2NsYUx3X21fU1JiaUNMWlhnMXhOelEyMjl6eEhKdnlHcTBFUVZic3dWNGk5ZVppNURHOE1ILW5BQlhtR0FUSXBlYg?oc=5",
-        "last_enrichment_attempt": "2027-01-01T11:24:07.126246+00:00",
+        "last_enrichment_attempt": "2027-01-01T17:40:35.730512+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1546,44 +1570,5 @@
             "photo_found"
         ],
         "related_sources": []
-    },
-    {
-        "title": "Samir Carvalho: Corinthians monitora situação de Wesley no Cruzeiro",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Tue, 29 Dec 2026 17:28:44 GMT",
-        "link": "https://www.uol.com.br/esporte/colunas/samir-carvalho/2026/12/29/corinthians-monitora-situacao-de-wesley-no-cruzeiro.htm",
-        "publisher_url": "https://www.uol.com.br/esporte/colunas/samir-carvalho/2026/12/29/corinthians-monitora-situacao-de-wesley-no-cruzeiro.htm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/93/2026/12/29/wesley-atuou-no-cruzeiro-em-2026-1798564995243_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNalZzWXk2MGFjY2lRTV82RXdYSGQ2YlliVUo5QklCVHdUS0xuZnFfR3NkcEhzNEJyeERILTFoLXhQS0h6cVlGTDU4RzhuN0tMQjgtd19YQXNiYk1nZFZIb3dLQjFlalVUbk13ZGwyZVpTTlBGcnVZaWVBWnI3TGZ1UW1WRjRJZXlYaHl1VUE3aHcwVmhmSVhaOWYxUEhHNDBaNHFsUnFYS0JoWEJmUDgwQU5tOVBXMlRYdFcwVQ?oc=5",
-        "last_enrichment_attempt": "2026-12-29T17:50:16.482685+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians muda operação e negocia venda de Gui Negão por R$ 22 milhões",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Tue, 29 Dec 2026 17:04:56 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/29/corinthians-muda-negocio-e-negocia-venda-de-gui-negao-por-r-22-milhoes.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/29/corinthians-muda-negocio-e-negocia-venda-de-gui-negao-por-r-22-milhoes.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/55/2026/09/13/gui-negao-celebra-gol-do-corinthians-sobre-o-flamengo-em-jogo-do-brasileirao-1789338976537_v2_615x300.jpg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd3pua2NOaURNVFNOVl9Gd0xQWGxhekhQWllKTTZBMW42d2lvcGFrZ2Npb2dFbGU1Yl9rTnZJVVJnUlIxR0tjTWlhS2xidnJFREdCaDVFcGtUeFdRVzJVOUVUSHdwcXZNRzA4OGRPTEVWOXVCOVZfa0xZeXBxVThKWnRiRm5lNUREbnZadkpfVHB1SWlwQXgxVFlWLWJPaS04N0FVSHcxcVhvQzg3WnB3VXJ4VWlIR2ZmcjJUNXNGMzQxdi1TSFd0cm01SjUtRHA3OG5OV2RhSERtdw?oc=5",
-        "last_enrichment_attempt": "2026-12-29T17:50:18.788882+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": [
-            {
-                "source": "BOL",
-                "title": "Corinthians muda operação e negocia venda de Gui Negão por R$ 22 milhões",
-                "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdzlhYXlhZ0xrSjF3dUthSVRFeVJCdGVzbVhaR2tOeHFKZGhUek01Y3R3SXlIUFlGTmxpS3FIejdqRE9SQVYzY1hOakNHNTROUUZtZm9jeWRPSG1IRHpOY0FBVmRmRHNzMHNweV91bWxOVjFiX1N0VmdJOHJZQ2lWM2hDRUdubTNpd3FtRE51WXlpRHBXRTNuN3dLZURFTVNKVHlkOW9raTVfajhGYllVRTlEbng1MnBaay1BSUFSM1BTZ9IBwgFBVV95cUxOdzlhYXlhZ0xrSjF3dUthSVRFeVJCdGVzbVhaR2tOeHFKZGhUek01Y3R3SXlIUFlGTmxpS3FIejdqRE9SQVYzY1hOakNHNTROUUZtZm9jeWRPSG1IRHpOY0FBVmRmRHNzMHNweV91bWxOVjFiX1N0VmdJOHJZQ2lWM2hDRUdubTNpd3FtRE51WXlpRHBXRTNuN3dLZURFTVNKVHlkOW9raTVfajhGYllVRTlEbng1MnBaay1BSUFSM1BTZw?oc=5",
-                "published": "Tue, 29 Dec 2026 17:04:56 GMT"
-            }
-        ]
     }
 ]
