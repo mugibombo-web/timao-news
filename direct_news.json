@@ -1,5 +1,20 @@
 [
     {
+        "title": "Lateral se despede do Corinthians após três temporadas no clube",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Fri, 01 Jan 2027 22:36:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546902/lateral-se-despede-do-corinthians-apos-tres-temporadas-no-clube",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546902/lateral-se-despede-do-corinthians-apos-tres-temporadas-no-clube",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdkpvM1ROWG1vSzNoUXNId0xkVnhwNHhaMlo5SG1uYzY0b3A2dTFQRVpsSk5WRnBuNHhTdVl6WndOaGdpZDFWWEVmZXJsSjBpUFJ4VFFuM3FxU1V6dWNyWVVMYXZSVjJFTUdvc2JFeFFnOXlHU0VyTW81TlNyZUNxUW1kZV9xRlZWSU5xTS1OWDQ2X3NZdnFIR0UxN2hMTjNaOTJqLUVfWEFHb183aUg4aHE5QXJVT3BSMEdqaHhXUQ?oc=5",
+        "last_enrichment_attempt": "2027-01-01T23:39:12.579358+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "André manda recado à torcida e explica saída do Corinthians #shorts #JR24H",
         "source": "R7",
         "language": "Portuguese",
@@ -12,7 +27,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Guerrero é indicado ao Corinthians e agrada a Seedorf, mas diretoria veta",
@@ -55,7 +71,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Saiba quais jogadores do Corinthians ainda não devem ser opção para Seedorf no início de 2027",
@@ -148,9 +165,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546851/corinthians-se-prepara-para-nova-maratona-em-janeiro-com-duas-competicoes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONTRpNUdXSVNzcGU3YVhOUklqdmM3eF9pWmFwanZCN2F6UFlvVk1DTmlrVEdlVG04YVJ6aVF4cWRWZHZlNTlWZlV1d3lqUVlhYmRGSFBHX3lGNm1WTENDMktPZzB3dnhYaE8zYkdGWmR0SlplY0o2VUFfOVlTUmgxUmxqYXhUZzNrbGZTczVJNmFBc3Bxbm4wTGg5Ykx2YW9BVEFrWVUwaEpsU1VwcXdjSVM5aDFINUxJa3BxOWVFNGVkbzd2cTVydnRTbFo?oc=5",
-        "last_enrichment_attempt": "2027-01-01T16:50:23.538310+00:00",
+        "last_enrichment_attempt": "2027-01-01T23:39:12.475578+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -515,7 +531,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546812/turbulencias-transfer-bans-e-alivio-final-relembre-como-foi-o-2026-do-futebol-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLVJiY2xUZEU5Ykl5Z2E4MmF4WlhsdU5xdFp3UjlIc1Q4LXBQTGoyR0RfTHFpdnZuaUcza1owOTBsNTJSaEN2VC15dzhfQnp2OVBUUEJ0aWJvQkpLUzhtUGNEM1BJeU9ndHg2UkdpUnpLakVPM1pBMTZBMmZndFVmTUJ6T2hRTzA1dTctXzJwaTlTeVJTNlR4eDN1WmpCSFhFRDBNQ19MRTduMTQ2ejFaX2tiVUw0OUFlTkZ4cm9tNmNrQ3RiZVpzZUZZRV9VVFBmdmlQLUpDTGZ3X2czY2JVeUdlUTRJdw?oc=5",
-        "last_enrichment_attempt": "2027-01-01T16:50:23.513863+00:00",
+        "last_enrichment_attempt": "2027-01-01T23:39:12.486657+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -559,7 +575,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYnQ1QzBJblhKR0RhWDNBNnhJMm1zVnJtYkxxWVFUNHBScGtDTXJUTVl5U1d6bkJIQUhyYWw0a0pSdmJ2TUNvXzhpeDVuVkd4cjc2MHNoLUppLV9mdnQ2SUlJV0ZJUHlKQ1Z2UXFvTWJqQXdYdHMxclJTLWZodmotV1pKcjR0Um1FdVlIb0lWTi1pSDgyMDhGSDRVTkJPaFJTa3RZeFlmWUNuTzBfRWQtUlBEQzZpQ0ZZczV5XzZBQ3hoTk5EcG5IYXpkNzRwUnM?oc=5",
-        "last_enrichment_attempt": "2027-01-01T16:50:23.518539+00:00",
+        "last_enrichment_attempt": "2027-01-01T23:39:12.489456+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1565,21 +1581,6 @@
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaU56cEZJSGF6aTdseEVVRjh1b3ZHc3dlMXVRQ2w5c1FjektmTk11RXVNQ2lvZDVOajB3TUpfME8yWVNJNnVuanY3RGFOdXVuSXp0aGgzZUtqU2M1WmZOWnZiUzNqZDVpcTFUcERLYmhVd3FIY0d6X2NGY0hxM3hCOFBZazhTYWRoN3dWT01HYTlKQWxDVWRobXBtYlhKYmdQQnQ5Q253aWVYdERDYVBBUzdWbkg?oc=5",
         "last_enrichment_attempt": "2027-01-01T19:48:55.347075+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Jogos do Corinthians com presença de Kontratudo",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Tue, 29 Dec 2026 20:32:30 GMT",
-        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/kontratudo-anti-fasc/artilharia",
-        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/kontratudo-anti-fasc/artilharia",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcGVZcUVKa0M0QWVZb1JsUXFOaFJjTDJNbXB2cXZiOFlDOFBUX3VvckNSN3ZsSUo3V2hfV01KYnFFYVhOT0dNbjIyUkY1ME9oZ3QtQmhnN09XeWhlejRqaUtIS2xtYzBidTY4dnkzRVpmaHZsOEFKY0laVlVIbFduYVltNzdlSFVMTXRUX0xOSFRpLVE5ckE?oc=5",
-        "last_enrichment_attempt": "2027-01-01T21:41:04.139881+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
