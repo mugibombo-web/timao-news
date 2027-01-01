@@ -42,7 +42,9 @@
         "last_enrichment_attempt": "2027-01-01T14:54:05.259372+00:00",
         "enrichment_status": [
             "unknown_publisher"
-        ]
+        ],
+        "discovery_url": null,
+        "related_sources": []
     },
     {
         "title": "Memphis inicia temporada em busca de redenção no Corinthians",
