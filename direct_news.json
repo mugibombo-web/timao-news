@@ -6,7 +6,10 @@
         "published": "Fri, 01 Jan 2027 17:38:59 GMT",
         "link": "https://www.infotimao.com.br/post/quando-o-corinthians-joga-janeiro-2027",
         "publisher_url": "https://www.infotimao.com.br/post/quando-o-corinthians-joga-janeiro-2027",
-        "image": "https://static.wixstatic.com/media/9d39e6_a94ac6f02076467bb9686b9c20d7e6da~mv2.jpg/v1/fit/w_1000,h_921,al_c,q_80/file.png"
+        "image": "https://static.wixstatic.com/media/9d39e6_a94ac6f02076467bb9686b9c20d7e6da~mv2.jpg/v1/fit/w_1000,h_921,al_c,q_80/file.png",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Corinthians publica nota lamentando o falecimento de Arthur Sales, do Mamelodi Sundowns",
@@ -18,6 +21,21 @@
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTHhZb3NGbWxFN1YtQVJWaF9ibDZIRy03OFhOb2N4Mlk4VWFta3NyWFNWQktXUWFuZGRhQzZORlBlOGpWc0dzZHBQeU5STUo2NklKMXU4R0taeEhjWEZQbEoyWUl6N29aUkg1Ty1BcG5VMkdMWWJjYnlzWUxsV2dmQXZCV1dvMjExUktZajJicXJrS0ZLVVFZYkcxSk9zMldqaENSdmxpcV9TM1UyV1QyTmhZTi1ZWkJjUFhsbFFmaUZzOV9Ra2thdjhnZjk3RVU2am1hZWdTWGc3Yzc1WHc?oc=5",
         "last_enrichment_attempt": "2027-01-01T17:40:35.676297+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Corinthians lamenta o falecimento de atacante brasileiro vice-campeão no Intercontinental",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Fri, 01 Jan 2027 17:30:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546891/corinthians-lamenta-o-falecimento-de-arthur-sales-do-mamelodi-sundowns",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546891/corinthians-lamenta-o-falecimento-de-arthur-sales-do-mamelodi-sundowns",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdndBd2dOZWZKa01FSnBMZnlQX0YyNUIzZm9jYm1lamhzOUw4ZFFWS1lwZU84R2lENmVPMlNScVVFV0ZrT2loVXBTTC1HNEdmNGdDTGltQVkwN2lPZHlZdTVlTDdaQTRsNnpnN3YtRF9NTWJiNklOQkJDa2d3X1F2Yy1KSnFkNGxGU2R4LXQ0c0lEMmYwcUFXYW9KU3d1bXNYWUIwUlZ1NXdvQ2NWLWY1ZzJMZjJvakpUVFpzN256dnJKbXhua1NuTA?oc=5",
+        "last_enrichment_attempt": "2027-01-01T18:52:01.192862+00:00",
         "enrichment_status": [
             "modern",
             "image_HTTPError"
@@ -111,9 +129,8 @@
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17678381/corinthians-2027-quando-time-volta-os-primeiros-jogos-da-temporada",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcThFeFlWSVl1NWV6TGtoQzJQb1Q0N1pzZlBBWVBwdHAzRFZVUVRaX3VyRXQ3bGFDR3ZIRnJVR24wZnRHQmFCMUwwajZIUHNES2duS0pmR1BEdW5BZm1yOXpOTDdmV3Zoa1cxYW5CQ2dCVnl6RTVWRklMR1RvN251WHZwaFR5VDNBQzVlSDA2ZVN5RTNxSER3Y2kxWXRYNFgtWldQazFxT291VWczNzM1Z2Z4Rkc0aXNoVFJEbnNPcWlyTTVteTFCNWpmSQ?oc=5",
-        "last_enrichment_attempt": "2027-01-01T12:21:25.222754+00:00",
+        "last_enrichment_attempt": "2027-01-01T18:52:01.271286+00:00",
         "enrichment_status": [
-            "modern",
             "no_image_metadata"
         ],
         "related_sources": []
@@ -127,9 +144,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546842/corinthians-tem-quase-20-jogadores-em-seu-ultimo-ano-de-contrato-em-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1FRYW5aOC1XRDBHSEJid2NReGhjUEJoWnI4UGlnb3JDNzY4a0NwQXN4cDhOYVF6dHlFbWtSNllSY1lLd2xpckowNG5wR25oNnNMUGpNdU1JclBHeGJvNlpXQkl2Q21MbjFKaHFIc0pkMGxrYW9GUWk5MW41a1BjelowSG1UOVkwWklOcWpkc1NybkNRQWhJd1pkNVpYQk45MkpYenQ3VzZZNDhuLTRfeUpibm5ES3ZOLVhtbEI5TjY4Y0dZWVVqWE5xMA?oc=5",
-        "last_enrichment_attempt": "2027-01-01T12:21:25.021614+00:00",
+        "last_enrichment_attempt": "2027-01-01T18:52:01.192206+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -187,9 +203,8 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/cintia-enis",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45elZ0Y3VFN0JsUjRkdkZhMmFHWmV0cGtJREZiVjRhWkU5WXYyRTBGSkN1Z1lCYjU5X2R3c3ZRS1Y5azdudG04cFdjRnYzYWtscVY5WVh2Yy1DUFdlUWhYZzI1RUgxcFhrcUhfc0VyemN0SDh1N3JEZ20taw?oc=5",
-        "last_enrichment_attempt": "2027-01-01T12:21:25.015075+00:00",
+        "last_enrichment_attempt": "2027-01-01T18:52:01.194225+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ]
     },
@@ -348,7 +363,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546859/idealizador-da-safiel-revela-planos-para-2027-e-se-coloca-a-disposicao-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN1RfWm9aR09hVkwzbDYwSFcxS0N3bmpiRXYxSmRXSTN2MmRHLXFTVUo0Mi1Kck1jSi1wNDR4bTlTa2UtRzFsTVNzb1NQNXlsVG1KUHhUNmM2LXBzd2NsS2JiUGloaFg5Sndqc0RYaHRvUjRWQWJfNEEzU3pfeFd0SlZ5cERUTTFPY0VYLW9ZajJ1VkI1UzZGRWF4TE0xampZdjFaWmhONUItZHJIeld4bzV6LUEzekRlN3k2SFU3eGFCTGJVOFRMdGRvMGhiTGk5R1Jtb05La0hUS2pF?oc=5",
-        "last_enrichment_attempt": "2027-01-01T12:21:25.010958+00:00",
+        "last_enrichment_attempt": "2027-01-01T18:52:01.231499+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -724,7 +739,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131247/corinthians-se-despede-de-duda-sampaio-e-andre-chega-na-italia",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa0J2U3pXMlhVV1NIR2ppbDNNclR1X1FhZGI4NkNtYTBIQTY1YlI3cTBFSE9hLVpSd2RBUlJJOGI2a2ZtX1V5aVR0VDIyRXFxdFZpWENjdGZPMTBPZFFoTUNtN3Bzc28ycU4xamJKVmlHd1hwSGdiOERiMm1KYmxDZDFCaUlodERVNE14bVJpRjYwWVk0NW45UmNVTUNWcF93TjQzQkRoeGNsWU15QUlKc1lPV3ROQ3RDRGRn?oc=5",
-        "last_enrichment_attempt": "2027-01-01T12:21:25.029905+00:00",
+        "last_enrichment_attempt": "2027-01-01T18:52:01.220027+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1064,7 +1079,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/arthur-max",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SRlJ2OW1vZ0RNdlhRQVBRSFEwdEMtZE9Bc094UXBNa1kxd0FSVldsZlgtenlSTVZWODN2MldRdlE0d2xLVXUxeGp3S2JXQVZ5TmhGWmlHYlIzdTVaTGFmNHFzOGZBU0JIVEN3RkZ0dWhTTlJaY01kT05R?oc=5",
-        "last_enrichment_attempt": "2027-01-01T12:21:25.051020+00:00",
+        "last_enrichment_attempt": "2027-01-01T18:52:01.248167+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1552,22 +1567,6 @@
         "last_enrichment_attempt": "2027-01-01T17:40:35.730512+00:00",
         "enrichment_status": [
             "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians acerta venda de volante ao Napoli; veja valores",
-        "source": "LANCE!",
-        "language": "Portuguese",
-        "published": "Tue, 29 Dec 2026 17:48:24 GMT",
-        "link": "https://www.lance.com.br/corinthians/corinthians-acerta-venda-de-andre-ao-napoli-veja-valores.html",
-        "publisher_url": "https://www.lance.com.br/corinthians/corinthians-acerta-venda-de-andre-ao-napoli-veja-valores.html",
-        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/35746615-high-scaled-aspect-ratio-512-320-2.jpeg",
-        "discovery_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcFQtV2x3c0VtY0dIbG52UWR0eEZ3aFpTQy1xMGpTQzkycFFXRFpBZlhJVHNmMDRtZzVIb0dGNVQ2aFZWb1hKOElzRDh1RmE3aVpHbTh3NTVLRy1tV2JkRFMwZlBDYl9VQl8xcWtyLWZRckRhUGRvMHZ2M3VGSl9fWkNPOFZOZDRlOVVvSXMtd1lhaTBYcWREdjN5VnVCZ2c?oc=5",
-        "last_enrichment_attempt": "2026-12-29T18:57:08.403514+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
         ],
         "related_sources": []
     }
