@@ -1,5 +1,50 @@
 [
     {
+        "title": "Atletas do Corinthians comemoram virada de ano com família e amigos; veja fotos",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Fri, 01 Jan 2027 13:31:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546880/atletas-do-corinthians-comemoram-virada-de-ano-com-familia-e-amigos-veja-fotos",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546880/atletas-do-corinthians-comemoram-virada-de-ano-com-familia-e-amigos-veja-fotos",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeFlWM0txV3E4TWgtMjhrbVlfQzBic3RGWGtvM050Q3d4Vl9HM3J1bDF0QnpLYWp3ZmZUZVZySjd6VjBHcDc2Y3VfWElpT2Iwc1otNVZKVzA4cUFpNF96N0NNYV9IQkVXYi0tSndNeUh5ZV9SdU9Zb01TYVQ3UHdvSHhyZFdNb0hEeHFPY2d0TGJQaDZyajRNaXBIOXRnXzZ0SXNaM19kUjBSRk5wd0MzRXdLTkFQLW01dndWbVNqOVIyNFh5cE56NlFSY1FzNGU1UkdB?oc=5",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.085574+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Especial de Ano Novo do Meu Timão: o 2026 do Corinthians e o que esperar de 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Fri, 01 Jan 2027 13:00:00 GMT",
+        "link": "https://www.meutimao.com.br/videos-do-corinthians/131249/especial-de-ano-novo-do-meu-timao-o-2026-do-corinthians-e-o-que-esperar-de-2027",
+        "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131249/especial-de-ano-novo-do-meu-timao-o-2026-do-corinthians-e-o-que-esperar-de-2027",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRzBjVHRSUWhadmNZQXVTV2JZQ3BJZk43dHR4R2Rid3lxZGdqRHdmX082X252cy1yem1YaUlReEU0cnE2N1J5UE5yUXJTRkJRM0VfQUlTa25paFdUZ1hiZFFIa0wzYTM1Nm5mUnV6ZWFjWVRoMXNvZzU3TkFQRE9rVjNZWWJsMUM5UGllenlaOVB6eThpX0s2QjVRM2F0MlJYXzFzVHV0cG5RcFJmOFVsVUlzOEdic1NBLUViRV9YNHB5cktUNlNkcmRWUkZsYy04VFE?oc=5",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.065754+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
+        "title": "Memphis inicia temporada em busca de redenção no Corinthians",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Fri, 01 Jan 2027 12:50:00 GMT",
+        "link": "https://www.lance.com.br/corinthians/memphis-inicia-temporada-em-busca-de-redencao-no-corinthians.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/memphis-inicia-temporada-em-busca-de-redencao-no-corinthians.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Memphis-Depays-no-triunfo-do-Corinthians-contra-o-Gremio-scaled-aspect-ratio-512-320.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOczh5RVl3YXNCa2cxZmNkSTVaQWJGd0F4UlB5X0p5b1c1UU9oeF80OF8wX19OcUh0NXprWVZHQkc5eEhOQ2E2bHFrSG5neTRRU3ZrNnBJRy1tSmFEclBQLXdMSTJzWkxvX1JJYlRmczlzdEtXUXJHY0Q3MnYtM0RlTXNFOXZWVDB6cmI3RzNoeXVsQVhhMVVhSVV2cm53bk8yYVN4SQ?oc=5",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.141444+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Corinthians em 2027: quando time volta e os primeiros jogos da temporada",
         "source": "ESPN Brasil",
         "language": "Portuguese",
@@ -12,7 +57,8 @@
         "enrichment_status": [
             "modern",
             "no_image_metadata"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians tem quase 20 jogadores em seu último ano de contrato em 2027",
@@ -27,7 +73,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians define saída de cinco nomes do elenco; veja lista",
@@ -145,7 +192,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "André manda recado à torcida do Corinthians após ida turbulenta ao Napoli | #JornalDaRecord #shorts",
@@ -185,7 +233,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546774/joia-do-corinthians-revela-impacto-emocional-apos-sequencia-de-lesoes-e-agradece-apoio-do-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdk9VZzZpeXNvWk9yMEZfQkpKd3haZnp0X2o0QWhQVndldDh5ZUtKeUpMMGYtRnlIbktsRXRxanBLeXNVaVRNeUNhaExNQ3hKbHE3UzFWSmxjaW5wdkViSVpscm1OQ1o0X1ZGMmt0S3FQd2F6ZXZfV3NJaVhKdlBHMjFDZXFWWnRUc0Y3eEdvNzd0Z1ZaTkFoblNHMk5UUG1hMlEzNllJbUh2cjRMNUJPSmFWc3hrWTZxNGkxdnQxZWkyUjNsUE5WNDJmMlFIQ1ExaEtXVjItSTVrMW9BZVBDdGhTYkRpT0VXaVE?oc=5",
-        "last_enrichment_attempt": "2027-01-01T07:15:21.905368+00:00",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.075870+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -391,11 +439,11 @@
         "published": "Thu, 31 Dec 2026 16:45:46 GMT",
         "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17690376/empresario-andre-revela-papel-ancelotti-saida-corinthians-napoli",
         "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17690376/empresario-andre-revela-papel-ancelotti-saida-corinthians-napoli",
-        "image": null,
+        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0826%2Fr1707085_1296x729_16%2D9.jpg",
         "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN3FHVFg0d3E4TEhrQXNIaVdZeTVYYXBwaWF6UkFhS3VGeEhFdkNhTWJod1cwdWFuWUlCYWJDR3VGeVVTYXdLV0hrOFNRM0h4Z2lORnBJUjBlWGtYWVlxRnk0V08wV1R5OTB3WExqUVZpRnl0d2F3Uk9qcHd0NXFNTnIxdTlwUndiWkM4SWI4M0dIdjhPQVFKeFNseFEtMnhCSWpsc3RmV2hJQjFBV0FoZk9iV1R5QUtTdjdGS3Nta0RsZS04RjUxaQ?oc=5",
-        "last_enrichment_attempt": "2027-01-01T07:15:21.963496+00:00",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.214158+00:00",
         "enrichment_status": [
-            "no_image_metadata"
+            "photo_found"
         ],
         "related_sources": []
     },
@@ -420,7 +468,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546847/armando-mendonca-publica-carta-de-despedida-e-agradecimento-apos-presidir-o-corinthians-por-21-dias",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN1JNbU5TSno5Z3ljQ1lqSlcwTFlodHo0RmdEVzY1dFFacjZ1MUNvMW5ENjBLRVpnRUVaYXc0R0ZyR1NnTmc3Q1hia2o3YjB5Tm9vNW56VXNQRkhMMDExdjcxX0xxQXJuVE10VzRvbjNnRjRTQUtLUmZmbm4tN2pudERFaDZwR2xXaDVGbkEtb2tVaUwyYVZHQ21TUmw1OGgwbm5FSl8yend1TUw3MHVKS2lUeHhLY3I3ZllycF9kSjhZa09MRTRvS3lfejk2UDc2V1pBV1Z0bGdJdUZzQmVfZ185UUVTY3ROZkJCRnlxTQ?oc=5",
-        "last_enrichment_attempt": "2027-01-01T07:15:21.893040+00:00",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.099145+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -450,7 +498,7 @@
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjB2Mmw2NVBURzZyLVAxZk9YcUtuVTV5NUlPUlpGQi1QbVN1Y0FFczRybHpJZ2Zmd204dDdLY2NWZkNsc1ljSWlqSFZUV2ZfTHEybkxGTDhPeG1YQlpqdTE3VF9wZDh2YXIyUTNvWDVQYTdudldfNlBzX09kRHpyMzU3SlFKYUd3TjFoRW5yX1c0YXVENHFiNk9XU3ZtbUEzRktiRm5yWm9JNlFYSWFn?oc=5",
         "publisher_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjB2Mmw2NVBURzZyLVAxZk9YcUtuVTV5NUlPUlpGQi1QbVN1Y0FFczRybHpJZ2Zmd204dDdLY2NWZkNsc1ljSWlqSFZUV2ZfTHEybkxGTDhPeG1YQlpqdTE3VF9wZDh2YXIyUTNvWDVQYTdudldfNlBzX09kRHpyMzU3SlFKYUd3TjFoRW5yX1c0YXVENHFiNk9XU3ZtbUEzRktiRm5yWm9JNlFYSWFn?oc=5",
         "image": null,
-        "last_enrichment_attempt": "2027-01-01T07:15:21.750956+00:00",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.085620+00:00",
         "enrichment_status": [
             "unknown_publisher"
         ],
@@ -633,11 +681,11 @@
         "published": "Thu, 31 Dec 2026 12:20:09 GMT",
         "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
         "publisher_url": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
-        "image": null,
+        "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb2xfbUd6NFJZM1ByOTBjbG1uQ3lPUjh0bnY2MVlZU1NiMGFYTjVQb2VDcmVFQmJtS0xCTUpvZExSRUU2R2kwcEh4RjJOX3c5U2JqSTNRbG82dTNpdUU0eTBRSDIzMXJrNGdPUXpvQjVMcVI0bnR4bmo2NDk0NGg5WHJERDdocFRYVHlQTGwyMGJxdkxReUdYWGJFNzQ2YUtoUGd1Rlp6bnFVeUxnNnlKeFhpWjFGWUZ4VjBWbmNXOTAycUV5WWd2VVRXbm1zdjg?oc=5",
-        "last_enrichment_attempt": "2027-01-01T07:15:21.964727+00:00",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.389876+00:00",
         "enrichment_status": [
-            "no_image_metadata"
+            "photo_found"
         ],
         "related_sources": []
     },
@@ -747,7 +795,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546823/corinthians-anuncia-mais-dois-desligamentos-no-departamento-de-comunicacao-em-meio-a-reformulacao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb2o0U2FoZzZSdmNFcDJXU3ltRHRHVDBYZ2dqeDRjWndtLVVIcXVhUVM3V096cUJ0UHpES05ROXotQ0dLX2tHelpCVmQ3X1VpQjd5R2UySnoxNWQ5T0pzd2lwMmI0MnVQV2tKbHhnbld0YlJGc3poZk5YUFNYYzZobUtDazJGcVBvUHhzNGJJWEpEOG82UEJKeHBSa2g0RXJvLUNORm5kZGFGcFF3TDA2a0lFc0tQakp0SlJQUGNhVnA5S2lUNzhnQWxtajZwSHhBSGYzVVV4dFo2SnBFeXFqc1h4WnRFX3ZPb09DOA?oc=5",
-        "last_enrichment_attempt": "2027-01-01T07:15:21.918073+00:00",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.170351+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -776,7 +824,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaWMzTmN1dGhrLWlsVTRGblNsel9jR0s4cXNaVW5fd2ZobHAyRU5lS1FPaGhVSmZxZllqLVBvR0ZIbkIxRjVHQWdoRExJN1U5YWVWaG51elF5SWlxeWNmUGVQNmJXb1BBbGFYYmRld1Zzd3VaaTF2blgzaGFqLU54cnh0aHFNUmlweUNHNFNSWF9mX0F5ZHpabmRSMEFxU3hmbURBWmtWTFZYV2tETVVkLU9vWWRxNkpNY05WdVRoaVFIY2dGanJubg?oc=5",
-        "last_enrichment_attempt": "2027-01-01T07:15:21.943200+00:00",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.187198+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -790,7 +838,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546822/corinthians-publica-despedida-de-duda-sampaio-e-destaca-fim-de-primeira-passagem-pelo-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUklVMng2Z2h1MEJqZ1R1cUc3NkN3MERzdEduQVVQajFPWVVLWlJuUkxROWFPRWJ1RldGS2ZqdnNXdGNaMjRuTVAyRk82ZjhqMEEyNGJNZXkzTjAtek9HYjZscnJXbkhBNGlaOFB2RmVCZW1nU1ZzY2pYOEN5TjhidktGd0s0M01lZHBaNUdQSnZiNmR4WnVJV3dTdjAzaWN6c0tZRGNhdUE4RVR0YkYxbUxPdnlIVGZsbGRhN25SS0xQNDdCc240cjRXa0w3dWpnVG55Y09VUkJ6bTBLUzFSUXdXY0g?oc=5",
-        "last_enrichment_attempt": "2027-01-01T07:15:21.941207+00:00",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.218315+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -813,7 +861,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZnlFN1NnMUFhTjY5R2ZpZUdGaDVTTmprTWRIdEoyTk84aEtCSDV5Rm1TR2ZWdHFHdm5PdW5JVi05UllfWTMxQmVNZ1lDRUV1U2VBcnh1dkV3TW1YM1M5RFNkV2JoXzY5c09KNGJ3aXI3Y0xnTC1uRHFkekVYaWdRT19pWjZXVlhTUmJ1Wkp6T2ExSlUwY0IxZmRkcEZLbmFfZmtXWF9QV1MzSnlmQ0JwZkN1SUxBZFVVS0taeFpOUWpWeDNSR1A3S1hoUGVQWG9CQm9R?oc=5",
-        "last_enrichment_attempt": "2027-01-01T07:15:21.971879+00:00",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.235113+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -945,7 +993,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546811/corinthians-oficializa-saida-de-duda-sampaio-em-transferencia-recorde",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaHM2QWJsam9NbExEcnJjNG9hV0VlTUR1c2lOYjFsbmlUOTdLMzAxS2lmSVNuR1plODZ1cm5tLVAzMDlrMXZkbFV1YWZJdUtZSFl2TmRWSmtsV0pUS0FWVm9FZ3lhZ19KajhCRHc5RE1fUmVuMVphamR2RmZiSnYzT0hRaWJVOGE4YlRRUmhadUlFOXJHa1hqNjBwczNaZC0wY2ExTDNtYkctRFB4TWRPM1FVZmI0al95Nnd5Uk55YmgyMEJZLUdN?oc=5",
-        "last_enrichment_attempt": "2027-01-01T07:15:21.978493+00:00",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.234366+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1172,7 +1220,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546697/sheik-comenta-sobre-atrasos-salariais-no-corinthians-e-relembra-dividas-de-quando-atuava",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWW5yWHcwRnBxaVRqc2pCM2JQc21sTE9ZSDlKZnZvY3h6VEVnVDc2UFdUYjNpYnRza0JsS3M3THBzbVIyZHUxWlpjRnYwWkhiLXREY1BVMnJUMkhIU091UXladmR2cU9FVk1hdmIxNnRIUkVyX09zQWNDNURNWWVzT0VYbkVpbG9xcmlUNDBxZjFOQl8yN3Brd3hTeGN4SFlQaGgtWnpORHlyaGpjREY3bldjT2tYZ1E2a01ib21XSVY0TG1Dc2d0RDFpSmhIUVBESDhnWTJ5QWxUVUxuLVlESw?oc=5",
-        "last_enrichment_attempt": "2027-01-01T07:15:21.994423+00:00",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.236069+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1288,7 +1336,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131240/corinthians-aguarda-nova-proposta-por-gui-negao-ricardinho-se-reune-com-staff-no-ct",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNGxMUUFLeXlYSHNua2NzNnpQWDB4anZWVXp4YjY2QWdZR0V1WVYtMDJ2RkFjekxXQ2tHZ0tEejV5S1A4eWdONld5OGJSeXJCMnFrQ0I3Vk5US0huM01QVk1DczBwU1RWVjZpaElBb01jT21YTndSR2tSemV3VnJMZndmSy1nbExMRk5jTG51S1JDUW5ZM21SenFsUmthanZPX0Q5ajRPRmtRSEd2QklDVDBaVVJyV3VrcVRiLVhkcElZak5sR1pWVHJwU0tkX2dOQUlJdzgwdw?oc=5",
-        "last_enrichment_attempt": "2027-01-01T07:15:21.991317+00:00",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.249807+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1303,7 +1351,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546782/corinthians-anuncia-novo-superintendente-de-comunicacao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaU56cEZJSGF6aTdseEVVRjh1b3ZHc3dlMXVRQ2w5c1FjektmTk11RXVNQ2lvZDVOajB3TUpfME8yWVNJNnVuanY3RGFOdXVuSXp0aGgzZUtqU2M1WmZOWnZiUzNqZDVpcTFUcERLYmhVd3FIY0d6X2NGY0hxM3hCOFBZazhTYWRoN3dWT01HYTlKQWxDVWRobXBtYlhKYmdQQnQ5Q253aWVYdERDYVBBUzdWbkg?oc=5",
-        "last_enrichment_attempt": "2027-01-01T07:15:22.006963+00:00",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.250460+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1361,7 +1409,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546779/funcionarios-demitidos-reclamam-da-conducao-do-corinthians-nas-dispensas",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNi1WRFRpcUlPa2JfYzNrTmhZaW11Z2xSVWNVcFVXa1Q3NkhXUlZyTGNpWVR2RUJTNDRXTWJjbGtZcHhpcFlPQ3M5LWFJaG1hZEZ6UUVJNktUZU45aE5DcUlPOFdfOVJsSUIyT2lFTmhzLXNiT2w5UDJ1VGNtVThiM25VUDRra3RtN01OMVZhN2FYcVRnM2d0MWRhS3JQZkRJd0s3dTAzYzZMNUFrcHYxMjBSMjZPblpMZldjN2EzQ19qZTRqNENJQTVoSQ?oc=5",
-        "last_enrichment_attempt": "2027-01-01T07:15:22.001999+00:00",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.251117+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1376,7 +1424,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546745/fiel-demonstra-apoio-a-transformacao-do-corinthians-em-saf",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ0c2TjdqNlhFYmNzYUg1VDQ0cFlJeENUY0VMUzNoZDl4X2hnYU9JTXJjaVIzT0V0UU1OeFQzUU5SM3puRXJIYnQwOTNkZHZsQVBuZ0dlOGswdDEzODBTVEJZRlkxWUJJYW1SdzlEMWpicGQ0WnQxRDNzeXlIRWVzY2lGbzV1bHc0MmJEbVhrb3B0NURnY3U1YlJsNDE1NFk5b1pOaGMzcFd4R1VlWXVWZWdxUVlxazZV?oc=5",
-        "last_enrichment_attempt": "2027-01-01T07:15:22.012831+00:00",
+        "last_enrichment_attempt": "2027-01-01T13:39:03.277716+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1549,50 +1597,5 @@
             "modern",
             "photo_found"
         ]
-    },
-    {
-        "title": "Técnico do Corinthians exalta coragem do elenco e desabafa sobre dificuldades na temporada",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Tue, 29 Dec 2026 16:02:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546730/tecnico-do-corinthians-exalta-coragem-do-elenco-e-desabafa-sobre-dificuldades-na-temporada",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546730/tecnico-do-corinthians-exalta-coragem-do-elenco-e-desabafa-sobre-dificuldades-na-temporada",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcW0zeml5R3d1dVd6ck5PRm1mdVBLSl9sMmJrbVlOckhOU2ZYaHQ4eGNVX1FjdWZwWkFRUjJ6VzAtQ05CbV9HSm1aYTVCYlk2UW9MZWhQNUoyRXNXQm83ZmEzelhpMVc3c2hmSF83QkR1U2tubWNVb3JuQTlYRWNsWVNLcmYxaEd4a1hCQ1dmMU1iVXAzenZEcFBkeHVhU1E0MXRIVE5oeWRnbUYzWXQ4bFFxQ1RWZzE4U3FEemV2anJjSmdJWlYzN0taNXVINzdhcXFUOTIxSXVkczUtQ1BvT1ZQaw?oc=5",
-        "last_enrichment_attempt": "2027-01-01T08:31:42.822420+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Corinthians inicia mudanças para 2027 | Presidente interino confirma vendas",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Tue, 29 Dec 2026 15:00:00 GMT",
-        "link": "https://www.meutimao.com.br/videos-do-corinthians/131237/corinthians-inicia-mudancas-para-2027-presidente-interino-confirma-vendas",
-        "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131237/corinthians-inicia-mudancas-para-2027-presidente-interino-confirma-vendas",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNHhBUGxzaWFGbVRlcnhhV2hobHQwQ3pYR1Ezd1FHRzhFSlJYRVI4UEE4dTY5c0VHVDhLYkVjT3ZJN0E3X1lRbU1lV3FYcE9aQ2poQmt6aDNESFZTRFB6R2tyZklyUUp1QnVrdVlPa3lyOEZaS1lvS3pfcjNwVFZGeURHNlFTNUV0YWN6elhHZWhaaGhNWDdnVXplRGppcURROGFzS0l6Q3FMZTQ5aFh3eDlBV0FmSm9NdUl6OXd3b1J2Mi1CNmxWRjdB?oc=5",
-        "last_enrichment_attempt": "2027-01-01T08:31:42.843817+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
-        "related_sources": []
-    },
-    {
-        "title": "Zinho critica Corinthians por saída de André: 'Se fosse do Palmeiras seria vendido por 30 milhões de euros'",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Tue, 29 Dec 2026 14:21:02 GMT",
-        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
-        "publisher_url": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZ2xaVXlYSFhRbWRCTVJnRmdKZWQzY195Vjl2S1NzeHU4ODZFTzNIakFLMEF4MUhfdlVZVUlvQmFNTVJ1eXhVd1ZpLU1JcVE2dUNHNkxMWmJwTzZkZTdvbE5ZZHZpOWdvM2M1dE1USlA1bzBnbFp6Zlk5dmYwS3ZpUUkwdERibnR2ZnZmT0ItV1JRTGtldGx2SDlOa2M1MWo5eTIzb2tuRkJOcjVTTHU1enZCaHFSdVhKRDk1NUd5d0xYVURHMEM5X3kxTnFNNlR1SXItWUZURUsydWMwTW9WdkZvQTBtaU9YekpLQTJadFZIOVhhNlMxQi13?oc=5",
-        "last_enrichment_attempt": "2027-01-01T07:15:22.009048+00:00",
-        "enrichment_status": [
-            "no_image_metadata"
-        ],
-        "related_sources": []
     }
 ]
