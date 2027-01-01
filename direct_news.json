@@ -1,12 +1,30 @@
 [
     {
+        "title": "Corinthians define saída de cinco nomes do elenco; veja lista",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Fri, 01 Jan 2027 10:10:00 GMT",
+        "link": "https://www.lance.com.br/corinthians/corinthians-define-saida-de-cinco-nomes-do-elenco-veja-lista.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/corinthians-define-saida-de-cinco-nomes-do-elenco-veja-lista.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2026/12/Andre-Carrillo-aspect-ratio-512-320-1.jpg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWERBMnVzWnNaS2pWSlVtbUExa3lNbTlUa2ZJSXItZU41S3pGNUtrVlBzekUxdDVtaXcwX3VkbXVLeW5aRG94dzRFYV9wc0x5Wkt1RHVlc19tMlIxLXFJUjIwZnN1LUpEemRsYlFWc1QzTklHTjJhM2xHcW9kRGlOYnpYLXdadkJueUVXcF85bUI0dy01cloyX1FPWE9WUjE0Y3BtRQ?oc=5",
+        "last_enrichment_attempt": "2027-01-01T10:28:07.817493+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Corinthians inicia 2027 com futuro político incerto e missão de reorganizar as finanças",
         "source": "Gazeta Esportiva",
         "language": "Portuguese",
         "published": "Fri, 01 Jan 2027 09:00:01 +0000",
         "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-2027-desafios-temporada-seedorf-crise-2/",
         "publisher_url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-2027-desafios-temporada-seedorf-crise-2/",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/HYpufSiWsAAymAu.webp"
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/HYpufSiWsAAymAu.webp",
+        "discovery_url": null,
+        "last_enrichment_attempt": "",
+        "related_sources": []
     },
     {
         "title": "Corinthians inicia ano com três baixas por lesão e prevê retornos até março",
@@ -21,7 +39,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Corinthians inicia 2027 com transfer ban há 225 dias e grave crise financeira",
@@ -64,7 +83,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "André manda recado à torcida do Corinthians após ida turbulenta ao Napoli | #JornalDaRecord #shorts",
@@ -202,7 +222,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546812/turbulencias-transfer-bans-e-alivio-final-relembre-como-foi-o-2026-do-futebol-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLVJiY2xUZEU5Ykl5Z2E4MmF4WlhsdU5xdFp3UjlIc1Q4LXBQTGoyR0RfTHFpdnZuaUcza1owOTBsNTJSaEN2VC15dzhfQnp2OVBUUEJ0aWJvQkpLUzhtUGNEM1BJeU9ndHg2UkdpUnpLakVPM1pBMTZBMmZndFVmTUJ6T2hRTzA1dTctXzJwaTlTeVJTNlR4eDN1WmpCSFhFRDBNQ19MRTduMTQ2ejFaX2tiVUw0OUFlTkZ4cm9tNmNrQ3RiZVpzZUZZRV9VVFBmdmlQLUpDTGZ3X2czY2JVeUdlUTRJdw?oc=5",
-        "last_enrichment_attempt": "2027-01-01T03:30:30.993587+00:00",
+        "last_enrichment_attempt": "2027-01-01T10:28:07.586834+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -240,7 +260,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYnQ1QzBJblhKR0RhWDNBNnhJMm1zVnJtYkxxWVFUNHBScGtDTXJUTVl5U1d6bkJIQUhyYWw0a0pSdmJ2TUNvXzhpeDVuVkd4cjc2MHNoLUppLV9mdnQ2SUlJV0ZJUHlKQ1Z2UXFvTWJqQXdYdHMxclJTLWZodmotV1pKcjR0Um1FdVlIb0lWTi1pSDgyMDhGSDRVTkJPaFJTa3RZeFlmWUNuTzBfRWQtUlBEQzZpQ0ZZczV5XzZBQ3hoTk5EcG5IYXpkNzRwUnM?oc=5",
-        "last_enrichment_attempt": "2027-01-01T03:30:30.991351+00:00",
+        "last_enrichment_attempt": "2027-01-01T10:28:07.588655+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1588,27 +1608,5 @@
             "photo_found"
         ],
         "related_sources": []
-    },
-    {
-        "title": "'Se o André fosse do Palmeiras, seria vendido por 30 milhões de euros', dispara Zinho sobre mercado do Corinthians",
-        "source": "ESPN Brasil",
-        "language": "Portuguese",
-        "published": "Tue, 29 Dec 2026 13:47:46 GMT",
-        "link": "https://www.espn.com.br/video/clipe/_/id/17684655",
-        "publisher_url": "https://www.espn.com.br/video/clipe/_/id/17684655",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03T0Vmd2d6dVRUVDNDWlJMQzRnUy1rcTRLdTlid2d5cFZqUnQ4M05LSVFRY0U2VjB0ektFdklpMnVSWXk3Q1oxVjBXTWI0dVc0cklUTjdqdDRYaVU1TFE?oc=5",
-        "last_enrichment_attempt": "2027-01-01T07:15:22.027708+00:00",
-        "enrichment_status": [
-            "no_image_metadata"
-        ],
-        "related_sources": [
-            {
-                "source": "ESPN Brasil",
-                "title": "'Se o André fosse do Palmeiras, seria vendido por 30 milhões de euros', dispara Zinho sobre mercado do Corinthians",
-                "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lTGFPamYzNmg5aURDa0taaml1elVaOTRXUDhyMWs2R2ItNTZ3WnJleXhpaTB3YnlUY01Lb2pfd1R1TThFbXZyQjZ6RGJCdjZtVUR6MjRNZkdtVVk?oc=5",
-                "published": "Tue, 29 Dec 2026 13:47:46 GMT"
-            }
-        ]
     }
 ]
