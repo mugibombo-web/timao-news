@@ -1,5 +1,20 @@
 [
     {
+        "title": "Ausências esperadas e novidades: elenco do Corinthians inicia pré-temporada de 2027",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Sat, 02 Jan 2027 11:30:00 GMT",
+        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546885/ausencias-esperadas-e-novidades-elenco-do-corinthians-inicia-pre-temporada-de-2027",
+        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546885/ausencias-esperadas-e-novidades-elenco-do-corinthians-inicia-pre-temporada-de-2027",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMEVkRjM5YXZZTi10UVFaZWdQbXViWjVDMkxxUkNFSl9hbjN4Z3FndkFSNWV4aVUwRXJmTE8yOGJ2bVRheGhQWWhRbDQxOUN2WWtjbGo0RFF5UlpxSTBad0daRHpFSWxsTWpKYmlRdjhVUG5sYU1uNGFiUWV1NkctcUJzeGs4QTduQ1lGaEZvVzlTbWRxR1NlcEtiSjZHaHE0dndNM3FTeW92bjlsVUdpZGlKeHZ4Q0VLR3VLeUQ1N3FHa0VvMzc5eXkyWVFhckJNNDBzRHliNkI?oc=5",
+        "last_enrichment_attempt": "2027-01-02T12:51:32.977490+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Seedorf tem dia decisivo em reapresentação do Corinthians",
         "source": "LANCE!",
         "language": "Portuguese",
@@ -12,7 +27,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Janikian assumirá o Corinthians com maioria no Conselho e pouca oposição",
@@ -28,7 +44,14 @@
             "modern",
             "photo_found"
         ],
-        "related_sources": []
+        "related_sources": [
+            {
+                "source": "BOL",
+                "title": "Janikian assumirá o Corinthians com maioria no Conselho e pouca oposição",
+                "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZkpzQWc5WTRzdllUX0xFVjg1RzZDbHItOHh0ZGtGTDFmaWhYWEF3djR6VVBPWUV4c0dCZnM0UTJwNk9Tckl3cmhDajlHWlQ4LTV3dGZ0UUVEVXI1WVZYbmxWbTJXVzlkNVVHUHNiN2VoUnhSZVV4RWpFd0VFQkNKVVB2VVU2aUI4X1M2ak9ETDFPWVlrb1BGYmVDS19FY21XVDNpbXE0eWVIbG1ZUkltczN2MU5oQ1V2SXducHV4VG9YcDcy0gHEAUFVX3lxTFBmSnNBZzlZNHN2WVRfTEVWODVHNkNsci04eHRka0ZMMWZpaFhYQXd2NHpVUE9ZRXhzR0JmczRRMnA2T1NySXdyaENqOUdaVDgtNXd0ZnRRRURVcjVZVlhubFZtMldXOWQ1VUdQc2I3ZWhSeFJlVXhFakV3RUVCQ0pVUHZVVTZpQjhfUzZqT0RMMU9ZWWtvUEZiZUNLX0VjbVdUM2ltcTR5ZUhsbVlSSW1zM3YxTmhDVXZJd25wdXhUb1hwNzI?oc=5",
+                "published": "Sat, 02 Jan 2027 08:30:00 GMT"
+            }
+        ]
     },
     {
         "title": "Elenco do Corinthians se reapresenta para pré-temporada com baixas e valores a receber",
@@ -120,7 +143,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546902/lateral-se-despede-do-corinthians-apos-tres-temporadas-no-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdkpvM1ROWG1vSzNoUXNId0xkVnhwNHhaMlo5SG1uYzY0b3A2dTFQRVpsSk5WRnBuNHhTdVl6WndOaGdpZDFWWEVmZXJsSjBpUFJ4VFFuM3FxU1V6dWNyWVVMYXZSVjJFTUdvc2JFeFFnOXlHU0VyTW81TlNyZUNxUW1kZV9xRlZWSU5xTS1OWDQ2X3NZdnFIR0UxN2hMTjNaOTJqLUVfWEFHb183aUg4aHE5QXJVT3BSMEdqaHhXUQ?oc=5",
-        "last_enrichment_attempt": "2027-01-02T05:46:26.854150+00:00",
+        "last_enrichment_attempt": "2027-01-02T12:51:32.788583+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -324,7 +347,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546851/corinthians-se-prepara-para-nova-maratona-em-janeiro-com-duas-competicoes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONTRpNUdXSVNzcGU3YVhOUklqdmM3eF9pWmFwanZCN2F6UFlvVk1DTmlrVEdlVG04YVJ6aVF4cWRWZHZlNTlWZlV1d3lqUVlhYmRGSFBHX3lGNm1WTENDMktPZzB3dnhYaE8zYkdGWmR0SlplY0o2VUFfOVlTUmgxUmxqYXhUZzNrbGZTczVJNmFBc3Bxbm4wTGg5Ykx2YW9BVEFrWVUwaEpsU1VwcXdjSVM5aDFINUxJa3BxOWVFNGVkbzd2cTVydnRTbFo?oc=5",
-        "last_enrichment_attempt": "2027-01-02T05:46:26.856902+00:00",
+        "last_enrichment_attempt": "2027-01-02T12:51:32.767582+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -690,7 +713,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546812/turbulencias-transfer-bans-e-alivio-final-relembre-como-foi-o-2026-do-futebol-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLVJiY2xUZEU5Ykl5Z2E4MmF4WlhsdU5xdFp3UjlIc1Q4LXBQTGoyR0RfTHFpdnZuaUcza1owOTBsNTJSaEN2VC15dzhfQnp2OVBUUEJ0aWJvQkpLUzhtUGNEM1BJeU9ndHg2UkdpUnpLakVPM1pBMTZBMmZndFVmTUJ6T2hRTzA1dTctXzJwaTlTeVJTNlR4eDN1WmpCSFhFRDBNQ19MRTduMTQ2ejFaX2tiVUw0OUFlTkZ4cm9tNmNrQ3RiZVpzZUZZRV9VVFBmdmlQLUpDTGZ3X2czY2JVeUdlUTRJdw?oc=5",
-        "last_enrichment_attempt": "2027-01-02T05:46:26.851990+00:00",
+        "last_enrichment_attempt": "2027-01-02T12:51:32.766082+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -734,7 +757,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYnQ1QzBJblhKR0RhWDNBNnhJMm1zVnJtYkxxWVFUNHBScGtDTXJUTVl5U1d6bkJIQUhyYWw0a0pSdmJ2TUNvXzhpeDVuVkd4cjc2MHNoLUppLV9mdnQ2SUlJV0ZJUHlKQ1Z2UXFvTWJqQXdYdHMxclJTLWZodmotV1pKcjR0Um1FdVlIb0lWTi1pSDgyMDhGSDRVTkJPaFJTa3RZeFlmWUNuTzBfRWQtUlBEQzZpQ0ZZczV5XzZBQ3hoTk5EcG5IYXpkNzRwUnM?oc=5",
-        "last_enrichment_attempt": "2027-01-02T05:46:26.851157+00:00",
+        "last_enrichment_attempt": "2027-01-02T12:51:32.806429+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1563,17 +1586,5 @@
                 "published": "Tue, 29 Dec 2026 19:55:06 GMT"
             }
         ]
-    },
-    {
-        "title": "Como o scout do Corinthians ajuda Ricardinho a planejar elenco de 2027 em meio aos transfer bans",
-        "source": "GE Corinthians",
-        "language": "Portuguese",
-        "published": "Wed, 30 Dec 2026 07:00:00 -0000",
-        "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/30/como-o-scout-do-corinthians-ajuda-ricardinho-a-planejar-elenco-de-2027-em-meio-aos-transfer-bans.ghtml",
-        "publisher_url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/30/como-o-scout-do-corinthians-ajuda-ricardinho-a-planejar-elenco-de-2027-em-meio-aos-transfer-bans.ghtml",
-        "image": "https://s2-ge.glbimg.com/zJKES7XlDV0cgfcp0EyQ_wmbx9Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/J/AZnv6ARZWY2tQdAmdrhg/251594.jpg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
     }
 ]
