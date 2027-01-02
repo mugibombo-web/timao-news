@@ -1,5 +1,14 @@
 [
     {
+        "title": "Paolo Guerrero é oferecido ao Corinthians, mas nova gestão descarta retorno",
+        "source": "InfoTimao",
+        "language": "Portuguese",
+        "published": "Sat, 02 Jan 2027 03:30:13 GMT",
+        "link": "https://www.infotimao.com.br/post/paolo-guerrero-oferecido-corinthians-retorno-descartado",
+        "publisher_url": "https://www.infotimao.com.br/post/paolo-guerrero-oferecido-corinthians-retorno-descartado",
+        "image": "https://static.wixstatic.com/media/9d39e6_77b31300903240af93ae2d58103bed6e~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+    },
+    {
         "title": "Atacante fecha dezembro de 2026 com a maior avaliação em jogo solitário do Corinthians",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -128,12 +137,26 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546899/organizada-do-corinthians-confirma-fim-de-punicao-da-fpf-e-anuncia-retorno-aos-estadios-em-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT3JCSFhmLVZvcUt0VEZWcHViQ2MzZFR0bU5nc0ZSc0pkNS1xUlo1cVRhallwcXhma2dvSnloZHBacWRQR0JkbzNvMUpxNnU5MzEyLWJuSWZ0aXJ3ZXh0Wjl6UzNOb3Y1bFNyOHdmcWpla0sta1g5VnVMamlSamRMV0o0ZDFfZ2E1WjJXMTRQZnV4dGlLQWVhOGROUFhFYkRZaHk2RHdYTXlfQ2xmNmRQbU9ENzYtQUk3U0JRQ1QwN29VZUJJdnZoNWNodTY1MXEzVWJyUDVjTHRjRDRvU0lRbUJvX3FzM1puWnc?oc=5",
-        "last_enrichment_attempt": "2027-01-01T21:41:03.727847+00:00",
+        "last_enrichment_attempt": "2027-01-02T03:50:43.305531+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
+    },
+    {
+        "title": "Jogos do Corinthians com presença de Kaue Gomes",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Fri, 01 Jan 2027 20:05:01 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/kaue-nunes-ramos-gom",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/kaue-nunes-ramos-gom",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeW8xU2hqb3RqQkJRb2hqdTBlSy1NYVlMNm9IN0QyMVZrdU5kcEtCRmxNNjdOYUM2a0F3ZFhsODhIRjNJSllrRXhvbUhjOUt6dmo1bUR2cUx2WlQwZHNyQmR3blV5X19SYlZZa2tjY2NHY1dLa2NzbDFxazBrejY0NXVoOHNuY1k?oc=5",
+        "last_enrichment_attempt": "2027-01-02T03:50:43.479583+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
     },
     {
         "title": "Saiba quais jogadores do Corinthians ainda não devem ser opção para Seedorf no início de 2027",
@@ -283,7 +306,7 @@
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObzluTmV6dXNZd0gtTkNpdkxNREVJZ21FeEJ1RHhpYjRQUmR2ZkJQTVV0MXpjeUFZV2RQWGs0VXNpa3RZTC1JLXY2X1BmQmtyTHQwcXF0eF9XREdyWVl3dDNWZVY4b29uaXNMTmFfSDByUXBra2hXdG1KR0JpSFVVYzdCcENWN2RCVUJ3RzlHSllKMmpxUy1OSWpKcTNfQVNyeUI3dXgwR1UtcTVTREc0cUln?oc=5",
         "publisher_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObzluTmV6dXNZd0gtTkNpdkxNREVJZ21FeEJ1RHhpYjRQUmR2ZkJQTVV0MXpjeUFZV2RQWGs0VXNpa3RZTC1JLXY2X1BmQmtyTHQwcXF0eF9XREdyWVl3dDNWZVY4b29uaXNMTmFfSDByUXBra2hXdG1KR0JpSFVVYzdCcENWN2RCVUJ3RzlHSllKMmpxUy1OSWpKcTNfQVNyeUI3dXgwR1UtcTVTREc0cUln?oc=5",
         "image": null,
-        "last_enrichment_attempt": "2027-01-01T21:41:03.396829+00:00",
+        "last_enrichment_attempt": "2027-01-02T03:50:43.118952+00:00",
         "enrichment_status": [
             "unknown_publisher"
         ],
@@ -432,7 +455,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/diego-souza9",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qM0t4WjM5WTgzdVEzQTJucVp4bl9fd3UzN3dCdEUzVUdmRW9XamRTbHdSaXRWblJ3bnlka0thT3FTTHFVQms3ODJjYndJaVRmLUYxT2VOejBOX0tRekR0TDFTMVZGZkhvNV9TamtRVEgxQk5yN05lRldKWDQ?oc=5",
-        "last_enrichment_attempt": "2027-01-01T21:41:03.631645+00:00",
+        "last_enrichment_attempt": "2027-01-02T03:50:43.307086+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -604,7 +627,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546860/atacante-revela-desejo-de-deixar-o-corinthians-e-descarta-acionar-o-clube-na-justica",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM1dQSFJYd0RCZkVwekZLdnh6bllMUTZSYUM2dlZYV0dHdllEdEtua3gzSzI2ci1taUhfNzlqMnZPUzZpeFBFOHZ3YmpqRkd6bWVZYjhZb3haWUZFbnRKT21Gc083NXd5dUFESTBCdmxjODdQWThuT0dOd21lVTBZbFlaZk1zaWJOY0dYQmRHem9pOXQtQW10aVk3Qm9YbUxPb0pKUENSM1kyUVYyUUFGTVRraXZwM051UThIcDY1Qkp1MEI5bHZ5cmxTeUNkNEF6VU0wSkd6NW9KLTQ?oc=5",
-        "last_enrichment_attempt": "2027-01-01T21:41:03.698288+00:00",
+        "last_enrichment_attempt": "2027-01-02T03:50:43.303262+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -647,7 +670,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546857/corinthians-acerta-venda-parcelada-de-zagueiro-ao-vitoria",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc3U0UzZyaWxsZmxpclNBem1vSzZoazlFQ21lMmQ1R0RyZGhEbExSYTEzeFU1aXY5T01YXzI2RkVIeGRNdUJ3U1gyTkpTQXp1YkxhRktONDN0R0pET1VkbGVYQndLWTloRVAyQ2NoN1daOGlVSWluakJ2MHRYVzVvQlJqNTd6dW1yZlZZNXhwWDRueE9tQ1ViY1Jjb0hnZ1IzVWNtYjdqTzdFbW5TZHhuemFmRWVqbFk?oc=5",
-        "last_enrichment_attempt": "2027-01-01T21:41:03.769042+00:00",
+        "last_enrichment_attempt": "2027-01-02T03:50:43.335699+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -674,7 +697,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546844/ascensao-meteorica-e-briga-judicial-relembre-a-trajetoria-de-andre-luiz-no-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU0p0LWNCZVppb3BvWHdOak94MWwtWUhoUTZLZzZ6eXRaMEppU29BOFI3dTYzTkl6a0lxcnJVR1RuZXU2YW5Td2VhZHlfWTByR1pHM2JhOHFndjV5T3NiTzR6c2JicnMwYVoxY193YnQ0c3ZKUWNyVGRWM3BKb3RpNmJtRDZENWdUeDRmZzVPOVZBMnNiLUV5aHBMMTV4RHNQTnhuMGRLVVhuZmxiWTRMRlNDRWNkazlRQjdTV09wMWlDM3NiQU9QRTJWRzVGUm83MmI4aTFYNDRaektGWVE?oc=5",
-        "last_enrichment_attempt": "2027-01-01T21:41:03.796891+00:00",
+        "last_enrichment_attempt": "2027-01-02T03:50:43.369291+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1044,7 +1067,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546802/fiel-elege-volante-revelado-pelo-corinthians-como-pior-contratacao-da-temporada",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ2QtcXpZS3hJdnhIT1VIeGMwMW1KeFktZzBEeXBndDhES2o3SXlkS1NILU9Qa1ozazJ0a2ZQTDN1SllWNU9HRG50WTdfTWNzR1pUdVQxSDQ2S1NWem5zSXR4RXlYOUhqWHBWcEVra0o4RFVjSjJZTUEzaFVfRHJUXzBBWHhjcWJuczh2UkVXV0xBN2ZONlhGb2JHTFpxV0hjR3VtQmhXVVRVRjJwX192TlBBdTZTWUpRV0JRdG11VDhibnoydGJYZTY2bThFdllCQWM1OA?oc=5",
-        "last_enrichment_attempt": "2027-01-01T21:41:03.863072+00:00",
+        "last_enrichment_attempt": "2027-01-02T03:50:43.378636+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1187,7 +1210,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546816/duda-sampaio-destaca-legado-construido-no-corinthians-em-despedida-do-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbG93d1htVXE3NnhtM0JtQjdkVFlrb0V6MmRiaDZ0N2ExX2FnVVF6X0J1OTRZYmg4Q0lOV0F1Zy1tdEZkNG9mQ2tMcEk1bTRncFRlTkxxa3J0dkxRdzFINWF5dmJKejlkNEE5M3k4MDdBbVpkNjFqVndKbldUUi1JYXlGN0pIdjJhby1kUm54eXNVcDRLcXd5RXdDMXJSLUlqbVFkNVkzLWhlZ1V3S0xEazFjanV5b09BYU93LUhCY29uOTBCUXZQZFRqTlE4cGc?oc=5",
-        "last_enrichment_attempt": "2027-01-01T21:41:03.933333+00:00",
+        "last_enrichment_attempt": "2027-01-02T03:50:43.401801+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1218,7 +1241,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546815/multicampea-e-protagonista-relembre-a-passagem-de-duda-sampaio-pelo-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVjE5NHpEc1lKQ1pUZ3BQYjdHMFgyVVZyaDFZbGNscHlieGlaeGl0OUZhU29PeHZQQkplRU5uVUNfaUtiTGFXelFla2laekswRVNzeHpwZlBNZ3ppdVhDS1hDNUh5NEw2OHd1WVRwemdLZG0zdHFkejZDXzBVU21LWXZJbHFOS1R2eFh4bzBsYkprR2tpenp0a21hSFVkZlo1elIzNGVFZEt6TnpYRWZOZHY0czNSRGtrc3VTdkZSZ2k4bWRVb3hMVTh4YTQzR2J3Zzk1OQ?oc=5",
-        "last_enrichment_attempt": "2027-01-01T21:41:04.002292+00:00",
+        "last_enrichment_attempt": "2027-01-02T03:50:43.411120+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1450,7 +1473,7 @@
         "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/leandro.oliveira93",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONHNVRFZLQl9RTFhNOTNFMVlBZlFsUkpZelVudFczOTBOZy1TYTZKQWdMUWJhcEw0NzQ3MlBNQ1JlZmtvbzFPeXk0M01IRzU2T2xkRDhvbUdxcVZ1akFWemlTUWhvdVM1Q1ZPR01rcGluWENsUEc2ckZBT1o1U3FTYjJOUWY?oc=5",
-        "last_enrichment_attempt": "2027-01-01T21:41:04.077251+00:00",
+        "last_enrichment_attempt": "2027-01-02T03:50:43.451973+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1536,46 +1559,6 @@
         "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/29/resumo-da-central-futuro-de-vinas-no-fla-timao-libera-andre-pro-napoli-e-vasco-perde-lucas-rodrigues.ghtml",
         "publisher_url": "https://ge.globo.com/pe/futebol/noticia/2026/12/29/resumo-da-central-futuro-de-vinas-no-fla-timao-libera-andre-pro-napoli-e-vasco-perde-lucas-rodrigues.ghtml",
         "image": "https://s2-ge.glbimg.com/mleADANu0xw16noXHtjGyfQWAC8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/f/o9RBvDRPiet72j5m5s8w/agif26110522132982.jpg",
-        "discovery_url": null,
-        "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Ídolo do Corinthians afirma que Yuri Alberto deixará o clube pelas portas dos fundos",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Tue, 29 Dec 2026 22:33:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546746/idolo-do-corinthians-afirma-que-yuri-alberto-deixara-o-clube-pelas-portas-dos-fundos",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546746/idolo-do-corinthians-afirma-que-yuri-alberto-deixara-o-clube-pelas-portas-dos-fundos",
-        "image": null,
-        "related_sources": [
-            {
-                "source": "Meu Timão",
-                "title": "Ídolo do Corinthians aponta que Yuri Alberto deixará o clube pelas portas dos fundos",
-                "link": "https://www.meutimao.com.br/noticias-do-corinthians/546746/idolo-do-corinthians-aponta-que-yuri-alberto-deixara-o-clube-pelas-portas-dos-fundos",
-                "published": "Tue, 29 Dec 2026 21:35:20 GMT"
-            },
-            {
-                "source": "Meu Timão",
-                "title": "Ídolo do Corinthians aponta que Yuri Alberto deixará o clube pelas portas dos fundos",
-                "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQekJ3SW12NEpOTHhKLURkME92VWJ6UUQtRWZmd2pNYmYtMDYwakRqWk9BYzRxU1NGSlBpTVhDc3FXYWhMcGxxa19ZcHlja2t6MEJEcjJMSjBwTWp1ZS1QbkpGLUNiYnpOSGlUQi1CVEllYmt1azlBbFd3eVJoM0U5U2lITnU0aDM0TDlRWEJsRUN5VlQxTERtdGV5eW1OcXFRYW9yZEtoeVA0VlUzaHNRNFFzanBOa2g1SUlUREw3bnQ1bmxWYVJrQ1UyUjJDbFo5d1R5T0J2VlNJZnc?oc=5",
-                "published": "Tue, 29 Dec 2026 22:33:00 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2NqdlItVEo0NlkyQ1liUmIzVkxxN1M0aGE1d1JYY0RLQ1lHUEV2Tjg4dUtMelJpWlRrckNhYnd4U3RMbUVjQ1lKUDRFcXB4RU9NUTRHaWZ1S0xWdEk5SXVjckZucEVEamZXR29ndkNHN1p5WF9SUzdSTWY5eGszZndsa2RMNXVtbkI5OFFQOVYzM2YzVDM0ak1pVFl0YjNpdllqUWVhTnlaeDlJeXNJTHFnb2FUMzVMY1NZQTRlOXROVkpRN3NpcVVjbEZ6QnRpblJ1RGR1MlU1WTA?oc=5",
-        "last_enrichment_attempt": "2027-01-02T00:59:56.672626+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ]
-    },
-    {
-        "title": "Corinthians anuncia Pedro La Ferreira como novo superintendente de Comunicação",
-        "source": "InfoTimao",
-        "language": "Portuguese",
-        "published": "Tue, 29 Dec 2026 22:13:47 GMT",
-        "link": "https://www.infotimao.com.br/post/corinthians-pedro-la-ferreira-superintendente-comunicacao-2027",
-        "publisher_url": "https://www.infotimao.com.br/post/corinthians-pedro-la-ferreira-superintendente-comunicacao-2027",
-        "image": "https://static.wixstatic.com/media/9d39e6_01745c80e35a4668847608a8335c5210~mv2.jpg/v1/fit/w_1000,h_720,al_c,q_80/file.png",
         "discovery_url": null,
         "last_enrichment_attempt": "",
         "related_sources": []
