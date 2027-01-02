@@ -80,9 +80,8 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546902/lateral-se-despede-do-corinthians-apos-tres-temporadas-no-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdkpvM1ROWG1vSzNoUXNId0xkVnhwNHhaMlo5SG1uYzY0b3A2dTFQRVpsSk5WRnBuNHhTdVl6WndOaGdpZDFWWEVmZXJsSjBpUFJ4VFFuM3FxU1V6dWNyWVVMYXZSVjJFTUdvc2JFeFFnOXlHU0VyTW81TlNyZUNxUW1kZV9xRlZWSU5xTS1OWDQ2X3NZdnFIR0UxN2hMTjNaOTJqLUVfWEFHb183aUg4aHE5QXJVT3BSMEdqaHhXUQ?oc=5",
-        "last_enrichment_attempt": "2027-01-01T23:39:12.579358+00:00",
+        "last_enrichment_attempt": "2027-01-02T05:46:26.854150+00:00",
         "enrichment_status": [
-            "modern",
             "image_HTTPError"
         ],
         "related_sources": []
@@ -117,7 +116,14 @@
             "modern",
             "photo_found"
         ],
-        "related_sources": []
+        "related_sources": [
+            {
+                "source": "BOL",
+                "title": "Guerrero é indicado ao Corinthians e agrada a Seedorf, mas diretoria veta",
+                "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUEZ0a3NrTTJaMW02RTI5OXM1ajk3aFMxUkZLQmdhZlhRS2drNGhZNGJwdVRGUXdWbXN3THBjbUcydnhFQkdiRklITkdyX2JFdG1CdnpzUmYxQ2plLXNSb2JjZUt6YS1KallHci1OVTNMSDloN2doSjFFN0RDZUlaMnBMalNDc1nSAYcBQVVfeXFMTVBGdGtza00yWjFtNkUyOTlzNWo5N2hTMVJGS0JnYWZYUUtnazRoWTRicHVURlF3Vm1zd0xwY21HMnZ4RUJHYkZJSE5Hcl9iRXRtQnZ6c1JmMUNqZS1zUm9iY2VLemEtSmpZR3ItTlUzTEg5aDdnaEoxRTdEQ2VJWjJwTGpTQ3NZ?oc=5",
+                "published": "Fri, 01 Jan 2027 21:10:55 GMT"
+            }
+        ]
     },
     {
         "title": "Os desafios do Corinthians em 2027 vão dos transfer bans à reformulação do elenco",
@@ -159,7 +165,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Saiba quais jogadores do Corinthians ainda não devem ser opção para Seedorf no início de 2027",
@@ -249,7 +256,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546851/corinthians-se-prepara-para-nova-maratona-em-janeiro-com-duas-competicoes",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONTRpNUdXSVNzcGU3YVhOUklqdmM3eF9pWmFwanZCN2F6UFlvVk1DTmlrVEdlVG04YVJ6aVF4cWRWZHZlNTlWZlV1d3lqUVlhYmRGSFBHX3lGNm1WTENDMktPZzB3dnhYaE8zYkdGWmR0SlplY0o2VUFfOVlTUmgxUmxqYXhUZzNrbGZTczVJNmFBc3Bxbm4wTGg5Ykx2YW9BVEFrWVUwaEpsU1VwcXdjSVM5aDFINUxJa3BxOWVFNGVkbzd2cTVydnRTbFo?oc=5",
-        "last_enrichment_attempt": "2027-01-01T23:39:12.475578+00:00",
+        "last_enrichment_attempt": "2027-01-02T05:46:26.856902+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -615,7 +622,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546812/turbulencias-transfer-bans-e-alivio-final-relembre-como-foi-o-2026-do-futebol-do-corinthians",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLVJiY2xUZEU5Ykl5Z2E4MmF4WlhsdU5xdFp3UjlIc1Q4LXBQTGoyR0RfTHFpdnZuaUcza1owOTBsNTJSaEN2VC15dzhfQnp2OVBUUEJ0aWJvQkpLUzhtUGNEM1BJeU9ndHg2UkdpUnpLakVPM1pBMTZBMmZndFVmTUJ6T2hRTzA1dTctXzJwaTlTeVJTNlR4eDN1WmpCSFhFRDBNQ19MRTduMTQ2ejFaX2tiVUw0OUFlTkZ4cm9tNmNrQ3RiZVpzZUZZRV9VVFBmdmlQLUpDTGZ3X2czY2JVeUdlUTRJdw?oc=5",
-        "last_enrichment_attempt": "2027-01-01T23:39:12.486657+00:00",
+        "last_enrichment_attempt": "2027-01-02T05:46:26.851990+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -659,7 +666,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYnQ1QzBJblhKR0RhWDNBNnhJMm1zVnJtYkxxWVFUNHBScGtDTXJUTVl5U1d6bkJIQUhyYWw0a0pSdmJ2TUNvXzhpeDVuVkd4cjc2MHNoLUppLV9mdnQ2SUlJV0ZJUHlKQ1Z2UXFvTWJqQXdYdHMxclJTLWZodmotV1pKcjR0Um1FdVlIb0lWTi1pSDgyMDhGSDRVTkJPaFJTa3RZeFlmWUNuTzBfRWQtUlBEQzZpQ0ZZczV5XzZBQ3hoTk5EcG5IYXpkNzRwUnM?oc=5",
-        "last_enrichment_attempt": "2027-01-01T23:39:12.489456+00:00",
+        "last_enrichment_attempt": "2027-01-02T05:46:26.851157+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
