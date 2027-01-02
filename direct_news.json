@@ -186,7 +186,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546879/saiba-quais-jogadores-do-corinthians-ainda-nao-devem-ser-opcao-para-seedorf-no-inicio-de-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQd2dJU25MYnFvZURlZldsN0k2bm5ZWnI1UGpmN3JvNFpnbWRocXZzQXQ5X2RwaFBUTFVVaUpVV2FpWlRCR1Zkdy15Z013ZTZsSnE1VFhjUnhYTHhISUNUeERjRGtfbUZMSjE1aEdCNEZHZ1hoQjVEUFhqbzVQRFhxWVJDZ1RmNUVnQkZQOWRlU3M5UFhoT2NOalR0UVlUZDVnaVVjTHdKQkxDRkFZSzhfTlpmVGt5NXptV1RsZTFON0h1eGxsWDg3R1JSN01BMkIwTnVYUUlVMm1nMjVscDNMalJVWXhKZ00?oc=5",
-        "last_enrichment_attempt": "2027-01-02T01:58:38.031541+00:00",
+        "last_enrichment_attempt": "2027-01-02T08:48:07.229296+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -213,6 +213,29 @@
                 "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObnVBWERuWjlwVzBKVDZoaTNIT1RHV19nVFJjeTZ6M3UwSDZlbTllcXNRMW9kV3B3dDJvSVBicVdQZnYwRzZMX2JVTEtyTS1ySXpZSXNzLXJGWTZtRzQ1Z0NfeE5LREhHZVcwdDRyb2piTkp0YS1WWVpKZmYwLVI3UXdSUXEzTGFlS3RUamNhQTN1cmh0cDlIalZ0TW5OekU3eVFsM0d2dnJfUVpsYU1hMEJEN2h2RVQ0eVJvcXdNMG5iY2vSAcMBQVVfeXFMTm51QVhEblo5cFcwSlQ2aGkzSE9UR1dfZ1RSY3k2ejN1MEg2ZW05ZXFzUTFvZFdwd3Qyb0lQYnFXUGZ2MEc2TF9iVUxLck0tckl6WUlzcy1yRlk2bUc0NWdDX3hOS0RIR2VXMHQ0cm9qYk5KdGEtVllaSmZmMC1SN1F3UlFxM0xhZUt0VGpjYUEzdXJodHA5SGpWdE1uTnpFN3lRbDNHdnZyX1FabGFNYTBCRDdodkVUNHlSb3F3TTBuYmNr?oc=5",
                 "published": "Fri, 01 Jan 2027 19:23:45 GMT"
             }
+        ]
+    },
+    {
+        "title": "“SE VOCÊ NÃO PAGA EM DIA, QUAL JOGADOR VAI QUERER VIR PARA O CORINTHIANS?”, QUESTIONA A COMENTARISTA",
+        "source": "UOL",
+        "language": "Portuguese",
+        "published": "Fri, 01 Jan 2027 19:10:20 GMT",
+        "link": "https://homolog.redetv.uol.com.br/central-de-videos/se-voce-nao-paga-em-dia-qual-jogador-vai-querer-vir-para-o-corinthians-questiona-a-comentarista/",
+        "publisher_url": "https://homolog.redetv.uol.com.br/central-de-videos/se-voce-nao-paga-em-dia-qual-jogador-vai-querer-vir-para-o-corinthians-questiona-a-comentarista/",
+        "image": "https://homolog.redetv.uol.com.br/wp-content/uploads/2027/01/se-voce-nao-paga-em-dia-qual-jogador-vai-querer-vir-para-o-corinthians-questiona-a-comentarista-1-780x439.webp",
+        "related_sources": [
+            {
+                "source": "UOL",
+                "title": "“SE VOCÊ NÃO PAGA EM DIA, QUAL JOGADOR VAI QUERER VIR PARA O CORINTHIANS?”, QUESTIONA A COMENTARISTA",
+                "link": "https://www.redetv.uol.com.br/videos/se-voce-nao-paga-em-dia-qual-jogador-vai-querer-vir-para-o-corinthians-questiona-a-comentarista/",
+                "published": "Fri, 01 Jan 2027 16:10:00 GMT"
+            }
+        ],
+        "discovery_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSV9ndm40WFVEemFxaWFRM19KbzQ4amFQOXU5ejYyQVNIMnpXdVFIN1ljcVdLUjdxREFaU25XUTgyczlteGtQWk0xdmVQcW12THRkNEJFRF9HZ0V0cUdnYTBwTGtUeS00a2lXaE54bzRoQmsxQzFtWnVUcFlwQ1VKNHRIZU1McDdZcEhxUGZKSi1EWm9JekdHSnpzdGpJLWd2SFdDWk9ncUtxZ2xNbHI3XzU1bHpXSzZ0bktqMXZOZ3FNMndNSi1QQkxoOGpYRmZEbmh6d2tKSjFFXzhxemtjbGtR?oc=5",
+        "last_enrichment_attempt": "2027-01-02T08:48:08.671779+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
         ]
     },
     {
@@ -272,22 +295,6 @@
         "related_sources": []
     },
     {
-        "title": "“SE VOCÊ NÃO PAGA EM DIA, QUAL JOGADOR VAI QUERER VIR PARA O CORINTHIANS?”, QUESTIONA A COMENTARISTA",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Fri, 01 Jan 2027 16:10:00 GMT",
-        "link": "https://www.redetv.uol.com.br/videos/se-voce-nao-paga-em-dia-qual-jogador-vai-querer-vir-para-o-corinthians-questiona-a-comentarista/",
-        "publisher_url": "https://www.redetv.uol.com.br/videos/se-voce-nao-paga-em-dia-qual-jogador-vai-querer-vir-para-o-corinthians-questiona-a-comentarista/",
-        "image": "https://www.redetv.uol.com.br/wp-content/uploads/2027/01/se-voce-nao-paga-em-dia-qual-jogador-vai-querer-vir-para-o-corinthians-questiona-a-comentarista-1-780x439.webp",
-        "discovery_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdjFLSWNQa2xDdGJvbEQwdlFiSFlhTlR2UnVYZkNCLVhkSTg5MWZpTFU3LXBLeUJYT0dZWlF4Xy1KY2w1Rk56UGRzNGpJaW9qV2ptTnBGZ0pGMms0N3JTRnNJS0dueC04bUJ4THpaT29QU2lXTGRKeTRzdEFUdWJkSUNqVDNoR01LT0d5czZ0M1FNX1pncWdBbldUbGVKNExuWXU3V081Zzg4S2g0Y0pna1h6cHFNc09ZSW5wa3ZmU2xmSHNzSmhjVkxpanhLZw?oc=5",
-        "last_enrichment_attempt": "2027-01-01T21:41:05.432683+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ],
-        "related_sources": []
-    },
-    {
         "title": "Atletas do Corinthians comemoram virada de ano com família e amigos; veja fotos",
         "source": "Meu Timão",
         "language": "Portuguese",
@@ -296,7 +303,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546880/atletas-do-corinthians-comemoram-virada-de-ano-com-familia-e-amigos-veja-fotos",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeFlWM0txV3E4TWgtMjhrbVlfQzBic3RGWGtvM050Q3d4Vl9HM3J1bDF0QnpLYWp3ZmZUZVZySjd6VjBHcDc2Y3VfWElpT2Iwc1otNVZKVzA4cUFpNF96N0NNYV9IQkVXYi0tSndNeUh5ZV9SdU9Zb01TYVQ3UHdvSHhyZFdNb0hEeHFPY2d0TGJQaDZyajRNaXBIOXRnXzZ0SXNaM19kUjBSRk5wd0MzRXdLTkFQLW01dndWbVNqOVIyNFh5cE56NlFSY1FzNGU1UkdB?oc=5",
-        "last_enrichment_attempt": "2027-01-02T01:58:38.039051+00:00",
+        "last_enrichment_attempt": "2027-01-02T08:48:07.223687+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -311,7 +318,7 @@
         "publisher_url": "https://www.meutimao.com.br/videos-do-corinthians/131249/especial-de-ano-novo-do-meu-timao-o-2026-do-corinthians-e-o-que-esperar-de-2027",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRzBjVHRSUWhadmNZQXVTV2JZQ3BJZk43dHR4R2Rid3lxZGdqRHdmX082X252cy1yem1YaUlReEU0cnE2N1J5UE5yUXJTRkJRM0VfQUlTa25paFdUZ1hiZFFIa0wzYTM1Nm5mUnV6ZWFjWVRoMXNvZzU3TkFQRE9rVjNZWWJsMUM5UGllenlaOVB6eThpX0s2QjVRM2F0MlJYXzFzVHV0cG5RcFJmOFVsVUlzOEdic1NBLUViRV9YNHB5cktUNlNkcmRWUkZsYy04VFE?oc=5",
-        "last_enrichment_attempt": "2027-01-02T01:58:38.036933+00:00",
+        "last_enrichment_attempt": "2027-01-02T08:48:07.217969+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -450,6 +457,21 @@
         "related_sources": []
     },
     {
+        "title": "Jogos do Corinthians com presença de Magliocchi Gabryel",
+        "source": "Meu Timão",
+        "language": "Portuguese",
+        "published": "Fri, 01 Jan 2027 06:46:04 GMT",
+        "link": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/magliocchi.gabryel/artilharia",
+        "publisher_url": "https://www.meutimao.com.br/jogos-do-corinthians-que-eu-fui/magliocchi.gabryel/artilharia",
+        "image": null,
+        "discovery_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMFRIQzBUckxZQnFDUEYtNnJBcVhhUEMxdXFzcTc2dTM2T1FTdVRIaldRRUZSem41dmJkelpidExXeVlpWDZlbm9zZUJPUVpveDdBUEprQzlrWjZobmJvMllpaHlUREQ5TG1QTzhXZHNTX0lRUWxKSWtlTXpKb1F0QVZSRU1DSVctQm5RNGpVaFhaUUE?oc=5",
+        "last_enrichment_attempt": "2027-01-02T08:48:07.376474+00:00",
+        "enrichment_status": [
+            "modern",
+            "image_HTTPError"
+        ]
+    },
+    {
         "title": "Itaquera foi palco de eliminações e reação do Corinthians em 2026; relembre o ano do time",
         "source": "R7 Esportes",
         "language": "Portuguese",
@@ -533,7 +555,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546774/joia-do-corinthians-revela-impacto-emocional-apos-sequencia-de-lesoes-e-agradece-apoio-do-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdk9VZzZpeXNvWk9yMEZfQkpKd3haZnp0X2o0QWhQVndldDh5ZUtKeUpMMGYtRnlIbktsRXRxanBLeXNVaVRNeUNhaExNQ3hKbHE3UzFWSmxjaW5wdkViSVpscm1OQ1o0X1ZGMmt0S3FQd2F6ZXZfV3NJaVhKdlBHMjFDZXFWWnRUc0Y3eEdvNzd0Z1ZaTkFoblNHMk5UUG1hMlEzNllJbUh2cjRMNUJPSmFWc3hrWTZxNGkxdnQxZWkyUjNsUE5WNDJmMlFIQ1ExaEtXVjItSTVrMW9BZVBDdGhTYkRpT0VXaVE?oc=5",
-        "last_enrichment_attempt": "2027-01-02T01:58:38.044333+00:00",
+        "last_enrichment_attempt": "2027-01-02T08:48:07.241428+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -774,7 +796,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546847/armando-mendonca-publica-carta-de-despedida-e-agradecimento-apos-presidir-o-corinthians-por-21-dias",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQN1JNbU5TSno5Z3ljQ1lqSlcwTFlodHo0RmdEVzY1dFFacjZ1MUNvMW5ENjBLRVpnRUVaYXc0R0ZyR1NnTmc3Q1hia2o3YjB5Tm9vNW56VXNQRkhMMDExdjcxX0xxQXJuVE10VzRvbjNnRjRTQUtLUmZmbm4tN2pudERFaDZwR2xXaDVGbkEtb2tVaUwyYVZHQ21TUmw1OGgwbm5FSl8yend1TUw3MHVKS2lUeHhLY3I3ZllycF9kSjhZa09MRTRvS3lfejk2UDc2V1pBV1Z0bGdJdUZzQmVfZ185UUVTY3ROZkJCRnlxTQ?oc=5",
-        "last_enrichment_attempt": "2027-01-02T01:58:38.067655+00:00",
+        "last_enrichment_attempt": "2027-01-02T08:48:07.249612+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -804,7 +826,7 @@
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjB2Mmw2NVBURzZyLVAxZk9YcUtuVTV5NUlPUlpGQi1QbVN1Y0FFczRybHpJZ2Zmd204dDdLY2NWZkNsc1ljSWlqSFZUV2ZfTHEybkxGTDhPeG1YQlpqdTE3VF9wZDh2YXIyUTNvWDVQYTdudldfNlBzX09kRHpyMzU3SlFKYUd3TjFoRW5yX1c0YXVENHFiNk9XU3ZtbUEzRktiRm5yWm9JNlFYSWFn?oc=5",
         "publisher_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjB2Mmw2NVBURzZyLVAxZk9YcUtuVTV5NUlPUlpGQi1QbVN1Y0FFczRybHpJZ2Zmd204dDdLY2NWZkNsc1ljSWlqSFZUV2ZfTHEybkxGTDhPeG1YQlpqdTE3VF9wZDh2YXIyUTNvWDVQYTdudldfNlBzX09kRHpyMzU3SlFKYUd3TjFoRW5yX1c0YXVENHFiNk9XU3ZtbUEzRktiRm5yWm9JNlFYSWFn?oc=5",
         "image": null,
-        "last_enrichment_attempt": "2027-01-02T01:58:38.036987+00:00",
+        "last_enrichment_attempt": "2027-01-02T08:48:07.241479+00:00",
         "enrichment_status": [
             "unknown_publisher"
         ],
@@ -1101,7 +1123,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546823/corinthians-anuncia-mais-dois-desligamentos-no-departamento-de-comunicacao-em-meio-a-reformulacao",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb2o0U2FoZzZSdmNFcDJXU3ltRHRHVDBYZ2dqeDRjWndtLVVIcXVhUVM3V096cUJ0UHpES05ROXotQ0dLX2tHelpCVmQ3X1VpQjd5R2UySnoxNWQ5T0pzd2lwMmI0MnVQV2tKbHhnbld0YlJGc3poZk5YUFNYYzZobUtDazJGcVBvUHhzNGJJWEpEOG82UEJKeHBSa2g0RXJvLUNORm5kZGFGcFF3TDA2a0lFc0tQakp0SlJQUGNhVnA5S2lUNzhnQWxtajZwSHhBSGYzVVV4dFo2SnBFeXFqc1h4WnRFX3ZPb09DOA?oc=5",
-        "last_enrichment_attempt": "2027-01-02T01:58:38.079485+00:00",
+        "last_enrichment_attempt": "2027-01-02T08:48:07.272840+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1130,7 +1152,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaWMzTmN1dGhrLWlsVTRGblNsel9jR0s4cXNaVW5fd2ZobHAyRU5lS1FPaGhVSmZxZllqLVBvR0ZIbkIxRjVHQWdoRExJN1U5YWVWaG51elF5SWlxeWNmUGVQNmJXb1BBbGFYYmRld1Zzd3VaaTF2blgzaGFqLU54cnh0aHFNUmlweUNHNFNSWF9mX0F5ZHpabmRSMEFxU3hmbURBWmtWTFZYV2tETVVkLU9vWWRxNkpNY05WdVRoaVFIY2dGanJubg?oc=5",
-        "last_enrichment_attempt": "2027-01-02T01:58:38.080597+00:00",
+        "last_enrichment_attempt": "2027-01-02T08:48:07.299675+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1144,7 +1166,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546822/corinthians-publica-despedida-de-duda-sampaio-e-destaca-fim-de-primeira-passagem-pelo-clube",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUklVMng2Z2h1MEJqZ1R1cUc3NkN3MERzdEduQVVQajFPWVVLWlJuUkxROWFPRWJ1RldGS2ZqdnNXdGNaMjRuTVAyRk82ZjhqMEEyNGJNZXkzTjAtek9HYjZscnJXbkhBNGlaOFB2RmVCZW1nU1ZzY2pYOEN5TjhidktGd0s0M01lZHBaNUdQSnZiNmR4WnVJV3dTdjAzaWN6c0tZRGNhdUE4RVR0YkYxbUxPdnlIVGZsbGRhN25SS0xQNDdCc240cjRXa0w3dWpnVG55Y09VUkJ6bTBLUzFSUXdXY0g?oc=5",
-        "last_enrichment_attempt": "2027-01-02T01:58:38.105248+00:00",
+        "last_enrichment_attempt": "2027-01-02T08:48:07.317073+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1167,7 +1189,7 @@
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZnlFN1NnMUFhTjY5R2ZpZUdGaDVTTmprTWRIdEoyTk84aEtCSDV5Rm1TR2ZWdHFHdm5PdW5JVi05UllfWTMxQmVNZ1lDRUV1U2VBcnh1dkV3TW1YM1M5RFNkV2JoXzY5c09KNGJ3aXI3Y0xnTC1uRHFkekVYaWdRT19pWjZXVlhTUmJ1Wkp6T2ExSlUwY0IxZmRkcEZLbmFfZmtXWF9QV1MzSnlmQ0JwZkN1SUxBZFVVS0taeFpOUWpWeDNSR1A3S1hoUGVQWG9CQm9R?oc=5",
-        "last_enrichment_attempt": "2027-01-02T01:58:38.120712+00:00",
+        "last_enrichment_attempt": "2027-01-02T08:48:07.343585+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ]
@@ -1299,7 +1321,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546811/corinthians-oficializa-saida-de-duda-sampaio-em-transferencia-recorde",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaHM2QWJsam9NbExEcnJjNG9hV0VlTUR1c2lOYjFsbmlUOTdLMzAxS2lmSVNuR1plODZ1cm5tLVAzMDlrMXZkbFV1YWZJdUtZSFl2TmRWSmtsV0pUS0FWVm9FZ3lhZ19KajhCRHc5RE1fUmVuMVphamR2RmZiSnYzT0hRaWJVOGE4YlRRUmhadUlFOXJHa1hqNjBwczNaZC0wY2ExTDNtYkctRFB4TWRPM1FVZmI0al95Nnd5Uk55YmgyMEJZLUdN?oc=5",
-        "last_enrichment_attempt": "2027-01-02T01:58:38.112477+00:00",
+        "last_enrichment_attempt": "2027-01-02T08:48:07.369939+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1526,7 +1548,7 @@
         "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546697/sheik-comenta-sobre-atrasos-salariais-no-corinthians-e-relembra-dividas-de-quando-atuava",
         "image": null,
         "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWW5yWHcwRnBxaVRqc2pCM2JQc21sTE9ZSDlKZnZvY3h6VEVnVDc2UFdUYjNpYnRza0JsS3M3THBzbVIyZHUxWlpjRnYwWkhiLXREY1BVMnJUMkhIU091UXladmR2cU9FVk1hdmIxNnRIUkVyX09zQWNDNURNWWVzT0VYbkVpbG9xcmlUNDBxZjFOQl8yN3Brd3hTeGN4SFlQaGgtWnpORHlyaGpjREY3bldjT2tYZ1E2a01ib21XSVY0TG1Dc2d0RDFpSmhIUVBESDhnWTJ5QWxUVUxuLVlESw?oc=5",
-        "last_enrichment_attempt": "2027-01-02T01:58:38.139007+00:00",
+        "last_enrichment_attempt": "2027-01-02T08:48:07.380216+00:00",
         "enrichment_status": [
             "image_HTTPError"
         ],
@@ -1546,28 +1568,5 @@
             "image_HTTPError"
         ],
         "related_sources": []
-    },
-    {
-        "title": "Corinthians libera André para exames no Napoli e quer antecipar 1ª parcela",
-        "source": "UOL",
-        "language": "Portuguese",
-        "published": "Tue, 29 Dec 2026 23:40:08 GMT",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/29/corinthians-libera-andre-para-exames-no-napoli-e-quer-antecipar-1-parcela.ghtm",
-        "publisher_url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/29/corinthians-libera-andre-para-exames-no-napoli-e-quer-antecipar-1-parcela.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/a8/2026/12/09/jogo-contra-o-remo-pelo-brasileirao-pode-ter-sido-ultimo-de-andre-pelo-corinthians-1796866724644_v2_615x300.jpg",
-        "related_sources": [
-            {
-                "source": "BOL",
-                "title": "Corinthians libera André para exames no Napoli e quer antecipar 1ª parcela",
-                "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVDBMZTQ5cTRCaGE3WDN6aUdMQjNHYXZSaG5aYWxtZGJXeXJKVU9sVm1oblEza19xb1NPaU90WUlqZW1MOVdocnljNEpLZ0lTV2NqU0g5VzRGRDFTQlZoRmlCR2FWb3FNRFpudnZOZVRZek5Qa0dpQms4WEZGb3l2cmdsYVpYVFhMYUpCcWhZenVnLWtkNHZSd0NhZ0QtZ1NvMGItQkZrVUpfQjBPc21WTTBKZDNwemduMkluMERSWG1RcE1CeXfSAcYBQVVfeXFMT1QwTGU0OXE0QmhhN1gzemlHTEIzR2F2UmhuWmFsbWRiV3lySlVPbFZtaG5RM2tfcW9TT2lPdFlJamVtTDlXaHJ5YzRKS2dJU1djalNIOVc0RkQxU0JWaEZpQkdhVm9xTURabnZ2TmVUWXpOUGtHaUJrOFhGRm95dnJnbGFaWFRYTGFKQnFoWXp1Zy1rZDR2UndDYWdELWdTbzBiLUJGa1VKX0IwT3NtVk0wSmQzcHpnbjJJbjBEUlhtUXBNQnl3?oc=5",
-                "published": "Tue, 29 Dec 2026 18:40:08 GMT"
-            }
-        ],
-        "discovery_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcXhrVlBHQkphLTNaalpaZEFSTG45Slc3N3pGZEI4elNYV01wb3NZM05pZHhDWUQwYzFERzRpVjFhX2tnQ2M3ajJVdkQ1XzRscl92YldyTVhSMWxGclgzYUJvc3VjQUxYRUdCUWFNYjFHYmpaX0l2LXNCeTl4WnFfaW1TMGxZdzVTcl9DM2txeDFpMF80TmI2V0Y3N0RaZEFPRzJsVlg5VGdMMjdnRDVBNXBuSDNDWWNSeEJLQlJBMzZGNkUzS0hPTFlkcDNqVnJ3UUZHNEdhTXhpVXhoRlE?oc=5",
-        "last_enrichment_attempt": "2027-01-01T22:41:11.689502+00:00",
-        "enrichment_status": [
-            "modern",
-            "photo_found"
-        ]
     }
 ]
