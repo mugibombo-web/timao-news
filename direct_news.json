@@ -1,5 +1,20 @@
 [
     {
+        "title": "Seedorf tem dia decisivo em reapresentação do Corinthians",
+        "source": "LANCE!",
+        "language": "Portuguese",
+        "published": "Sat, 02 Jan 2027 11:00:07 GMT",
+        "link": "https://www.lance.com.br/corinthians/seedorf-tem-dia-decisivo-em-reapresentacao-do-corinthians.html",
+        "publisher_url": "https://www.lance.com.br/corinthians/seedorf-tem-dia-decisivo-em-reapresentacao-do-corinthians.html",
+        "image": "https://lncimg.lance.com.br/cdn-cgi/image/width=1200,height=630,quality=75,fit=cover,format=webp/uploads/2027/01/Seedorf-scaled-aspect-ratio-512-320.jpeg",
+        "discovery_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMnJKekVFbk5mM1NHYmJVQ2taX1JUTlRPMlFHeGJEelU3WWd6YnpGSDB0UkVibHJBSW83RFJ1V1FhNjdUZ0EzOEtNakxtTk5pQWg3VWNWV1VLanVQUk0zT0hLQ0V0d0p4ZFFXaTlGc05HbkpIQWtxSjVqRnJscFZ0M2NEWWtiM0hfYXFZYk83cHdZaFlIdWdtQUhRWnU2eC1n?oc=5",
+        "last_enrichment_attempt": "2027-01-02T11:38:16.653291+00:00",
+        "enrichment_status": [
+            "modern",
+            "photo_found"
+        ]
+    },
+    {
         "title": "Janikian assumirá o Corinthians com maioria no Conselho e pouca oposição",
         "source": "UOL",
         "language": "Portuguese",
@@ -12,7 +27,8 @@
         "enrichment_status": [
             "modern",
             "photo_found"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Elenco do Corinthians se reapresenta para pré-temporada com baixas e valores a receber",
@@ -1558,21 +1574,6 @@
         "image": "https://s2-ge.glbimg.com/zJKES7XlDV0cgfcp0EyQ_wmbx9Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/J/AZnv6ARZWY2tQdAmdrhg/251594.jpg",
         "discovery_url": null,
         "last_enrichment_attempt": "",
-        "related_sources": []
-    },
-    {
-        "title": "Sheik comenta sobre atrasos salariais no Corinthians e relembra dívidas de quando atuava",
-        "source": "Meu Timão",
-        "language": "Portuguese",
-        "published": "Wed, 30 Dec 2026 01:03:00 GMT",
-        "link": "https://www.meutimao.com.br/noticias-do-corinthians/546697/sheik-comenta-sobre-atrasos-salariais-no-corinthians-e-relembra-dividas-de-quando-atuava",
-        "publisher_url": "https://www.meutimao.com.br/noticias-do-corinthians/546697/sheik-comenta-sobre-atrasos-salariais-no-corinthians-e-relembra-dividas-de-quando-atuava",
-        "image": null,
-        "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWW5yWHcwRnBxaVRqc2pCM2JQc21sTE9ZSDlKZnZvY3h6VEVnVDc2UFdUYjNpYnRza0JsS3M3THBzbVIyZHUxWlpjRnYwWkhiLXREY1BVMnJUMkhIU091UXladmR2cU9FVk1hdmIxNnRIUkVyX09zQWNDNURNWWVzT0VYbkVpbG9xcmlUNDBxZjFOQl8yN3Brd3hTeGN4SFlQaGgtWnpORHlyaGpjREY3bldjT2tYZ1E2a01ib21XSVY0TG1Dc2d0RDFpSmhIUVBESDhnWTJ5QWxUVUxuLVlESw?oc=5",
-        "last_enrichment_attempt": "2027-01-02T08:48:07.380216+00:00",
-        "enrichment_status": [
-            "image_HTTPError"
-        ],
         "related_sources": []
     }
 ]
