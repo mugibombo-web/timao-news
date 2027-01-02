@@ -229,6 +229,12 @@
                 "title": "“SE VOCÊ NÃO PAGA EM DIA, QUAL JOGADOR VAI QUERER VIR PARA O CORINTHIANS?”, QUESTIONA A COMENTARISTA",
                 "link": "https://www.redetv.uol.com.br/videos/se-voce-nao-paga-em-dia-qual-jogador-vai-querer-vir-para-o-corinthians-questiona-a-comentarista/",
                 "published": "Fri, 01 Jan 2027 16:10:00 GMT"
+            },
+            {
+                "source": "UOL",
+                "title": "“SE VOCÊ NÃO PAGA EM DIA, QUAL JOGADOR VAI QUERER VIR PARA O CORINTHIANS?”, QUESTIONA A COMENTARISTA",
+                "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdjFLSWNQa2xDdGJvbEQwdlFiSFlhTlR2UnVYZkNCLVhkSTg5MWZpTFU3LXBLeUJYT0dZWlF4Xy1KY2w1Rk56UGRzNGpJaW9qV2ptTnBGZ0pGMms0N3JTRnNJS0dueC04bUJ4THpaT29QU2lXTGRKeTRzdEFUdWJkSUNqVDNoR01LT0d5czZ0M1FNX1pncWdBbldUbGVKNExuWXU3V081Zzg4S2g0Y0pna1h6cHFNc09ZSW5wa3ZmU2xmSHNzSmhjVkxpanhLZw?oc=5",
+                "published": "Fri, 01 Jan 2027 16:10:00 GMT"
             }
         ],
         "discovery_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSV9ndm40WFVEemFxaWFRM19KbzQ4amFQOXU5ejYyQVNIMnpXdVFIN1ljcVdLUjdxREFaU25XUTgyczlteGtQWk0xdmVQcW12THRkNEJFRF9HZ0V0cUdnYTBwTGtUeS00a2lXaE54bzRoQmsxQzFtWnVUcFlwQ1VKNHRIZU1McDdZcEhxUGZKSi1EWm9JekdHSnpzdGpJLWd2SFdDWk9ncUtxZ2xNbHI3XzU1bHpXSzZ0bktqMXZOZ3FNMndNSi1QQkxoOGpYRmZEbmh6d2tKSjFFXzhxemtjbGtR?oc=5",
@@ -469,7 +475,8 @@
         "enrichment_status": [
             "modern",
             "image_HTTPError"
-        ]
+        ],
+        "related_sources": []
     },
     {
         "title": "Itaquera foi palco de eliminações e reação do Corinthians em 2026; relembre o ano do time",
